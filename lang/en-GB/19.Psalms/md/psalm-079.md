@@ -54,8 +54,8 @@
 
 ## Psalm 79:10
 
-> Why should the nations say, “Where is their God?”
-> Let the retribution for the blood of Your servants that has been shed
+> Why should the nations say, “Where is their God?”  
+> Let the retribution for the blood of Your servants that has been shed  
 > be made known among the nations before our eyes.
 
 ## Psalm 79:11

@@ -21,8 +21,8 @@ The watchmen who patrol the city found me,
 
 ## Song of Solomon 3:4
 
-Scarcely had I passed them when I found him whom my soul cherishes;
-I held on to him and would not let him go until I had brought him to my mother’s house,
+Scarcely had I passed them when I found him whom my soul cherishes;  
+I held on to him and would not let him go until I had brought him to my mother’s house,  
 and into the room of her who conceived me.
 
 ---
@@ -70,6 +70,6 @@ He crafted its posts of silver,
 
 ## Song of Solomon 3:11
 
-Go out, you daughters of Zion,
-and behold King Solomon with the crown with which his mother crowned him on the day of his wedding,
+Go out, you daughters of Zion,  
+and behold King Solomon with the crown with which his mother crowned him on the day of his wedding,  
 and on the day of his heart’s delight.

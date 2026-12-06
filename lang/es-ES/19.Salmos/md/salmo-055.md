@@ -109,10 +109,10 @@
 
 ## Salmo 55:19
 
-> Dios oirá y los humillará
-> —Incluso al que está entronizado desde tiempos antiguos—
-> Selah
-> Porque no cambian,
+> Dios oirá y los humillará  
+> —Incluso al que está entronizado desde tiempos antiguos—  
+> Selah  
+> Porque no cambian,  
 > Y no temen a Dios.
 
 ---

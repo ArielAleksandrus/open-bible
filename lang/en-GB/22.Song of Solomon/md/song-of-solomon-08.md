@@ -30,10 +30,10 @@ I adjure you,
 
 ## Song of Solomon 8:5
 
-Who is this coming up from the wilderness
-leaning on her beloved?
-Beneath the apple tree I awakened you;
-there your mother went into labour with you,
+Who is this coming up from the wilderness  
+leaning on her beloved?  
+Beneath the apple tree I awakened you;  
+there your mother went into labour with you,  
 there she was in labour and gave birth to you.
 
 ## Song of Solomon 8:6

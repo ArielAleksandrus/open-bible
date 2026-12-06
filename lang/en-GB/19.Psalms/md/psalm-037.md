@@ -168,9 +168,9 @@
 
 ## Psalm 37:28
 
-> For the Lord loves justice
-> and will not forsake His faithful ones;
-> they will be protected forever,
+> For the Lord loves justice  
+> and will not forsake His faithful ones;  
+> they will be protected forever,  
 > but the offspring of the wicked will be cut off.
 
 ## Psalm 37:29

@@ -79,7 +79,7 @@ Jehoash, king of Israel, captured Amaziah, king of Judah,
 
 ## 2 Kings 14:14
 
-He took all the gold and silver and all the utensils found in the house of the Lord and in the treasuries of the king’s house,
+He took all the gold and silver and all the utensils found in the house of the Lord and in the treasuries of the king’s house,  
 along with hostages, and returned to Samaria.
 
 ---

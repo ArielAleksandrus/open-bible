@@ -45,7 +45,7 @@ So they were divided by lot, the one group with the other,
 
 ## 1 Chronicles 24:6
 
-Shemaiah the son of Nethanel the scribe, from the Levites,
+Shemaiah the son of Nethanel the scribe, from the Levites,  
 wrote them down in the presence of the king, the officers, Zadok the priest, Ahimelech the son of Abiathar,
 
 >  and the heads of the fathers’ households of the priests and of the Levites—one father’s household taken for Eleazar and one taken for Ithamar.

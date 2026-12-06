@@ -14,8 +14,8 @@
 
 ## Psalm 20:3
 
-> May He remember all your offerings
-> and regard your burnt sacrifices with favour!
+> May He remember all your offerings  
+> and regard your burnt sacrifices with favour!  
 > Selah
 
 ## Psalm 20:4

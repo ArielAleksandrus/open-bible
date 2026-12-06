@@ -45,7 +45,7 @@ All these were the sons of Heman, the king’s seer,
 
 All of these were under their father’s guidance to sing in the house of the Lord, with cymbals, harps, and lyres,
 
->  for the service of the house of God.
+>  for the service of the house of God.  
 >  Asaph, Jeduthun, and Heman were under the king’s direction.
 
 ---

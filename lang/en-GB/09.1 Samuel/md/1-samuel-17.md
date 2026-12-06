@@ -212,8 +212,8 @@ Then David said to the Philistine,
 
 ## 1 Samuel 17:47
 
-> and that all this assembly may know that the Lord does not save by sword or by spear;
->  for the battle is the Lord’s,
+> and that all this assembly may know that the Lord does not save by sword or by spear;  
+>  for the battle is the Lord’s,  
 >  and He will hand you over to us!”
 
 ---

@@ -96,9 +96,9 @@ And Baasha, king of Israel, went up against Judah and fortified Ramah,
 
 ## 1 Kings 15:18
 
-Then Asa took all the silver and the gold that were left in the treasuries of the house of the Lord and the treasuries of the king’s house,
-and handed them over to his servants;
-and King Asa sent them to Ben-hadad, son of Tabrimmon, son of Hezion, king of Aram,
+Then Asa took all the silver and the gold that were left in the treasuries of the house of the Lord and the treasuries of the king’s house,  
+and handed them over to his servants;  
+and King Asa sent them to Ben-hadad, son of Tabrimmon, son of Hezion, king of Aram,  
 who lived in Damascus, saying,
 
 ## 1 Kings 15:19

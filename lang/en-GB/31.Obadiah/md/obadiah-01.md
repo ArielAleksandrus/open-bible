@@ -31,9 +31,9 @@ The vision of Obadiah.
 
 ## Obadiah 1:5
 
-> “If thieves came to you,
->  if robbers by night—oh how you will be ruined!—would they not steal only until they had enough?
->  If grape-gatherers came to you,
+> “If thieves came to you,  
+>  if robbers by night—oh how you will be ruined!—would they not steal only until they had enough?  
+>  If grape-gatherers came to you,  
 >  would they not leave some gleanings?
 
 ## Obadiah 1:6
@@ -43,9 +43,9 @@ The vision of Obadiah.
 
 ## Obadiah 1:7
 
-> All the people allied with you will send you to the border,
->  and the people at peace with you will deceive you and overpower you.
->  Those who eat your bread will set an ambush for you.
+> All the people allied with you will send you to the border,  
+>  and the people at peace with you will deceive you and overpower you.  
+>  Those who eat your bread will set an ambush for you.  
 >  (There is no understanding in him.)
 
 ## Obadiah 1:8

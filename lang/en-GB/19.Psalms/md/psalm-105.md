@@ -234,6 +234,6 @@
 
 ## Psalm 105:45
 
-> so that they might keep His statutes
-> and comply with His laws.
+> so that they might keep His statutes  
+> and comply with His laws.  
 > Praise the Lord!

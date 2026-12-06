@@ -4,8 +4,8 @@
 
 ## Salmo 67:1
 
-> Deus tenha misericórdia de nós e nos abençoe,
-> E faça resplandecer o Seu rosto sobre nós —
+> Deus tenha misericórdia de nós e nos abençoe,  
+> E faça resplandecer o Seu rosto sobre nós —  
 > Selá
 
 ## Salmo 67:2

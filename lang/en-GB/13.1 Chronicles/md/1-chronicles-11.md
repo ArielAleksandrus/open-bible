@@ -202,7 +202,7 @@ Benaiah the son of Jehoiada,
 
 He also killed an Egyptian, a man of great stature five cubits tall.
 
->  Now in the Egyptian’s hand was a spear like a weaver’s beam,
+>  Now in the Egyptian’s hand was a spear like a weaver’s beam,  
 >  but he went down to him with a staff and snatched the spear from the Egyptian’s hand and killed him with his own spear.
 
 ---

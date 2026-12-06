@@ -40,12 +40,12 @@ O rei Salomão ofereceu um sacrifício de vinte e dois mil bois e 120.000 ovelha
 
 ## 2 Crônicas 7:6
 
-Os sacerdotes estavam em seus postos,
-e também os levitas, com os instrumentos musicais do Senhor
-que o rei Davi havia feito para louvar ao Senhor —
-“Porque a Sua misericórdia é eterna” —
-sempre que ele louvava por meio deles,
-enquanto os sacerdotes do outro lado tocavam trombetas,
+Os sacerdotes estavam em seus postos,  
+e também os levitas, com os instrumentos musicais do Senhor  
+que o rei Davi havia feito para louvar ao Senhor —  
+“Porque a Sua misericórdia é eterna” —  
+sempre que ele louvava por meio deles,  
+enquanto os sacerdotes do outro lado tocavam trombetas,  
 e todo Israel estava em pé.
 
 ---

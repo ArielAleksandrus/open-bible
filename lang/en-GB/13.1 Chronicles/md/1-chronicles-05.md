@@ -139,7 +139,7 @@ All of these were recorded in the genealogies during the days of Jotham king of 
 
 The descendants of Reuben, the Gadites, and the half-tribe of Manasseh—consisting of valiant men,
 
->  men who carried shield and sword,
+>  men who carried shield and sword,  
 >  and drew the bow, and were trained for battle—totaled 44,760, who went out for military duty.
 
 ---

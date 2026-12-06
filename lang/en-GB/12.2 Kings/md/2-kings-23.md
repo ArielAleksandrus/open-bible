@@ -51,10 +51,10 @@ He also tore down the houses of the male cult prostitutes which were in the hous
 
 ## 2 Kings 23:8
 
-Then he brought all the priests from the cities of Judah,
-and defiled the high places where the priests had burned incense,
-from Geba to Beersheba.
-And he tore down the high places of the gates which were at the entrance of the gate of Joshua the governor of the city,
+Then he brought all the priests from the cities of Judah,  
+and defiled the high places where the priests had burned incense,  
+from Geba to Beersheba.  
+And he tore down the high places of the gates which were at the entrance of the gate of Joshua the governor of the city,  
 which were on one’s left at the city gate.
 
 ## 2 Kings 23:9

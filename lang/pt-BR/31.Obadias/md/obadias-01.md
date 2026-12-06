@@ -45,9 +45,9 @@ A visão de Obadias.
 
 ## Obadias 1:7
 
-> Todos os teus aliados te expulsarão até a fronteira,
->  E os homens que estavam em paz contigo Te enganarão e prevalecerão contra ti.
->  Aqueles que comem o teu pão Armarão ciladas contra ti.
+> Todos os teus aliados te expulsarão até a fronteira,  
+>  E os homens que estavam em paz contigo Te enganarão e prevalecerão contra ti.  
+>  Aqueles que comem o teu pão Armarão ciladas contra ti.  
 >  (Não há entendimento nele.)
 
 ## Obadias 1:8

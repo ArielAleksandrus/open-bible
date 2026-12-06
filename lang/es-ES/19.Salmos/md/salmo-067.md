@@ -4,8 +4,8 @@
 
 ## Salmo 67:1
 
-> Dios tenga misericordia de nosotros y nos bendiga,
-> Y haga resplandecer su rostro sobre nosotros
+> Dios tenga misericordia de nosotros y nos bendiga,  
+> Y haga resplandecer su rostro sobre nosotros  
 > —Selah—
 
 ## Salmo 67:2

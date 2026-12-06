@@ -20,8 +20,8 @@ But the poor man had nothing at all except one little ewe lamb which he bought a
 
 ## 2 Samuel 12:4
 
-Now a visitor came to the rich man,
-and he could not bring himself to take any animal from his own flock or herd to prepare for the traveller who had come to him;
+Now a visitor came to the rich man,  
+and he could not bring himself to take any animal from his own flock or herd to prepare for the traveller who had come to him;  
 so he took the poor man’s ewe lamb and prepared it for the man who had come to him.”
 
 ## 2 Samuel 12:5

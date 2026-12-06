@@ -86,7 +86,7 @@
 
 ## Psalm 78:16
 
-> He brought forth streams from the rock
+> He brought forth streams from the rock  
 > and made waters flow down like rivers.
 
 ## Psalm 78:17

@@ -112,9 +112,9 @@ and if the king’s anger arises and he says to you,
 
 ## 2 Samuel 11:21
 
-Who struck Abimelech the son of Jerubbesheth?
-Did a woman not throw an upper millstone on him from the wall so that he died at Thebez?
-Why did you go so near the wall?’—then you shall say,
+Who struck Abimelech the son of Jerubbesheth?  
+Did a woman not throw an upper millstone on him from the wall so that he died at Thebez?  
+Why did you go so near the wall?’—then you shall say,  
 ‘Your servant Uriah the Hittite is also dead.’”
 
 ---

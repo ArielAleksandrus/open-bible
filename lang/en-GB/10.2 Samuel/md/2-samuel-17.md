@@ -115,7 +115,7 @@ But a young man saw them and told Absalom.
 
 ## 2 Samuel 17:19
 
-The woman took a covering and spread it over the well’s mouth and scattered grain on it,
+The woman took a covering and spread it over the well’s mouth and scattered grain on it,  
 so nothing was known.
 
 ## 2 Samuel 17:20

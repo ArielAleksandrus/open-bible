@@ -70,9 +70,9 @@
 
 ## Psalm 145:13
 
-> Your kingdom is an everlasting kingdom,
-> and Your dominion endures throughout all generations.
-> The Lord is trustworthy in all He promises
+> Your kingdom is an everlasting kingdom,  
+> and Your dominion endures throughout all generations.  
+> The Lord is trustworthy in all He promises  
 > and faithful in all He does.
 
 ## Psalm 145:14

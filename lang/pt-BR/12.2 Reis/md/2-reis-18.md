@@ -129,8 +129,8 @@ Agora, eis que confiaste no apoio desta cana quebrada, no Egito,
 
 ## 2 Reis 18:22
 
-Mas se me disseres: "Confiamos no Senhor nosso Deus," não é Ele cujos altos e altares Ezequias removeu,
-e disse a Judá e a Jerusalém:
+Mas se me disseres: "Confiamos no Senhor nosso Deus," não é Ele cujos altos e altares Ezequias removeu,  
+e disse a Judá e a Jerusalém:  
 “Adorareis diante deste altar em Jerusalém”?
 
 ## 2 Reis 18:23

@@ -2,7 +2,7 @@
 
 ## 1 Chronicles 27:1
 
-Now this is the number of the sons of Israel, the heads of fathers’ households,
+Now this is the number of the sons of Israel, the heads of fathers’ households,  
 the commanders of thousands and of hundreds,
 
 >  and their officers who served the king in all matters of the divisions that came in and went out month by month throughout the year—each division was 24,000.

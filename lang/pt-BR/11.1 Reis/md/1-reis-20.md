@@ -50,7 +50,7 @@ Mas o rei de Israel respondeu:
 
 ## 1 Reis 20:12
 
-Quando Ben-Hadade ouviu esta resposta, ele e os outros reis estavam bebendo em suas tendas.
+Quando Ben-Hadade ouviu esta resposta, ele e os outros reis estavam bebendo em suas tendas.  
 Ele ordenou a seus homens: "Preparem-se para atacar!" Então eles se prepararam para assaltar a cidade.
 
 ---
@@ -114,7 +114,7 @@ Faze o seguinte: remove todos os reis de seus comandos e substitui-os por comand
 
 ## 1 Reis 20:25
 
-Também, levanta um exército como o que perdeste — cavalo por cavalo e carro por carro — para que possamos lutar com eles nas planícies.
+Também, levanta um exército como o que perdeste — cavalo por cavalo e carro por carro — para que possamos lutar com eles nas planícies.  
 Então certamente os derrotaremos." Ele concordou e fez como eles aconselharam.
 
 ---
@@ -130,8 +130,8 @@ Os israelitas também foram reunidos e receberam provisões, e saíram para enfr
 
 ## 1 Reis 20:28
 
-Então um homem de Deus veio e disse ao rei de Israel:
-"Assim diz o Senhor: Porque os sírios disseram,
+Então um homem de Deus veio e disse ao rei de Israel:  
+"Assim diz o Senhor: Porque os sírios disseram,  
 'O Senhor é um deus dos montes, mas não é um deus dos vales,' eu entregarei este grande exército em tuas mãos, e saberás que eu sou o Senhor."
 
 ---
@@ -156,7 +156,7 @@ Seus oficiais lhe disseram:
 
 ## 1 Reis 20:32
 
-Então eles vestiram pano de saco e cordas, e foram ao rei de Israel e disseram:
+Então eles vestiram pano de saco e cordas, e foram ao rei de Israel e disseram:  
 "Teu servo Ben-Hadade diz: Por favor, deixe-me viver." Acabe respondeu: "Ele ainda está vivo? Ele é meu irmão."
 
 ## 1 Reis 20:33
@@ -165,20 +165,20 @@ Os homens tomaram isso como um bom sinal e rapidamente responderam: "Sim, Ben-Ha
 
 ## 1 Reis 20:34
 
-Ben-Hadade disse: "Devolverei as cidades que meu pai tomou de teu pai.
+Ben-Hadade disse: "Devolverei as cidades que meu pai tomou de teu pai.  
 Podes estabelecer áreas de mercado para ti em Damasco, como meu pai fez em Samaria." Acabe disse: "Com base neste acordo, eu te deixarei ir." Então ele fez um tratado com ele e o deixou ir.
 
 ---
 
 ## 1 Reis 20:35
 
-Agora, um certo homem dos filhos dos profetas disse a seu vizinho pela palavra do Senhor:
+Agora, um certo homem dos filhos dos profetas disse a seu vizinho pela palavra do Senhor:  
 "Fere-me, por favor." Mas o homem recusou-se a feri-lo.
 
 ## 1 Reis 20:36
 
-Então o profeta lhe disse:
-"Porque não obedeceste à voz do Senhor,
+Então o profeta lhe disse:  
+"Porque não obedeceste à voz do Senhor,  
 assim que me deixares, um leão te matará." E assim que ele partiu, um leão o encontrou e o matou.
 
 ## 1 Reis 20:37

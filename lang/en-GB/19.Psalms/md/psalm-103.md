@@ -89,7 +89,7 @@
 
 ## Psalm 103:17
 
-> But the mercy of the Lord is from everlasting to everlasting upon those who fear Him,
+> But the mercy of the Lord is from everlasting to everlasting upon those who fear Him,  
 >  and His righteousness to the children’s children,
 
 ## Psalm 103:18

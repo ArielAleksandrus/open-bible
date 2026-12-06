@@ -40,12 +40,12 @@ El rey Salomón ofreció un sacrificio de veintidós mil bueyes y 120 000 oveja
 
 ## 2 Crónicas 7:6
 
-Los sacerdotes estaban en sus puestos,
-y los levitas también, con los instrumentos musicales del Señor
-que el rey David había hecho para alabar al Señor
-—“Porque su misericordia es eterna”—
-siempre que él alababa por medio de ellos,
-mientras que los sacerdotes al otro lado tocaban trompetas,
+Los sacerdotes estaban en sus puestos,  
+y los levitas también, con los instrumentos musicales del Señor  
+que el rey David había hecho para alabar al Señor  
+—“Porque su misericordia es eterna”—  
+siempre que él alababa por medio de ellos,  
+mientras que los sacerdotes al otro lado tocaban trompetas,  
 y todo Israel estaba de pie.
 
 ---

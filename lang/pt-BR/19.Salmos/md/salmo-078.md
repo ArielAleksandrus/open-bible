@@ -86,7 +86,7 @@
 
 ## Salmo 78:16
 
-> Ele fez jorrar correntes da rocha
+> Ele fez jorrar correntes da rocha  
 > E fez as águas fluírem como rios.
 
 ## Salmo 78:17
