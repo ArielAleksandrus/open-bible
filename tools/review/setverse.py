@@ -27,7 +27,9 @@ with open(jf, 'w', encoding='utf-8') as f:
 mf = jf.replace('/json/', '/md/')[:-5] + '.md'
 if os.path.exists(mf):
     md = open(mf, encoding='utf-8').read().split('\n')
-    hi = next(i for i, l in enumerate(md) if re.fullmatch(rf'## .*?{chap}:{verse}\s*', l))
+    # Headings may use Persian or Arabic-Indic digits (fa-IR, ar-EG): compare with ASCII digits.
+    ascii_digits = str.maketrans('۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩', '01234567890123456789')
+    hi = next(i for i, l in enumerate(md) if re.fullmatch(rf'## .*?\b{chap}:{verse}\s*', l.translate(ascii_digits)))
     nxt = next((i for i in range(hi + 1, len(md)) if md[i].startswith('## ')), len(md))
     body = [i for i in range(hi + 1, nxt) if md[i].strip() and not re.fullmatch(r'>?\s*-{3,}', md[i].strip())]
     a, b = body[0], body[-1]
