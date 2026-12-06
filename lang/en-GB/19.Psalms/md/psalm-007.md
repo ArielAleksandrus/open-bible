@@ -26,10 +26,9 @@
 
 ## Psalm 7:5
 
-> Allow the enemy to pursue my soul and overtake it;  
-> And let him trample my life to the ground  
-> And lay my honour in the dust.
-
+> allow the enemy to pursue my soul and overtake it;
+> and let him trample my life to the ground
+> and lay my honour in the dust.
 > Selah
 
 ---

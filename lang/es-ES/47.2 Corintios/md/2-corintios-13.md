@@ -46,12 +46,8 @@ Finalmente, hermanos y hermanas, regocijaos, buscad la restauración, sed alenta
 
 ## 2 Corintios 13:12
 
-Saludaos unos a otros calurosamente con un beso santo.
+Saludaos unos a otros calurosamente con un beso santo. Todos los creyentes os envían sus saludos.
 
 ## 2 Corintios 13:13
-
-Todos los creyentes os envían sus saludos.
-
-## 2 Corintios 13:14
 
 Que la gracia de nuestro Señor Jesucristo, el amor de Dios, y la comunión del Espíritu Santo estén con todos vosotros, por siempre.

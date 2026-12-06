@@ -109,12 +109,10 @@
 
 ## Salmo 55:19
 
-> Deus ouvirá e os humilhará—  
-> Mesmo aquele que está entronizado desde os tempos antigos—
-
+> Deus ouvirá e os humilhará —
+> Mesmo aquele que está entronizado desde os tempos antigos —
 > Selá
-
-> Porque eles não mudam,  
+> Porque eles não mudam,
 > E não temem a Deus.
 
 ---

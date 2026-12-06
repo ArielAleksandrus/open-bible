@@ -14,7 +14,7 @@ In these colonnades lay a multitude of those who were sick, blind, lame, or para
 
 ## John 5:4
 
-[4]
+[From time to time an angel went down into the pool and stirred the water, and the first to step in after the water was stirred was healed of whatever disease they had.]
 
 ## John 5:5
 

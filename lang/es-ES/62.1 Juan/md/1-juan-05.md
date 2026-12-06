@@ -26,11 +26,11 @@ Jesucristo es el que vino por medio del agua y de la sangre; no solo con el agua
 
 ## 1 Juan 5:7
 
-Porque hay tres que dan testimonio:
+Porque hay tres que dan testimonio [en el cielo: el Padre, la Palabra y el Espíritu Santo; y estos tres son uno.
 
 ## 1 Juan 5:8
 
-el Espíritu, el agua y la sangre; y los tres están en armonía.
+Y tres dan testimonio en la tierra]: el Espíritu, el agua y la sangre; y los tres están en armonía.
 
 ## 1 Juan 5:9
 

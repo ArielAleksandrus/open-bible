@@ -42,15 +42,13 @@ Josias contribuiu para os filhos do povo, rebanhos de cordeiros e cabritos, todo
 
 ## 2 Crônicas 35:8
 
-Seus oficiais também contribuíram com uma oferta voluntária para o povo, os sacerdotes e os levitas.  
- Hilquias, Zacarias e Jeiel, os oficiais da casa de Deus, deram aos sacerdotes para as ofertas da Páscoa 2.  
-600 dos rebanhos, e 300 bois.
+Seus oficiais também contribuíram com uma oferta voluntária para o povo, os sacerdotes e os levitas.
+Hilquias, Zacarias e Jeiel, os oficiais da casa de Deus, deram aos sacerdotes para as ofertas da Páscoa 2.600 dos rebanhos, e 300 bois.
 
 ## 2 Crônicas 35:9
 
-Conanias, Semaías e Natanael, seus irmãos, e Hasabias, Jeiel e Jozabade,  
- os líderes dos levitas, forneceram para os levitas para as ofertas da Páscoa 5.  
-000 dos rebanhos, e 500 bois.
+Conanias, Semaías e Natanael, seus irmãos, e Hasabias, Jeiel e Jozabade,
+os líderes dos levitas, forneceram para os levitas para as ofertas da Páscoa 5.000 dos rebanhos, e 500 bois.
 
 ---
 

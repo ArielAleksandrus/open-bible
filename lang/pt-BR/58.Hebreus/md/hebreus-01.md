@@ -77,8 +77,7 @@ Ele também declara,
 
 A qual dos anjos Deus alguma vez declarou,
 
->  “Senta-Te à Minha direita até que Eu faça de Teus inimigos um estrado para Teus pés”
-> ?
+>  “Senta-Te à Minha direita até que Eu faça de Teus inimigos um estrado para Teus pés”?
 
 ## Hebreus 1:14
 

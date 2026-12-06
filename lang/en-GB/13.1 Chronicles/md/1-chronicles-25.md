@@ -43,10 +43,9 @@ All these were the sons of Heman, the king’s seer,
 
 ## 1 Chronicles 25:6
 
-All of these were under their father’
+All of these were under their father’s guidance to sing in the house of the Lord, with cymbals, harps, and lyres,
 
-> s guidance to sing in the house of the Lord, with cymbals, harps, and lyres,  
->  for the service of the house of God.  
+>  for the service of the house of God.
 >  Asaph, Jeduthun, and Heman were under the king’s direction.
 
 ---

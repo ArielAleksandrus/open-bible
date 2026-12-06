@@ -14,8 +14,8 @@ The king of Israel said to his servants, “Don’t you know that Ramoth-gilead 
 
 ## 1 Kings 22:4
 
-So he asked Jehoshaphat, “Will you go with me to fight at Ramoth-gilead?”  
- Jehoshaphat answered the king of Israel, “I am as you are; my people as your people, my horses as your horses.”
+So he asked Jehoshaphat, “Will you go with me to fight at Ramoth-gilead?”
+Jehoshaphat answered the king of Israel, “I am as you are; my people as your people, my horses as your horses.”
 
 ---
 
@@ -25,8 +25,8 @@ But Jehoshaphat said to the king of Israel, “First, seek the word of the Lord.
 
 ## 1 Kings 22:6
 
-So the king of Israel brought together the prophets—about four hundred men—and asked them, “Shall I go to war against Ramoth-gilead, or shall I refrain?”  
- They answered, “Go, for the Lord will give it into the hand of the king.”
+So the king of Israel brought together the prophets—about four hundred men—and asked them, “Shall I go to war against Ramoth-gilead, or shall I refrain?”
+They answered, “Go, for the Lord will give it into the hand of the king.”
 
 ## 1 Kings 22:7
 
@@ -34,8 +34,8 @@ But Jehoshaphat asked, “Is there not still a prophet of the Lord here whom we 
 
 ## 1 Kings 22:8
 
-The king of Israel said to Jehoshaphat, “There is still one man through whom we can inquire of the Lord, but I hate him because he never prophesies anything good about me—only disaster. He is Micaiah son of Imlah.”  
- Jehoshaphat replied, “The king should not speak like that.”
+The king of Israel said to Jehoshaphat, “There is still one man through whom we can inquire of the Lord, but I hate him because he never prophesies anything good about me—only disaster. He is Micaiah son of Imlah.”
+Jehoshaphat replied, “The king should not speak like that.”
 
 ## 1 Kings 22:9
 
@@ -69,8 +69,8 @@ But Micaiah said, “As surely as the Lord lives, I will say only what the Lord 
 
 ## 1 Kings 22:15
 
-When he arrived before the king, the king asked him, “Micaiah, shall we go to war against Ramoth-gilead, or not?”  
- He answered, “Go and triumph, for the Lord will give it into the hand of the king.”
+When he arrived before the king, the king asked him, “Micaiah, shall we go to war against Ramoth-gilead, or not?”
+He answered, “Go and triumph, for the Lord will give it into the hand of the king.”
 
 ## 1 Kings 22:16
 
@@ -78,8 +78,8 @@ The king then asked him, “How many times must I insist that you speak nothing 
 
 ## 1 Kings 22:17
 
-Then Micaiah said,  
- “I saw all Israel scattered on the hills, like sheep without a shepherd,
+Then Micaiah said,
+“I saw all Israel scattered on the hills, like sheep without a shepherd,
 
 >  and the Lord said, ‘These people have no master; let each of them return to his home in peace.’”
 
@@ -91,13 +91,13 @@ The king of Israel said to Jehoshaphat, “Did I not tell you that he would prop
 
 ## 1 Kings 22:19
 
-Micaiah said, “Therefore hear the word of the Lord:  
- I saw the Lord sitting on His throne, with all the host of heaven standing by Him, on His right and on His left.
+Micaiah said, “Therefore hear the word of the Lord:
+I saw the Lord sitting on His throne, with all the host of heaven standing by Him, on His right and on His left.
 
 ## 1 Kings 22:20
 
-And the Lord said, ‘Who will entice Ahab to go and fall at Ramoth-gilead?’  
- One suggested this, and another that.
+And the Lord said, ‘Who will entice Ahab to go and fall at Ramoth-gilead?’
+One suggested this, and another that.
 
 ## 1 Kings 22:21
 
@@ -105,21 +105,21 @@ Then a spirit approached the Lord and said, ‘I will entice him.’
 
 ## 1 Kings 22:22
 
-‘How?’ the Lord asked.  
- ‘By being a lying spirit in the mouths of all his prophets,’ he said.  
- The Lord said, ‘You shall succeed in enticing him. Go and do it.’
+‘How?’ the Lord asked.
+‘By being a lying spirit in the mouths of all his prophets,’ he said.
+The Lord said, ‘You shall succeed in enticing him. Go and do it.’
 
 ## 1 Kings 22:23
 
-So now the Lord has put a lying spirit in the mouths of all these prophets of yours.  
- The Lord has decreed disaster for you.”
+So now the Lord has put a lying spirit in the mouths of all these prophets of yours.
+The Lord has decreed disaster for you.”
 
 ---
 
 ## 1 Kings 22:24
 
-Then Zedekiah son of Chenaanah approached Micaiah and struck him on the cheek.  
- He said, “Which way did the spirit of the Lord go from me to speak to you?”
+Then Zedekiah son of Chenaanah approached Micaiah and struck him on the cheek.
+He said, “Which way did the spirit of the Lord go from me to speak to you?”
 
 ## 1 Kings 22:25
 
@@ -135,8 +135,8 @@ and say, ‘This is what the king says: Put this man in prison and give him noth
 
 ## 1 Kings 22:28
 
-But Micaiah declared, “If you ever return safely, then the Lord has not spoken through me.”  
- And he added, “Take note, all you people!”
+But Micaiah declared, “If you ever return safely, then the Lord has not spoken through me.”
+And he added, “Take note, all you people!”
 
 ---
 
@@ -146,8 +146,8 @@ Therefore, the king of Israel and Jehoshaphat, king of Judah, proceeded to Ramot
 
 ## 1 Kings 22:30
 
-The king of Israel said to Jehoshaphat, “I will disguise myself when I go into battle, but you wear your royal robes.”  
- So the king of Israel disguised himself and went into battle.
+The king of Israel said to Jehoshaphat, “I will disguise myself when I go into battle, but you wear your royal robes.”
+So the king of Israel disguised himself and went into battle.
 
 ## 1 Kings 22:31
 
@@ -165,13 +165,13 @@ When the chariot commanders saw that he was not the king of Israel, they turned 
 
 ## 1 Kings 22:34
 
-But someone drew his bow at random and struck the king of Israel between the joints of his armour.  
- He said to the driver of his chariot, “Turn around and get me out of the battle, for I am wounded.”
+But someone drew his bow at random and struck the king of Israel between the joints of his armour.
+He said to the driver of his chariot, “Turn around and get me out of the battle, for I am wounded.”
 
 ## 1 Kings 22:35
 
-The battle raged that day, and the king was propped up in his chariot facing the Arameans.  
- But the blood from his wound flowed onto the floor of the chariot, and that evening he died.
+The battle raged that day, and the king was propped up in his chariot facing the Arameans.
+But the blood from his wound flowed onto the floor of the chariot, and that evening he died.
 
 ## 1 Kings 22:36
 
@@ -207,52 +207,55 @@ Jehoshaphat was thirty-five years old when he began his reign, and he ruled in J
 
 ## 1 Kings 22:43
 
-He followed in the ways of his father Asa and did not stray from them; he did what was right in the eyes of the Lord.  
-Yet the high places were not removed, and the people continued to offer sacrifices and burn incense there.
+He followed in the ways of his father Asa and did not stray from them; he did what was right in the eyes of the Lord.
 
 ## 1 Kings 22:44
 
-Jehoshaphat maintained peaceful relations with the king of Israel.
+Yet the high places were not removed, and the people continued to offer sacrifices and burn incense there.
 
 ---
 
 ## 1 Kings 22:45
 
-As for the rest of the acts of Jehoshaphat, the mighty deeds he performed and the battles he fought—are they not written in the Book of the Chronicles of the Kings of Judah?
+Jehoshaphat maintained peaceful relations with the king of Israel.
 
 ## 1 Kings 22:46
 
-He removed from the land the rest of the male cult prostitutes who remained from the days of his father Asa.
+As for the rest of the acts of Jehoshaphat, the mighty deeds he performed and the battles he fought—are they not written in the Book of the Chronicles of the Kings of Judah?
 
 ## 1 Kings 22:47
 
-There was no king in Edom; a deputy ruled in place of a king.
+He removed from the land the rest of the male cult prostitutes who remained from the days of his father Asa.
 
 ## 1 Kings 22:48
 
-Jehoshaphat built ships of Tarshish to sail for Ophir for gold, but they never set sail, for they were wrecked at Ezion-geber.
+There was no king in Edom; a deputy ruled in place of a king.
 
 ## 1 Kings 22:49
 
-During this period, Ahaziah, son of Ahab, proposed to Jehoshaphat, “Let my men sail with yours,” but Jehoshaphat declined.
+Jehoshaphat built ships of Tarshish to sail for Ophir for gold, but they never set sail, for they were wrecked at Ezion-geber.
 
 ---
 
 ## 1 Kings 22:50
 
-Jehoshaphat was laid to rest with his ancestors and was buried with them in the city of his father David.  
-And his son Jehoram succeeded him as king.
+During this period, Ahaziah, son of Ahab, proposed to Jehoshaphat, “Let my men sail with yours,” but Jehoshaphat declined.
 
 ---
 
 ## 1 Kings 22:51
 
-Ahaziah, son of Ahab, began his reign over Israel in Samaria during the seventeenth year of Jehoshaphat, king of Judah, and he ruled over Israel for two years.
+Jehoshaphat was laid to rest with his ancestors and was buried with them in the city of his father David.
+And his son Jehoram succeeded him as king.
 
 ## 1 Kings 22:52
 
-He did what was evil in the sight of the Lord and walked in the ways of his father and mother and in the way of Jeroboam son of Nebat, who caused Israel to sin.
+Ahaziah, son of Ahab, began his reign over Israel in Samaria during the seventeenth year of Jehoshaphat, king of Judah, and he ruled over Israel for two years.
 
 ## 1 Kings 22:53
+
+He did what was evil in the sight of the Lord and walked in the ways of his father and mother and in the way of Jeroboam son of Nebat, who caused Israel to sin.
+
+## 1 Kings 22:54
 
 He served and worshipped Baal and provoked the Lord, the God of Israel, to anger, just as his father had done.

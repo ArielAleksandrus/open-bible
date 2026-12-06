@@ -46,12 +46,8 @@ Finalmente, irmãos e irmãs, alegrem-se, busquem a restauração, sejam encoraj
 
 ## 2 Coríntios 13:12
 
-Saúdem uns aos outros calorosamente com um beijo santo.
+Saúdem uns aos outros calorosamente com um beijo santo. Todos os crentes enviam suas saudações a vocês.
 
 ## 2 Coríntios 13:13
-
-Todos os crentes enviam suas saudações a vocês.
-
-## 2 Coríntios 13:14
 
 Que a graça do nosso Senhor Jesus Cristo, o amor de Deus e a comunhão do Espírito Santo estejam com todos vocês, para sempre.

@@ -2,11 +2,10 @@
 
 ## 1 Crônicas 27:1
 
-Este é o número dos filhos de Israel, os chefes das casas dos pais,  
- os comandantes de milhares e de centenas,
+Este é o número dos filhos de Israel, os chefes das casas dos pais,
+os comandantes de milhares e de centenas,
 
->  e seus oficiais que serviam ao rei em todos os assuntos das divisões que entravam e saíam mês a mês durante o ano — cada divisão tinha 24.  
-> 000.
+>  e seus oficiais que serviam ao rei em todos os assuntos das divisões que entravam e saíam mês a mês durante o ano — cada divisão tinha 24.000.
 
 ---
 

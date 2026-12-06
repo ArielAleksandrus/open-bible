@@ -309,7 +309,12 @@
             "verse": 42,
             "text": [
                 "Jonatán dijo a David: “Ve en seguridad, ya que hemos jurado en el nombre del Señor, diciendo,",
-                "‘El Señor estará entre tú y yo, y entre mis descendientes y tus descendientes para siempre.’”",
+                "‘El Señor estará entre tú y yo, y entre mis descendientes y tus descendientes para siempre.’”"
+            ]
+        },
+        {
+            "verse": 43,
+            "text": [
                 "Así que David partió y Jonatán entró en la ciudad."
             ]
         }

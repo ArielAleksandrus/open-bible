@@ -162,7 +162,7 @@ Enquanto viajavam pela estrada, chegaram a um lugar com água, e o eunuco disse:
 
 ## Atos 8:37
 
-[Este versículo é tradicionalmente incluído em alguns manuscritos: "Filipe disse: 'Se você crê de todo o coração, você pode.' E ele respondeu: 'Eu creio que Jesus Cristo é o Filho de Deus.'"]
+[Filipe disse: “Se você crê de todo o coração, você pode.” E ele respondeu: “Eu creio que Jesus Cristo é o Filho de Deus.”]
 
 ## Atos 8:38
 

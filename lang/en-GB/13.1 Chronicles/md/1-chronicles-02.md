@@ -6,11 +6,9 @@ These were the sons of Israel:
 
 > Reuben, Simeon, Levi, Judah, Issachar, Zebulun,
 
-> Dan, Joseph, Benjamin, Naphtali, Gad, and Asher
-
 ## 1 Chronicles 2:2
 
-.
+Dan, Joseph, Benjamin, Naphtali, Gad, and Asher.
 
 ## 1 Chronicles 2:3
 

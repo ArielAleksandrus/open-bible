@@ -114,11 +114,10 @@ So Bathsheba said, “Very well; I will speak to the king for you.”
 
 ## 1 Kings 2:19
 
-So Bathsheba went to King Solomon to speak to him for Adonijah.  
- And the king rose to meet her and bowed down to her,  
- and sat down on his throne and had a throne set for the king’  
-s mother,  
- and she sat at his right hand.
+So Bathsheba went to King Solomon to speak to him for Adonijah.
+And the king rose to meet her and bowed down to her,
+and sat down on his throne and had a throne set for the king’s mother,
+and she sat at his right hand.
 
 ## 1 Kings 2:20
 
@@ -196,10 +195,9 @@ So Benaiah came to the tent of the Lord and said to him,
 
 ## 1 Kings 2:31
 
-Then the king said to him,  
- “Do as he has said, and strike him down and bury him,  
- so that you may remove from me and from my father’  
-s house the guilt of the blood which Joab shed without cause.
+Then the king said to him,
+“Do as he has said, and strike him down and bury him,
+so that you may remove from me and from my father’s house the guilt of the blood which Joab shed without cause.
 
 ## 1 Kings 2:32
 

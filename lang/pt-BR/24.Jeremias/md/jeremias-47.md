@@ -4,33 +4,26 @@
 A palavra do Senhor que veio a Jeremias, o profeta, a respeito dos filisteus antes que Faraó atacasse Gaza.
 
 ## Jeremias 47:2  
-Assim diz o Senhor dos exércitos: “Eis que águas estão subindo do norte—  
-elas se tornarão uma inundação transbordante, e transbordarão a terra e tudo o que a enche;  
-A cidade, e os que nela habitam, descerão; os guerreiros clamarão naquele dia.
+Assim diz o Senhor: “Eis que águas estão subindo do norte;
+elas se tornarão uma torrente transbordante e inundarão a terra e tudo o que nela há,
+a cidade e os que nela habitam. O povo gritará, e todos os habitantes da terra se lamentarão
 
 ## Jeremias 47:3  
-O ruído do broquel e do escudo,  
-O ruído do grito de batalha!  
-Pois o Senhor está destruindo a terra dos filisteus e exterminando os habitantes das costas.
+ao som dos cascos galopantes dos seus garanhões, do estrondo dos seus carros e do barulho das suas rodas. Os pais não voltarão atrás para buscar os filhos; suas mãos penderão frouxas.
 
 ## Jeremias 47:4  
-A calvície chegou a Gaza;  
-Ascalom está completamente cortada;  
-Orem e Gaza se envergonharão;  
-Eles abandonaram sua confiança;  
-O rei e seus príncipes partiram juntos.
+Pois chegou o dia de destruir todos os filisteus, de eliminar
+de Tiro e de Sidom todo aliado que ainda resta. Sim, o Senhor está para destruir os filisteus, o remanescente das
+costas
+de Caftor.
 
 ## Jeremias 47:5  
-Ó remanescente da costa,  
-Até quando te ferirás?  
-O Senhor te criou;  
-Ele te punirá severamente, e te restaurará à saúde.
+A calvície chegou a Gaza; Ascalom foi silenciada. Ó remanescente do seu vale,
+até quando você vai se ferir?
 
 ## Jeremias 47:6  
-Pois o Senhor dos exércitos diz: “Eis que o desastre está vindo sobre a costa—  
-sobre os filisteus—e grande destruição.
+‘Ah, espada do Senhor, até quando você vai ficar sem descanso? Volte para a sua bainha; pare e fique quieta!’
 
 ## Jeremias 47:7  
-A calvície chegou a Gaza; Ascalom está completamente cortada;  
-Orem e Gaza estão envergonhados;  
-Eles foram levados cativos juntos.”
+Como ela pode descansar, se o Senhor lhe deu ordem? Ele a designou contra Ascalom e contra a faixa do
+litoral.”

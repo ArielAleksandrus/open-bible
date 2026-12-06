@@ -102,7 +102,7 @@ all of Zimri’s kings, all of Elam’s kings, and all of Media’s kings;
 
 ## Jeremiah 25:26
 
-and all the kings of the north, near and far, one after another—all the kingdoms on the face of the earth. And after all of them, the king of Sheshach will drink it too.
+and all the kings of the north, near and far, one after another—all the kingdoms on the face of the earth. And after all of them, the king of Sheshak will drink it too.
 
 ## Jeremiah 25:27
 

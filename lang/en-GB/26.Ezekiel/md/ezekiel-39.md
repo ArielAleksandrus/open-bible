@@ -2,7 +2,7 @@
 
 ## Ezekiel 39:1
 
-“And you, son of man, prophesy against Gog and say: ‘This is what the Sovereign Lord says: Behold, I am against you, Gog, chief prince of Meshech and Tubal.
+“And you, son of man, prophesy against Gog and say: ‘This is what the Sovereign Lord says: Behold, I am against you, Gog, chief prince of Meshek and Tubal.
 
 ## Ezekiel 39:2
 

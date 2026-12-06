@@ -7,18 +7,16 @@
 
 ## Zephaniah 2:2
 
-> Before the decree is fulfilled—the day passes like chaff—before the fierce anger of the Lord comes upon you,  
->  before the day of the Lord’  
-> s wrath comes upon you.
+> Before the decree is fulfilled—the day passes like chaff—before the fierce anger of the Lord comes upon you,
+>  before the day of the Lord’s wrath comes upon you.
 
 ## Zephaniah 2:3
 
-> Seek the Lord,  
->  all you humble of the earth who have practised His ordinances;  
->  seek righteousness,  
->  seek humility.  
->  Perhaps you will remain hidden on the day of the Lord’  
-> s anger.
+> Seek the Lord,
+>  all you humble of the earth who have practised His ordinances;
+>  seek righteousness,
+>  seek humility.
+>  Perhaps you will remain hidden on the day of the Lord’s anger.
 
 ---
 

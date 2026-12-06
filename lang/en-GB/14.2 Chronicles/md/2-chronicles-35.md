@@ -42,15 +42,13 @@ Josiah contributed to the sons of the people, flocks of lambs and young goats, a
 
 ## 2 Chronicles 35:8
 
-His officers also contributed a voluntary offering to the people, the priests, and the Levites.  
- Hilkiah, Zechariah, and Jehiel, the officials of the house of God, gave to the priests for the Passover offerings 2,  
-600 from the flocks, and 300 bulls.
+His officers also contributed a voluntary offering to the people, the priests, and the Levites.
+Hilkiah, Zechariah, and Jehiel, the officials of the house of God, gave to the priests for the Passover offerings 2,600 from the flocks, and 300 bulls.
 
 ## 2 Chronicles 35:9
 
-Conaniah, Shemaiah and Nethanel his brothers, and Hashabiah, Jeiel, and Jozabad,  
- the leaders of the Levites, provided for the Levites for the Passover offerings 5,  
-000 from the flocks, and 500 bulls.
+Conaniah, Shemaiah and Nethanel his brothers, and Hashabiah, Jeiel, and Jozabad,
+the leaders of the Levites, provided for the Levites for the Passover offerings 5,000 from the flocks, and 500 bulls.
 
 ---
 

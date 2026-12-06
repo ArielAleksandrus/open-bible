@@ -204,9 +204,7 @@ In those days the Lord began to cut off pieces from Israel;
 
 ## 2 Kings 10:33
 
-from the Jordan eastward, all the land of Gilead—  
-the Gadites, the Reubenites, and the Manassites—  
-from Aroer, which is by the valley of the Arnon, even Gilead and Bashan.
+from the Jordan eastward, all the land of Gilead—the Gadites, the Reubenites, and the Manassites—from Aroer, which is by the valley of the Arnon, even Gilead and Bashan.
 
 ## 2 Kings 10:34
 

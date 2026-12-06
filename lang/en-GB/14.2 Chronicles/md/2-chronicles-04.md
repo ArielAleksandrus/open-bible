@@ -106,8 +106,7 @@ Huram also fashioned the pails, the shovels, and the bowls.
 
 ## 2 Chronicles 4:13
 
-> and the four hundred pomegranates for the two latticeworks—  
-> two rows of pomegranates for each latticework to cover the two bowls of the capitals on top of the pillars.
+> and the four hundred pomegranates for the two latticeworks—two rows of pomegranates for each latticework to cover the two bowls of the capitals on top of the pillars.
 
 ---
 

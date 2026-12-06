@@ -60,8 +60,7 @@ Therefore, this is what the Sovereign Lord says:
 
 This is what the Lord says:
 
->  “As a shepherd rescues from the lion’
-> s mouth two legs or a piece of an ear,
+>  “As a shepherd rescues from the lion’s mouth two legs or a piece of an ear,
 >  so shall the Israelites in Samaria be rescued,
 >  with only the corner of a bed and a piece of fabric from a couch.”
 

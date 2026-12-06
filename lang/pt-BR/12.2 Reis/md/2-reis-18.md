@@ -119,8 +119,7 @@ Então Rabsaqué lhes disse:
 
 ## 2 Reis 18:20
 
-Dizes — mas são apenas palavras vazias — "Tenho um plano e força para a guerra.  
-" Agora, em quem confiaste, que te rebelaste contra mim?
+Dizes — mas são apenas palavras vazias — "Tenho um plano e força para a guerra." Agora, em quem confiaste, que te rebelaste contra mim?
 
 ## 2 Reis 18:21
 
@@ -130,10 +129,9 @@ Agora, eis que confiaste no apoio desta cana quebrada, no Egito,
 
 ## 2 Reis 18:22
 
-Mas se me disseres: "Confiamos no Senhor nosso Deus,  
-" não é Ele cujos altos e altares Ezequias removeu,  
- e disse a Judá e a Jerusalém:  
- “Adorareis diante deste altar em Jerusalém”?
+Mas se me disseres: "Confiamos no Senhor nosso Deus," não é Ele cujos altos e altares Ezequias removeu,
+e disse a Judá e a Jerusalém:
+“Adorareis diante deste altar em Jerusalém”?
 
 ## 2 Reis 18:23
 

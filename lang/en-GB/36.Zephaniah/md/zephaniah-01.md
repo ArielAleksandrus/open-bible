@@ -106,11 +106,9 @@ The word of the Lord that came to Zephaniah son of Cushi, son of Gedaliah, son o
 
 ## Zephaniah 1:18
 
-> Neither their silver nor their gold will be able to save them on the day of the Lord’
-> s wrath.
+> Neither their silver nor their gold will be able to save them on the day of the Lord’s wrath.
 >  In the fire of His jealousy,
 >  the whole earth will be consumed,
 >  for He will make a complete end,
 >  indeed a terrifying one,
->  of all the inhabitants of the earth.
-> ”
+>  of all the inhabitants of the earth.”

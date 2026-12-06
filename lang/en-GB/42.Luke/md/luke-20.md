@@ -70,8 +70,7 @@ He will come and kill those tenants and give the vineyard to others.” When the
 
 Jesus looked directly at them and said, “Then what is the meaning of that which is written:
 
->  ‘The stone which the builders rejected has become the chief cornerstone’
-> ?
+>  ‘The stone which the builders rejected has become the chief cornerstone’?
 
 ## Luke 20:18
 

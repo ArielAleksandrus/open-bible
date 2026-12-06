@@ -82,8 +82,7 @@ Will all of these not take up a song of ridicule against him,
 
 ## Habakkuk 2:14
 
-> For the earth will be filled with the awareness of the Lord’  
-> s glory,  
+> For the earth will be filled with the awareness of the Lord’s glory,
 >  as the waters cover the sea.
 
 ## Habakkuk 2:15

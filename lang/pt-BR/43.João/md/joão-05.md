@@ -14,7 +14,7 @@ Nessas colunatas jazia uma multidão de enfermos, cegos, mancos ou paralíticos.
 
 ## João 5:4
 
-[4]
+[De tempos em tempos um anjo descia ao tanque e agitava a água, e o primeiro que entrava depois de a água ser agitada ficava curado de qualquer doença que tivesse.]
 
 ## João 5:5
 

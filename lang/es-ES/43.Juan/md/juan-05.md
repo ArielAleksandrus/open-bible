@@ -14,7 +14,7 @@ En estos pórticos yacía una multitud de enfermos, ciegos, cojos o paralíticos
 
 ## Juan 5:4
 
-[4]
+[De vez en cuando un ángel bajaba al estanque y agitaba el agua, y el primero que entraba después de que el agua era agitada quedaba curado de cualquier enfermedad que tuviera.]
 
 ## Juan 5:5
 

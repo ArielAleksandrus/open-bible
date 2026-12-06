@@ -25,8 +25,7 @@ The men of David said to him,
 
 ## 1 Samuel 24:5
 
-But afterward, David’
-s heart struck him because he had cut off the edge of Saul’s robe.
+But afterward, David’s heart struck him because he had cut off the edge of Saul’s robe.
 
 ## 1 Samuel 24:6
 

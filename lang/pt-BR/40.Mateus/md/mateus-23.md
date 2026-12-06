@@ -56,7 +56,7 @@ Pois quem se exalta será humilhado, e quem se humilha será exaltado.
 
 ## Mateus 23:14
 
-[14]
+[“Ai de vocês, escribas e fariseus, hipócritas! Vocês devoram as casas das viúvas e, como pretexto, fazem longas orações. Por isso, serão julgados com muito mais rigor.”]
 
 ## Mateus 23:15
 

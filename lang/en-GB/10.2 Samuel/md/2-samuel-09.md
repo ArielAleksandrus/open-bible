@@ -61,11 +61,10 @@ The king then called for Ziba, Saul’s servant, and told him,
 
 ## 2 Samuel 9:10
 
-You, your sons, and your servants shall work the land for him,  
- and bring in the harvest so that your master’  
-s grandson may have food;  
- however, Mephibosheth, your master’s grandson, shall eat at my table regularly.”  
- Ziba had fifteen sons and twenty servants.
+You, your sons, and your servants shall work the land for him,
+and bring in the harvest so that your master’s grandson may have food;
+however, Mephibosheth, your master’s grandson, shall eat at my table regularly.”
+Ziba had fifteen sons and twenty servants.
 
 ## 2 Samuel 9:11
 

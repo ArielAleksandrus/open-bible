@@ -97,8 +97,7 @@ I will sell your sons and daughters into the hands of the people of Judah, and t
 > “In that day the mountains will drip with sweet wine,
 >  and the hills will flow with milk;
 >  all the brooks of Judah will run with water.
->  A fountain will flow out of the Lord’
-> s house and will water the Valley of Shittim.
+>  A fountain will flow out of the Lord’s house and will water the Valley of Shittim.
 
 ## Joel 3:19
 

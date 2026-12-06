@@ -83,6 +83,5 @@ Portanto,
 
 E Eu serei um pai para vós,
 
->  E vós sereis meus filhos e filhas”  
-> ,  
+>  E vós sereis meus filhos e filhas”,
 >  Declara o Senhor Todo-Poderoso.

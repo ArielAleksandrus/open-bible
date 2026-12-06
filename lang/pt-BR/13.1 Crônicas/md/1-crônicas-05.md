@@ -139,9 +139,8 @@ Todos estes foram registrados nas genealogias durante os dias de Jotão, rei de 
 
 Os descendentes de Rúben, os gaditas e a meia tribo de Manassés — consistindo em homens valentes,
 
->  homens que carregavam escudo e espada,  
->  e manejavam o arco, e eram treinados para a batalha — totalizaram 44.  
-> 760, que saíram para o serviço militar.
+>  homens que carregavam escudo e espada,
+>  e manejavam o arco, e eram treinados para a batalha — totalizaram 44.760, que saíram para o serviço militar.
 
 ---
 

@@ -127,8 +127,7 @@ Then a mighty angel picked up a stone like a large millstone and threw it into t
 
 > The light of a lamp will never shine in you again.
 >  The voice of the bridegroom and bride will never be heard in you again.
->  For your merchants were the world’
-> s powerful people.
+>  For your merchants were the world’s powerful people.
 >  By your sorcery all the nations were led astray.
 
 ## Revelation 18:24

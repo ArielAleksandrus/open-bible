@@ -238,11 +238,11 @@ Quando os discípulos Tiago e João viram isso, perguntaram: “Senhor, queres q
 
 ## Lucas 9:55
 
-Mas Jesus voltou-Se para eles e os repreendeu.
+Mas Jesus voltou-Se para eles e os repreendeu [e disse: “Vocês não sabem de que espírito são.”].
 
 ## Lucas 9:56
 
-Então Ele e Seus discípulos seguiram para outra aldeia.
+[Porque o Filho do Homem não veio para destruir vidas, mas para salvá-las.] Então Ele e Seus discípulos seguiram para outra aldeia.
 
 ---
 

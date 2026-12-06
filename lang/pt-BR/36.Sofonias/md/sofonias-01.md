@@ -6,16 +6,14 @@ A palavra do Senhor que veio a Sofonias, filho de Cusi, filho de Gedalias, filho
 
 ## Sofonias 1:2
 
-> “Eu vou varrer completamente tudo da face da terra”
-> , declara o Senhor.
+> “Eu vou varrer completamente tudo da face da terra”, declara o Senhor.
 
 ## Sofonias 1:3
 
 > “Eu vou varrer tanto o homem quanto o animal;
 >  vou remover as aves do céu e os peixes do mar,
 >  e as ruínas juntamente com os ímpios.
->  Vou cortar a humanidade da face da terra”
-> , declara o Senhor.
+>  Vou cortar a humanidade da face da terra”, declara o Senhor.
 
 ## Sofonias 1:4
 

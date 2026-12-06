@@ -14,15 +14,13 @@
 
 ## Psalm 20:3
 
-> May He remember all your offerings  
-> And regard your burnt sacrifices with favour!
-
+> May He remember all your offerings
+> and regard your burnt sacrifices with favour!
 > Selah
 
 ## Psalm 20:4
 
-> May He grant you your heart’  
-> s desire and fulfil all your plan!
+> May He grant you your heart’s desire and fulfil all your plan!
 
 ---
 

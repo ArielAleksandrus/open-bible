@@ -48,9 +48,7 @@ Then Job responded, saying,
 
 ## Job 6:10
 
-> Then I would still have this consolation—
-> my joy in relentless pain—
-> that I have not denied the words of the Holy One.
+> Then I would still have this consolation—my joy in relentless pain—that I have not denied the words of the Holy One.
 
 ---
 

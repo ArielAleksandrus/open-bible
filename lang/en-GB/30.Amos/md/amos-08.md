@@ -19,8 +19,7 @@ And He asked, “What do you see, Amos?” I replied, “A basket of summer frui
 ## Amos 8:5
 
 > “When will the New Moon be over so that we may sell grain,
->  and the Sabbath be ended so we may market wheat?”
-> —reducing the measure, inflating the price,
+>  and the Sabbath be ended so we may market wheat?”—reducing the measure, inflating the price,
 >  and cheating with dishonest scales,
 
 ## Amos 8:6

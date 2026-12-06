@@ -76,8 +76,7 @@ This is what the Sovereign Lord declares:
 ## Ezekiel 32:13
 
 > I will destroy all her cattle from beside many waters,
->  so that neither man’
-> s foot nor the hoofs of animals will muddy them anymore.
+>  so that neither man’s foot nor the hoofs of animals will muddy them anymore.
 
 ## Ezekiel 32:14
 

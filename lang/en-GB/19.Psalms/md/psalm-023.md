@@ -14,9 +14,8 @@
 
 ## Psalm 23:3
 
-> He refreshes my soul;  
->  He leads me along the paths of righteousness for His name’
-> s sake.
+> He refreshes my soul;
+>  He leads me along the paths of righteousness for His name’s sake.
 
 ## Psalm 23:4
 

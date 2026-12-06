@@ -214,8 +214,7 @@ Nevertheless, I will not take the entire kingdom out of his hand,
 
 ## 1 Kings 11:35
 
-But I will take the kingdom from his son’  
-s hand and give it to you—that is, ten tribes.
+But I will take the kingdom from his son’s hand and give it to you—that is, ten tribes.
 
 ## 1 Kings 11:36
 

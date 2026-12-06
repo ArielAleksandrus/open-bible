@@ -95,8 +95,7 @@ Then Joab said,
 
 ## 2 Samuel 18:15
 
-And ten young men who carried Joab’  
-s armour surrounded Absalom and struck him and killed him.
+And ten young men who carried Joab’s armour surrounded Absalom and struck him and killed him.
 
 ## 2 Samuel 18:16
 

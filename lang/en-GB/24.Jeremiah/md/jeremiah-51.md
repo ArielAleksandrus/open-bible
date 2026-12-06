@@ -145,13 +145,12 @@ No one shall retrieve from you a cornerstone or a foundation stone,
 
 ## Jeremiah 51:27
 
-“Raise a banner in the land!  
- Blow the ram’  
-s horn among the nations! Prepare the nations against her.  
- Summon the kingdoms against her—Ararat,  
- Minni, and Ashkenaz.  
- Appoint a captain against her;  
- bring up horses like swarming locusts.
+“Raise a banner in the land!
+Blow the ram’s horn among the nations! Prepare the nations against her.
+Summon the kingdoms against her—Ararat,
+Minni, and Ashkenaz.
+Appoint a captain against her;
+bring up horses like swarming locusts.
 
 ## Jeremiah 51:28
 
@@ -161,15 +160,13 @@ Prepare the nations for battle against her—the kings of the Medes,
 
 ## Jeremiah 51:29
 
-The earth quakes and writhes because the Lord’  
-s intentions against Babylon stand: to make the land of Babylon a desolation,  
- without inhabitant.
+The earth quakes and writhes because the Lord’s intentions against Babylon stand: to make the land of Babylon a desolation,
+without inhabitant.
 
 ## Jeremiah 51:30
 
-The warriors of Babylon have stopped fighting; they sit in their strongholds.  
- Their strength is exhausted; they have become like women. Babylon’  
-s homes have been set ablaze, the bars of her gates are broken.
+The warriors of Babylon have stopped fighting; they sit in their strongholds.
+Their strength is exhausted; they have become like women. Babylon’s homes have been set ablaze, the bars of her gates are broken.
 
 ## Jeremiah 51:31
 

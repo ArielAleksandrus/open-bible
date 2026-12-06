@@ -77,8 +77,7 @@ He also declares,
 
 To which of the angels did God ever declare,
 
->  “Sit at My right hand until I make Your enemies a footstool for Your feet”
-> ?
+>  “Sit at My right hand until I make Your enemies a footstool for Your feet”?
 
 ## Hebrews 1:14
 

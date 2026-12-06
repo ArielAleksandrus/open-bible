@@ -86,12 +86,8 @@
 
 ## Salmo 78:16
 
-> Hizo brotar arroyos de la roca  
+> Hizo brotar arroyos de la roca
 > E hizo que las aguas fluyeran como ríos.
-
----
-
-[El Salmo 78 continúa hasta el versículo 72; debido a su longitud, ¿te gustaría que continuara con **los versículos 17–72** ahora en Markdown, o que haga una pausa aquí y continúe desde el versículo 17 en el próximo mensaje?]
 
 ## Salmo 78:17
 

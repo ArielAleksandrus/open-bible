@@ -26,11 +26,11 @@ This is the One who came by water and blood, Jesus Christ; not with the water on
 
 ## 1 John 5:7
 
-For there are these three that bear witness:
+For there are these three that bear witness [in heaven: the Father, the Word, and the Holy Spirit; and these three are one.
 
 ## 1 John 5:8
 
-the Spirit, the water, and the blood; and the three are in harmony.
+And three bear witness on earth]: the Spirit, the water, and the blood; and the three are in harmony.
 
 ## 1 John 5:9
 

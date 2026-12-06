@@ -60,8 +60,7 @@ Zophar the Naamathite responded:
 
 ## Job 11:12
 
-> A senseless person will gain understanding when a wild donkey’
-> s colt is born a man.
+> A senseless person will gain understanding when a wild donkey’s colt is born a man.
 
 ---
 

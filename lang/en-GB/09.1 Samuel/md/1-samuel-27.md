@@ -15,8 +15,7 @@ Thus, David departed with the six hundred men who accompanied him,
 
 ## 1 Samuel 27:3
 
-And David lived with Achish in Gath, he and his men, each with his household—  
-David with his two wives, Ahinoam of Jezreel and Abigail the widow of Nabal of Carmel.
+And David lived with Achish in Gath, he and his men, each with his household—David with his two wives, Ahinoam of Jezreel and Abigail the widow of Nabal of Carmel.
 
 ## 1 Samuel 27:4
 

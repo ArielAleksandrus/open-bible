@@ -4,33 +4,27 @@
 La palabra del Señor que vino a Jeremías el profeta acerca de los filisteos antes de que el faraón atacara Gaza.
 
 ## Jeremías 47:2  
-Así dice el Señor de los ejércitos: “He aquí, aguas suben del norte—  
-se convertirán en una inundación desbordante, y desbordarán la tierra y todo lo que la llena;  
-La ciudad, y los que habitan en ella, descenderán; los guerreros clamarán en ese día.
+Así dice el Señor: “He aquí, suben aguas del norte;
+se convertirán en un torrente desbordante, e inundarán la tierra y todo lo que hay en ella,
+la ciudad y los que habitan en ella. La gente clamará, y todos los habitantes de la tierra gemirán
 
 ## Jeremías 47:3  
-El ruido del broquel y el escudo,  
-¡El ruido del grito de batalla!  
-Porque el Señor está destruyendo la tierra de los filisteos y eliminando a los habitantes de las costas.
+al sonido
+de los cascos galopantes de sus sementales, el estruendo de sus carros y el estrépito de sus ruedas. Los padres no se volverán por sus hijos; sus manos colgarán sin fuerza.
 
 ## Jeremías 47:4  
-La calvicie ha llegado a Gaza;  
-Ascalón está completamente cortada;  
-Orem y Gaza se avergonzarán;  
-Han dejado su confianza;  
-El rey y sus príncipes se han ido juntos.
+Porque ha llegado el día de destruir a todos los filisteos, de cortar
+de Tiro y Sidón a todo aliado que quede. Ciertamente, el Señor está
+a punto
+de destruir a los filisteos,
+el remanente de las costas de Caftor.
 
 ## Jeremías 47:5  
-Oh, resto de la costa,  
-¿Cuánto tiempo te herirás a ti mismo?  
-El Señor te ha creado;  
-Te castigará severamente, y te restaurará a la salud.
+La calvicie ha llegado a Gaza; Ascalón ha sido silenciada. Oh remanente de su valle, ¿hasta
+cuándo te harás heridas?
 
 ## Jeremías 47:6  
-Porque el Señor de los ejércitos dice: “He aquí, el desastre viene sobre la costa—  
-sobre los filisteos—y gran destrucción.
+‘¡Ay, espada del Señor! ¿Cuánto falta para que descanses? Vuelve a tu vaina; ¡detente y quédate quieta!’
 
 ## Jeremías 47:7  
-La calvicie ha llegado a Gaza; Ascalón está completamente cortada;  
-Orem y Gaza están avergonzados;  
-Han ido juntos al cautiverio.”
+¿Cómo podrá descansar, si el Señor le ha dado orden? La ha destinado contra Ascalón y contra la orilla de su costa.”

@@ -64,9 +64,7 @@ who winks with his eyes, signals with his feet, and points with his fingers,
 
 ## Proverbs 6:14
 
-who plots evil with deceit in his heart—
-
-> he continually spreads strife.
+who plots evil with deceit in his heart—he continually spreads strife.
 
 ## Proverbs 6:15
 

@@ -31,5 +31,5 @@
 ## Psalm 127:5
 
 > Blessed is the man whose quiver is filled;
-> They will not be put to shame  
-> When they engage with their adversaries at the gate.
+> they will not be put to shame
+> when they engage with their adversaries at the gate.

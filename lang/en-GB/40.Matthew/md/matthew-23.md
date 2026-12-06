@@ -56,7 +56,7 @@ For whoever exalts themselves will be humbled, and whoever humbles themselves wi
 
 ## Matthew 23:14
 
-[14]
+[“Woe to you, scribes and Pharisees, hypocrites! You devour widows’ houses and, for a pretence, make long prayers. Because of this you will be judged much more severely.”]
 
 ## Matthew 23:15
 

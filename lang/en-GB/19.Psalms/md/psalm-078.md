@@ -86,12 +86,8 @@
 
 ## Psalm 78:16
 
-> He brought forth streams from the rock  
-> And made waters flow down like rivers.
-
----
-
-[Psalm 78 continues to verse 72; due to its length, would you like me to continue with **verses 17–72** now in Markdown, or pause here and pick up from verse 17 in the next message?]
+> He brought forth streams from the rock
+> and made waters flow down like rivers.
 
 ## Psalm 78:17
 

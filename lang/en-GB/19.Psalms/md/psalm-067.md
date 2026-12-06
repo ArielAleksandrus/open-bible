@@ -4,10 +4,8 @@
 
 ## Psalm 67:1
 
-> God be gracious to us and bless us,  
-> And cause His face to shine upon us—
-
-> Selah
+> God be gracious to us and bless us,
+> and cause His face to shine upon us—Selah
 
 ## Psalm 67:2
 
@@ -23,10 +21,9 @@
 
 ## Psalm 67:4
 
-> Let the nations rejoice and sing with gladness;  
-> For You will judge the peoples with equity  
-> And lead the nations on the earth.
-
+> Let the nations rejoice and sing with gladness;
+> for You will judge the peoples with equity
+> and lead the nations on the earth.
 > Selah
 
 ## Psalm 67:5

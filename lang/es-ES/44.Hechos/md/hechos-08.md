@@ -162,7 +162,7 @@ Mientras viajaban por el camino, llegaron a un lugar donde había agua, y el eun
 
 ## Hechos 8:37
 
-[Este versículo se incluye tradicionalmente en algunos manuscritos: "Felipe dijo: 'Si crees con todo tu corazón, puedes.' Y él respondió: 'Creo que Jesucristo es el Hijo de Dios.'"]
+[Felipe dijo: “Si crees con todo tu corazón, puedes.” Y él respondió: “Creo que Jesucristo es el Hijo de Dios.”]
 
 ## Hechos 8:38
 

@@ -56,7 +56,7 @@ Porque el que se pone por encima de los demás será humillado, y el que se hace
 
 ## Mateo 23:14
 
-[14]
+[“¡Ay de ustedes, escribas y fariseos, hipócritas! Devoran las casas de las viudas y, como pretexto, hacen largas oraciones. Por eso serán juzgados con mucho más rigor.”]
 
 ## Mateo 23:15
 

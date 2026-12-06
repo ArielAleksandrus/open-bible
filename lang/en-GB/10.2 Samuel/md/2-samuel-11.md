@@ -20,9 +20,7 @@ David sent servants to inquire about the woman.
 
 ## 2 Samuel 11:4
 
-Then David sent messengers and took her, and when she came to him, he slept with her  
-—now she had purified herself from her uncleanness—  
-then she returned to her house.
+Then David sent messengers and took her, and when she came to him, he slept with her—now she had purified herself from her uncleanness—then she returned to her house.
 
 ## 2 Samuel 11:5
 
@@ -114,11 +112,10 @@ and if the king’s anger arises and he says to you,
 
 ## 2 Samuel 11:21
 
-Who struck Abimelech the son of Jerubbesheth?  
- Did a woman not throw an upper millstone on him from the wall so that he died at Thebez?  
- Why did you go so near the wall?’  
-—then you shall say,  
- ‘Your servant Uriah the Hittite is also dead.’”
+Who struck Abimelech the son of Jerubbesheth?
+Did a woman not throw an upper millstone on him from the wall so that he died at Thebez?
+Why did you go so near the wall?’—then you shall say,
+‘Your servant Uriah the Hittite is also dead.’”
 
 ---
 

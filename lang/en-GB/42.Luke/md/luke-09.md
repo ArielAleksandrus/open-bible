@@ -238,11 +238,11 @@ When the disciples James and John saw this, they asked, “Lord, do You want us 
 
 ## Luke 9:55
 
-But Jesus turned to them and rebuked them.
+But Jesus turned to them and rebuked them [and said, “You do not know what kind of spirit you are of.”].
 
 ## Luke 9:56
 
-Then He and His disciples moved on to another village.
+[For the Son of Man did not come to destroy lives, but to save them.] Then He and His disciples moved on to another village.
 
 ---
 

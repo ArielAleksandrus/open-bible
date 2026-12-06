@@ -238,11 +238,11 @@ Cuando los discípulos Santiago y Juan vieron esto, preguntaron: “Señor, ¿qu
 
 ## Lucas 9:55
 
-Pero Jesús se volvió hacia ellos y los reprendió.
+Pero Jesús se volvió hacia ellos y los reprendió [y dijo: “No sabéis de qué espíritu sois.”].
 
 ## Lucas 9:56
 
-Luego Él y sus discípulos se dirigieron a otra aldea.
+[Porque el Hijo del Hombre no vino para destruir vidas, sino para salvarlas.] Luego Él y sus discípulos se dirigieron a otra aldea.
 
 ---
 

@@ -109,13 +109,9 @@
 
 ## Psalm 55:19
 
-> God will hear and humble them—  
-> Even the one who sits enthroned from ancient times—
-
-> Selah
-
-> Because they do not change,  
-> And do not fear God.
+> God will hear and humble them—even the one who sits enthroned from ancient times—Selah
+> because they do not change,
+> and do not fear God.
 
 ---
 

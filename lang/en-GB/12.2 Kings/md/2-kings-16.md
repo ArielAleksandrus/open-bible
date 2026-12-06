@@ -45,8 +45,7 @@ So Ahaz sent envoys to Tiglath-pileser king of Assyria, saying,
 
 ## 2 Kings 16:8
 
-And Ahaz took the silver and gold that was found in the house of the Lord and in the treasuries of the king’  
-s house, and sent it as a gift to the king of Assyria.
+And Ahaz took the silver and gold that was found in the house of the Lord and in the treasuries of the king’s house, and sent it as a gift to the king of Assyria.
 
 ## 2 Kings 16:9
 

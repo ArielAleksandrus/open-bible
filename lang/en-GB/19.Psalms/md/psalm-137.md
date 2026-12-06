@@ -20,8 +20,7 @@
 
 ## Psalm 137:4
 
-> How can we sing the Lord’  
-> s song while in a foreign land?
+> How can we sing the Lord’s song while in a foreign land?
 
 ## Psalm 137:5
 

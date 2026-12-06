@@ -86,12 +86,8 @@
 
 ## Salmo 78:16
 
-> Ele fez jorrar correntes da rocha  
+> Ele fez jorrar correntes da rocha
 > E fez as águas fluírem como rios.
-
----
-
-[O Salmo 78 continua até o versículo 72; devido ao seu comprimento, gostaria que eu continuasse com **os versículos 17–72** agora em Markdown, ou que pausasse aqui e continuasse do versículo 17 na próxima mensagem?]
 
 ## Salmo 78:17
 

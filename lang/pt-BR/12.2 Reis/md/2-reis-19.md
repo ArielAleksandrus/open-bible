@@ -218,9 +218,8 @@ Portanto, assim diz o Senhor sobre o rei da Assíria:
 
 ## 2 Reis 19:35
 
-Então aconteceu naquela noite que o anjo do Senhor saiu e feriu 185.  
-000 no acampamento dos assírios;  
- e quando o povo se levantou pela manhã, eis que todos eram corpos mortos.
+Então aconteceu naquela noite que o anjo do Senhor saiu e feriu 185.000 no acampamento dos assírios;
+e quando o povo se levantou pela manhã, eis que todos eram corpos mortos.
 
 ## 2 Reis 19:36
 

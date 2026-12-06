@@ -10,8 +10,7 @@ When Solomon concluded his prayer,
 
 ## 2 Chronicles 7:2
 
-And the priests were unable to enter the house of the Lord because the glory of the Lord filled the Lord’  
-s house.
+And the priests were unable to enter the house of the Lord because the glory of the Lord filled the Lord’s house.
 
 ---
 
@@ -41,13 +40,10 @@ King Solomon offered a sacrifice of twenty-two thousand oxen and 120,000 sheep.
 
 ## 2 Chronicles 7:6
 
-The priests stood at their posts,  
-and the Levites also, with the musical instruments of the Lord  
-which King David had made for giving praise to the Lord—
-
-“For His mercy is everlasting”—  
-whenever he gave praise by their means,  
-while the priests on the other side blew trumpets,  
+The priests stood at their posts,
+and the Levites also, with the musical instruments of the Lord
+which King David had made for giving praise to the Lord—“For His mercy is everlasting”—whenever he gave praise by their means,
+while the priests on the other side blew trumpets,
 and all Israel was standing.
 
 ---

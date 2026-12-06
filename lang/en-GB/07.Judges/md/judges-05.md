@@ -63,8 +63,7 @@
 
 > the voice of the singers at the watering places.
 > They recount the righteous acts of the Lord,
-> the righteous acts of his villagers in Israel.
-
+> the righteous acts of His villagers in Israel.
 > Then the people of the Lord
 > went down to the gates.
 
@@ -171,8 +170,7 @@
 
 ## Judges 5:28
 
-> “Through the window, Sisera’
-> s mother looked and cried out through the lattice,
+> “Through the window, Sisera’s mother looked and cried out through the lattice,
 >  ‘Why is his chariot so long in coming?
 >  Why is the clatter of his chariots delayed?’
 

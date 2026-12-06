@@ -66,8 +66,7 @@ So the Levites and all Judah did in accordance with everything that Jehoiada the
 
 ## 2 Chronicles 23:9
 
-Then Jehoiada the priest gave the captains of hundreds the spears and the large and small shields which had been King David’  
-s, which were in the house of God.
+Then Jehoiada the priest gave the captains of hundreds the spears and the large and small shields which had been King David’s, which were in the house of God.
 
 ---
 

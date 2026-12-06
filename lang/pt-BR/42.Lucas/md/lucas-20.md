@@ -70,8 +70,7 @@ Ele virá e matará aqueles lavradores e dará a vinha a outros.” Quando o pov
 
 Jesus olhou diretamente para eles e disse: “Então qual é o significado daquilo que está escrito:
 
->  ‘A pedra que os construtores rejeitaram tornou-se a pedra angular principal’
-> ?
+>  ‘A pedra que os construtores rejeitaram tornou-se a pedra angular principal’?
 
 ## Lucas 20:18
 

@@ -67,8 +67,7 @@ Behold, you have heard what the kings of Assyria have done to all the lands, des
 
 ## 2 Kings 19:12
 
-Did the gods of the nations whom my fathers destroyed save them—  
-Gozan, Haran, Rezeph, and the sons of Eden who were in Telassar?
+Did the gods of the nations whom my fathers destroyed save them—Gozan, Haran, Rezeph, and the sons of Eden who were in Telassar?
 
 ## 2 Kings 19:13
 
@@ -219,9 +218,8 @@ Therefore this is what the Lord says about the king of Assyria:
 
 ## 2 Kings 19:35
 
-Then it happened that night that the angel of the Lord went out and struck 185,  
-000 in the camp of the Assyrians;  
- and when the people got up in the morning, behold, all of them were dead bodies.
+Then it happened that night that the angel of the Lord went out and struck 185,000 in the camp of the Assyrians;
+and when the people got up in the morning, behold, all of them were dead bodies.
 
 ## 2 Kings 19:36
 

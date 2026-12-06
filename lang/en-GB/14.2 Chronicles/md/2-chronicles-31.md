@@ -104,8 +104,7 @@ and the genealogical enrollment of the priests by their fathers’ households,
 
 ## 2 Chronicles 31:18
 
-and the genealogical enrollment of all their little children, their wives, their sons and their daughters, for the whole assembly—  
-for they consecrated themselves faithfully in holiness.
+and the genealogical enrollment of all their little children, their wives, their sons and their daughters, for the whole assembly—for they consecrated themselves faithfully in holiness.
 
 ---
 

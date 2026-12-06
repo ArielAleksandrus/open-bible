@@ -236,10 +236,9 @@ Just as the Lord has been with my lord the king,
 
 ## 1 Kings 1:38
 
-So Zadok the priest, Nathan the prophet, Benaiah the son of Jehoiada,  
- and the Cherethites and the Pelethites went down and had Solomon ride on King David’  
-s mule,  
- and brought him to Gihon.
+So Zadok the priest, Nathan the prophet, Benaiah the son of Jehoiada,
+and the Cherethites and the Pelethites went down and had Solomon ride on King David’s mule,
+and brought him to Gihon.
 
 ## 1 Kings 1:39
 

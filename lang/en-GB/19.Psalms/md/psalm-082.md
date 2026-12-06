@@ -11,9 +11,8 @@
 
 ## Psalm 82:2
 
-> How long will you render unjust judgments  
-> And favour the wicked?
-
+> How long will you render unjust judgments
+> and favour the wicked?
 > Selah
 
 ## Psalm 82:3

@@ -46,12 +46,8 @@ Finally, brothers and sisters, rejoice, aim for restoration, be encouraged, be o
 
 ## 2 Corinthians 13:12
 
-Greet one another warmly with a holy kiss.
+Greet one another warmly with a holy kiss. All the believers send their greetings to you.
 
 ## 2 Corinthians 13:13
-
-All the believers send their greetings to you.
-
-## 2 Corinthians 13:14
 
 May the grace of our Lord Jesus Christ, the love of God, and the fellowship of the Holy Spirit be with you all, evermore.

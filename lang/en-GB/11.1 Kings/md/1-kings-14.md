@@ -151,16 +151,14 @@ In the fifth year of King Rehoboam’s reign, Shishak, the king of Egypt, advanc
 
 ## 1 Kings 14:26
 
-And he took the treasures of the house of the Lord and the treasures of the king’  
-s house,  
- and he took everything;  
- he also took all the shields of gold which Solomon had made.
+And he took the treasures of the house of the Lord and the treasures of the king’s house,
+and he took everything;
+he also took all the shields of gold which Solomon had made.
 
 ## 1 Kings 14:27
 
-So King Rehoboam made shields of bronze to replace them,  
- and entrusted them to the care of the commanders of the guard who protected the entrance to the king’  
-s house.
+So King Rehoboam made shields of bronze to replace them,
+and entrusted them to the care of the commanders of the guard who protected the entrance to the king’s house.
 
 ## 1 Kings 14:28
 
@@ -180,7 +178,6 @@ And conflict and war persisted between Rehoboam and Jeroboam throughout their re
 
 ## 1 Kings 14:31
 
-And Rehoboam rested with his ancestors and was buried with them in the city of David.  
- And his mother’  
-s name was Naamah the Ammonitess.  
- And his son Abijam succeeded him as king.
+And Rehoboam rested with his ancestors and was buried with them in the city of David.
+And his mother’s name was Naamah the Ammonitess.
+And his son Abijam succeeded him as king.

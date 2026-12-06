@@ -6,11 +6,9 @@ Estos fueron los hijos de Israel:
 
 > Rubén, Simeón, Leví, Judá, Isacar, Zabulón,
 
-> Dan, José, Benjamín, Neftalí, Gad y Aser
-
 ## 1 Crónicas 2:2
 
-.
+Dan, José, Benjamín, Neftalí, Gad y Aser.
 
 ## 1 Crónicas 2:3
 
