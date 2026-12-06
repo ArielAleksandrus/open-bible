@@ -4,10 +4,10 @@
 The message from the Lord came to me, saying,
 
 ## Ezekiel 38:2
-“Son of man, set your face against Gog of the land of Magog, the chief prince of Meshek and Tubal, and prophesy against him,
+“Son of man, set your face against Gog of the land of Magog, the chief prince of Meshech and Tubal, and prophesy against him,
 
 ## Ezekiel 38:3
-and declare: ‘This is what the Sovereign Lord says: Behold, I am against you, Gog, chief prince of Meshek and Tubal.
+and declare: ‘This is what the Sovereign Lord says: Behold, I am against you, Gog, chief prince of Meshech and Tubal.
 
 ## Ezekiel 38:4
 I will turn you around, put hooks into your jaws, and bring you out with your entire army—your horses and horsemen, all splendidly attired, a vast multitude with shield and buckler, all wielding swords.
