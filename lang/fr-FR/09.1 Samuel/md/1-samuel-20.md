@@ -63,7 +63,7 @@ si tout va bien pour David, ne t'enverrai-je pas quelqu'un pour te le faire savo
 
 ## 1 Samuel 20:13
 
-Mais s'il plaît à mon père de te faire du mal, que l'Éternel me traite avec la plus grande sévérité,  
+Mais s'il plaît à mon père de te faire du mal, que l'Éternel traite Jonathan avec la plus grande sévérité, et pire encore,  
 si je ne t'en informe pas et ne te laisse partir, afin que tu puisses aller en sécurité.  
 Et que l'Éternel soit avec toi comme il a été avec mon père.
 
@@ -151,7 +151,7 @@ C'est pour cette raison qu'il n'est pas venu à la table du roi. »
 
 Alors la colère de Saül s'enflamma contre Jonathan et il lui dit :  
 « Fils d'une femme perverse et rebelle !  
-Ne sais-je pas que tu choisis le fils de Jessé à ta propre honte et à la honte de la nudité de ta mère ?
+Ne sais-je pas que tu choisis le fils de Jessé à ta propre honte et au déshonneur de ta mère ?
 
 ## 1 Samuel 20:31
 
@@ -209,5 +209,8 @@ et se courba trois fois. Et ils s'embrassèrent et pleurèrent ensemble, mais Da
 ## 1 Samuel 20:42
 
 Jonathan dit à David : « Va en paix, puisque nous avons juré au nom de l'Éternel, en disant,  
-‘L'Éternel sera entre moi et toi, et entre mes descendants et tes descendants pour toujours.’ »  
+‘L'Éternel sera entre moi et toi, et entre mes descendants et tes descendants pour toujours.’ »
+
+## 1 Samuel 20:43
+
 Alors David partit et Jonathan rentra dans la ville.
