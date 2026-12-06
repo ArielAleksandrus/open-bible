@@ -151,7 +151,7 @@ C'est pour cette raison qu'il n'est pas venu à la table du roi. »
 
 Alors la colère de Saül s'enflamma contre Jonathan et il lui dit :  
 « Fils d'une femme perverse et rebelle !  
-Ne sais-je pas que tu choisis le fils de Jessé à ta propre honte et au déshonneur de ta mère ?
+Ne sais-je pas que tu choisis le fils de Jessé à ta propre honte et à la honte de la nudité de ta mère ?
 
 ## 1 Samuel 20:31
 

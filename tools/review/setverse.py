@@ -7,7 +7,7 @@ Prints the old and new lines.
 """
 import sys, os, json, glob, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import render_body
+from common import render_body, uses_hard_breaks
 
 root, lang, book, chap, verse, lines = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), int(sys.argv[5]), json.loads(sys.argv[6])
 assert isinstance(lines, list) and lines and all(isinstance(x, str) and x.strip() for x in lines)
@@ -31,7 +31,7 @@ if os.path.exists(mf):
     nxt = next((i for i in range(hi + 1, len(md)) if md[i].startswith('## ')), len(md))
     body = [i for i in range(hi + 1, nxt) if md[i].strip() and not re.fullmatch(r'>?\s*-{3,}', md[i].strip())]
     a, b = body[0], body[-1]
-    md[a:b + 1] = render_body(lines).split('\n')
+    md[a:b + 1] = render_body(lines, uses_hard_breaks(md)).split('\n')
     with open(mf, 'w', encoding='utf-8') as f:
         f.write('\n'.join(md))
 print(json.dumps({'file': jf, 'old': old, 'new': lines}, ensure_ascii=False))
