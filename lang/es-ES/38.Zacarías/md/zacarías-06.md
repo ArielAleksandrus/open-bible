@@ -46,7 +46,7 @@ Haz una corona de la plata y el oro, y colócala sobre la cabeza de Josué hijo 
 
 ## Zacarías 6:12
 
-Dile: ‘Esto es lo que dice el Señor de los Ejércitos: “He aquí el hombre cuyo nombre es el Retoño, y brotará de su lugar y edificará el templo del Señor.
+Dile: ‘Esto es lo que dice el Señor de los ejércitos: “He aquí el hombre cuyo nombre es el Retoño, y brotará de su lugar y edificará el templo del Señor.
 
 ## Zacarías 6:13
 

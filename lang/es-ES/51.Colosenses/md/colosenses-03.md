@@ -18,7 +18,7 @@ Cuando aparezca Cristo, que es vuestra vida, también vosotros apareceréis con 
 
 ## Colosenses 3:5
 
-Por tanto, haced morir los miembros de vuestra naturaleza terrenal: la inmoralidad sexual, la impureza, las pasiones, los malos deseos y la avaricia, que es idolatría.
+Por eso, haced morir todo lo que pertenece a vuestra naturaleza terrenal: la inmoralidad sexual, la impureza, las pasiones, los malos deseos y la avaricia, que es una forma de idolatría.
 
 ## Colosenses 3:6
 

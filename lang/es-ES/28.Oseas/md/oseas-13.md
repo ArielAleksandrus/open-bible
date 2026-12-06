@@ -74,8 +74,8 @@
 
 ## Oseas 13:13
 
-> Dolores de parto le sobrevienen, pero es un hijo que carece de sabiduría,  
->  Porque se retrasa cuando es tiempo de nacer.
+> Dolores de parto le sobrevienen, pero es un hijo que carece de sabiduría,
+>  porque se retrasa cuando es tiempo de nacer.
 
 ## Oseas 13:14
 

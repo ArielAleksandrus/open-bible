@@ -110,7 +110,7 @@ En verdad, en verdad os digo que, si el grano de trigo no cae en la tierra y mue
 
 ## Juan 12:25
 
-El que ama su vida la perderá, mientras que el que aborrece su vida en este mundo la conservará para vida eterna.
+Quien ama su vida la perderá, y quien odia su vida en este mundo la conservará para la vida eterna.
 
 ## Juan 12:26
 

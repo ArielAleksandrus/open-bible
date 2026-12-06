@@ -237,7 +237,7 @@ Josafat construyó naves de Tarsis para ir a Ofir por oro, pero nunca zarparon, 
 
 ## 1 Reyes 22:50
 
-Durante este período, Ocozías, hijo de Acab, propuso a Josafat: “Deja que mis hombres naveguen con los tuyos,” pero Josafat declinó.
+Durante este período, Ocozías, hijo de Acab, propuso a Josafat: “Deja que mis hombres naveguen con los tuyos,” pero Josafat no quiso.
 
 ---
 

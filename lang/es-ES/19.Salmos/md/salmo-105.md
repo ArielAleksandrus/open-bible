@@ -227,7 +227,6 @@
 
 ## Salmo 105:45
 
-> Para que guardaran Sus estatutos  
-> Y cumplieran Sus leyes.
-
+> para que cumplieran Sus estatutos
+> y obedecieran Sus leyes.
 > ¡Alabad al Señor!

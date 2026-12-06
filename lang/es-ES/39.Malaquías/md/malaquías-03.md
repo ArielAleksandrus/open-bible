@@ -2,7 +2,7 @@
 
 ## Malaquías 3:1
 
-"He aquí, yo envío mi mensajero, el cual preparará el camino delante de mí. De repente vendrá a su templo el Señor a quien buscáis; el mensajero del pacto, en quien os deleitáis, he aquí, él viene," dice el Señor de los Ejércitos.
+“Mirad, voy a enviar a mi mensajero, que abrirá el camino delante de mí. De pronto llegará a su templo el Señor que andáis buscando; el mensajero del pacto, en quien os deleitáis, ¡mirad, ya viene!,” dice el Señor de los ejércitos.
 
 ## Malaquías 3:2
 

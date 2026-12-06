@@ -100,7 +100,7 @@ El que me odia, odia también a mi Padre.
 
 ## Juan 15:24
 
-Si no hubiera hecho entre ellos las obras que ningún otro hombre ha hecho, no tendrían pecado; pero ahora las han visto, y han odiado tanto a mí como a mi Padre.
+Si no hubiera hecho entre ellos las obras que ningún otro hombre ha hecho, no tendrían pecado; pero ahora las han visto, y nos han odiado tanto a mí como a mi Padre.
 
 ## Juan 15:25
 

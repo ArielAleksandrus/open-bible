@@ -57,7 +57,7 @@ Ahora bien, vosotros que decís: “Hoy o mañana iremos a tal o cual ciudad, pa
 
 ## Santiago 4:14
 
-Sin embargo, no sabéis cómo será vuestra vida mañana. ¿Qué es vuestra vida? Sois una neblina que aparece por un poco de tiempo y luego se desvanece.
+¡Y eso que no sabéis cómo será vuestra vida mañana! ¿Qué es vuestra vida? Sois como la niebla, que aparece un momento y luego desaparece.
 
 ## Santiago 4:15
 

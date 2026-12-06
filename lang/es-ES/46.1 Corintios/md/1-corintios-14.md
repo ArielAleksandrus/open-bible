@@ -85,8 +85,7 @@ Hermanos y hermanas, no penséis como niños; sed como bebés en cuanto a la mal
 En la Ley está escrito:
 
 >  “Hablaré a este pueblo por medio de gente de otras lenguas y por boca de extranjeros,
->  y ni así me escucharán”
-> ,
+>  y ni así me escucharán”,
 >  dice el Señor.
 
 ## 1 Corintios 14:22

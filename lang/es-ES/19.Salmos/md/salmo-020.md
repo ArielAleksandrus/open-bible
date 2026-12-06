@@ -13,9 +13,8 @@
 
 ## Salmo 20:3
 
-> ¡Que recuerde todas tus ofrendas  
-> Y acepte con agrado tus holocaustos!
-
+> ¡Que se acuerde de todas tus ofrendas
+> y mire con buenos ojos tus holocaustos!
 > Selah
 
 ## Salmo 20:4

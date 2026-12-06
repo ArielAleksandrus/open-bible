@@ -40,8 +40,7 @@
 
 ## Salmo 74:8
 
-> Dijeron en su corazón: "Vamos a someterlos completamente.  
-> " Han incendiado todos los lugares de reunión de Dios en la tierra.
+> Dijeron en su corazón: "Vamos a someterlos completamente." Han incendiado todos los lugares de reunión de Dios en la tierra.
 
 ---
 

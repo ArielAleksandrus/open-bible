@@ -18,7 +18,7 @@ Y que lo enterraron, y que al tercer día fue levantado de entre los muertos, ta
 
 ## 1 Corintios 15:5
 
-y que se apareció a Cefas, y luego a los Doce.
+Y que se le apareció a Cefas, y después a los Doce.
 
 ## 1 Corintios 15:6
 
@@ -181,7 +181,7 @@ Aunque se siembra como cuerpo natural, resucita como cuerpo espiritual. Si exist
 
 ## 1 Corintios 15:45
 
-Como está escrito: “El primer hombre, Adán, se convirtió en un alma viviente”; el último Adán se convirtió en un espíritu vivificante.
+Así está escrito: “El primer hombre, Adán, llegó a ser un ser viviente”; el último Adán llegó a ser un espíritu que da vida.
 
 ## 1 Corintios 15:46
 

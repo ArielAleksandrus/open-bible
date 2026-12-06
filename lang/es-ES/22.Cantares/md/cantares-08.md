@@ -29,12 +29,10 @@ Mujeres de Jerusalén,
 
 ## Cantar de los Cantares 8:5
 
-¿Quién es esta que sube del desierto Apoyada en su amado?  
-”
-
- “Debajo del manzano te desperté;  
- Allí tu madre tuvo dolores de parto contigo,  
- Allí estuvo de parto y te dio a luz.
+¿Quién es esta que viene subiendo del desierto, apoyada en su amado?
+Te desperté debajo del manzano;
+allí tu madre sintió los dolores del parto,
+allí te dio a luz entre dolores.
 
 ## Cantar de los Cantares 8:6
 

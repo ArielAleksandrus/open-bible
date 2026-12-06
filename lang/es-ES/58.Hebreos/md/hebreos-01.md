@@ -77,8 +77,7 @@ También declara,
 
 ¿A cuál de los ángeles dijo Dios jamás,
 
->  “Siéntate a Mi derecha hasta que ponga a Tus enemigos por estrado de Tus pies”
-> ?
+>  “Siéntate a Mi derecha hasta que ponga a Tus enemigos por estrado de Tus pies”?
 
 ## Hebreos 1:14
 

@@ -82,8 +82,7 @@
 
 ## Salmo 73:15
 
-> Si me hubiera propuesto: “Voy a hablar como ellos”  
-> , entonces sí habría traicionado a tus hijos.
+> Si me hubiera propuesto: “Voy a hablar como ellos”, entonces sí habría traicionado a tus hijos.
 
 ## Salmo 73:16
 

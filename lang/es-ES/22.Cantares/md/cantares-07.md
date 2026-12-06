@@ -48,10 +48,9 @@ Me dije:
 
 ## Cantar de los Cantares 7:9
 
-Y tu boca como el mejor vino!”
-
- Se desliza suavemente para mi amado,  
- Fluyendo suavemente por los labios de los que descansan.
+y tus besos sean como el mejor vino!
+Que corra suavemente hacia mi amado
+y se deslice despacio por los labios de los que duermen.
 
 ---
 

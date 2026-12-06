@@ -51,11 +51,11 @@ Pero el que odia a su hermano o hermana vive y anda en la oscuridad, y no sabe a
 
 ## 1 Juan 2:13
 
-> Les escribo a ustedes,  
->  padres, porque conocen al que ha sido desde el principio.  
->  Les escribo a ustedes,  
->  jóvenes,  
->  porque han vencido al maligno.
+> Os escribo a vosotros,
+>  padres, porque conocéis al que existe desde el principio.
+>  Os escribo a vosotros,
+>  jóvenes,
+>  porque habéis derrotado al maligno.
 
 ## 1 Juan 2:14
 

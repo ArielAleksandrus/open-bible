@@ -66,13 +66,10 @@
 
 ## Salmo 145:13
 
-> Tu reino es un reino eterno,  
-> Y Tu dominio perdura a través de todas las generaciones.
-
----
-
-> El Señor es fiel en todas sus promesas  
-> y bondadoso en todo lo que hace
+> Tu reino no tiene fin, y Tu gobierno
+> sigue por todas las generaciones.
+> El Señor cumple todo lo que promete y es fiel
+> en todo lo que hace.
 
 ## Salmo 145:14
 

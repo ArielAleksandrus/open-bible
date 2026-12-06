@@ -18,8 +18,8 @@ Y caerán muertos en la tierra de los caldeos, y traspasados en sus calles.
 
 ## Jeremías 51:5
 
-Porque Israel y Judá no han sido abandonados por su Dios, el Señor de los Ejércitos,  
- aunque su tierra está llena de culpa delante del Santo de Israel.”
+Porque Israel y Judá no han sido abandonados por su Dios, el Señor de los ejércitos,
+aunque su tierra está llena de culpa delante del Santo de Israel.”
 
 ## Jeremías 51:6
 
@@ -72,7 +72,7 @@ Tú que habitas junto a muchas aguas,
 
 ## Jeremías 51:14
 
-El Señor de los Ejércitos ha jurado por Sí mismo: “Ciertamente te llenaré de hombres como de langostas, y lanzarán gritos de triunfo sobre ti.”
+El Señor de los ejércitos ha jurado por Sí mismo: “Ciertamente te llenaré de hombres como de langostas, y lanzarán gritos de triunfo sobre ti.”
 
 ## Jeremías 51:15
 
@@ -99,8 +99,8 @@ Son inútiles, objetos de burla;
 
 ## Jeremías 51:19
 
-La Porción de Jacob no es como estos; porque Él es el Hacedor de todas las cosas,  
- incluida la tribu de Su herencia; el Señor de los Ejércitos es Su nombre.
+La Porción de Jacob no es como estos; porque Él es el Hacedor de todas las cosas,
+incluida la tribu de Su herencia; el Señor de los ejércitos es Su nombre.
 
 ## Jeremías 51:20
 
@@ -184,9 +184,9 @@ Los vados han sido tomados, los pantanos incendiados,
 
 ## Jeremías 51:33
 
-Porque esto es lo que dice el Señor de los Ejércitos, el Dios de Israel:  
- “La Hija de Babilonia es como una era en el tiempo en que se la pisa.  
- Dentro de muy poco le llegará el tiempo de la cosecha.”
+Porque esto es lo que dice el Señor de los ejércitos, el Dios de Israel:
+“La Hija de Babilonia es como una era en el tiempo en que se la pisa.
+Dentro de muy poco le llegará el tiempo de la cosecha.”
 
 ## Jeremías 51:34
 
@@ -323,19 +323,18 @@ Porque viene un destructor contra ella, contra Babilonia.
 
 ## Jeremías 51:57
 
-Embriagaré a sus príncipes y a sus sabios,  
- junto con sus gobernadores, funcionarios y guerreros.  
- Entonces dormirán un sueño eterno y no despertarán,  
-” declara el Rey,  
- cuyo nombre es el Señor de los Ejércitos.
+Embriagaré a sus príncipes y a sus sabios,
+junto con sus gobernadores, funcionarios y guerreros.
+Entonces dormirán un sueño eterno y no despertarán,”
+declara el Rey,
+cuyo nombre es el Señor de los ejércitos.
 
 ## Jeremías 51:58
 
-Esto es lo que dice el Señor de los Ejércitos:  
- “Los gruesos muros de Babilonia serán derribados por completo, y sus altas puertas consumidas por el fuego.  
- Así el trabajo de los pueblos será en vano;  
- las naciones se agotarán para alimentar las llamas.  
-”
+Esto es lo que dice el Señor de los ejércitos:
+“Los gruesos muros de Babilonia serán derribados por completo, y sus altas puertas consumidas por el fuego.
+Así el trabajo de los pueblos será en vano;
+las naciones se agotarán para alimentar las llamas.”
 
 ## Jeremías 51:59
 

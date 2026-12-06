@@ -63,10 +63,9 @@ Abisai, hijo de Sarvia, le dijo al rey:
 
 ## 2 Samuel 16:10
 
-Pero el rey contestó:  
- “Esto no es asunto vuestro, hijos de Sarvia.  
- Si maldice porque el Señor le ha dicho: ‘Maldice a David’  
-, ¿quién puede pedirle cuentas de lo que hace?”
+Pero el rey contestó:
+“Esto no es asunto vuestro, hijos de Sarvia.
+Si maldice porque el Señor le ha dicho: ‘Maldice a David’, ¿quién puede pedirle cuentas de lo que hace?”
 
 ## 2 Samuel 16:11
 

@@ -37,7 +37,7 @@ Aunque se muevan los montes y tiemblen las colinas, mi amor por ti no se moverá
 Haré tus almenas de rubíes, tus puertas de cristal, y todos tus muros de piedras preciosas.
 
 ## Isaías 54:13
-Todos tus hijos serán enseñados por el Señor, y su paz será abundante.
+El Señor mismo será el maestro de todos tus hijos, y disfrutarán de una gran paz.
 
 ## Isaías 54:14
 En justicia serás establecida; estarás lejos de la opresión, y no temerás; el terror estará lejos; no se acercará a ti.

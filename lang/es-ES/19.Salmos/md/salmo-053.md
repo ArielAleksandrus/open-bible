@@ -24,10 +24,9 @@
 
 ## Salmo 53:4
 
-> ¿Acaso carecen de conocimiento los obradores de injusticia,
-
->  Que devoran a Mi pueblo como si fuera pan,  
->  Y no han invocado a Dios?
+> ¿Es que no se dan cuenta los
+>  que hacen el mal, los que se comen a Mi pueblo como quien come pan
+>  y nunca llaman a Dios?
 
 ## Salmo 53:5
 

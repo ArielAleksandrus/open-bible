@@ -67,7 +67,7 @@ Le he dado tiempo para que deje su inmoralidad, pero no quiere hacerlo.
 Por eso la voy a echar en una cama de sufrimiento, y los que cometen adulterio con ella sufrirán mucho, a menos que se arrepientan de lo que ella les enseñó a hacer.
 
 ## Apocalipsis 2:23
-Heriré de muerte a sus hijos. Entonces todas las iglesias sabrán que yo soy el que escudriña los corazones y las mentes, y os pagaré a cada uno según vuestras obras.
+A sus hijos los heriré de muerte. Así sabrán todas las iglesias que yo soy el que examina los pensamientos y los corazones, y os daré a cada uno lo que merecen vuestras obras.
 
 ## Apocalipsis 2:24
 Pero a los demás de Tiatira, a los que no seguís esa enseñanza ni habéis conocido lo que algunos llaman los secretos profundos de Satanás, os digo que no os pondré ninguna otra carga,

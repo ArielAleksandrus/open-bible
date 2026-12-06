@@ -4,8 +4,8 @@
 
 ## Salmo 67:1
 
-> Dios tenga misericordia de nosotros y nos bendiga,  
-> Y haga resplandecer su rostro sobre nosotros  
+> Que Dios tenga compasión de nosotros y nos bendiga,
+> y que nos mire con buenos ojos
 > —Selah—
 
 ## Salmo 67:2
@@ -22,10 +22,9 @@
 
 ## Salmo 67:4
 
-> Alégrense y canten con júbilo las naciones;  
-> Porque juzgarás a los pueblos con equidad  
-> Y guiarás a las naciones en la tierra.
-
+> Que las naciones se alegren y canten llenas de gozo;
+> porque tú juzgarás a los pueblos con equidad
+> Y guiarás a las naciones de la tierra.
 > Selah
 
 ## Salmo 67:5

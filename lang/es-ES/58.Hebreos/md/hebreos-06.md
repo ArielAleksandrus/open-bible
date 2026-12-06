@@ -13,7 +13,7 @@ Y esto haremos, si Dios lo permite.
 Porque a los que una vez recibieron la luz, saborearon el regalo del cielo y tuvieron parte en el Espíritu Santo,
 
 ## Hebreos 6:5
-y han gustado la bondad de la palabra de Dios y los poderes del siglo venidero,
+y experimentaron lo buena que es la palabra de Dios y los poderes del mundo que vendrá,
 
 ## Hebreos 6:6
 y luego han caído, sean restaurados nuevamente al arrepentimiento, ya que están crucificando de nuevo al Hijo de Dios y exponiéndolo a la vergüenza pública.

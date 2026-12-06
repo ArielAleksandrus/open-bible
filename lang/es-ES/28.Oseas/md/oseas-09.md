@@ -87,8 +87,7 @@
 
 ## Oseas 9:14
 
-> Dales, Señor —¿qué les darás?  
-> —. Dales un vientre que aborte y pechos secos.
+> Dales, Señor —¿qué les darás?—. Dales un vientre que aborte y pechos secos.
 
 ## Oseas 9:15
 

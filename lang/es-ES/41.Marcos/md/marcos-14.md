@@ -96,7 +96,7 @@ El Hijo del Hombre se irá tal como está escrito de él. ¡Pero ay de aquel que
 
 ## Marcos 14:22
 
-Mientras comían, Jesús tomó pan, y habiendo dado gracias, lo partió y se lo dio a sus discípulos, diciendo, “Tómenlo; esto es mi cuerpo.”
+Mientras comían, Jesús tomó pan, y habiendo dado gracias, lo partió y se lo dio a sus discípulos, diciendo, “Tomadlo; esto es mi cuerpo.”
 
 ## Marcos 14:23
 

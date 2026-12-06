@@ -40,8 +40,7 @@ Este precioso valor, entonces, es para vosotros que creéis; pero para los que n
 
 y también:
 
->  “Una piedra con la que tropiezan y una roca que los hace caer”  
-> ; tropiezan porque no obedecen el mensaje, y para eso estaban destinados.
+>  “Una piedra con la que tropiezan y una roca que los hace caer”; tropiezan porque no obedecen el mensaje, y para eso estaban destinados.
 
 ## 1 Pedro 2:9
 

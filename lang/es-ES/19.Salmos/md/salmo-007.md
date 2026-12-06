@@ -26,10 +26,9 @@
 
 ## Salmo 7:5
 
-> Permite que el enemigo persiga mi alma y la alcance;  
-> Y que pise mi vida en el suelo  
+> Permite que el enemigo persiga mi alma y la alcance;
+> y que pise mi vida en el suelo
 > Y ponga mi honor en el polvo.
-
 > Selah
 
 ---

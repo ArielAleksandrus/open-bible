@@ -26,7 +26,7 @@ En Cristo Jesús, ni la circuncisión ni la incircuncisión tienen importancia. 
 
 ## Gálatas 5:7
 
-Ibas corriendo bien. ¿Quién te impidió seguir la verdad?
+Corríais bien. ¿Quién os impidió seguir la verdad?
 
 ## Gálatas 5:8
 

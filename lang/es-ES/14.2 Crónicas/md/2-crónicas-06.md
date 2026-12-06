@@ -119,11 +119,11 @@ Tú que has guardado con Tu siervo, mi padre David, lo que le prometiste;
 
 ## 2 Crónicas 6:16
 
-Ahora pues, Señor, Dios de Israel, guarda para Tu siervo, mi padre David,  
- lo que le has prometido, diciendo,  
- ‘No te faltará un hombre que se siente delante de Mí en el trono de Israel,  
- si solo tus hijos cuidan su camino,  
- para caminar en Mi Ley como tú has caminado delante de Mí.’
+Ahora pues, Señor, Dios de Israel, guarda para Tu siervo, mi padre David,
+lo que le has prometido, diciendo,
+‘No te faltará un hombre que se siente delante de Mí en el trono de Israel,
+con tal que tus hijos cuiden su camino,
+para caminar en Mi Ley como tú has caminado delante de Mí.’
 
 ---
 

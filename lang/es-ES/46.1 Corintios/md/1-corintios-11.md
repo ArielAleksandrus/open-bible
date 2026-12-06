@@ -10,7 +10,7 @@ Os alabo por recordarme en todas las cosas y por mantener firmemente las tradici
 
 ## 1 Corintios 11:3
 
-Quiero que entendáis que Cristo es la cabeza de todo hombre, el hombre es la cabeza de una mujer, y Dios es la cabeza de Cristo.
+Quiero que entendáis que Cristo es la cabeza de todo hombre, el hombre es la cabeza de la mujer, y Dios es la cabeza de Cristo.
 
 ## 1 Corintios 11:4
 

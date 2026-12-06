@@ -74,10 +74,10 @@ Esto fue para cumplir lo que había sido dicho por el profeta Isaías:
 
 ## Mateo 12:18
 
-> “He aquí Mi Siervo a quien he escogido,
->  Mi amado en quien se complace Mi alma;
->  pondré Mi Espíritu sobre él,
->  y él proclamará justicia a las naciones.
+> “Aquí está Mi Siervo, a quien he escogido,
+>  Mi amado, en quien Mi alma se deleita;
+>  pondré Mi Espíritu sobre Él,
+>  y Él anunciará justicia a las naciones.
 
 ## Mateo 12:19
 

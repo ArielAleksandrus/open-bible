@@ -88,8 +88,5 @@ Porque sería preferible para ellos no haber conocido el camino de la justicia, 
 
 A ellos les pasa lo que dice este proverbio tan cierto:
 
->  “El perro vuelve a su vómito”
-
-,
-
+>  “El perro vuelve a su vómito”,
 >  y también: “La cerda recién lavada vuelve a revolcarse en el barro.”

@@ -81,8 +81,7 @@ Sin darme cuenta,
 
 ## Cantar de los Cantares 6:13
 
-Vuelve, vuelve, oh Sulamita;  
- Vuelve, vuelve, para que te contemplemos.
-
- ¿Por qué habéis de contemplar a la Sulamita,  
- Como en la danza de dos campamentos?
+¡Vuelve, vuelve, sulamita;
+vuelve, vuelve, que queremos mirarte!
+¿Por qué queréis mirar a la sulamita
+como si fuera la danza de los dos campamentos?

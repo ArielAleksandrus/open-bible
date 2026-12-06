@@ -34,8 +34,8 @@ Y reunió a los sacerdotes y levitas y les dijo:
 
 ## 2 Crónicas 24:6
 
-Así que el rey convocó a Joiada, el sumo sacerdote, y le dijo:  
- “¿Por qué no has requerido a los levitas que traigan de Judá y de Jerusalén la colecta prescrita por Moisés, el siervo del Señor, y por la asamblea de Israel para el tabernáculo del testimonio?”
+Así que el rey convocó a Joiada, el sumo sacerdote, y le dijo:
+“¿Por qué no has requerido a los levitas que traigan de Judá y de Jerusalén la colecta prescrita por Moisés, el siervo del Señor, y por la asamblea de Israel para el tienda del testimonio?”
 
 ---
 

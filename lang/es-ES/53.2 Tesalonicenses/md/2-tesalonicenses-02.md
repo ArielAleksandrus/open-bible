@@ -42,7 +42,7 @@ y con todas las trampas de la maldad para los que se pierden, porque no aceptaro
 
 ## 2 Tesalonicenses 2:11
 
-Por eso, Dios les enviará un fuerte engaño, para que crean lo que es falso,
+Por eso Dios les enviará un poder que los engañe por completo, para que crean en la mentira,
 
 ## 2 Tesalonicenses 2:12
 

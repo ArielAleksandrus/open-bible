@@ -6,7 +6,7 @@ Sin embargo, no habrá más penumbra para los que estaban en angustia. En tiempo
 
 ## Isaías 9:2
 
-El pueblo que andaba en tinieblas ha visto una gran luz; sobre los que vivían en tierra de sombra de muerte, una luz ha resplandecido.
+El pueblo que vivía en la oscuridad ha visto una gran luz; a los que vivían en la tierra de sombras de muerte les ha brillado una luz.
 
 ## Isaías 9:3
 

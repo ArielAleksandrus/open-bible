@@ -149,8 +149,8 @@ En todo Israel no había nadie tan admirado por su buena presencia como Absalón
 
 ## 2 Samuel 14:26
 
-Y cuando se cortaba el cabello de su cabeza —pues al final de cada año se lo cortaba,  
- porque le pesaba—, pesaba el cabello de su cabeza en doscientos siclos según el peso del rey.
+Cuando se cortaba el pelo —lo hacía al final de cada año,
+porque le pesaba demasiado—, lo pesaba y daba doscientos siclos, según la pesa real.
 
 ## 2 Samuel 14:27
 

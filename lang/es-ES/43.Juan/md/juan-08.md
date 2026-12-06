@@ -116,7 +116,7 @@ No entendieron que les hablaba acerca de su Padre.
 
 ## Juan 8:28
 
-Entonces Jesús dijo, “Cuando hayáis levantado al Hijo del Hombre, entonces sabréis y entenderéis que yo soy Él, y que no hago nada por mi cuenta, sino que hablo sólo lo que el Padre me ha enseñado.
+Entonces Jesús dijo, “Cuando levantéis al Hijo del Hombre, entonces sabréis y entenderéis que yo soy Él, y que no hago nada por mi cuenta, sino que hablo sólo lo que el Padre me ha enseñado.
 
 ## Juan 8:29
 

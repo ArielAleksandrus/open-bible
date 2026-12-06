@@ -46,7 +46,7 @@ El que tenga oídos, que escuche lo que el Espíritu dice a las iglesias.
 Sé todo lo que haces, y sé que no eres ni frío ni caliente. ¡Ojalá fueras frío o caliente!
 
 ## Apocalipsis 3:16
-Por lo tanto, puesto que eres tibio, ni caliente ni frío, estoy a punto de vomitarte de mi boca.
+Pero como eres tibio, ni caliente ni frío, estoy a punto de escupirte de mi boca.
 
 ## Apocalipsis 3:17
 Tú dices: ‘Soy rico, me ha ido muy bien y no me hace falta nada’. Pero no te das cuenta de que eres un desdichado, digno de lástima, pobre, ciego y desnudo.

@@ -169,13 +169,10 @@
 
 ## Salmo 37:28
 
-> Porque el Señor ama la justicia  
-> Y no desampara a sus santos;
-
----
-
-> Ellos serán preservados para siempre,  
-> Pero la descendencia de los impíos será exterminada.
+> Porque el Señor ama la justicia
+> Y no abandona a los que le son fieles;
+> Ellos estarán protegidos para siempre,
+> pero los hijos de los malvados serán eliminados.
 
 ## Salmo 37:29
 

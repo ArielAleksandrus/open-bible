@@ -66,7 +66,7 @@ No os dejéis engañar, mis queridos hermanos y hermanas.
 
 ## Santiago 1:17
 
-Todo buen regalo y todo don perfecto viene de lo alto, descendiendo del Padre de las luces celestiales, en quien no hay cambio ni sombra de variación.
+Todo lo bueno y perfecto que recibimos viene de arriba, del Padre que creó los astros del cielo, en quien no hay cambios ni sombras que varían.
 
 ## Santiago 1:18
 

@@ -2,7 +2,7 @@
 
 ## Romanos 1:1
 
-Pablo, siervo de Cristo Jesús, designado como apóstol, destinado al evangelio de Dios—
+Pablo, siervo de Cristo Jesús, designado como apóstol, destinado al evangelio de Dios,
 
 ## Romanos 1:2
 

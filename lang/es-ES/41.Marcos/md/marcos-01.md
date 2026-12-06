@@ -14,8 +14,8 @@ como está escrito en el profeta Isaías:
 ## Marcos 1:3
 
 > Una voz de uno que clama en el desierto:
->  ‘Preparen el camino para el Señor;
->  enderecen sus sendas’”
+>  ‘Preparad el camino para el Señor;
+>  enderezad sus sendas’”
 
 ## Marcos 1:4
 

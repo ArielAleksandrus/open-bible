@@ -86,7 +86,7 @@ No podéis beber de la copa del Señor y también de la copa de los demonios; no
 
 ## 1 Corintios 10:22
 
-¿O provocaremos a celos al Señor? ¿Somos más fuertes que Él?
+¿O es que queremos provocar los celos del Señor? ¿Acaso somos más fuertes que Él?
 
 ## 1 Corintios 10:23
 

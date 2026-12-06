@@ -93,9 +93,9 @@ Volviéndose hacia Sus discípulos, dijo:
 
 ## Lucas 6:21
 
-> Bienaventurados los que ahora tenéis hambre,
->  porque seréis saciados.
->  Bienaventurados los que ahora lloráis,
+> Bienaventurados vosotros, los que ahora pasáis hambre,
+>  porque quedaréis satisfechos.
+>  Bienaventurados vosotros, los que ahora lloráis,
 >  porque reiréis.
 
 ## Lucas 6:22

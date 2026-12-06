@@ -277,7 +277,7 @@ y todas sus aldeas que estaban alrededor de estas ciudades hasta Baal.
 
 ## 1 Crónicas 4:34
 
-Mesobab, Jamlec, Josías hijo de Amasías,
+Mesobab, Jamlec, Josa hijo de Amasías,
 
 ## 1 Crónicas 4:35
 

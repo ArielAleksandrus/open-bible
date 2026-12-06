@@ -37,10 +37,10 @@
 
 ## Miqueas 7:6
 
-> Porque el hijo deshonra a su padre,  
->  la hija se levanta contra su madre,  
->  y la nuera contra su suegra;  
->  Los enemigos de una persona son los de su propia casa.
+> Porque el hijo deshonra a su padre,
+>  la hija se levanta contra su madre,
+>  y la nuera contra su suegra;
+>  los enemigos de una persona son los de su propia casa.
 
 ## Miqueas 7:7
 

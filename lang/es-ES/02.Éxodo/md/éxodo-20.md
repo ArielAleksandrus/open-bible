@@ -30,7 +30,7 @@ pero trato con bondad a miles que me aman y cumplen mis mandamientos.
 
 ## Éxodo 20:8
 
-“Acuérdate del día de reposo, para santificarlo.
+“Recuerda el día de reposo y guárdalo como santo.
 
 ## Éxodo 20:9
 

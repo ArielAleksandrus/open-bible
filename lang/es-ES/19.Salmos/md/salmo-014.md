@@ -24,10 +24,9 @@
 
 ## Salmo 14:4
 
-> ¿No tienen conocimiento todos los que hacen iniquidad,
-
->  Que devoran a mi pueblo como si comieran pan,  
->  Y no invocan al Señor?
+> ¿Es que no se dan cuenta los que hacen el mal,
+>  los que se comen a mi pueblo como quien come pan
+>  y nunca llaman al Señor?
 
 ---
 

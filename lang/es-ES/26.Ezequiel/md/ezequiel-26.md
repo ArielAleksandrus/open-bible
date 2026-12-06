@@ -26,7 +26,7 @@ y los habitantes de sus aldeas en tierra firme serán muertos a espada. Entonces
 
 ## Ezequiel 26:7
 
-Porque esto es lo que dice el Señor Soberano: He aquí, voy a traer contra Tiro desde el norte a Nabucodonosor, rey de Babilonia, rey de reyes, con caballos, carros, caballería y un gran ejército.
+Porque esto es lo que dice el Señor Dios: He aquí, voy a traer contra Tiro desde el norte a Nabucodonosor, rey de Babilonia, rey de reyes, con caballos, carros, caballería y un gran ejército.
 
 ## Ezequiel 26:8
 

@@ -106,7 +106,7 @@ El que le roba a su padre y echa de casa a su madre es un hijo que trae vergüen
 
 ## Proverbios 19:27
 
-Si dejas de escuchar la instrucción, hijo mío, te apartarás de las palabras de conocimiento.
+Hijo mío, si dejas de escuchar lo que se te enseña, te alejarás de las palabras que dan conocimiento.
 
 ## Proverbios 19:28
 

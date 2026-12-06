@@ -50,7 +50,7 @@ no por obras sino por Aquel que llama, se le dijo: “El mayor servirá al menor
 
 ## Romanos 9:13
 
-Como está expresado en las Escrituras: “A Jacob amé, pero a Esaú aborrecí.”
+Como está escrito: “A Jacob amé, pero a Esaú aborrecí.”
 
 ## Romanos 9:14
 

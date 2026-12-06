@@ -31,11 +31,10 @@ La visión de Abdías.
 
 ## Abdías 1:5
 
-> “Si vinieran a ti ladrones,  
->  si salteadores de noche —¡Oh,  
->  cómo serás destruido!  
-> — ¿No robarían solo hasta que tuvieran suficiente?  
->  Si vinieran a ti vendimiadores,  
+> “Si vinieran a ti ladrones,
+>  si salteadores de noche —¡Oh,
+>  cómo serás destruido!— ¿No robarían solo hasta que tuvieran suficiente?
+>  Si vinieran a ti vendimiadores,
 >  ¿No dejarían algunos rebuscos?
 
 ## Abdías 1:6
@@ -45,17 +44,16 @@ La visión de Abdías.
 
 ## Abdías 1:7
 
-> Toda la gente aliada contigo Te enviará hasta la frontera,  
->  y la gente en paz contigo Te engañará y te dominará.  
->  Los que comen tu pan Pondrán una emboscada para ti.  
->  (No hay entendimiento en él.  
-> )
+> Toda la gente aliada contigo Te enviará hasta la frontera,
+>  y la gente en paz contigo Te engañará y te dominará.
+>  Los que comen tu pan Pondrán una emboscada para ti.
+>  (No hay entendimiento en él.)
 
 ## Abdías 1:8
 
-> En ese día,” declara el Señor,  
->  “¿No eliminaré a los sabios de Edom,  
->  Y el entendimiento del monte de Esaú?
+> En ese día,” declara el Señor,
+>  “¿No eliminaré a los sabios de Edom,
+>  y el entendimiento del monte de Esaú?
 
 ## Abdías 1:9
 

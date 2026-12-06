@@ -16,9 +16,8 @@ en el tiempo en que Anás y Caifás eran sumos sacerdotes, la palabra de Dios vi
 
 Como está escrito en el libro de las palabras del profeta Isaías:
 
->  “Voz de uno que clama en el desierto:
->  ‘Preparad el camino del Señor;
->  enderezad sus sendas.
+>  “Una voz grita en el desierto:
+>  ‘Preparad el camino para el Señor; abridle sendas rectas.
 
 ## Lucas 3:5
 

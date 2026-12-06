@@ -26,7 +26,7 @@ para que alabemos su gracia gloriosa, que nos ha regalado en su Hijo amado.
 
 ## Efesios 1:7
 
-En Él tenemos redención por Su sangre, el perdón de los pecados, conforme a las riquezas de Su gracia
+Gracias a Él, y por su sangre, hemos sido rescatados y nuestros pecados han sido perdonados, conforme a la riqueza de Su gracia,
 
 ## Efesios 1:8
 

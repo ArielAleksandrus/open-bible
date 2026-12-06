@@ -36,8 +36,8 @@
 
 ## Salmo 149:7
 
-> Para ejecutar venganza sobre las naciones,  
->  Y castigo sobre los pueblos,
+> para dar a las naciones
+>  su merecido y castigar a los pueblos,
 
 ## Salmo 149:8
 

@@ -60,7 +60,7 @@ Era el día de la Preparación de la Pascua, hacia la hora sexta. Dijo a los jud
 
 ## Juan 19:15
 
-Ellos gritaron: “¡Fuera con Él! ¡Fuera con Él! ¡Crucifícalo!” Pilato preguntó: “¿He de crucificar a vuestro Rey?” Los principales sacerdotes respondieron: “No tenemos más rey que César.”
+Pero ellos gritaron: “¡Llévatelo! ¡Llévatelo! ¡Crucifícalo!” Pilato les preguntó: “¿Queréis que crucifique a vuestro Rey?” Los principales sacerdotes contestaron: “Nuestro único rey es César.”
 
 ---
 

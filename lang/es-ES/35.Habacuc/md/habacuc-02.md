@@ -10,8 +10,8 @@
 
 Entonces el Señor me respondió y dijo,
 
->  “Escribe esta visión y escríbela claramente en tablas,  
->  Para que cualquiera que la lea pueda correr.
+>  “Escribe esta visión y grábala claramente en tablas,
+>  para que cualquiera que la lea pueda correr.
 
 ## Habacuc 2:3
 

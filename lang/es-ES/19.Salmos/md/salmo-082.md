@@ -11,9 +11,8 @@
 
 ## Salmo 82:2
 
-> ¿Hasta cuándo juzgaréis injustamente  
-> Y favoreceréis a los impíos?
-
+> ¿Cuánto tiempo más vais a dictar sentencias injustas y a poneros de parte
+> de los malvados?
 > Selah
 
 ## Salmo 82:3

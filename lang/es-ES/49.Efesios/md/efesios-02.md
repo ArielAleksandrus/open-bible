@@ -2,7 +2,7 @@
 
 ## Efesios 2:1
 
-Y estabais muertos en vuestras transgresiones y pecados,
+Vosotros estabais muertos por vuestras faltas y pecados,
 
 ## Efesios 2:2
 
@@ -18,7 +18,7 @@ Pero Dios, que es inmensamente misericordioso, por el gran amor que nos tiene,
 
 ## Efesios 2:5
 
-aun cuando estábamos muertos en nuestras transgresiones, nos dio vida juntamente con Cristo —por gracia sois salvos—
+nos dio vida junto con Cristo aun cuando estábamos muertos por nuestras faltas —¡es por gracia que habéis sido salvados!—
 
 ## Efesios 2:6
 

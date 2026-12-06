@@ -301,7 +301,7 @@ Zacarías, su padre, fue lleno del Espíritu Santo y comenzó a profetizar:
 
 ## Lucas 1:71
 
-> para salvarnos de nuestros enemigos y de la mano de todos los que nos odian—
+> para salvarnos de nuestros enemigos y de la mano de todos los que nos odian,
 
 ## Lucas 1:72
 

@@ -10,7 +10,7 @@ Proclama la palabra; prepárate ya sea que el tiempo sea favorable o no; corrige
 
 ## 2 Timoteo 4:3
 
-Porque vendrá el tiempo cuando no aceptarán la sana doctrina; sino que, teniendo comezón de oídos, reunirán para sí mismos maestros que se ajusten a sus propias preferencias,
+Porque llegará un tiempo en que la gente no aceptará la enseñanza sana; al contrario, como les gustará oír cosas nuevas, se buscarán un montón de maestros que les digan lo que ellos quieren oír,
 
 ## 2 Timoteo 4:4
 
@@ -26,7 +26,7 @@ Porque mi vida ya se está ofreciendo en sacrificio, y se acerca el momento de m
 
 ## 2 Timoteo 4:7
 
-He peleado la buena batalla, he completado la carrera, he mantenido la fe;
+He luchado la buena batalla, he terminado la carrera, me he mantenido fiel;
 
 ## 2 Timoteo 4:8
 

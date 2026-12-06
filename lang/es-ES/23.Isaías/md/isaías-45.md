@@ -26,7 +26,7 @@ para que desde donde sale el sol hasta donde se pone todos sepan que no hay nadi
 
 ## Isaías 45:7
 
-Yo formo la luz y creo las tinieblas, traigo prosperidad y creo la calamidad; yo, el Señor, hago todas estas cosas.
+Yo creo la luz y formo la oscuridad, traigo el bienestar y creo la desgracia; yo, el Señor, hago todo esto.
 
 ## Isaías 45:8
 
