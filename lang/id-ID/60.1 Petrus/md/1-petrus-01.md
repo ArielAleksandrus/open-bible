@@ -7,7 +7,7 @@ Kepada mereka yang tinggal sebagai orang asing, tersebar di seluruh Pontus, Gala
 
 ## 1 Petrus 1:2
 
-sesuai dengan pengetahuan sebelumnya dari Tuhan Bapa, melalui pekerjaan pengudusan oleh Roh, untuk menaati Yesus Kristus dan dibersihkan oleh darah-Nya:  
+sesuai dengan pengetahuan sebelumnya dari Tuhan Bapa, melalui pekerjaan pengudusan oleh Roh, untuk menaati Yesus Kristus dan dipercik dengan darah-Nya:  
 Semoga kasih karunia dan damai sejahtera berlimpah-limpah menjadi milikmu.
 
 ## 1 Petrus 1:3

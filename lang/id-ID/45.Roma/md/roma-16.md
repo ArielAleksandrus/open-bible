@@ -106,4 +106,4 @@ tetapi sekarang dinyatakan dan diberitakan melalui tulisan-tulisan para nabi ata
 
 ## Roma 16:27
 
-Kepada satu-satunya Tuhan yang benar, bijaksana dan layak menerima kemuliaan selama-lamanya melalui Yesus Kristus. Amin.
+Kepada satu-satunya Tuhan yang bijaksana, bagi Dialah kemuliaan selama-lamanya melalui Yesus Kristus. Amin.

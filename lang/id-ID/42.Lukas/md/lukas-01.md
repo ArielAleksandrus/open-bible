@@ -172,11 +172,11 @@ di mana ia masuk ke rumah Zakharia dan memberi salam kepada Elisabet.
 
 ## Lukas 1:41
 
-Ketika Elisabet mendengar salam Maria, bayi dalam rahimnya bergerak, dan Elisabet dipenuhi dengan Roh Kudus.
+Ketika Elisabet mendengar salam Maria, bayi dalam rahimnya melonjak, dan Elisabet dipenuhi dengan Roh Kudus.
 
 ## Lukas 1:42
 
-Dengan suara nyaring ia berseru, “Diberkatilah engkau di antara wanita, dan diberkatilah anak yang akan engkau lahirkan!
+Dengan suara nyaring ia berseru, “Diberkatilah engkau di antara wanita, dan diberkatilah buah rahimmu!
 
 ## Lukas 1:43
 
@@ -293,7 +293,7 @@ Zakharia, ayahnya, dipenuhi dengan Roh Kudus dan bernubuat:
 
 ## Lukas 1:69
 
-> Ia telah membangkitkan seorang penyelamat yang perkasa bagi kita
+> Ia telah membangkitkan sebuah tanduk keselamatan bagi kita
 > di rumah hamba-Nya Daud,
 
 ## Lukas 1:70
@@ -303,7 +303,7 @@ Zakharia, ayahnya, dipenuhi dengan Roh Kudus dan bernubuat:
 ## Lukas 1:71
 
 > untuk menyelamatkan kita dari musuh-musuh kita
-> dari tangan semua orang yang membenci kita—
+> dan dari tangan semua orang yang membenci kita—
 
 ## Lukas 1:72
 

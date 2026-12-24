@@ -76,7 +76,7 @@ Kami telah mendengar laporan tentang mereka, dan tangan kami lemah. Kesedihan te
 Hindarilah pergi ke ladang atau berjalan di jalan, karena musuh memiliki pedang, dan ada teror di setiap sisi.
 
 ## Yeremia 6:26
-Kenakanlah kain kabung dan tutupilah dirimu dengan abu; rataplah dengan duka yang mendalam seperti untuk seorang anak tunggal, karena tiba-tiba penghancur akan datang atas kita.
+Hai putri bangsaku, kenakanlah kain kabung dan tutupilah dirimu dengan abu; rataplah dengan duka yang mendalam seperti untuk seorang anak tunggal, karena tiba-tiba penghancur akan datang atas kita.
 
 ## Yeremia 6:27
 ‘Aku telah menjadikanmu penguji logam dan umat-Ku sebagai bijih, agar kamu dapat mengamati dan memeriksa cara-cara mereka.

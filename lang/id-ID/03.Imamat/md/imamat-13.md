@@ -2,7 +2,7 @@
 
 ## Imamat 13:1
 
-Kemudian TUHAN berfirman kepada Musa, demikian,
+Kemudian TUHAN berfirman kepada Musa dan Harun, demikian,
 
 ## Imamat 13:2
 

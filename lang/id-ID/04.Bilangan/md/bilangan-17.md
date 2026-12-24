@@ -30,7 +30,7 @@ Musa meletakkan tongkat-tongkat itu di hadapan Tuhan di dalam kemah kesaksian.
 
 ## Bilangan 17:8
 
-Keesokan harinya, Musa masuk ke dalam kemah dan melihat bahwa tongkat Harun, yang mewakili suku Lewi, telah bertunas, berbunga, dan menghasilkan buah badam.
+Keesokan harinya, Musa masuk ke dalam kemah dan melihat bahwa tongkat Harun, yang mewakili suku Lewi, telah bertunas, berkuncup, berbunga, dan menghasilkan buah badam.
 
 ## Bilangan 17:9
 

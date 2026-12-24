@@ -159,7 +159,7 @@ Daud, berbicara oleh Roh Kudus, berkata:
 
 ## Markus 12:37
 
-Jika Daud sendiri menyebutnya 'Tuhan.' Bagaimana mungkin ia menjadi anaknya?" Orang banyak yang besar mendengarkan dia dengan senang.
+Daud sendiri menyebutnya 'Tuhan.' Bagaimana mungkin ia menjadi anaknya?" Orang banyak yang besar mendengarkan dia dengan senang.
 
 ## Markus 12:38
 

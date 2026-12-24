@@ -30,7 +30,7 @@ Atau apakah aku melakukan kesalahan dengan merendahkan diriku agar kamu dapat di
 
 ## 2 Korintus 11:8
 
-Aku menerima dukungan dari gereja-gereja lain, menerima bantuan mereka untuk melayanimu;
+Aku merampok gereja-gereja lain, menerima bantuan mereka untuk melayanimu;
 
 ## 2 Korintus 11:9
 

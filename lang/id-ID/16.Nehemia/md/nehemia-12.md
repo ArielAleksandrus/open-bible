@@ -68,7 +68,7 @@ Dari keluarga Ido, Zakharia; dari Gineton, Mesulam;
 
 ## Nehemia 12:17
 
-Dari keluarga Abia, Zikhri; dari Moadia, Piltai, dari tanah Miniamin;
+Dari keluarga Abia, Zikhri; dari Miniamin dan Moadia, Piltai;
 
 ## Nehemia 12:18
 
@@ -152,7 +152,7 @@ Di Gerbang Mata Air mereka langsung naik tangga Kota Daud di jalan naik ke tembo
 
 ## Nehemia 12:38
 
-Paduan suara kedua berjalan ke kiri, dan aku mengikuti mereka dengan setengah dari rakyat di atas tembok, di atas Menara Ovens ke Tembok Lebar,
+Paduan suara kedua berjalan ke kiri, dan aku mengikuti mereka dengan setengah dari rakyat di atas tembok, di atas Menara Tungku ke Tembok Lebar,
 
 ## Nehemia 12:39
 

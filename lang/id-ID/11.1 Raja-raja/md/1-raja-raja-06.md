@@ -63,7 +63,7 @@ dan kamar-kamar itu dihubungkan ke rumah dengan balok-balok dari kayu aras.
 
 ## 1 Raja-Raja 6:11
 
-Kemudian Tuhan datang kepada Salomo, berfirman,
+Kemudian firman Tuhan datang kepada Salomo, berkata,
 
 ## 1 Raja-Raja 6:12
 

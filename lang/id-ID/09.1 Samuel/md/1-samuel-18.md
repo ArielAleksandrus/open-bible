@@ -10,7 +10,7 @@ Saul mengambil dia pada hari itu dan tidak mengizinkan dia kembali ke rumah ayah
 
 ## 1 Samuel 18:3
 
-Kemudian Yonatan membuat perjanjian dengan Daud dan dia sangat mengasihi dia; seolah-olah kepada jiwanya sendiri.
+Kemudian Yonatan membuat perjanjian dengan Daud karena dia sangat mengasihi dia; seolah-olah kepada jiwanya sendiri.
 
 ## 1 Samuel 18:4
 
@@ -133,4 +133,4 @@ Ketakutan Saul terhadap Daud meningkat. Dengan demikian, Saul tetap menjadi musu
 
 ## 1 Samuel 18:30
 
-Kemudian para panglima orang Filistin keluar untuk berperang, dan terjadilah, setiap kali mereka keluar, bahwa Daud lebih berhasil daripada semua pelayan Saul.
+Kemudian para panglima orang Filistin keluar untuk berperang, dan terjadilah, setiap kali mereka keluar, bahwa Daud lebih berhasil daripada semua pelayan Saul, sehingga namanya sangat dihormati.

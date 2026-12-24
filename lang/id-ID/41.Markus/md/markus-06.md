@@ -170,7 +170,7 @@ Kemudian Ia menyuruh mereka untuk membuat semua orang duduk berkelompok di atas 
 
 ## Markus 6:40
 
-Jadi mereka duduk dalam kelompok-kelompok yang teratur.
+Jadi mereka duduk dalam kelompok-kelompok, ada yang seratus orang dan ada yang lima puluh orang.
 
 ## Markus 6:41
 

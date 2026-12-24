@@ -98,4 +98,4 @@ Betapa tersiksanya aku! Siapa yang akan membebaskanku dari tubuh yang tunduk pad
 
 ## Roma 7:25
 
-Syukur kepada Tuhan, yang membebaskanku melalui Yesus Kristus Tuhan kita! Jadi kemudian, aku sendiri dalam pikiranku adalah budak hukum Tuhan, tetapi dalam dagingku budak hukum dosa.
+Syukur kepada Tuhan melalui Yesus Kristus Tuhan kita! Jadi kemudian, aku sendiri dalam pikiranku adalah budak hukum Tuhan, tetapi dalam dagingku budak hukum dosa.

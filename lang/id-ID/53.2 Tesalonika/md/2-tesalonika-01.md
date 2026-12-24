@@ -3,7 +3,7 @@
 ## 2 Tesalonika 1:1
 
 Dari Paulus, Silwanus, dan Timotius,  
-kepada jemaat Tesalonika, dari Tuhan Bapa kita dan Tuhan Yesus Kristus:
+kepada jemaat Tesalonika, di dalam Tuhan Bapa kita dan Tuhan Yesus Kristus:
 
 ## 2 Tesalonika 1:2
 

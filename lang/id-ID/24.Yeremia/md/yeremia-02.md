@@ -78,7 +78,7 @@ Kejahatanmu akan mengoreksimu, dan kemurtadanmu akan menegurmu. Pertimbangkanlah
 
 ## Yeremia 2:20
 
-“Dahulu kamu memutuskan kukmu dan merobek ikatanmu; kamu berkata, ‘Aku tidak akan melayani-Mu!’ Memang, di setiap bukit tinggi dan di bawah setiap pohon yang rimbun, kamu berbaring seperti orang yang tidak setia.
+“Dahulu kamu memutuskan kukmu dan merobek ikatanmu; kamu berkata, ‘Aku tidak akan melayani-Mu!’ Memang, di setiap bukit tinggi dan di bawah setiap pohon yang rimbun, kamu berbaring seperti seorang pelacur.
 
 ## Yeremia 2:21
 

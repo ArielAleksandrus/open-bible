@@ -228,7 +228,7 @@ keturunan Ziha, Hasufa, Tabaot,
 
 ## Nehemia 7:52
 
-> keturunan Besai, Meunim, dan pelayan bait suci Nefusim,
+> keturunan Besai, Meunim, dan Nefusim,
 
 ## Nehemia 7:53
 
@@ -258,7 +258,7 @@ keturunan Yaala, Darkon, dan Gidel,
 
 ## Nehemia 7:59
 
-keturunan Sefaca, Hatil, Poheret-Hazebaim, dan pelayan bait suci Amon.
+keturunan Sefaca, Hatil, Poheret-Hazebaim, dan Amon.
 
 ## Nehemia 7:60
 

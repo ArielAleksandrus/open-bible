@@ -145,7 +145,7 @@ mereka akan berbagi sama rata."
 
 ## 1 Samuel 30:25
 
-Sejak hari itu dan seterusnya, hal itu ditetapkan sebagai suatu ketetapan dan peraturan bagi Israel.
+Sejak hari itu dan seterusnya, hal itu ditetapkan sebagai suatu ketetapan dan peraturan bagi Israel sampai hari ini.
 
 ---
 

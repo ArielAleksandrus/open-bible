@@ -8,7 +8,7 @@ Abia meninggal dan dimakamkan di kota Daud; anaknya Asa menggantikannya sebagai 
 
 ## 2 Tawarikh 14:2
 
-Asa bertindak dengan cara yang menyenangkan dan benar di hadapan Tuhan Tuhan,
+Asa melakukan apa yang baik dan benar di mata Tuhan, Tuhannya,
 
 ---
 
@@ -86,4 +86,4 @@ Mereka menghancurkan semua kota di sekitar Gerar, karena ketakutan kepada Tuhan 
 
 ## 2 Tawarikh 14:15
 
-Mereka juga memukul mati orang-orang yang memiliki ternak, dan mereka membawa pergi sejumlah besar domba dan unta. Kemudian mereka kembali ke Yerusalem.
+Mereka juga menyerang kemah-kemah orang-orang yang memiliki ternak, dan mereka membawa pergi sejumlah besar domba dan unta. Kemudian mereka kembali ke Yerusalem.

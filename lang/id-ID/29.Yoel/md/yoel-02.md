@@ -148,7 +148,7 @@ Tuhan menjawab umat-Nya:
 
 ## Yoel 2:21
 
-> Jangan takut, tanah Yehuda;
+> Jangan takut, hai tanah;
 > bergembiralah dan bersukacitalah,
 > sebab Tuhan telah melakukan hal-hal besar!
 

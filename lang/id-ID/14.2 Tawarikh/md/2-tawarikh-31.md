@@ -94,7 +94,7 @@ yang dengan setia mendistribusikan bagian-bagian kepada saudara-saudara mereka m
 
 ## 2 Tawarikh 31:16
 
-tanpa memandang pendaftaran silsilah mereka, kepada laki-laki dari usia tiga puluh tahun ke atas—  
+tanpa memandang pendaftaran silsilah mereka, kepada laki-laki dari usia tiga tahun ke atas—  
 setiap orang yang masuk ke rumah Tuhan untuk kewajiban hariannya—  
 untuk pekerjaan mereka dalam tugas-tugas mereka sesuai dengan pembagian mereka;
 

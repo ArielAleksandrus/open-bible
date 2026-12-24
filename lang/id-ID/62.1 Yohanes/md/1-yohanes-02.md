@@ -54,8 +54,6 @@ Tetapi orang yang membenci saudaranya berada di dalam kegelapan dan berjalan di 
 > Aku menulis kepadamu, bapa-bapa,  
 > karena kamu mengenal Dia yang telah ada sejak awal.  
 > Aku menulis kepadamu, orang-orang muda,  
-> karena kamu telah mengalahkan si jahat.  
-> Aku telah menulis kepadamu, orang-orang muda,  
 > karena kamu telah mengalahkan si jahat.
 
 ## 1 Yohanes 2:14

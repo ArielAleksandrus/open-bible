@@ -78,7 +78,7 @@ Ketika Musa telah menyampaikan setiap perintah hukum kepada semua orang, dia men
 
 ## Ibrani 9:20
 
-Dia menyatakan, "Ini mewakili darah perjanjian, yang telah diperintahkan Tuhan untuk kamu pegang."
+Dia menyatakan, "Ini adalah darah perjanjian, yang telah diperintahkan Tuhan untuk kamu pegang."
 
 ## Ibrani 9:21
 

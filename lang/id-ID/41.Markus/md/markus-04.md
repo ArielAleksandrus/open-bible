@@ -66,7 +66,7 @@ Penabur menaburkan firman.
 
 ## Markus 4:15
 
-Beberapa orang seperti benih di sepanjang jalan di mana firman ditaburkan. Begitu mereka mendengarnya, lawan datang dan mengambil firman yang ditaburkan di dalam mereka.
+Beberapa orang seperti benih di sepanjang jalan di mana firman ditaburkan. Begitu mereka mendengarnya, Iblis datang dan mengambil firman yang ditaburkan di dalam mereka.
 
 ## Markus 4:16
 

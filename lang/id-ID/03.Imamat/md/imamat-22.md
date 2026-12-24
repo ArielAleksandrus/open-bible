@@ -58,7 +58,7 @@ Jika ada orang yang makan persembahan kudus tanpa sengaja, mereka harus memberik
 
 ## Imamat 22:15
 
-Para imam harus memastikan bahwa persembahan kudus yang dipersembahkan oleh orang Israel kepada Tuhan diperlakukan dengan hormat
+Para imam tidak boleh menajiskan persembahan kudus yang dipersembahkan oleh orang Israel kepada Tuhan
 
 ## Imamat 22:16
 

@@ -129,7 +129,7 @@ Inilah pesan yang telah Tuhan sampaikan terhadapnya:
 
 ## 2 Raja-raja 19:22
 
-> Terhadap siapa engkau telah meninggikan suara dan mengangkat matamu dengan sombong?  
+> Siapakah yang telah engkau cela dan hujat? Terhadap siapa engkau telah meninggikan suara dan mengangkat matamu dengan sombong?  
 > Terhadap Yang Kudus dari Israel!
 
 ## 2 Raja-raja 19:23

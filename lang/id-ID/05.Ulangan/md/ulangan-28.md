@@ -190,7 +190,7 @@ Karena engkau tidak melayani Tuhan, Tuhanmu, dengan sukacita dan kegembiraan di 
 
 ## Ulangan 28:48
 
-maka dalam kelaparan dan kehausan, dalam ketelanjangan dan kemiskinan yang parah, engkau akan melayani musuh yang dikirim Tuhan melawanmu. Dia akan meletakkan kuk yang berat di lehermu sampai Dia membinasakanmu.
+maka dalam kelaparan dan kehausan, dalam ketelanjangan dan kemiskinan yang parah, engkau akan melayani musuh yang dikirim Tuhan melawanmu. Dia akan meletakkan kuk besi di lehermu sampai Dia membinasakanmu.
 
 ## Ulangan 28:49
 

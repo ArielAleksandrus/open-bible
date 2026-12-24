@@ -2,7 +2,7 @@
 
 ## Efesus 2:1
 
-Dan kamu dahulu mati secara rohani dalam pelanggaran-pelanggaran dan dosa-dosamu,
+Dan kamu dahulu mati dalam pelanggaran-pelanggaran dan dosa-dosamu,
 
 ## Efesus 2:2
 
@@ -18,7 +18,7 @@ Tetapi Tuhan, yang kaya dengan rahmat, karena kasih-Nya yang besar kepada kita,
 
 ## Efesus 2:5
 
-bahkan ketika kita mati secara rohani dalam pelanggaran-pelanggaran kita, menghidupkan kita bersama Kristus—oleh kasih karunia kamu telah diselamatkan—
+bahkan ketika kita mati dalam pelanggaran-pelanggaran kita, menghidupkan kita bersama Kristus—oleh kasih karunia kamu telah diselamatkan—
 
 ## Efesus 2:6
 

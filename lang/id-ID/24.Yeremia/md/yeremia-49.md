@@ -38,7 +38,7 @@ Jika pemetik anggur datang kepadamu, tidakkah mereka akan meninggalkan beberapa 
 
 ## Yeremia 49:10
 
-Tetapi Aku akan menelanjangi Esau; Aku akan membuka tempat persembunyiannya, sehingga ia tidak dapat menyembunyikan diri. Keturunannya dan saudara-saudaranya dihancurkan, dan ia tidak ada lagi.
+Tetapi Aku akan menelanjangi Esau; Aku akan membuka tempat persembunyiannya, sehingga ia tidak dapat menyembunyikan diri. Keturunannya, saudara-saudaranya, dan tetangga-tetangganya dihancurkan, dan ia tidak ada lagi.
 
 ## Yeremia 49:11
 

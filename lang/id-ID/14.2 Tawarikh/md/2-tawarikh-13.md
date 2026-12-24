@@ -29,7 +29,7 @@ Abia berdiri di Gunung Zemaraim, yang terletak di daerah perbukitan Efraim, dan 
 
 ## 2 Tawarikh 13:5
 
-Tidakkah kamu menyadari bahwa Tuhan, Tuhan Israel, telah memberikan kerajaan atas Israel kepada Daud dan keturunannya untuk selama-lamanya melalui perjanjian yang mengikat?
+Tidakkah kamu menyadari bahwa Tuhan, Tuhan Israel, telah memberikan kerajaan atas Israel kepada Daud dan keturunannya untuk selama-lamanya melalui perjanjian garam?
 
 ---
 

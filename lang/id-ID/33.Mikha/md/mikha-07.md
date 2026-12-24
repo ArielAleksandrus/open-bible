@@ -38,9 +38,9 @@
 
 ## Mikha 7:6
 
-> Untuk menentang anak laki-laki terhadap ayahnya,  
-> anak perempuan terhadap ibunya,  
-> dan menantu perempuan terhadap ibu mertuanya;  
+> Sebab anak laki-laki menghina ayahnya,  
+> anak perempuan bangkit melawan ibunya,  
+> dan menantu perempuan melawan ibu mertuanya;  
 > Musuh seseorang adalah orang-orang dari rumahnya sendiri.
 
 ## Mikha 7:7

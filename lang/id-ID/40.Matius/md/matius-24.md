@@ -225,4 +225,4 @@ Tuan dari hamba itu akan datang pada hari yang tidak dia duga dan pada jam yang 
 
 ## Matius 24:51
 
-Dia akan menghukumnya dengan berat dan menempatkannya bersama orang-orang munafik, di mana akan ada tangisan dan kertakan gigi.
+Dia akan memotong-motongnya dan menempatkannya bersama orang-orang munafik, di mana akan ada tangisan dan kertakan gigi.

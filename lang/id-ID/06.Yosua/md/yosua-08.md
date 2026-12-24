@@ -132,11 +132,11 @@ seperti yang diperintahkan Musa, hamba Tuhan, kepada orang-orang Israel, seperti
 
 ## Yosua 8:32
 
-Di hadapan orang-orang Israel, Yosua menuliskan pada batu-batu salinan hukum Musa.
+Di hadapan orang-orang Israel, Yosua menuliskan pada batu-batu salinan hukum Musa, yang telah ditulisnya.
 
 ## Yosua 8:33
 
-Seluruh Israel, dengan para tua-tua mereka, pejabat, dan hakim, berdiri di kedua sisi tabut perjanjian Tuhan, menghadap para imam Lewi yang membawanya. Baik orang asing yang tinggal di antara mereka maupun orang yang lahir di negeri itu hadir. Setengah dari orang-orang berdiri di depan Gunung Gerizim dan setengah di depan Gunung Ebal, seperti yang diperintahkan Musa, hamba Tuhan, ketika dia memberkati orang-orang Israel.
+Seluruh Israel, dengan para tua-tua mereka, pejabat, dan hakim, berdiri di kedua sisi tabut perjanjian Tuhan, menghadap para imam Lewi yang membawanya. Baik orang asing yang tinggal di antara mereka maupun orang yang lahir di negeri itu hadir. Setengah dari orang-orang berdiri di depan Gunung Gerizim dan setengah di depan Gunung Ebal, seperti yang diperintahkan Musa, hamba Tuhan, untuk memberkati orang-orang Israel.
 
 ## Yosua 8:34
 

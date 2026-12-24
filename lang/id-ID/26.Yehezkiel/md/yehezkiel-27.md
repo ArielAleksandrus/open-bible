@@ -30,8 +30,8 @@ Katakan kepada Tirus, yang duduk di gerbang menuju laut, pedagang bangsa-bangsa 
 
 > Dari pohon ek dari Basan
 > mereka membuat dayungmu;
-> dekmu dihiasi dengan gading dari kayu kotak
-> dari pantai Siprus.
+> dekmu dari kayu cemara
+> dari pantai Siprus, dihiasi dengan gading.
 
 ## Yehezkiel 27:7
 

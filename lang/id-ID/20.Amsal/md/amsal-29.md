@@ -54,7 +54,7 @@ Orang miskin dan tiran berbagi ini: Tuhan menerangi mata keduanya.
 
 ## Amsal 29:14
 
-Ketika seorang raja menghakimi orang miskin dengan adil, pemerintahannya akan kokoh.
+Ketika seorang raja menghakimi orang miskin dengan adil, pemerintahannya akan kokoh untuk selama-lamanya.
 
 ---
 

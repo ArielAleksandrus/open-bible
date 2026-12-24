@@ -10,7 +10,7 @@ Kiranya ajaranku menetes seperti hujan, perkataanku menetes seperti embun, seper
 
 ## Ulangan 32:3
 
-Sebab aku akan memaklumkan nama Tuhan; memuji kebesaran Tuhan kita!
+Sebab aku akan memaklumkan nama Tuhan; pujilah kebesaran Tuhan kita!
 
 ## Ulangan 32:4
 
@@ -66,7 +66,7 @@ Mereka membuat-Nya cemburu dengan Tuhan asing; dengan perbuatan keji mereka memb
 
 ## Ulangan 32:17
 
-Mereka mempersembahkan korban kepada roh-roh yang bukan Tuhan, kepada Tuhan yang tidak mereka kenal, kepada Tuhan baru yang baru saja muncul, yang tidak ditakuti oleh nenek moyangmu.
+Mereka mempersembahkan korban kepada setan-setan yang bukan Tuhan, kepada Tuhan yang tidak mereka kenal, kepada Tuhan baru yang baru saja muncul, yang tidak ditakuti oleh nenek moyangmu.
 
 ## Ulangan 32:18
 
@@ -150,7 +150,7 @@ Kemudian Dia akan berkata tentang mereka, 'Di mana Tuhan mereka, batu tempat mer
 
 ## Ulangan 32:38
 
-yang kemudian, memakan lemak korban dan meminum anggur persembahan minuman? Biarkan mereka bangkit dan menolongmu, biarkan mereka menjadi perlindunganmu!
+yang memakan lemak korban dan meminum anggur persembahan minuman? Biarkan mereka bangkit dan menolongmu, biarkan mereka menjadi perlindunganmu!
 
 ## Ulangan 32:39
 

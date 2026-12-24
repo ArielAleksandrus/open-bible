@@ -160,7 +160,7 @@ dan desain dari semua yang telah dia bayangkan,
 ## 1 Tawarikh 28:19
 
 > "Semua rincian ini," kata Daud,  
-> "Tuhan membuatku mengerti melalui bimbingan-Nya,  
+> "Tuhan membuatku mengerti secara tertulis oleh tangan-Nya,  
 > semua kerumitan dari desain ini."
 
 ---

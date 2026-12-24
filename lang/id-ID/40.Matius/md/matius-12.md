@@ -30,7 +30,7 @@ Jika kamu mengerti apa arti ini: ‘Aku menginginkan belas kasihan, bukan korban
 
 ## Matius 12:8
 
-Karena Anak Manusia memegang otoritas atas hari Sabat.”
+Karena Anak Manusia adalah Tuhan atas hari Sabat.”
 
 ---
 
@@ -76,7 +76,7 @@ Hal ini dilakukan untuk memenuhi apa yang telah diucapkan melalui nabi Yesaya:
 
 > “Lihatlah, Hamba-Ku yang telah Kupilih,
 > yang Kukasihi, yang kepadanya jiwa-Ku berkenan;
-> Aku telah menaruh Roh-Ku atasnya,
+> Aku akan menaruh Roh-Ku atasnya,
 > dia akan menyatakan keadilan kepada bangsa-bangsa.
 
 ## Matius 12:19

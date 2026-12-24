@@ -46,7 +46,7 @@ Air yang engkau minum harus seperenam hin ukurannya; engkau harus meminumnya pad
 
 ## Yehezkiel 4:12
 
-Engkau harus memakannya sebagai kue jelai, dengan memanggangnya di hadapan mereka di atas bahan bakar yang tidak biasa.”
+Engkau harus memakannya sebagai kue jelai, dengan memanggangnya di hadapan mereka di atas kotoran manusia yang kering.”
 
 ## Yehezkiel 4:13
 

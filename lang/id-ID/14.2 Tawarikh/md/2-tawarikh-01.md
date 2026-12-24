@@ -70,7 +70,7 @@ Salomo berkata kepada Tuhan,
 
 ## 2 Tawarikh 1:9
 
-> Dan sekarang, ya Tuhan Tuhan, janji-Mu kepada ayahku Daud telah terpenuhi,  
+> Dan sekarang, ya Tuhan Tuhan, biarlah janji-Mu kepada ayahku Daud terpenuhi,  
 > karena Engkau telah menjadikan aku raja atas suatu bangsa yang banyaknya seperti debu di bumi.
 
 ---

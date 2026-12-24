@@ -84,7 +84,7 @@
 
 ## Mazmur 37:14
 
-> Orang fasik menyiapkan senjata mereka  
+> Orang fasik menghunus pedang dan membentangkan busur  
 > Untuk menjatuhkan orang miskin dan orang yang membutuhkan,  
 > Untuk menyakiti orang yang berjalan dengan lurus.
 

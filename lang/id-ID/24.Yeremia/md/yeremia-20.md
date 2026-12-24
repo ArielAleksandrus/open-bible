@@ -44,7 +44,7 @@ Aku mendengar banyak bisikan, “Ketakutan di setiap sisi! Tuduh dia! Mari kita 
 
 ## Yeremia 20:11
 
-Tetapi Tuhan menyertai aku seperti pejuang yang perkasa; oleh karena itu penganiaya ku akan tersandung dan tidak akan menang. Mereka akan dipermalukan dengan hebat, aib mereka tidak akan pernah dilupakan.
+Tetapi Tuhan menyertai aku seperti pejuang yang perkasa; oleh karena itu para penganiayaku akan tersandung dan tidak akan menang. Mereka akan dipermalukan dengan hebat, karena mereka tidak berhasil; aib mereka tidak akan pernah dilupakan.
 
 ## Yeremia 20:12
 
@@ -56,7 +56,7 @@ Bernyanyilah kepada Tuhan, pujilah Tuhan! Karena Dia menyelamatkan nyawa orang y
 
 ## Yeremia 20:14
 
-Semoga hari kelahiranku dilupakan! Semoga hari ketika ibuku melahirkan aku tidak dirayakan!
+Terkutuklah hari kelahiranku! Semoga hari ketika ibuku melahirkan aku tidak dirayakan!
 
 ## Yeremia 20:15
 

@@ -15,7 +15,7 @@ seperti ada tertulis dalam nabi Yesaya:
 
 > Suara orang yang berseru di padang gurun:
 > ‘Persiapkan jalan untuk Tuhan;
-> luruskan jalan raya di padang belantara bagi Tuhan kita’”
+> luruskan jalan-jalan bagi Dia’”
 
 ## Markus 1:4
 

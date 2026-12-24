@@ -46,7 +46,7 @@ Aku masih sekuat hari ini seperti pada hari ketika Musa mengutus aku; kekuatanku
 
 ## Yosua 14:12
 
-Sekarang berikanlah kepadaku daerah pegunungan ini yang dijanjikan Tuhan kepadaku pada hari itu. Engkau mendengar bahwa orang Enak ada di sana, dengan kota-kota besar yang berkubu, tetapi dengan pertolongan Tuhan, aku akan mengusir mereka seperti yang dikatakan-Nya.”
+Sekarang berikanlah kepadaku daerah pegunungan ini yang dijanjikan Tuhan kepadaku pada hari itu. Engkau mendengar bahwa orang Enak ada di sana, dengan kota-kota besar yang berkubu, tetapi mungkin dengan pertolongan Tuhan, aku akan mengusir mereka seperti yang dikatakan-Nya.”
 
 ## Yosua 14:13
 

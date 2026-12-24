@@ -61,7 +61,7 @@ Ucapan yang benar bertahan lama, tetapi kata-kata yang menipu berumur pendek.
 Mereka yang menyimpan tipu daya dalam hati mereka merencanakan kejahatan, tetapi mereka yang mempromosikan perdamaian mengalami sukacita.
 
 ## Amsal 12:21
-Orang benar tidak mengalami bahaya yang bertahan lama, tetapi orang fasik dipenuhi dengan masalah.
+Orang benar tidak mengalami bahaya, tetapi orang fasik dipenuhi dengan masalah.
 
 ## Amsal 12:22
 Tuhan membenci bibir yang berdusta, tetapi Dia senang dengan mereka yang dapat dipercaya.

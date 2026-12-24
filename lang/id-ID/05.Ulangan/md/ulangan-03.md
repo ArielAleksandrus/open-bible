@@ -42,7 +42,7 @@ Kita mengambil semua kota di dataran tinggi, seluruh Gilead, dan seluruh Basan s
 
 ## Ulangan 3:11
 
-(Og, raja Basan, adalah yang terakhir dari orang Refaim. Tempat tidurnya terbuat dari besi dan panjangnya lebih dari sembilan hasta dan lebarnya empat hasta. Itu masih ada di Rabah orang Amon.)
+(Og, raja Basan, adalah yang terakhir dari orang Refaim. Tempat tidurnya terbuat dari besi dan panjangnya sembilan hasta dan lebarnya empat hasta. Itu masih ada di Rabah orang Amon.)
 
 ## Ulangan 3:12
 

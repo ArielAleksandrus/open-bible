@@ -156,7 +156,7 @@ Setelah itu, Yosua dan seluruh Israel bersamanya pergi dari Eglon ke Hebron dan 
 
 ## Yosua 10:37
 
-Mereka merebutnya dan memukulnya dengan pedang, bersama dengan rajanya, desa-desa, dan semua orang di dalamnya. Dia tidak meninggalkan seorang pun yang selamat, seperti yang telah mereka lakukan kepada Eglon.
+Mereka merebutnya dan memukulnya dengan pedang, bersama dengan rajanya, desa-desa, dan semua orang di dalamnya. Dia tidak meninggalkan seorang pun yang selamat, seperti yang telah mereka lakukan kepada Eglon; dia membinasakan sama sekali kota itu dan semua orang di dalamnya.
 
 ## Yosua 10:38
 

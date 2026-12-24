@@ -90,7 +90,7 @@ Kemudian orang-orang Ruben, Gad, dan setengah suku Manasye menjawab kepala-kepal
 
 ## Yosua 22:22
 
-"Yang Mahakuasa, Tuhan, Tuhan! Dia tahu, dan biarlah Israel tahu. Jika ini dilakukan dalam pemberontakan atau ketidaktaatan kepada Tuhan, janganlah engkau menyayangkan kami hari ini.
+"Yang Mahakuasa, Tuhan, Tuhan! Yang Mahakuasa, Tuhan, Tuhan! Dia tahu, dan biarlah Israel tahu. Jika ini dilakukan dalam pemberontakan atau ketidaktaatan kepada Tuhan, janganlah engkau menyayangkan kami hari ini.
 
 ## Yosua 22:23
 

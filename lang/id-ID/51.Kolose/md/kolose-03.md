@@ -18,7 +18,7 @@ Apabila Kristus, yang adalah hidupmu, menyatakan diri, kamu pun akan menyatakan 
 
 ## Kolose 3:5
 
-Karena itu, matikanlah bagian-bagian dari sifat duniawimu terhadap percabulan, kenajisan, hawa nafsu, keinginan jahat, dan keserakahan, yang adalah penyembahan berhala.
+Karena itu, matikanlah bagian-bagian dari sifat duniawimu: percabulan, kenajisan, hawa nafsu, keinginan jahat, dan keserakahan, yang adalah penyembahan berhala.
 
 ## Kolose 3:6
 

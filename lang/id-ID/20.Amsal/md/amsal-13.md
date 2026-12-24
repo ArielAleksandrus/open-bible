@@ -78,7 +78,7 @@ Keinginan yang terpenuhi manis bagi jiwa, tetapi orang bodoh membenci berpaling 
 
 ## Amsal 13:20
 
-Berkawanlah dengan orang bijak dan menjadi bijak, karena teman orang bodoh menderita kerugian.
+Berkawanlah dengan orang bijak dan menjadi bijak, tetapi teman orang bodoh menderita kerugian.
 
 ## Amsal 13:21
 

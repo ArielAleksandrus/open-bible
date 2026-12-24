@@ -88,7 +88,7 @@ Jika Aku mengusir setan dengan kuasa Beelzebul, dengan kuasa siapakah pengikut-p
 
 ## Lukas 11:20
 
-Tetapi jika Aku mengusir setan dengan kuasa Tuhan, maka sesungguhnya Kerajaan Tuhan sudah datang kepadamu.
+Tetapi jika Aku mengusir setan dengan jari Tuhan, maka sesungguhnya Kerajaan Tuhan sudah datang kepadamu.
 
 ## Lukas 11:21
 

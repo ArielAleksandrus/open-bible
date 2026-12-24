@@ -146,7 +146,7 @@ dan membunuh raja di rumahnya sendiri.
 
 ## 2 Raja-raja 21:24
 
-Kemudian rakyat negeri itu menangani orang-orang yang bersekongkol melawan Raja Amon,  
+Kemudian rakyat negeri itu membunuh semua orang yang bersekongkol melawan Raja Amon,  
 dan mereka mengangkat anaknya Yosia sebagai raja menggantikan dia.
 
 ---

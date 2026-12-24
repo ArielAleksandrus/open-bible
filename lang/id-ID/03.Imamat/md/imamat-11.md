@@ -34,7 +34,7 @@ Kamu tidak boleh memakan daging mereka atau menyentuh bangkai mereka; mereka dia
 
 ## Imamat 11:9
 
-"'Dari semua makhluk yang hidup di dalam air, kamu boleh makan yang memiliki sirip dan sisik.
+"'Dari semua makhluk yang hidup di dalam air, baik di laut maupun di sungai, kamu boleh makan yang memiliki sirip dan sisik.
 
 ## Imamat 11:10
 

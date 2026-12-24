@@ -34,7 +34,7 @@ Berhati-hatilah dalam kasus penyakit kulit yang menajiskan untuk melakukan persi
 
 ## Ulangan 24:9
 
-Ingatlah apa yang terjadi kepada Miriam oleh Tuhan, Tuhanmu, selama perjalananmu keluar dari Mesir.
+Ingatlah apa yang dilakukan Tuhan, Tuhanmu, kepada Miriam selama perjalananmu keluar dari Mesir.
 
 ## Ulangan 24:10
 

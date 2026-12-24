@@ -66,7 +66,7 @@ Janganlah disesatkan, saudara-saudaraku yang terkasih.
 
 ## Yakobus 1:17
 
-Setiap pemberian yang baik dan sempurna berasal dari atas, turun dari Bapa segala terang, yang tetap konstan dan tidak berubah.
+Setiap pemberian yang baik dan sempurna berasal dari atas, turun dari Bapa segala terang, yang pada-Nya tidak ada perubahan atau bayangan yang bergeser.
 
 ## Yakobus 1:18
 

@@ -75,14 +75,14 @@
 
 ## Hosea 13:13
 
-> Ia seperti anak yang kurang bijaksana,  
+> Sakit bersalin menimpanya, tetapi ia anak yang kurang bijaksana,  
 > Karena ia menunda ketika waktunya untuk dilahirkan.
 
 ## Hosea 13:14
 
 > Haruskah Aku menyelamatkan mereka dari kuasa Sheol?  
 > Haruskah Aku menebus mereka dari kematian?  
-> Kematian, di manakah durimu?  
+> Kematian, di manakah tulahmu?  
 > Sheol, di manakah sengatmu?  
 > Belas kasihan akan tersembunyi dari pandangan-Ku.
 

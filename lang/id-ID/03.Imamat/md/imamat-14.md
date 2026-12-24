@@ -134,7 +134,7 @@ Tuhan juga berbicara kepada Musa dan Harun, dengan mengatakan:
 
 ## Imamat 14:34
 
-“Ketika kamu memasuki tanah Kanaan, yang Aku berikan kepadamu sebagai milikmu, dan Aku mengizinkan jamur menyebar di sebuah rumah di tanah itu,
+“Ketika kamu memasuki tanah Kanaan, yang Aku berikan kepadamu sebagai milikmu, dan Aku mendatangkan jamur yang menyebar di sebuah rumah di tanah itu,
 
 ## Imamat 14:35
 

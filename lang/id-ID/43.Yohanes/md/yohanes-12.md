@@ -110,7 +110,7 @@ Sesungguhnya, sesungguhnya Aku berkata kepadamu, kecuali sebutir gandum jatuh ke
 
 ## Yohanes 12:25
 
-Siapa pun yang menghargai hidupnya akan kehilangannya, sementara siapa pun yang mengabaikan hidupnya di dunia ini akan menyimpannya untuk hidup yang kekal.
+Siapa pun yang mencintai hidupnya akan kehilangannya, sementara siapa pun yang membenci hidupnya di dunia ini akan menyimpannya untuk hidup yang kekal.
 
 ## Yohanes 12:26
 
@@ -207,7 +207,7 @@ Kemudian Yesus berseru, “Siapa pun yang percaya kepada-Ku tidak hanya percaya 
 
 ## Yohanes 12:45
 
-Kamu yang melihat Aku, melihat Dia yang mengutus Aku.
+Siapa pun yang melihat Aku, melihat Dia yang mengutus Aku.
 
 ## Yohanes 12:46
 

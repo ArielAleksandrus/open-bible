@@ -18,7 +18,7 @@ Karena tidak mungkin bagi mereka yang pernah diterangi, yang telah mengecap karu
 
 ## Ibrani 6:5
 
-dan telah mengalami kekayaan firman Tuhan dan kuasa zaman yang akan datang,
+dan telah mengecap kebaikan firman Tuhan dan kuasa zaman yang akan datang,
 
 ## Ibrani 6:6
 

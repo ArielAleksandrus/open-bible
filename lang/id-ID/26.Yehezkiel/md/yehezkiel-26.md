@@ -26,7 +26,7 @@ dan pemukimannya di daratan akan dibunuh dengan pedang. Maka mereka akan mengeta
 
 ## Yehezkiel 26:7
 
-Karena inilah yang dikatakan Tuhan Yang Berdaulat: Lihatlah, Aku akan mendatangkan melawan Tirus Nebukadnezar raja Babel, raja segala raja, dengan kuda, kereta, kavaleri, dan pasukan besar.
+Karena inilah yang dikatakan Tuhan Yang Berdaulat: Lihatlah, Aku akan mendatangkan dari utara melawan Tirus Nebukadnezar raja Babel, raja segala raja, dengan kuda, kereta, kavaleri, dan pasukan besar.
 
 ## Yehezkiel 26:8
 

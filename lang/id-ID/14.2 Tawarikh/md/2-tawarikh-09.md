@@ -50,7 +50,7 @@ Diberkatilah Tuhan, Tuhanmu, yang berkenan kepadamu, untuk menempatkanmu di atas
 
 ## 2 Tawarikh 9:9
 
-Kemudian ia memberikan kepada raja seratus dua puluh talenta emas, dan rempah-rempah serta batu permata dalam jumlah yang sangat besar. Tidak pernah ada rempah-rempah seperti itu yang datang lagi, seperti yang diberikan ratu negeri Syeba kepada Raja Salomo.
+Kemudian ia memberikan kepada raja seratus dua puluh talenta emas, dan rempah-rempah serta batu permata dalam jumlah yang sangat besar. Belum pernah ada rempah-rempah seperti yang diberikan ratu negeri Syeba kepada Raja Salomo.
 
 ---
 

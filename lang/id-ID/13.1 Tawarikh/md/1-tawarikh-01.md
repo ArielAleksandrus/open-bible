@@ -151,7 +151,7 @@ Mereka semua adalah anak-anak Yoktan.
 ## 1 Tawarikh 1:28
 
 > Anak-anak Abraham adalah:  
-> bernama Ishak dan Ismael.
+> Ishak dan Ismael.
 
 ## 1 Tawarikh 1:29
 

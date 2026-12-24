@@ -96,7 +96,7 @@ Hamba itu kembali dan melaporkan hal ini kepada tuannya. Pemilik rumah itu menja
 
 ## Lukas 14:23
 
-Kemudian tuan itu memerintahkan hambanya, ‘Pergilah ke jalan-jalan dan lorong-lorong desa dan doronglah mereka untuk masuk, supaya rumahku penuh.
+Kemudian tuan itu memerintahkan hambanya, ‘Pergilah ke jalan-jalan dan lorong-lorong desa dan paksalah mereka untuk masuk, supaya rumahku penuh.
 
 ## Lukas 14:24
 

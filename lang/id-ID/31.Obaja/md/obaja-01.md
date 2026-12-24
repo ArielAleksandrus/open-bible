@@ -56,8 +56,8 @@ Inilah yang dikatakan Tuhan Tuhan mengenai Edom—
 ## Obaja 1:8
 
 > Pada hari itu,” firman Tuhan,  
-> “Aku akan menghapus orang-orang bijaksana dari Edom,  
-> Dan pengertian dari gunung Esau.
+> “Bukankah Aku akan menghapus orang-orang bijaksana dari Edom,  
+> Dan pengertian dari gunung Esau?
 
 ## Obaja 1:9
 

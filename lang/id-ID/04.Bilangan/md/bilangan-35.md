@@ -61,7 +61,7 @@ Penuntut balas darah harus mengeksekusi pembunuh; ketika penuntut balas bertemu 
 Jika seseorang mendorong orang lain karena benci, atau melemparkan sesuatu kepada mereka dengan niat jahat, yang mengakibatkan kematian,
 
 ## Bilangan 35:21
-atau jika seseorang memukul orang lain dengan permusuhan, menyebabkan kematian, pelaku adalah pembunuh dan harus dihukum mati. Penuntut balas darah harus mengeksekusi pembunuh ketika mereka bertemu.
+atau jika seseorang memukul orang lain dengan tangannya karena permusuhan, menyebabkan kematian, pelaku adalah pembunuh dan harus dihukum mati. Penuntut balas darah harus mengeksekusi pembunuh ketika mereka bertemu.
 
 ## Bilangan 35:22
 "'Namun, jika seseorang mendorong orang lain tiba-tiba tanpa permusuhan, atau melemparkan benda apa pun kepada mereka tanpa niat jahat,

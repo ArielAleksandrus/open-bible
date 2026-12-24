@@ -2,7 +2,7 @@
 
 ## Maleakhi 3:1
 
-"Lihatlah, Aku akan mengutus utusan-Ku mendahului engkau, yang akan mempersiapkan jalanmu di hadapan-Ku. Tiba-tiba Tuhan yang kamu cari akan datang ke bait-Nya; utusan perjanjian, yang kamu kehendaki, lihatlah, ia akan datang," firman Tuhan semesta alam.
+"Lihatlah, Aku akan mengutus utusan-Ku, yang akan mempersiapkan jalan di hadapan-Ku. Tiba-tiba Tuhan yang kamu cari akan datang ke bait-Nya; utusan perjanjian, yang kamu kehendaki, lihatlah, ia akan datang," firman Tuhan semesta alam.
 
 ## Maleakhi 3:2
 

@@ -14,7 +14,7 @@ Ketika mereka mendengar dia berbicara kepada mereka dalam dialek Ibrani, mereka 
 
 ## Kisah Para Rasul 22:4
 
-Aku mengejar Jalan ini tanpa henti, mengikat dan memasukkan baik laki-laki maupun perempuan ke dalam penjara,
+Aku menganiaya para pengikut Jalan ini sampai mati, mengikat dan memasukkan baik laki-laki maupun perempuan ke dalam penjara,
 
 ## Kisah Para Rasul 22:5
 

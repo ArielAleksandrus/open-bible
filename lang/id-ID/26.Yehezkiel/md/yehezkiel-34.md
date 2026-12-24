@@ -62,7 +62,7 @@ Aku sendiri akan mengurus domba-domba-Ku dan membuat mereka berbaring, demikianl
 
 ## Yehezkiel 34:16
 
-Aku akan mencari yang hilang dan membawa kembali yang tersesat. Aku akan membalut yang terluka dan menguatkan yang lemah, tetapi Aku akan menangani yang gemuk dan yang kuat. Aku akan menggembalakan kawanan domba dengan adil.
+Aku akan mencari yang hilang dan membawa kembali yang tersesat. Aku akan membalut yang terluka dan menguatkan yang lemah, tetapi Aku akan membinasakan yang gemuk dan yang kuat. Aku akan menggembalakan kawanan domba dengan adil.
 
 ## Yehezkiel 34:17
 

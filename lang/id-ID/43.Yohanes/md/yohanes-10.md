@@ -10,7 +10,7 @@ Tetapi orang yang masuk melalui pintu adalah gembala domba.
 
 ## Yohanes 10:3
 
-Penjaga pintu membiarkannya masuk, dan domba-domba datang ketika mereka mendengar suaranya. Ia memanggil domba-dombanya sendiri dengan nama dan mereka mengikutinya.
+Penjaga pintu membiarkannya masuk, dan domba-domba mendengarkan suaranya. Ia memanggil domba-dombanya sendiri dengan nama dan menuntun mereka keluar.
 
 ## Yohanes 10:4
 
@@ -46,7 +46,7 @@ Pencuri datang hanya untuk mencuri, membunuh, dan membinasakan; Aku datang supay
 
 ## Yohanes 10:11
 
-"Akulah gembala yang baik. Gembala yang baik rela memberikan nyawanya untuk domba-domba.
+"Akulah gembala yang baik. Gembala yang baik memberikan nyawanya untuk domba-domba.
 
 ## Yohanes 10:12
 
@@ -62,7 +62,7 @@ Ia lari karena ia adalah orang upahan dan tidak peduli dengan domba-domba.
 
 ## Yohanes 10:15
 
-sama seperti Bapa mengenal Aku dan Aku mengenal Bapa; dan Aku rela memberikan nyawaku untuk domba-domba.
+sama seperti Bapa mengenal Aku dan Aku mengenal Bapa; dan Aku memberikan nyawaku untuk domba-domba.
 
 ## Yohanes 10:16
 

@@ -80,7 +80,7 @@
 
 ## Mazmur 34:15
 
-> Tuhan mengawasi orang-orang benar,  
+> Mata Tuhan tertuju kepada orang-orang benar,  
 > Dan telinga-Nya mendengarkan seruan mereka.
 
 ## Mazmur 34:16

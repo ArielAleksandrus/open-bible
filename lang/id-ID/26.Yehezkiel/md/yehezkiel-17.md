@@ -43,7 +43,7 @@ Ia mengambil seorang anggota keluarga kerajaan dan membuat perjanjian dengannya,
 agar kerajaan itu direndahkan, tidak meninggikan dirinya, tetapi memelihara perjanjian untuk bertahan hidup.
 
 ## Yehezkiel 17:15
-Tetapi ia memberontak melawannya dengan mengirim utusan-utusan ke Mesir untuk mendapatkan kuda dan pasukan besar. Apakah ia akan berhasil? Dapatkah ia melanggar perjanjian dan melarikan diri?
+Tetapi ia memberontak melawannya dengan mengirim utusan-utusan ke Mesir untuk mendapatkan kuda dan pasukan besar. Apakah ia akan berhasil? Akankah orang yang melakukan hal-hal seperti itu luput? Dapatkah ia melanggar perjanjian dan melarikan diri?
 
 ## Yehezkiel 17:16
 Demi Aku hidup, demikianlah firman Tuhan Yang Berdaulat, ia akan mati di Babel, di tanah raja yang menempatkannya di takhta, yang sumpahnya ia hina dan perjanjiannya ia langgar.

@@ -50,7 +50,7 @@ bukan oleh perbuatan tetapi oleh Dia yang memanggil, dia diberitahu, "Yang lebih
 
 ## Roma 9:13
 
-Seperti yang dinyatakan dalam Kitab Suci: "Yakub yang Kukasihi, tetapi Esau tidak Kukasihi."
+Seperti yang dinyatakan dalam Kitab Suci: "Yakub yang Kukasihi, tetapi Esau Kubenci."
 
 ## Roma 9:14
 

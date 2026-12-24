@@ -26,7 +26,7 @@ Di dalam Kristus Yesus, baik sunat maupun tidak bersunat tidak ada artinya. Yang
 
 ## Galatia 5:7
 
-Kamu sedang maju dengan baik. Siapa yang menghalangimu untuk mengikuti kebenaran?
+Kamu sedang berlari dengan baik. Siapa yang menghalangimu untuk mengikuti kebenaran?
 
 ## Galatia 5:8
 

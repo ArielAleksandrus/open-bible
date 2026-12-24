@@ -94,4 +94,4 @@ Aku telah memberinya Mesir sebagai upah atas usahanya karena dia dan tentaranya 
 
 ## Yehezkiel 29:21
 
-“Pada hari itu, Aku akan membuat kekuatan muncul bagi kaum Israel, dan Aku akan membuatmu berbicara di antara mereka. Maka mereka akan mengetahui bahwa Akulah Tuhan.”
+“Pada hari itu, Aku akan membuat sebuah tanduk bertunas bagi kaum Israel, dan Aku akan membuka mulutmu di antara mereka. Maka mereka akan mengetahui bahwa Akulah Tuhan.”

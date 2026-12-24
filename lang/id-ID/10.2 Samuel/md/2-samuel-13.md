@@ -223,4 +223,4 @@ Maka Absalom telah melarikan diri dan pergi ke Gesur, dan ia berada di sana sela
 ## 2 Samuel 13:39
 
 Dan hati Raja Daud merindukan untuk pergi kepada Absalom;  
-dan ia berada dalam kesedihan atas kematian anaknya Amnon.
+karena ia telah terhibur atas kematian anaknya Amnon.

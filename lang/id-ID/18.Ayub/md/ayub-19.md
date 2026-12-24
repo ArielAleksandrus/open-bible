@@ -26,8 +26,8 @@ Kemudian Ayub menjawab, katanya,
 
 ## Ayub 19:6
 
-> maka pahamilah bahwa aku merasa dirugikan oleh Tuhan
-> dan dikelilingi oleh jaring-Nya.
+> maka pahamilah bahwa Tuhan telah berlaku tidak adil kepadaku
+> dan mengelilingi aku dengan jaring-Nya.
 
 ---
 

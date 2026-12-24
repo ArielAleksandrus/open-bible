@@ -102,7 +102,7 @@ Aku akan memercikkan air bersih ke atasmu, dan kamu akan menjadi bersih; Aku aka
 
 ## Yehezkiel 36:26
 
-Aku akan memberikanmu hati yang diperbarui dan menanamkan roh yang segar di dalammu; Aku akan mengambil hati yang keras darimu dan memberimu hati yang responsif.
+Aku akan memberikanmu hati yang baru dan menaruh roh yang baru di dalammu; Aku akan mengambil hati batu darimu dan memberimu hati dari daging.
 
 ## Yehezkiel 36:27
 

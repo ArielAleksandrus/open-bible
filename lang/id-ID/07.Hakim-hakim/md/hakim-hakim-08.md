@@ -70,7 +70,7 @@ Dia mengambil para tua-tua kota itu dan menghukum orang-orang Sukot dengan duri 
 
 ## Hakim-Hakim 8:17
 
-Dia juga merobohkan menara Pnuel dan memperlakukan orang-orang kota itu.
+Dia juga merobohkan menara Pnuel dan membunuh orang-orang kota itu.
 
 ## Hakim-Hakim 8:18
 

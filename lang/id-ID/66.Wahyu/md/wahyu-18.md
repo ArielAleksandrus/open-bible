@@ -72,7 +72,7 @@ barang dagangan emas, perak, batu permata, dan mutiara; kain lenan halus, ungu, 
 
 ## Wahyu 18:13
 
-rempah-rempah harum, minyak wangi, dan kemenyan; anggur, minyak zaitun, tepung halus, dan gandum; ternak dan kereta, dan orang-orang yang diperdagangkan sebagai budak.
+kayu manis, rempah-rempah, dupa, mur, dan kemenyan; anggur, minyak zaitun, tepung halus, dan gandum; sapi, domba, kuda, dan kereta; dan tubuh serta jiwa para budak.
 
 ## Wahyu 18:14
 

@@ -54,7 +54,7 @@ Sama seperti kamu telah menjadi kutukan di antara bangsa-bangsa, rumah Yehuda da
 
 ## Zakharia 8:14
 
-Inilah yang dikatakan Tuhan semesta alam: "Sama seperti Aku telah bertekad untuk membawa bencana atasmu ketika nenek moyangmu membangkitkan kemarahan-Ku," demikianlah firman Tuhan semesta alam,
+Inilah yang dikatakan Tuhan semesta alam: "Sama seperti Aku telah bertekad untuk membawa bencana atasmu ketika nenek moyangmu membangkitkan kemarahan-Ku, dan Aku tidak menyesal," demikianlah firman Tuhan semesta alam,
 
 ## Zakharia 8:15
 

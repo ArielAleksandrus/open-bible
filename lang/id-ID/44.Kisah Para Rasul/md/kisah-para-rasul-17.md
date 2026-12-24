@@ -116,7 +116,7 @@ supaya mereka mencari Tuhan, jika mungkin mereka dapat meraba-raba dan menemukan
 
 ## Kisah Para Rasul 17:28
 
-Karena melalui Dia kita hidup, bergerak, dan ada, seperti yang bahkan beberapa penyair kalian sendiri telah katakan, ‘Karena kita memang adalah keturunan-Nya.’
+Karena di dalam Dia kita hidup, bergerak, dan ada, seperti yang bahkan beberapa penyair kalian sendiri telah katakan, ‘Karena kita memang adalah keturunan-Nya.’
 
 ## Kisah Para Rasul 17:29
 

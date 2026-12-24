@@ -46,7 +46,7 @@ Kenakanlah seluruh perlengkapan senjata Tuhan, supaya kamu dapat berdiri teguh m
 
 ## Efesus 6:12
 
-Karena perjuangan kita bukanlah melawan manusia semata, tetapi melawan pemerintah-pemerintah, melawan penguasa-penguasa, melawan penghulu-penghulu dunia yang gelap ini, dan melawan roh-roh jahat di alam surga.
+Karena perjuangan kita bukanlah melawan daging dan darah, tetapi melawan pemerintah-pemerintah, melawan penguasa-penguasa, melawan penghulu-penghulu dunia yang gelap ini, dan melawan roh-roh jahat di alam surga.
 
 ## Efesus 6:13
 

@@ -24,7 +24,7 @@ Ketika para murid menyeberang ke sisi lain laut, mereka menyadari bahwa mereka l
 
 ## Matius 16:6
 
-Yesus memperingatkan mereka, “Berhati-hatilah dan tetap waspada terhadap pengaruh orang Farisi dan Saduki.”
+Yesus memperingatkan mereka, “Berhati-hatilah dan tetap waspada terhadap ragi orang Farisi dan Saduki.”
 
 ## Matius 16:7
 
@@ -78,7 +78,7 @@ Dan Aku berkata kepadamu bahwa kamu adalah Petrus, dan di atas batu karang ini A
 
 ## Matius 16:19
 
-Aku akan mempercayakan kepadamu otoritas kerajaan surga; apa yang kamu ikat di bumi akan terikat di surga, dan apa yang kamu lepaskan di bumi akan terlepas di surga.”
+Aku akan mempercayakan kepadamu kunci-kunci kerajaan surga; apa yang kamu ikat di bumi akan terikat di surga, dan apa yang kamu lepaskan di bumi akan terlepas di surga.”
 
 ## Matius 16:20
 

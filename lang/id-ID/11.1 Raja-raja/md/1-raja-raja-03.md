@@ -106,7 +106,7 @@ dan mengadakan perjamuan untuk semua hambanya.
 
 ## 1 Raja-raja 3:16
 
-Setelah itu, dua wanita yang dikenal karena perdagangan mereka datang kepada raja dan berdiri di hadapannya.
+Setelah itu, dua wanita pelacur datang kepada raja dan berdiri di hadapannya.
 
 ## 1 Raja-raja 3:17
 

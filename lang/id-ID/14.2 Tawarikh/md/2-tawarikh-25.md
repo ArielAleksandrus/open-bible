@@ -112,7 +112,7 @@ Kemudian kemarahan Tuhan menyala terhadap Amazia, dan Ia mengirimkan seorang nab
 ## 2 Tawarikh 25:16
 
 Ketika ia berbicara kepadanya, raja berkata,  
-“Siapa yang mengangkatmu sebagai penasihat kerajaan? Berhenti berbicara! Atau engkau akan dipukul mati!”  
+“Siapa yang mengangkatmu sebagai penasihat kerajaan? Berhenti berbicara! Mengapa engkau harus dipukul mati?”  
 Kemudian nabi itu berhenti dan berkata,  
 “Aku tahu bahwa Tuhan telah merencanakan untuk menghancurkanmu, karena engkau telah melakukan ini dan tidak mendengarkan nasihatku.”
 

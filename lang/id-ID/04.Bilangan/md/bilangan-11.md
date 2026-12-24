@@ -76,7 +76,7 @@ Jadi Musa pergi keluar dan memberitahu bangsa itu apa yang Tuhan katakan. Dia me
 Kemudian Tuhan turun dalam awan dan berbicara kepadanya, dan mengambil sebagian dari Roh yang ada padanya dan meletakkannya pada tujuh puluh tua-tua itu. Ketika Roh itu beristirahat pada mereka, mereka bernubuat, tetapi tidak melakukannya lagi.
 
 ## Bilangan 11:26
-Namun, dua orang tetap tinggal di perkemahan; yang satu bernama Eldad dan yang lain Medad. Roh itu juga beristirahat pada mereka, dan mereka bernubuat di perkemahan.
+Namun, dua orang tetap tinggal di perkemahan; yang satu bernama Eldad dan yang lain Medad. Roh itu juga beristirahat pada mereka. Mereka termasuk di antara orang-orang yang terdaftar, tetapi tidak pergi ke kemah, dan mereka bernubuat di perkemahan.
 
 ## Bilangan 11:27
 Seorang pemuda bergegas kepada Musa dan memberitahunya, "Eldad dan Medad bernubuat di perkemahan."

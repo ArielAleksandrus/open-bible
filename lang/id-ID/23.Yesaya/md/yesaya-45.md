@@ -26,7 +26,7 @@ supaya dari terbitnya matahari sampai terbenamnya orang-orang tahu bahwa tidak a
 
 ## Yesaya 45:7
 
-Aku menciptakan terang dan membentuk kegelapan, Aku membawa kemakmuran dan mengizinkan tantangan; Aku, Tuhan, melakukan semua hal ini.
+Aku menciptakan terang dan membentuk kegelapan, Aku membawa kemakmuran dan menciptakan malapetaka; Aku, Tuhan, melakukan semua hal ini.
 
 ## Yesaya 45:8
 

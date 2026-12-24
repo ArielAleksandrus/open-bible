@@ -10,7 +10,7 @@ dalam pengharapan akan hidup yang kekal, yang Tuhan, yang tidak berdusta, telah 
 
 ## Titus 1:3
 
-dan yang sekarang, pada waktu yang telah ditentukan, telah dinyatakan melalui pemberitaan yang dipercayakan kepadaku oleh perintah Tuhan, Juruselamat kita,
+dan sekarang, pada waktu yang telah ditentukan, telah menyatakan firman-Nya melalui pemberitaan yang dipercayakan kepadaku oleh perintah Tuhan, Juruselamat kita,
 
 ## Titus 1:4
 

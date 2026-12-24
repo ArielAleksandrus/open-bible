@@ -38,7 +38,7 @@ Secara kiasan, melalui Abraham bahkan Lewi, yang menerima persepuluhan, telah me
 
 ## Ibrani 7:10
 
-karena dia belum lahir, belum dihasilkan dari leluhurnya ketika Melkisedek bertemu dengannya.
+karena dia masih berada di dalam tubuh leluhurnya ketika Melkisedek bertemu dengannya.
 
 ## Ibrani 7:11
 

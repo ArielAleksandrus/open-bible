@@ -58,7 +58,7 @@ Pada tengah hari, O raja, saya melihat cahaya dari surga, lebih terang dari mata
 
 ## Kisah Para Rasul 26:14
 
-Kami semua jatuh ke tanah, dan saya mendengar suara berbicara kepada saya dalam bahasa Ibrani, ‘Saulus, Saulus, mengapa engkau menganiaya Aku? Sulit bagimu untuk melawan rangsangan.’
+Kami semua jatuh ke tanah, dan saya mendengar suara berbicara kepada saya dalam bahasa Ibrani, ‘Saulus, Saulus, mengapa engkau menganiaya Aku? Sulit bagimu untuk menendang tongkat penghalau.’
 
 ## Kisah Para Rasul 26:15
 
@@ -74,7 +74,7 @@ Aku akan melepaskanmu dari bangsamu sendiri dan dari bangsa-bangsa lain. Aku men
 
 ## Kisah Para Rasul 26:18
 
-untuk membuka mata mereka dan mengubah mereka dari kegelapan kepada terang, dan dari kuasa Iblis kepada Tuhan, supaya mereka menerima pengampunan dosa dan tempat di antara mereka yang dikuduskan oleh iman kepada-Ku.’
+untuk membuka mata mereka dan mengubah mereka dari kegelapan kepada terang, dan dari kuasa Iblis kepada Tuhan, supaya mereka menerima pengampunan dosa dan warisan di antara mereka yang dikuduskan oleh iman kepada-Ku.’
 
 ---
 

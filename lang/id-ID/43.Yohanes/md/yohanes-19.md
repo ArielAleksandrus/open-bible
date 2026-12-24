@@ -60,7 +60,7 @@ Itu adalah hari Persiapan untuk Paskah, kira-kira jam keenam. Dia berkata kepada
 
 ## Yohanes 19:15
 
-Mereka berteriak, “Singkirkan Dia! Salibkan Dia!” Pilatus bertanya, “Haruskah aku menyalibkan rajamu?” Para imam kepala menjawab, “Kami tidak memiliki raja selain Kaisar.”
+Mereka berteriak, “Singkirkan Dia! Singkirkan Dia! Salibkan Dia!” Pilatus bertanya, “Haruskah aku menyalibkan rajamu?” Para imam kepala menjawab, “Kami tidak memiliki raja selain Kaisar.”
 
 ---
 

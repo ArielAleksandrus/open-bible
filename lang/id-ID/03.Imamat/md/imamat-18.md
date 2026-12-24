@@ -30,7 +30,7 @@ Kamu tidak boleh membuka aurat ayahmu, yang merupakan aurat ibumu. Dia adalah ib
 
 ## Imamat 18:8
 
-Kamu tidak boleh membantu menanggalkan pakaian istri ayahmu, itu sama dengan membuat ayahmu telanjang.
+Kamu tidak boleh membuka aurat istri ayahmu, itu sama dengan membuat ayahmu telanjang.
 
 ## Imamat 18:9
 
@@ -58,11 +58,11 @@ Kamu tidak boleh membuka aurat istri saudara laki-laki ayahmu; dia adalah bibimu
 
 ## Imamat 18:15
 
-Kamu tidak boleh membantu menanggalkan pakaian menantumu, karena dia adalah istri anakmu.
+Kamu tidak boleh membuka aurat menantumu, karena dia adalah istri anakmu; jangan membuka auratnya.
 
 ## Imamat 18:16
 
-Kamu tidak boleh membantu menanggalkan pakaian istri saudaramu, karena itu akan menghina saudaramu.
+Kamu tidak boleh membuka aurat istri saudaramu, karena itu akan menghina saudaramu.
 
 ## Imamat 18:17
 

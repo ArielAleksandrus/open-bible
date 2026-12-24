@@ -74,7 +74,7 @@ Mereka membuat perjanjian untuk mencari Tuhan Tuhan nenek moyang mereka dengan s
 
 ## 2 Tawarikh 15:13
 
-dan mereka yang tidak mencari Tuhan Tuhan Israel menghadapi konsekuensi berat, tanpa memandang status atau jenis kelamin.
+dan mereka yang tidak mencari Tuhan Tuhan Israel akan dihukum mati, baik kecil maupun besar, laki-laki maupun perempuan.
 
 ---
 

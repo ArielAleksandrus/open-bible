@@ -214,7 +214,7 @@ Dan raja menyanyikan lagu duka untuk Abner dan berkata,
 
 ## 2 Samuel 3:35
 
-Kemudian semua orang datang untuk menyediakan makanan bagi Daud dalam kesedihannya,  
+Kemudian semua orang datang untuk menyediakan makanan bagi Daud dalam kesedihannya selagi hari masih siang,  
 tetapi Daud bersumpah, berkata,  
 "Semoga Tuhan berbuat demikian kepadaku, dan lebih lagi,  
 jika aku mencicipi roti atau apa pun sebelum matahari terbenam."

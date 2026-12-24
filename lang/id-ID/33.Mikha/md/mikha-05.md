@@ -9,9 +9,9 @@
 
 ## Mikha 5:2
 
-> “Dan engkau, Betlehem, di tanah Yehuda,  
-> sama sekali bukan yang terkecil di antara para penguasa Yehuda;  
-> karena darimu akan keluar seorang penguasa yang akan menggembalakan umat-Ku Israel.  
+> “Tetapi engkau, Betlehem Efrata,  
+> yang kecil di antara kaum-kaum Yehuda,  
+> darimu akan keluar bagi-Ku seorang yang akan memerintah atas Israel.  
 > Waktu kedatangannya berasal dari dahulu kala,  
 > Dari zaman kekekalan.”
 

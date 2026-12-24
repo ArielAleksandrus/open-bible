@@ -78,7 +78,7 @@ Setelah ini, ia akan kembali ke benteng-benteng negerinya sendiri tetapi akan te
 
 ## Daniel 11:20
 
-Penggantinya akan mengirim seorang pejabat untuk mengumpulkan pajak untuk mempertahankan kemegahan kerajaan. Namun dalam beberapa tahun, ia akan dihancurkan, tetapi bukan dalam kemarahan atau dalam pertempuran.
+Penggantinya akan mengirim seorang pejabat untuk mengumpulkan pajak untuk mempertahankan kemegahan kerajaan. Namun dalam beberapa hari, ia akan dihancurkan, tetapi bukan dalam kemarahan atau dalam pertempuran.
 
 ## Daniel 11:21
 
@@ -118,7 +118,7 @@ Pada waktu yang ditentukan ia akan menyerbu Selatan lagi, tetapi kali ini hasiln
 
 ## Daniel 11:30
 
-Kapal-kapal dari wilayah barat akan menentangnya, dan ia akan kehilangan semangat. Kemudian ia akan berbalik dan melampiaskan kemarahannya terhadap perjanjian suci. Ia akan kembali dan menunjukkan kebaikan kepada mereka yang meninggalkan perjanjian suci.
+Kapal-kapal Kitim akan menentangnya, dan ia akan kehilangan semangat. Kemudian ia akan berbalik dan melampiaskan kemarahannya terhadap perjanjian suci. Ia akan kembali dan menunjukkan kebaikan kepada mereka yang meninggalkan perjanjian suci.
 
 ## Daniel 11:31
 
@@ -174,7 +174,7 @@ Ia akan menguasai harta kekayaan emas dan perak dan semua kekayaan Mesir, dengan
 
 ## Daniel 11:44
 
-Tetapi laporan dari timur dan utara akan membuatnya gelisah, sebaliknya ia akan berangkat dengan marah: untuk menghancurkan dan memusnahkan banyak orang.
+Tetapi laporan dari timur dan utara akan membuatnya gelisah, dan ia akan berangkat dengan marah untuk menghancurkan dan memusnahkan banyak orang.
 
 ## Daniel 11:45
 

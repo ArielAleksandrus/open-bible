@@ -134,7 +134,7 @@ Hikmat berdiam di hati orang yang bijaksana, tetapi bahkan di antara orang bodoh
 
 ## Amsal 14:34
 
-Kebenaran meninggikan suatu bangsa, tetapi dosa membawa aib kepada setiap orang.
+Kebenaran meninggikan suatu bangsa, tetapi dosa membawa aib kepada bangsa mana pun.
 
 ## Amsal 14:35
 

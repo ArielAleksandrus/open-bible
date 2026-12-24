@@ -148,7 +148,7 @@ Namun demikian, aku harus melanjutkan perjalananku hari ini, besok, dan hari ber
 
 ## Lukas 13:34
 
-Yerusalem, Yerusalem, kamu yang menyakiti para nabi dan melempari batu mereka yang diutus kepadamu, betapa sering aku ingin mengumpulkan anak-anakmu, seperti induk ayam mengumpulkan anak-anaknya di bawah sayapnya, tetapi kamu tidak mau.
+Yerusalem, Yerusalem, kamu yang membunuh para nabi dan melempari batu mereka yang diutus kepadamu, betapa sering aku ingin mengumpulkan anak-anakmu, seperti induk ayam mengumpulkan anak-anaknya di bawah sayapnya, tetapi kamu tidak mau.
 
 ## Lukas 13:35
 

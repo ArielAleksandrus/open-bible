@@ -26,7 +26,7 @@ Aku melihat ke dalamnya dan melihat binatang berkaki empat di bumi, binatang bua
 
 ## Kisah Para Rasul 11:7
 
-Kemudian aku mendengar suara yang memerintahkanku, 'Bangunlah, Petrus; siapkan dan makanlah.'
+Kemudian aku mendengar suara yang memerintahkanku, 'Bangunlah, Petrus; sembelih dan makanlah.'
 
 ## Kisah Para Rasul 11:8
 
@@ -84,7 +84,7 @@ Tetapi beberapa dari mereka, orang-orang dari Siprus dan Kirene, pergi ke Antiok
 
 ## Kisah Para Rasul 11:21
 
-Bimbingan Tuhan menyertai mereka, dan sejumlah besar orang percaya dan berbalik kepada Tuhan.
+Tangan Tuhan menyertai mereka, dan sejumlah besar orang percaya dan berbalik kepada Tuhan.
 
 ## Kisah Para Rasul 11:22
 

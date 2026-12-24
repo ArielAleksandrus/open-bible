@@ -79,7 +79,7 @@ Dan dengan siapa Tuhan tidak berkenan selama empat puluh tahun? Bukankah dengan 
 
 ## Ibrani 3:18
 
-Dan kepada siapa Ia menyatakan bahwa mereka tidak akan masuk ke dalam perhentian-Nya, jika bukan kepada mereka yang tidak taat?
+Dan kepada siapa Ia bersumpah bahwa mereka tidak akan masuk ke dalam perhentian-Nya, jika bukan kepada mereka yang tidak taat?
 
 ## Ibrani 3:19
 
