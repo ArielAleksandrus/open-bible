@@ -94,4 +94,4 @@ Gli ho dato l'Egitto come ricompensa per i suoi sforzi perché lui e il suo eser
 
 ## Ezechiele 29:21
 
-“In quel giorno, farò sorgere forza per la casa d'Israele, e ti permetterò di parlare tra di loro. Allora sapranno che io sono il Signore.”
+“In quel giorno, farò spuntare un corno per la casa d'Israele, e aprirò la tua bocca tra di loro. Allora sapranno che io sono il Signore.”

@@ -37,7 +37,7 @@ Anche se i monti si spostassero e i colli fossero scossi, tuttavia il mio amore 
 Renderò i tuoi bastioni di rubini, le tue porte di cristallo, e tutte le tue mura di pietre preziose.
 
 ## Isaia 54:13
-Tutti i tuoi figli saranno guidati dal Signore, e la loro pace sarà abbondante.
+Tutti i tuoi figli saranno istruiti dal Signore, e la loro pace sarà abbondante.
 
 ## Isaia 54:14
 Nella giustizia sarai stabilita; sarai lontana dall'oppressione, e non temerai; il terrore sarà lontano; non si avvicinerà a te.

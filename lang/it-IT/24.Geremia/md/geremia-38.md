@@ -70,7 +70,7 @@ Tuttavia, se scegli di non arrenderti, il Signore mi ha mostrato questo:
 “Tutte le tue mogli e i tuoi figli saranno portati fuori ai Caldei. Tu stesso non sfuggirai dalle loro mani, ma sarai catturato dal re di Babilonia; e questa città sarà bruciata.”’
 
 ## Geremia 38:24
-Allora Sedecia disse a Geremia: “Non far sapere a nessuno di questa conversazione, altrimenti potresti essere a rischio.
+Allora Sedecia disse a Geremia: “Non far sapere a nessuno di questa conversazione, altrimenti morirai.
 
 ## Geremia 38:25
 Se i funzionari sentono che ho parlato con te e vengono da te e dicono: ‘Dicci cosa hai detto al re e cosa il re ti ha detto; non nascondercelo o ti uccideremo,’

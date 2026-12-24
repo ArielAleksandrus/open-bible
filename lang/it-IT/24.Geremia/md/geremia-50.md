@@ -109,7 +109,7 @@ Eppure il loro Redentore è forte; il Signore degli Eserciti è il Suo nome. Dif
 Una spada contro i suoi sacerdoti oracolari! Diventeranno stolti. Una spada contro i suoi guerrieri! Saranno pieni di terrore.
 
 ## Geremia 50:37
-Una spada contro i suoi cavalli e carri e tutti gli stranieri nelle sue file! Diventeranno deboli. Una spada contro i suoi tesori! Saranno saccheggiati.
+Una spada contro i suoi cavalli e carri e tutti gli stranieri nelle sue file! Diventeranno come donne. Una spada contro i suoi tesori! Saranno saccheggiati.
 
 ## Geremia 50:38
 Una siccità sulle sue acque! Si prosciugheranno. Poiché è una terra di idoli, e impazziscono di terrore.

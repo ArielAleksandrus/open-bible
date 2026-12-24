@@ -170,7 +170,7 @@ Allora ordinò loro di far sedere tutta la gente in gruppi sull'erba verde.
 
 ## Marco 6:40
 
-Così si sedettero in gruppi ordinati.
+Così si sedettero in gruppi di cento e di cinquanta.
 
 ## Marco 6:41
 

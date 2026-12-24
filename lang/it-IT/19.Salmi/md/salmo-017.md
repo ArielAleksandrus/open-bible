@@ -46,7 +46,7 @@
 
 ## Salmo 17:8
 
-> Custodiscimi come il prediletto;  
+> Custodiscimi come la pupilla dei Tuoi occhi;  
 > Proteggimi sotto l'ombra delle Tue ali
 
 ## Salmo 17:9

@@ -35,7 +35,7 @@ Ma i Leviti non agirono rapidamente.
 ## 2 Cronache 24:6
 
 Allora il re convocò Iehoiada, il sommo sacerdote, e gli disse:  
-“Perché non hai richiesto ai Leviti di portare da Giuda e da Gerusalemme la raccolta prescritta da Mosè, il servo del Signore, per la tenda della testimonianza?”
+“Perché non hai richiesto ai Leviti di portare da Giuda e da Gerusalemme la raccolta prescritta da Mosè, il servo del Signore, e dall'assemblea d'Israele per la tenda della testimonianza?”
 
 ---
 

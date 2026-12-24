@@ -67,7 +67,7 @@ Il messaggio dei profeti è in linea con questo, come è scritto:
 ## Atti 15:16
 
 > ‘Dopo questo, ritornerò
-> e restaurerò la casa caduta di Davide.
+> e restaurerò la tenda caduta di Davide.
 > Ricostruirò le sue rovine,
 > e la rialzerò di nuovo,
 

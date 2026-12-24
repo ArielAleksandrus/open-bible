@@ -159,7 +159,7 @@ Davide stesso, parlando per lo Spirito Santo, disse:
 
 ## Marco 12:37
 
-Se Davide stesso lo chiama ‘Signore.’ Come può allora essere suo figlio?” La grande folla lo ascoltava con piacere.
+Davide stesso lo chiama ‘Signore.’ Come può allora essere suo figlio?” La grande folla lo ascoltava con piacere.
 
 ## Marco 12:38
 

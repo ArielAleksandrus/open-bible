@@ -82,7 +82,7 @@ Il Signore scacciò davanti a noi tutte le nazioni, compresi gli Amorrei, che ab
 
 ## Giosuè 24:19
 
-Giosuè disse al popolo: “Potreste trovare difficile servire il Signore. Egli è un Dio santo; Egli è un Dio zelante. Non trascurerà la vostra ribellione e i vostri peccati.
+Giosuè disse al popolo: “Voi non potete servire il Signore. Egli è un Dio santo; Egli è un Dio zelante. Non trascurerà la vostra ribellione e i vostri peccati.
 
 ## Giosuè 24:20
 

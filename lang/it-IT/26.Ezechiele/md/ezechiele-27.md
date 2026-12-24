@@ -30,8 +30,8 @@ Di' a Tiro, che siede alla porta del mare, mercante di popoli verso molte coste:
 
 > Di querce di Basan
 > hanno fatto i tuoi remi;
-> il tuo ponte era intarsiato d'avorio di bosso
-> dalle coste di Cipro.
+> il tuo ponte, di bosso
+> dalle coste di Cipro, era intarsiato d'avorio.
 
 ## Ezechiele 27:7
 

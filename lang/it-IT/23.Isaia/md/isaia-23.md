@@ -49,7 +49,7 @@ In quel tempo Tiro sarà dimenticata per settant'anni, come i giorni di un re. A
 “Prendi un'arpa, gira per la città, tu prostituta dimenticata; suona bene l'arpa, canta molte canzoni, affinché tu possa essere ricordata.”
 
 ## Isaia 23:17
-Alla fine dei settant'anni, il Signore si prenderà cura di Tiro. Tornerà al suo commercio e si impegnerà nel commercio con tutti i regni sulla faccia della terra.
+Alla fine dei settant'anni, il Signore si prenderà cura di Tiro. Tornerà al suo guadagno e si prostituirà con tutti i regni sulla faccia della terra.
 
 ## Isaia 23:18
 Tuttavia i suoi guadagni e i suoi salari saranno consacrati al Signore; non saranno accumulati o conservati, ma i suoi profitti forniranno cibo abbondante e splendidi abiti per coloro che abitano alla presenza del Signore.

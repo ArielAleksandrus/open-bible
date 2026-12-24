@@ -145,7 +145,7 @@ divideranno allo stesso modo.”
 
 ## 1 Samuele 30:25
 
-Da quel giorno in poi, fu stabilito come statuto e ordinanza per Israele.
+Da quel giorno in poi, fu stabilito come statuto e ordinanza per Israele fino a oggi.
 
 ---
 

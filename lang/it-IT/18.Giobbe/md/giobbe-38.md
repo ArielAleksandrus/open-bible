@@ -89,7 +89,7 @@ Allora il Signore parlò a Giobbe dal turbine e disse:
 
 ## Giobbe 38:17
 
-> Ti sono stati mostrati i segreti della morte?
+> Ti sono state mostrate le porte della morte?
 > Hai visto le porte del regno ombroso?
 
 ## Giobbe 38:18

@@ -100,7 +100,7 @@ Portate il vitello grasso e uccidetelo. Mangiamo e facciamo festa.
 
 ## Luca 15:24
 
-Perché questo mio figlio era come morto ed è tornato in vita; era perduto ed è stato ritrovato.’ E cominciarono a far festa.
+Perché questo mio figlio era morto ed è tornato in vita; era perduto ed è stato ritrovato.’ E cominciarono a far festa.
 
 ---
 
@@ -134,4 +134,4 @@ Ma quando è tornato questo tuo figlio, che ha sperperato i tuoi beni con le pro
 
 ## Luca 15:32
 
-Ma era necessario far festa e rallegrarsi, perché questo tuo fratello era come morto ed è tornato in vita; era perduto ed è stato ritrovato.’”
+Ma era necessario far festa e rallegrarsi, perché questo tuo fratello era morto ed è tornato in vita; era perduto ed è stato ritrovato.’”

@@ -15,7 +15,7 @@ come è scritto nel profeta Isaia:
 
 > Voce di uno che grida nel deserto:
 > ‘Preparate la via del Signore;
-> raddrizzate nel deserto una strada per il nostro Dio’”
+> raddrizzate i suoi sentieri.’”
 
 ## Marco 1:4
 

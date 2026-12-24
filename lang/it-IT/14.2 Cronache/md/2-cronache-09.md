@@ -50,7 +50,7 @@ Benedetto sia il Signore tuo Dio che si è compiaciuto di te, per metterti sul S
 
 ## 2 Cronache 9:9
 
-Poi diede al re centoventi talenti d'oro, una grandissima quantità di spezie e pietre preziose. Mai più giunsero spezie come quelle che la regina di Saba diede al re Salomone.
+Poi diede al re centoventi talenti d'oro, una grandissima quantità di spezie e pietre preziose. Mai prima c'erano state spezie come quelle che la regina di Saba diede al re Salomone.
 
 ---
 

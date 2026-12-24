@@ -9,7 +9,7 @@ Giosafat, il re di Giuda, arrivò sano e salvo a casa sua a Gerusalemme.
 ## 2 Cronache 19:2
 
 E Ieu, figlio di Hanani, il veggente, uscì per incontrarlo e disse al re Giosafat:  
-“Dovresti aiutare i malvagi e amare quelli che odiano il Signore, e così portare ira su di te da parte del Signore?
+“Dovresti aiutare i malvagi e amare quelli che odiano il Signore? Per questo, l'ira del Signore è venuta su di te.
 
 ---
 

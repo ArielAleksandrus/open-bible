@@ -40,7 +40,7 @@ Tuttavia, ora tratterò il resto di questo popolo diversamente rispetto al passa
 Proprio come siete stati una maledizione tra le nazioni, casa di Giuda e casa di Israele, così vi salverò, e sarete una benedizione. Non temete, ma siate forti.”
 
 ## Zaccaria 8:14
-Così dice il Signore degli eserciti: “Proprio come avevo deciso di portare calamità su di voi quando i vostri antenati mi provocarono all'ira,” dice il Signore degli eserciti,
+Così dice il Signore degli eserciti: “Proprio come avevo deciso di portare calamità su di voi quando i vostri antenati mi provocarono all'ira, e non mi sono pentito,” dice il Signore degli eserciti,
 
 ## Zaccaria 8:15
 “così ho deciso di fare di nuovo del bene a Gerusalemme e alla casa di Giuda. Non temete.

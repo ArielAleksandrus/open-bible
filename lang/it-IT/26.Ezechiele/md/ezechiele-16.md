@@ -6,7 +6,7 @@ Un messaggio dal Signore mi giunse:
 
 ## Ezechiele 16:2
 
-“Uomo, informa Gerusalemme delle sue azioni detestabili.
+“Figlio d'uomo, informa Gerusalemme delle sue azioni detestabili.
 
 ## Ezechiele 16:3
 

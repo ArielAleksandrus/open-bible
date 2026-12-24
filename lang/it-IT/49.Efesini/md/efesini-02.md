@@ -2,7 +2,7 @@
 
 ## Efesini 2:1
 
-E voi eravate spiritualmente morti nelle vostre trasgressioni e peccati,
+E voi eravate morti nelle vostre trasgressioni e peccati,
 
 ## Efesini 2:2
 
@@ -18,7 +18,7 @@ Ma Dio, che è ricco in misericordia, a causa del suo grande amore per noi,
 
 ## Efesini 2:5
 
-anche quando eravamo spiritualmente morti nelle nostre trasgressioni, ci ha resi vivi con Cristo—per grazia siete stati salvati—
+anche quando eravamo morti nelle nostre trasgressioni, ci ha resi vivi con Cristo—per grazia siete stati salvati—
 
 ## Efesini 2:6
 

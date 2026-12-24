@@ -30,7 +30,7 @@ ma che estende la misericordia a migliaia di quelli che mi amano e osservano i m
 
 ## Esodo 20:8
 
-“Osserva il giorno di sabato, per santificarlo.
+“Ricorda il giorno di sabato, per santificarlo.
 
 ## Esodo 20:9
 

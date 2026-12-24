@@ -57,7 +57,7 @@ Ora venite, voi che dite: “Oggi o domani andremo in questa o quella città, pa
 
 ## Giacomo 4:14
 
-Eppure non sapete come sarà la vostra vita domani. Siete una nebbia che appare per un po' e poi svanisce.
+Eppure non sapete come sarà la vostra vita domani. Che cos'è la vostra vita? Siete una nebbia che appare per un po' e poi svanisce.
 
 ## Giacomo 4:15
 

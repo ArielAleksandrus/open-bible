@@ -214,7 +214,7 @@ E il re cantò un canto di lutto per Abner e disse:
 
 ## 2 Samuele 3:35
 
-Allora tutto il popolo venne a portare cibo a Davide nel suo dolore,  
+Allora tutto il popolo venne a portare cibo a Davide nel suo dolore mentre era ancora giorno,  
 ma Davide giurò, dicendo:  
 “Così faccia Dio a me, e anche di più,  
 se assaggio pane o qualsiasi altra cosa prima che il sole tramonti.”

@@ -46,7 +46,7 @@ Chi ha orecchi, ascolti ciò che lo Spirito dice alle chiese.
 Conosco le tue opere, che non sei né freddo né caldo. Vorrei che tu fossi o freddo o caldo!
 
 ## Apocalisse 3:16
-Perciò, poiché sei tiepido—né caldo né freddo—sto per rigettarti.
+Perciò, poiché sei tiepido—né caldo né freddo—sto per vomitarti dalla mia bocca.
 
 ## Apocalisse 3:17
 Dici: ‘Sono ricco; ho acquisito ricchezze e non ho bisogno di nulla.’ Ma non ti rendi conto che sei misero, pietoso, povero, cieco e nudo.

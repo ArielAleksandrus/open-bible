@@ -13,7 +13,7 @@ E questo faremo, se Dio lo permette.
 Infatti è impossibile che coloro che sono stati una volta illuminati, che hanno gustato il dono celeste e sono diventati partecipi dello Spirito Santo,
 
 ## Ebrei 6:5
-e hanno sperimentato la ricchezza della parola di Dio e le potenze del mondo a venire,
+e hanno gustato la bontà della parola di Dio e le potenze del mondo a venire,
 
 ## Ebrei 6:6
 e poi sono caduti, siano di nuovo rinnovati a pentimento, poiché crocifiggono di nuovo per conto loro il Figlio di Dio e lo espongono a pubblico disprezzo.

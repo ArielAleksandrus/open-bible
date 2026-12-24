@@ -58,7 +58,7 @@ Ora perché andare in Egitto a bere le acque del Nilo? E perché andare in Assir
 La vostra malvagità vi correggerà, e la vostra infedeltà vi rimprovererà. Considerate allora e rendetevi conto di quanto sia malvagio e amaro per voi abbandonare il Signore vostro Dio e non avere timore di me,” dichiara il Signore, il Dio degli eserciti.
 
 ## Geremia 2:20
-“Tempo fa avete spezzato il vostro giogo e strappato i vostri legami; avete detto, ‘Non ti servirò!’ Infatti, su ogni alta collina e sotto ogni albero frondoso vi siete distesi come un'infedele.
+“Tempo fa avete spezzato il vostro giogo e strappato i vostri legami; avete detto, ‘Non ti servirò!’ Infatti, su ogni alta collina e sotto ogni albero frondoso vi siete distesi come una prostituta.
 
 ## Geremia 2:21
 Vi avevo piantato come una vigna scelta, un seme completamente fedele. Come avete fatto a trasformarvi contro di me in una vigna corrotta e selvatica?

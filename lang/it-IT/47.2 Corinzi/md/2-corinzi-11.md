@@ -30,7 +30,7 @@ O ho commesso un errore abbassandomi affinché voi poteste essere elevati, perch
 
 ## 2 Corinzi 11:8
 
-Ho ricevuto supporto da altre chiese, accettando il loro aiuto per servirvi;
+Ho derubato altre chiese, accettando il loro aiuto per servirvi;
 
 ## 2 Corinzi 11:9
 

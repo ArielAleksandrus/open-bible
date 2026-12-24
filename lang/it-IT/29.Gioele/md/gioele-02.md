@@ -148,7 +148,7 @@ Il Signore rispose al suo popolo:
 
 ## Gioele 2:21
 
-> Non temere, terra di Giuda;
+> Non temere, o terra;
 > sii felice e gioisci,
 > perché il Signore ha fatto grandi cose!
 

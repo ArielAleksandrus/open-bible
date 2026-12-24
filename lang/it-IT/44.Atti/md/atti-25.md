@@ -2,7 +2,7 @@
 
 ## Atti 25:1
 
-Pochi giorni dopo essere arrivato nella provincia, Festo si recò a Gerusalemme da Cesarea.
+Tre giorni dopo essere arrivato nella provincia, Festo si recò a Gerusalemme da Cesarea.
 
 ## Atti 25:2
 

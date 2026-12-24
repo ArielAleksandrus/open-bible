@@ -38,7 +38,7 @@ Per così dire, attraverso Abramo anche Levi, che riceve le decime, ha pagato le
 
 ## Ebrei 7:10
 
-perché non era ancora nato, non ancora prodotto dai suoi antenati quando Melchisedec lo incontrò.
+perché era ancora nel corpo del suo antenato quando Melchisedec lo incontrò.
 
 ## Ebrei 7:11
 

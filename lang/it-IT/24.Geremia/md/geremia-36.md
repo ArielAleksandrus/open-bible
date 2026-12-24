@@ -31,7 +31,7 @@ Nel nono mese del quinto anno di Ioiachim, figlio di Giosia, re di Giuda, fu pro
 Allora Baruc lesse dal rotolo le parole di Geremia a tutto il popolo nella casa del Signore, nella camera di Ghemaria, figlio di Safan lo scriba, nel cortile superiore, all'ingresso della Porta Nuova della casa del Signore.
 
 ## Geremia 36:11
-Quando Micaia, figlio di Ghemaria, figlio di Safan, udì tutte le parole dal rotolo,
+Quando Micaia, figlio di Ghemaria, figlio di Safan, udì tutte le parole del Signore dal rotolo,
 
 ## Geremia 36:12
 scese nella camera dello scriba nel palazzo reale, dove tutti i funzionari stavano seduti: Elisama lo scriba, Delaia figlio di Semaia, Elnatan figlio di Acbor, Ghemaria figlio di Safan, Sedechia figlio di Anania e tutti gli altri funzionari.

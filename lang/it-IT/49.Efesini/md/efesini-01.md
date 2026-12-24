@@ -26,7 +26,7 @@ a lode della gloria della Sua grazia, che ci ha concessa gratuitamente nel Benea
 
 ## Efesini 1:7
 
-In Lui abbiamo la redenzione per mezzo del Suo sacrificio, il perdono dei peccati, secondo le ricchezze della Sua grazia
+In Lui abbiamo la redenzione per mezzo del Suo sangue, il perdono dei peccati, secondo le ricchezze della Sua grazia
 
 ## Efesini 1:8
 

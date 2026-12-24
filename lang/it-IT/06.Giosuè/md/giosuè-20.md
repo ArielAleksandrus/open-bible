@@ -10,7 +10,7 @@ Poi il Signore si rivolse a Giosuè, dicendo,
 
 ## Giosuè 20:3
 
-affinché chiunque uccida una persona involontariamente e senza intenzione premeditata possa fuggire lì e trovare rifugio dall'avenger del sangue.
+affinché chiunque uccida una persona involontariamente e senza intenzione premeditata possa fuggire lì e trovare rifugio dal vendicatore del sangue.
 
 ---
 
@@ -20,7 +20,7 @@ Quando fuggono in una di queste città, devono presentarsi all'ingresso della po
 
 ## Giosuè 20:5
 
-Se l'avenger del sangue li insegue, gli anziani non devono consegnare colui che ha commesso omicidio colposo, poiché hanno ucciso il loro vicino involontariamente e senza malizia premeditata.
+Se il vendicatore del sangue li insegue, gli anziani non devono consegnare colui che ha commesso omicidio colposo, poiché hanno ucciso il loro vicino involontariamente e senza malizia premeditata.
 
 ## Giosuè 20:6
 
@@ -36,4 +36,4 @@ E oltre il Giordano a est di Gerico, designarono Bezer nel deserto sull'altopian
 
 ## Giosuè 20:9
 
-Queste erano le città designate per tutti gli Israeliti e per qualsiasi straniero residente tra loro, affinché chiunque uccida una persona involontariamente potesse fuggire lì e non essere ucciso dall'avenger del sangue prima di essere giudicato dall'assemblea.
+Queste erano le città designate per tutti gli Israeliti e per qualsiasi straniero residente tra loro, affinché chiunque uccida una persona involontariamente potesse fuggire lì e non essere ucciso dal vendicatore del sangue prima di essere giudicato dall'assemblea.

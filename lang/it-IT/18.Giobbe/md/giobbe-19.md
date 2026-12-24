@@ -26,8 +26,8 @@ Allora Giobbe rispose, dicendo,
 
 ## Giobbe 19:6
 
-> allora capite che mi sento offeso da Dio
-> e circondato dalla Sua rete.
+> allora capite che Dio mi ha fatto torto
+> e mi ha circondato con la Sua rete.
 
 ---
 

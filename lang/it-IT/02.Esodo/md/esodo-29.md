@@ -67,7 +67,7 @@ Prendi un po' del sangue dall'altare e un po' dell'olio dell'unzione e spruzzalo
 “Prendi da questo ariete il grasso, la coda grassa, il grasso che copre le interiora, il lobo lungo del fegato, i due reni con il grasso su di essi, e la coscia destra. (Questo è l'ariete dell'ordinazione.)
 
 ## Esodo 29:23
-Dal cesto del pane azzimo, prendi una pagnotta, una focaccia di pane mescolata con olio, e una cialda.
+Dal cesto del pane azzimo che è davanti al Signore, prendi una pagnotta, una focaccia di pane mescolata con olio, e una cialda.
 
 ## Esodo 29:24
 Metti tutto questo nelle mani di Aaronne e dei suoi figli e agitale come un'offerta agitata davanti al Signore.

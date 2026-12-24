@@ -93,7 +93,7 @@ e dell'Arvadeo, dello Zemareo, e dell'Hamateo.
 
 I figli di Sem furono:
 
-> Elam, Assur, Arpacsad, Lud, Aram,  
+> Elam, Assur, Arpacsad, Lud e Aram.  
 > I figli di Aram furono  
 > Uz, Hul, Gheter, e Mesec.
 
@@ -151,7 +151,7 @@ Questi furono tutti i figli di Joktan.
 ## 1 Cronache 1:28
 
 > I figli di Abramo furono:  
-> chiamati Isacco e Ismaele.
+> Isacco e Ismaele.
 
 ## 1 Cronache 1:29
 

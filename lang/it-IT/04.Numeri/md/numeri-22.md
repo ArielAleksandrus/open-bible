@@ -25,7 +25,7 @@ Gli anziani di Moab e di Madian partirono, portando con sé il compenso per la d
 Balaam disse loro: “Passate qui la notte, e vi porterò la risposta che il Signore mi darà.” Così i capi moabiti rimasero con lui.
 
 ## Numeri 22:9
-Il Signore si avvicinò a Balaam e chiese: “Chi sono questi uomini che sono con te?”
+Dio si avvicinò a Balaam e chiese: “Chi sono questi uomini che sono con te?”
 
 ## Numeri 22:10
 Balaam rispose a Dio: “Balak, figlio di Zippor, re di Moab, mi ha inviato questo messaggio:

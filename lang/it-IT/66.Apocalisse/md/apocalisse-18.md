@@ -72,7 +72,7 @@ merci d'oro, d'argento, di pietre preziose e di perle; di lino fine, di porpora,
 
 ## Apocalisse 18:13
 
-spezie aromatiche, profumi e incenso; vino, olio d'oliva, farina fine e grano; bestiame e carri, e persone commerciate come schiavi.
+cannella, spezie, incenso, mirra e olibano; vino, olio d'oliva, farina fine e grano; bovini, pecore, cavalli e carri; e corpi e anime di schiavi.
 
 ## Apocalisse 18:14
 

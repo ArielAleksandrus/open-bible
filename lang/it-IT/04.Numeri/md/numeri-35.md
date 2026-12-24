@@ -34,7 +34,7 @@ Il Signore parlò poi a Mosè, dicendo:
 selezionate delle città che servano come città di rifugio, dove chi ha ucciso un altro involontariamente possa fuggire.
 
 ## Numeri 35:12
-Queste città saranno un rifugio dall'avenger, affinché l'accusato non muoia prima di essere giudicato dall'assemblea.
+Queste città saranno un rifugio dal vendicatore, affinché l'accusato non muoia prima di essere giudicato dall'assemblea.
 
 ## Numeri 35:13
 Le sei città che fornite saranno le vostre città di rifugio.
@@ -55,13 +55,13 @@ Se qualcuno colpisce un altro con una pietra in mano, causando la morte, quella 
 Oppure se qualcuno colpisce un altro con un oggetto di legno in mano, causando la morte, quella persona è un assassino; l'assassino deve essere messo a morte.
 
 ## Numeri 35:19
-L'avenger del sangue deve eseguire l'assassino; quando l'avenger incontra l'assassino, l'avenger deve mettere a morte l'assassino.
+Il vendicatore del sangue deve giustiziare l'assassino; quando il vendicatore incontra l'assassino, il vendicatore deve mettere a morte l'assassino.
 
 ## Numeri 35:20
 Se qualcuno spinge un altro per odio, o lancia qualcosa contro di loro con intento malevolo, causando la morte,
 
 ## Numeri 35:21
-o se qualcuno colpisce un altro con ostilità, causando la morte, il colpevole è un assassino e deve essere messo a morte. L'avenger del sangue deve eseguire l'assassino quando si incontrano.
+o se qualcuno colpisce un altro con la mano, con ostilità, causando la morte, il colpevole è un assassino e deve essere messo a morte. Il vendicatore del sangue deve giustiziare l'assassino quando si incontrano.
 
 ## Numeri 35:22
 "'Tuttavia, se qualcuno spinge un altro improvvisamente senza ostilità, o lancia un oggetto contro di loro senza intento malevolo,
@@ -70,16 +70,16 @@ o se qualcuno colpisce un altro con ostilità, causando la morte, il colpevole �
 o, senza vederli, lascia cadere una pietra abbastanza pesante da causare la morte, e la persona muore, ma non c'era inimicizia e nessun danno intenzionale,
 
 ## Numeri 35:24
-allora l'assemblea giudicherà tra l'accusato e l'avenger del sangue secondo queste leggi.
+allora l'assemblea giudicherà tra l'accusato e il vendicatore del sangue secondo queste leggi.
 
 ## Numeri 35:25
-L'assemblea deve proteggere l'accusato di omicidio involontario dall'avenger del sangue e restituire l'accusato alla città di rifugio a cui è fuggito. L'accusato deve rimanere lì fino alla morte del sommo sacerdote, che è stato unto con l'olio santo.
+L'assemblea deve proteggere l'accusato di omicidio involontario dal vendicatore del sangue e restituire l'accusato alla città di rifugio a cui è fuggito. L'accusato deve rimanere lì fino alla morte del sommo sacerdote, che è stato unto con l'olio santo.
 
 ## Numeri 35:26
 "'Se l'accusato lascia mai i confini della città di rifugio a cui è fuggito,
 
 ## Numeri 35:27
-e l'avenger del sangue lo trova fuori dalla città, l'avenger può uccidere l'accusato senza essere colpevole di omicidio.
+e il vendicatore del sangue lo trova fuori dalla città, il vendicatore può uccidere l'accusato senza essere colpevole di omicidio.
 
 ## Numeri 35:28
 L'accusato deve rimanere nella città di rifugio fino alla morte del sommo sacerdote; solo dopo la morte del sommo sacerdote può tornare alla sua proprietà.

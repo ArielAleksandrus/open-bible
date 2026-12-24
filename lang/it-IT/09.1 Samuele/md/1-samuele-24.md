@@ -81,7 +81,7 @@ Come dice l'antico proverbio,
 ## 1 Samuele 24:14
 
 Dopo chi è uscito il re d'Israele?  
-Chi stai inseguendo? Un semplice cane, una sola pulce?
+Chi stai inseguendo? Un cane morto, una sola pulce?
 
 ## 1 Samuele 24:15
 

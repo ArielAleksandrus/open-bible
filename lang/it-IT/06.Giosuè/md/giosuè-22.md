@@ -90,7 +90,7 @@ Allora i Rubeniti, i Gaditi e la mezza tribù di Manasse risposero ai capi dei c
 
 ## Giosuè 22:22
 
-“Il Potente, Dio, il Signore! Egli sa, e lo sappia Israele. Se questo è stato in ribellione o disobbedienza al Signore, non risparmiateci oggi.
+“Il Potente, Dio, il Signore! Il Potente, Dio, il Signore! Egli sa, e lo sappia Israele. Se questo è stato in ribellione o disobbedienza al Signore, non risparmiateci oggi.
 
 ## Giosuè 22:23
 

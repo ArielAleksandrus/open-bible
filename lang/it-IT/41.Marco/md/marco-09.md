@@ -211,7 +211,7 @@ dove
 
 ## Marco 9:49
 
-Perché ognuno sarà raffinato con il fuoco.
+Perché ognuno sarà salato con il fuoco.
 
 ## Marco 9:50
 

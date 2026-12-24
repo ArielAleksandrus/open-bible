@@ -58,7 +58,7 @@ Questo è il motivo per cui anche il primo patto non fu inaugurato senza sangue.
 Quando Mosè ebbe proclamato ogni comandamento della legge a tutto il popolo, prese il sangue di vitelli e capri, con acqua, lana scarlatta e issopo, e spruzzò il rotolo e tutto il popolo.
 
 ## Ebrei 9:20
-Dichiarò: “Questo rappresenta il sangue del patto, che Dio vi ha comandato di osservare.”
+Dichiarò: “Questo è il sangue del patto, che Dio vi ha comandato di osservare.”
 
 ## Ebrei 9:21
 Allo stesso modo, spruzzò con il sangue sia il tabernacolo che tutti i vasi usati nelle sue cerimonie.

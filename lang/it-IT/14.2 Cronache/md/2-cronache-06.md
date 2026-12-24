@@ -25,7 +25,7 @@ mentre tutta l'assemblea d'Israele stava in piedi.
 
 Proclamò,  
 “Benedetto sia il Signore, il Dio d'Israele,  
-che ha parlato a mio padre Davide,  
+che ha parlato con la Sua bocca a mio padre Davide,  
 e lo ha compiuto con le Sue mani, dicendo,
 
 ---
@@ -124,7 +124,7 @@ hai parlato con la Tua bocca e l'hai adempiuto con la Tua mano, come è oggi.
 
 Ora dunque, Signore, Dio d'Israele, mantieni per il Tuo servo, mio padre Davide,  
 ciò che gli hai promesso, dicendo,  
-‘Non ti mancherà mai un uomo che sieda sul trono d'Israele,  
+‘Non ti mancherà mai un uomo che sieda davanti a Me sul trono d'Israele,  
 se solo i tuoi figli si prenderanno cura della loro via,  
 camminando nella Mia Legge come hai camminato davanti a Me.’
 

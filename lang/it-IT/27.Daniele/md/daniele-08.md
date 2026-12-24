@@ -28,7 +28,7 @@ Il capro divenne estremamente grande, ma quando era al culmine della sua potenza
 Da uno di essi uscì un piccolo corno, che crebbe enormemente verso sud, verso est e verso la Terra Bella.
 
 ## Daniele 8:10
-Cresceva fino all'esercito del cielo, e gettò alcune delle stelle a terra e le calpestò.
+Cresceva fino all'esercito del cielo, e gettò a terra alcuni dell'esercito e alcune delle stelle e li calpestò.
 
 ## Daniele 8:11
 Si esaltò fino a diventare grande quanto il comandante dell'esercito del Signore; rimosse il sacrificio quotidiano dal Signore, e il suo santuario fu rovesciato.

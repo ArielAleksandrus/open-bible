@@ -264,7 +264,7 @@ Nella regione desertica: Beth-Araba, Middin e Secaca,
 
 ## Giosuè 15:62
 
-Nibshan, la Città del Sale ed Engedi — sei città, città con i loro villaggi.
+Nibshan, la Città del Sale ed Engedi — sei città con i loro villaggi.
 
 ## Giosuè 15:63
 

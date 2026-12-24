@@ -82,7 +82,7 @@ Egli rispose: “Perché mi chiedi ciò che è buono? C'è solo Uno che è buono
 
 ## Matteo 19:19
 
-rispetta tuo padre e tua madre, e ama il tuo prossimo come te stesso.”
+onora tuo padre e tua madre, e ama il tuo prossimo come te stesso.”
 
 ## Matteo 19:20
 

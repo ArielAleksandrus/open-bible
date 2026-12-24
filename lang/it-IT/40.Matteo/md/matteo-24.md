@@ -225,4 +225,4 @@ Il padrone di quel servo arriverà in un giorno in cui non se lo aspetta e in un
 
 ## Matteo 24:51
 
-Lo punirà severamente e gli assegnerà un posto con gli ipocriti, dove ci sarà pianto e stridore di denti.
+Lo farà a pezzi e gli assegnerà un posto con gli ipocriti, dove ci sarà pianto e stridore di denti.

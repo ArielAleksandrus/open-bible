@@ -18,7 +18,7 @@ e che è stato sepolto, e il terzo giorno è risorto, come annunciato dalle Scri
 
 ## 1 Corinzi 15:5
 
-Poiché apparve a Cefa, e poi ai Dodici.
+e che apparve a Cefa, e poi ai Dodici.
 
 ## 1 Corinzi 15:6
 

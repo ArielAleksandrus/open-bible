@@ -79,7 +79,7 @@ E con chi fu Dio scontento per quarant'anni? Non fu forse con quelli che peccaro
 
 ## Ebrei 3:18
 
-E a chi dichiarò che non sarebbero entrati nel suo riposo, se non a quelli che furono disobbedienti?
+E a chi giurò che non sarebbero entrati nel suo riposo, se non a quelli che furono disobbedienti?
 
 ## Ebrei 3:19
 

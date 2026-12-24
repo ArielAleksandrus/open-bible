@@ -10,7 +10,7 @@ e proclamando: “Ravvedetevi, perché il regno dei cieli è vicino.”
 
 ## Matteo 3:3
 
-Questo è colui di cui parlò il profeta Isaia: “Voce di uno che grida nel deserto: ‘Preparate la via del Signore, raddrizzate nel deserto una strada per il nostro Dio.’”
+Questo è colui di cui parlò il profeta Isaia: “Voce di uno che grida nel deserto: ‘Preparate la via del Signore, raddrizzate i suoi sentieri.’”
 
 ## Matteo 3:4
 

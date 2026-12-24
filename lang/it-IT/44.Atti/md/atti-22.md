@@ -14,7 +14,7 @@ Quando lo udirono parlare loro nel dialetto ebraico, fecero ancor più silenzio;
 
 ## Atti 22:4
 
-Ho perseguitato questo Cammino senza pietà, legando e mettendo in prigione uomini e donne,
+Ho perseguitato questo Cammino fino alla morte, legando e mettendo in prigione uomini e donne,
 
 ## Atti 22:5
 

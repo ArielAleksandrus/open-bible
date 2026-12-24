@@ -54,9 +54,7 @@ Tutti questi erano sotto la guida del loro padre
 ## 1 Cronache 25:7
 
 Il loro numero, che erano addestrati a cantare al Signore,  
-con i loro parenti, tutti abili, era
-
-> 288.
+con i loro parenti, tutti abili, era 288.
 
 ---
 

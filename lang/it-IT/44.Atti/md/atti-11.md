@@ -84,7 +84,7 @@ Ma alcuni di loro, uomini di Cipro e Cirene, andarono ad Antiochia e cominciaron
 
 ## Atti 11:21
 
-La guida del Signore era con loro, e un gran numero di persone credette e si convertì al Signore.
+La mano del Signore era con loro, e un gran numero di persone credette e si convertì al Signore.
 
 ## Atti 11:22
 

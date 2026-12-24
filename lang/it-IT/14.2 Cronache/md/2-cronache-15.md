@@ -74,7 +74,7 @@ Entrarono in un patto per cercare il Signore Dio dei loro padri con tutto il lor
 
 ## 2 Cronache 15:13
 
-e coloro che non cercavano il Signore Dio d'Israele affrontavano gravi conseguenze, indipendentemente dal loro stato o genere.
+e coloro che non cercavano il Signore Dio d'Israele sarebbero stati messi a morte, piccoli o grandi, uomini o donne.
 
 ---
 

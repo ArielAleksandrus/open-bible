@@ -28,7 +28,7 @@ All'interno della fortezza di Susa, gli ebrei uccisero e distrussero cinquecento
 
 ## Ester 9:7
 
-Parshandata, Dalfon, Aspata,
+Uccisero Parshandata, Dalfon, Aspata,
 
 ## Ester 9:8
 

@@ -58,7 +58,7 @@ Se qualcuno mangia un'offerta sacra involontariamente, deve fare restituzione al
 
 ## Levitico 22:15
 
-I sacerdoti devono assicurarsi che le offerte sacre presentate dagli Israeliti al Signore siano trattate con rispetto
+I sacerdoti non devono profanare le offerte sacre presentate dagli Israeliti al Signore
 
 ## Levitico 22:16
 

@@ -68,7 +68,7 @@ Da quella di Iddo, Zaccaria; da quella di Ghinneton, Mesullam;
 
 ## Neemia 12:17
 
-Da quella di Abia, Zicri; da quella di Moadia, Piltai, del paese di Miniamin;
+Da quella di Abia, Zicri; da quelle di Miniamin e di Moadia, Piltai;
 
 ## Neemia 12:18
 

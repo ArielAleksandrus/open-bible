@@ -2,7 +2,7 @@
 
 ## Malachia 3:1
 
-"Ecco, io mando il mio messaggero davanti a te, che preparerà la tua via davanti a me. Improvvisamente verrà al suo tempio il Signore che voi cercate; il messaggero del patto, in cui vi compiacete, ecco, egli viene," dice il Signore degli Eserciti.
+"Ecco, io mando il mio messaggero, che preparerà la via davanti a me. Improvvisamente verrà al suo tempio il Signore che voi cercate; il messaggero del patto, in cui vi compiacete, ecco, egli viene," dice il Signore degli Eserciti.
 
 ## Malachia 3:2
 

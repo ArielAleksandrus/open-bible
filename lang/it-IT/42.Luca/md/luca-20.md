@@ -64,7 +64,7 @@ Così lo gettarono fuori dalla vigna e lo uccisero. Che cosa farà allora il pad
 
 ## Luca 20:16
 
-Verrà e tratterà quei contadini e darà la vigna ad altri.” Quando il popolo udì questo, disse, “Non sia mai!”
+Verrà e ucciderà quei contadini e darà la vigna ad altri.” Quando il popolo udì questo, disse, “Non sia mai!”
 
 ## Luca 20:17
 

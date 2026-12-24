@@ -173,7 +173,7 @@ E disse:
 
 ## 1 Cronache 11:20
 
-Quanto ad Abshai, fratello di Joab, era capo dei trenta.
+Quanto ad Abisai, fratello di Joab, era capo dei trenta.
 
 > Brandì la sua lancia contro trecento e li uccise,  
 > e aveva un nome come i tre.

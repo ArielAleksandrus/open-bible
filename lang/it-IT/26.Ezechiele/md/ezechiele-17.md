@@ -43,7 +43,7 @@ Prese un membro della famiglia reale e fece un patto con lui, mettendolo sotto g
 affinché il regno fosse umiliato, non esaltandosi, ma mantenendo il patto per sopravvivere.
 
 ## Ezechiele 17:15
-Ma si ribellò contro di lui inviando i suoi messaggeri in Egitto per cavalli e un grande esercito. Avrà successo? Potrà rompere il patto e scappare?
+Ma si ribellò contro di lui inviando i suoi messaggeri in Egitto per cavalli e un grande esercito. Avrà successo? Chi fa tali cose potrà scappare? Potrà rompere il patto e scappare?
 
 ## Ezechiele 17:16
 Com'è vero che io vivo, dichiara il Signore Sovrano, morirà a Babilonia, nel paese del re che lo mise sul trono, il cui giuramento disprezzò e il cui patto ruppe.

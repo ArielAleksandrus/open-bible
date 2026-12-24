@@ -75,7 +75,7 @@
 
 ## Osea 13:13
 
-> È come un figlio che manca di saggezza,  
+> Gli vengono le doglie del parto, ma è un figlio che manca di saggezza,  
 > Perché ritarda quando è tempo di nascere.
 
 ## Osea 13:14

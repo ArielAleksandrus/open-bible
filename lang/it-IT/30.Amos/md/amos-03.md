@@ -2,7 +2,7 @@
 
 ## Amos 3:1
 
-Ascoltate questa parola che il Signore ha pronunciato contro di voi, o popolo d'Israele, contro tutta la famiglia che Egli ha fatto uscire dal paese d'Egitto:
+Ascoltate questa parola che il Signore ha pronunciato contro di voi, o popolo d'Israele, contro tutta la famiglia che io ho fatto uscire dal paese d'Egitto:
 
 ## Amos 3:2
 

@@ -18,14 +18,14 @@ Come è scritto nel libro delle parole del profeta Isaia:
 
 > “Voce di uno che grida nel deserto:
 > ‘Preparate la via del Signore;
-> raddrizzate nel deserto una strada per il nostro Dio.
+> raddrizzate i suoi sentieri.
 
 ## Luca 3:5
 
 > Ogni valle sarà colmata,
 > e ogni monte e colle sarà abbassato.
-> il terreno accidentato diventerà piano,
-> e il terreno scosceso una pianura.
+> Le vie storte saranno raddrizzate,
+> e le vie accidentate diventeranno piane.
 
 ## Luca 3:6
 

@@ -60,7 +60,7 @@ Era il giorno della Preparazione per la Pasqua, circa l’ora sesta. Disse ai Gi
 
 ## Giovanni 19:15
 
-Essi gridarono: “Via con Lui! Crocifiggilo!” Pilato chiese: “Devo crocifiggere il vostro Re?” I capi dei sacerdoti risposero: “Non abbiamo altro re che Cesare.”
+Essi gridarono: “Via con Lui! Via con Lui! Crocifiggilo!” Pilato chiese: “Devo crocifiggere il vostro Re?” I capi dei sacerdoti risposero: “Non abbiamo altro re che Cesare.”
 
 ---
 

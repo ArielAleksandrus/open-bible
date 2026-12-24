@@ -94,7 +94,7 @@ distribuendo fedelmente le porzioni ai loro fratelli per divisioni, sia grandi c
 
 ## 2 Cronache 31:16
 
-senza riguardo alla loro iscrizione genealogica, ai maschi dai trent'anni in su—  
+senza riguardo alla loro iscrizione genealogica, ai maschi dai tre anni in su—  
 chiunque entrava nella casa del Signore per i suoi obblighi quotidiani—  
 per il loro lavoro nei loro doveri secondo le loro divisioni;
 

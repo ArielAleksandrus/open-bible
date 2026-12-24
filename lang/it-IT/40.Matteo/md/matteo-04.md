@@ -14,7 +14,7 @@ Il tentatore si avvicinò a lui e disse: “Se sei il Figlio di Dio, comanda che
 
 ## Matteo 4:4
 
-Ma Gesù rispose: “Sta scritto: ‘L’uomo non vive di solo pane, ma di ogni parola che procede dalla bocca del Signore.’”
+Ma Gesù rispose: “Sta scritto: ‘L’uomo non vive di solo pane, ma di ogni parola che procede dalla bocca di Dio.’”
 
 ## Matteo 4:5
 

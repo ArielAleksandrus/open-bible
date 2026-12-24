@@ -30,7 +30,7 @@ Se aveste compreso cosa significhi: ‘Voglio misericordia, non sacrificio,’ n
 
 ## Matteo 12:8
 
-Perché il Figlio dell'Uomo ha autorità sul sabato.”
+Perché il Figlio dell'Uomo è Signore del sabato.”
 
 ---
 
@@ -76,8 +76,8 @@ Questo avvenne per compiere ciò che era stato detto per mezzo del profeta Isaia
 
 > “Ecco il Mio Servo che ho scelto,
 > il Mio amato in cui la Mia anima si compiace;
-> ho posto il Mio Spirito su di lui,
-> egli porterà giustizia alle nazioni.
+> porrò il Mio Spirito su di lui,
+> ed egli annuncerà la giustizia alle nazioni.
 
 ## Matteo 12:19
 

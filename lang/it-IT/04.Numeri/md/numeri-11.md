@@ -76,7 +76,7 @@ Così Mosè uscì e riferì al popolo ciò che il Signore aveva detto. Radunò s
 Allora il Signore scese nella nuvola e parlò con lui, e prese parte dello Spirito che era su di lui e lo pose sui settanta anziani. Quando lo Spirito si posò su di loro, profetizzarono, ma non lo fecero più.
 
 ## Numeri 11:26
-Tuttavia, due uomini erano rimasti nel campo; uno si chiamava Eldad e l'altro Medad. Lo Spirito si posò anche su di loro, e profetizzarono nel campo.
+Tuttavia, due uomini erano rimasti nel campo; uno si chiamava Eldad e l'altro Medad. Lo Spirito si posò anche su di loro. Erano tra gli iscritti, ma non erano usciti per andare alla tenda, e profetizzarono nel campo.
 
 ## Numeri 11:27
 Un giovane corse da Mosè e lo informò, “Eldad e Medad stanno profetizzando nel campo.”

@@ -86,7 +86,7 @@ Hai liberato il Tuo popolo Israele dall'Egitto con segni e prodigi miracolosi, c
 
 ## Geremia 32:22
 
-Hai dato loro questa terra che avevi promesso ai loro antenati, una terra ricca e abbondante.
+Hai dato loro questa terra che avevi promesso ai loro antenati, una terra dove scorrono latte e miele.
 
 ## Geremia 32:23
 

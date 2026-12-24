@@ -1,7 +1,7 @@
 # Colossesi Capitolo 1
 
 ## Colossesi 1:1
-Paolo, messaggero di Cristo Gesù per volontà di Dio, insieme a Timoteo nostro fratello,
+Paolo, apostolo di Cristo Gesù per volontà di Dio, insieme a Timoteo nostro fratello,
 
 ## Colossesi 1:2
 ai santi e fedeli fratelli e sorelle in Cristo a Colosse: grazia e pace a voi da Dio nostro Padre.
@@ -40,7 +40,7 @@ rendendo grazie al Padre, che vi ha resi idonei a partecipare all'eredità dei s
 Poiché ci ha liberati dal dominio delle tenebre e ci ha trasferiti nel regno del Figlio che ama,
 
 ## Colossesi 1:14
-nel quale abbiamo la redenzione e il perdono.
+nel quale abbiamo la redenzione, il perdono dei peccati.
 
 ## Colossesi 1:15
 Il Figlio riflette il Dio invisibile, il primogenito di tutta la creazione.

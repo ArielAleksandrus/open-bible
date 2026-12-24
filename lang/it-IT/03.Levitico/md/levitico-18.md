@@ -30,7 +30,7 @@ Non scoprirai la nudità di tuo padre, che è la nudità di tua madre. Lei è tu
 
 ## Levitico 18:8
 
-Non aiuterai a spogliare la moglie di tuo padre, è come se rendessi nudo tuo padre.
+Non scoprirai la nudità della moglie di tuo padre, è come se rendessi nudo tuo padre.
 
 ## Levitico 18:9
 
@@ -58,11 +58,11 @@ Non scoprirai la nudità della moglie del fratello di tuo padre; è tua zia.
 
 ## Levitico 18:15
 
-Non aiuterai a spogliare tua nuora, poiché è la moglie di tuo figlio.
+Non scoprirai la nudità di tua nuora, poiché è la moglie di tuo figlio; non scoprirai la sua nudità.
 
 ## Levitico 18:16
 
-Non aiuterai a spogliare la moglie di tuo fratello, poiché sarebbe un disonore per tuo fratello.
+Non scoprirai la nudità della moglie di tuo fratello, poiché sarebbe un disonore per tuo fratello.
 
 ## Levitico 18:17
 

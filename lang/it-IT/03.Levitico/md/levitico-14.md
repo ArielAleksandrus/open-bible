@@ -134,7 +134,7 @@ Il Signore si rivolse anche a Mosè e ad Aaronne, dicendo:
 
 ## Levitico 14:34
 
-“Quando entrerete nella terra di Canaan, che vi do come vostra proprietà, e permetterò una muffa diffusa in una casa in quella terra,
+“Quando entrerete nella terra di Canaan, che vi do come vostra proprietà, e metterò una muffa diffusa in una casa in quella terra,
 
 ## Levitico 14:35
 

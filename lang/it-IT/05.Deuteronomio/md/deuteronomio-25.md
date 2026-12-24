@@ -10,7 +10,7 @@ Se il colpevole merita una punizione corporale, il giudice lo farà stendere e l
 Il giudice non deve imporre più di quaranta colpi, affinché il tuo fratello israelita non diventi spregevole ai tuoi occhi per essere stato battuto eccessivamente.
 
 ## Deuteronomio 25:4
-Non impedire al bue di mangiare mentre sta lavorando per trebbiare il grano.
+Non mettere la museruola al bue mentre sta lavorando per trebbiare il grano.
 
 ## Deuteronomio 25:5
 Se dei fratelli vivono insieme e uno di loro muore senza avere un figlio, la vedova non deve sposarsi fuori dalla famiglia. Il fratello del defunto la sposerà e compirà il dovere di cognato verso di lei.
@@ -34,7 +34,7 @@ La sua famiglia sarà conosciuta in Israele come La Casa dello Scalzo.
 Se due uomini stanno litigando e la moglie di uno interviene per salvare suo marito dal suo aggressore, e stende la mano e lo afferra per le parti intime,
 
 ## Deuteronomio 25:12
-prenderai le misure appropriate. Non mostrare clemenza.
+le taglierai la mano. Non mostrare clemenza.
 
 ## Deuteronomio 25:13
 Non avere pesi diversi nella tua borsa—uno pesante, uno leggero.

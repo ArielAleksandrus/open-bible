@@ -50,7 +50,7 @@ Perciò profetizza e di' loro: ‘Così dice il Signore Sovrano: Mio popolo, sto
 
 ## Ezechiele 37:13
 
-Allora riconoscerete che io sono il Signore, quando aprirò le vostre tombe e vi farò uscire da esse.
+Allora voi, popolo mio, riconoscerete che io sono il Signore, quando aprirò le vostre tombe e vi farò uscire da esse.
 
 ## Ezechiele 37:14
 

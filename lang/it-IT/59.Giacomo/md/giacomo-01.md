@@ -66,7 +66,7 @@ Non lasciatevi ingannare, miei cari fratelli e sorelle.
 
 ## Giacomo 1:17
 
-Ogni dono buono e perfetto viene dall'alto, discendendo dal Padre delle luci celesti, che rimane costante e immutabile.
+Ogni dono buono e perfetto viene dall'alto, discendendo dal Padre delle luci celesti, nel quale non c'è cambiamento né ombra che si sposta.
 
 ## Giacomo 1:18
 

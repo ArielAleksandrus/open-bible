@@ -7,7 +7,7 @@ a coloro che vivono come stranieri, dispersi in Ponto, Galazia, Cappadocia, Asia
 
 ## 1 Pietro 1:2
 
-secondo la prescienza di Dio Padre, mediante l'opera santificatrice dello Spirito, per obbedire a Gesù Cristo e essere purificati dal suo sangue:  
+secondo la prescienza di Dio Padre, mediante l'opera santificatrice dello Spirito, per obbedire a Gesù Cristo e essere aspersi con il suo sangue:  
 grazia e pace vi siano moltiplicate.
 
 ## 1 Pietro 1:3

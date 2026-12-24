@@ -8,7 +8,7 @@ Abijah morì e fu sepolto nella città di Davide; suo figlio Asa gli succedette 
 
 ## 2 Cronache 14:2
 
-Asa agì in modo che fosse sia gradito che giusto davanti al Signore Dio,
+Asa fece ciò che era buono e giusto agli occhi del Signore suo Dio,
 
 ---
 
@@ -86,4 +86,4 @@ Distrussero tutte le città intorno a Gerar, perché il terrore del Signore era 
 
 ## 2 Cronache 14:15
 
-Colpirono anche a morte coloro che possedevano bestiame, e portarono via un gran numero di pecore e cammelli. Poi tornarono a Gerusalemme.
+Colpirono anche le tende di coloro che possedevano bestiame, e portarono via un gran numero di pecore e cammelli. Poi tornarono a Gerusalemme.

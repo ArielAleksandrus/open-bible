@@ -78,7 +78,7 @@ Un desiderio realizzato è dolce per l'anima, ma gli stolti detestano allontanar
 
 ## Proverbi 13:20
 
-Frequenta i saggi e diventa saggio, perché un compagno di stolti subisce danni.
+Frequenta i saggi e diventa saggio, ma un compagno di stolti subisce danni.
 
 ## Proverbi 13:21
 

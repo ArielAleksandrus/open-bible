@@ -53,8 +53,8 @@ Così il Signore comunicò con Manasse e il suo popolo, ma essi non lo ascoltaro
 
 ## 2 Cronache 33:11
 
-Di conseguenza, il Signore permise ai comandanti dell'esercito del re d'Assiria di venire contro di loro,  
-e catturarono Manasse con uncini, lo legarono con catene di bronzo e lo portarono a Babilonia.
+Di conseguenza, il Signore fece venire contro di loro i comandanti dell'esercito del re d'Assiria,  
+e questi catturarono Manasse con uncini, lo legarono con catene di bronzo e lo portarono a Babilonia.
 
 ## 2 Cronache 33:12
 

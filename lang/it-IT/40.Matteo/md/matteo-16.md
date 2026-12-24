@@ -24,7 +24,7 @@ Mentre i discepoli passavano all’altra riva del mare, si accorsero di aver dim
 
 ## Matteo 16:6
 
-Gesù li ammonì: “Fate attenzione e state in guardia contro l’influenza dei farisei e dei sadducei.”
+Gesù li ammonì: “Fate attenzione e state in guardia contro il lievito dei farisei e dei sadducei.”
 
 ## Matteo 16:7
 
@@ -78,7 +78,7 @@ E io ti dico che tu sei Pietro, e su questa pietra edificherò la mia chiesa, e 
 
 ## Matteo 16:19
 
-Ti affiderò l’autorità del regno dei cieli; ciò che legherai sulla terra sarà legato nei cieli, e ciò che scioglierai sulla terra sarà sciolto nei cieli.”
+Ti affiderò le chiavi del regno dei cieli; ciò che legherai sulla terra sarà legato nei cieli, e ciò che scioglierai sulla terra sarà sciolto nei cieli.”
 
 ## Matteo 16:20
 

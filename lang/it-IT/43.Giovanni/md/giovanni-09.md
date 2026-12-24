@@ -160,7 +160,7 @@ Gesù disse: “Lo hai già visto; infatti, è colui che sta parlando con te.”
 
 ## Giovanni 9:38
 
-L'uomo rispose: “Signore, credo,” e lo onorò.
+L'uomo rispose: “Signore, credo,” e lo adorò.
 
 ---
 

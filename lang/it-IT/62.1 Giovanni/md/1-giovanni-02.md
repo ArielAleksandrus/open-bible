@@ -54,8 +54,6 @@ Ma chi odia suo fratello è nelle tenebre e cammina nelle tenebre, e non sa dove
 > Vi scrivo, padri,  
 > perché avete conosciuto colui che è dal principio.  
 > Vi scrivo, giovani,  
-> perché avete vinto il maligno.  
-> Ho scritto a voi, giovani,  
 > perché avete vinto il maligno.
 
 ## 1 Giovanni 2:14

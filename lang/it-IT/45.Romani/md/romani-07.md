@@ -73,4 +73,4 @@ ma vedo un'altra legge all'opera in me, che combatte contro la legge della mia m
 Che persona travagliata sono! Chi mi libererà da questo corpo soggetto alla morte?
 
 ## Romani 7:25
-Grazie siano a Dio, che mi libera attraverso Gesù Cristo nostro Signore! Così dunque, io stesso nella mia mente sono schiavo della legge di Dio, ma nella mia carne schiavo della legge del peccato.
+Grazie siano a Dio, attraverso Gesù Cristo nostro Signore! Così dunque, io stesso nella mia mente sono schiavo della legge di Dio, ma nella mia carne schiavo della legge del peccato.

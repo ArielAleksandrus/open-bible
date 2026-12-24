@@ -37,10 +37,10 @@ e suo marito ne viene a conoscenza e rimane in silenzio, allora tutti i suoi vot
 Ma se suo marito li annulla quando ne viene a conoscenza, allora non sono vincolanti. Il Signore la libererà.
 
 ## Numeri 30:13
-Suo marito può confermare o annullare qualsiasi voto o giuramento che lei fa.
+Suo marito può confermare o annullare qualsiasi voto o giuramento che lei fa per privarsi di qualcosa.
 
 ## Numeri 30:14
-Se rimane in silenzio giorno dopo giorno, conferma tutti i suoi voti e impegni.
+Se rimane in silenzio giorno dopo giorno, conferma tutti i suoi voti e impegni. Li ha confermati, perché non le ha detto nulla il giorno in cui ne è venuto a conoscenza.
 
 ## Numeri 30:15
 Ma se li annulla più tardi, si assume la responsabilità della sua colpa.

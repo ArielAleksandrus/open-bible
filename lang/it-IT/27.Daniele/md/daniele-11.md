@@ -78,7 +78,7 @@ Dopo questo, tornerà verso le fortezze del suo paese ma inciamperà e cadrà, e
 
 ## Daniele 11:20
 
-Il suo successore manderà un ufficiale a riscuotere le tasse per mantenere lo splendore reale. In pochi anni, tuttavia, sarà distrutto, ma non con ira o in battaglia.
+Il suo successore manderà un ufficiale a riscuotere le tasse per mantenere lo splendore reale. In pochi giorni, tuttavia, sarà distrutto, ma non con ira o in battaglia.
 
 ## Daniele 11:21
 
@@ -118,7 +118,7 @@ Al tempo stabilito invaderà di nuovo il Sud, ma questa volta l'esito sarà dive
 
 ## Daniele 11:30
 
-Navi dalle regioni occidentali si opporranno a lui, e perderà coraggio. Allora tornerà indietro e sfogherà la sua furia contro il sacro patto. Tornerà e mostrerà favore a coloro che abbandonano il sacro patto.
+Navi di Kittim si opporranno a lui, e perderà coraggio. Allora tornerà indietro e sfogherà la sua furia contro il sacro patto. Tornerà e mostrerà favore a coloro che abbandonano il sacro patto.
 
 ## Daniele 11:31
 
@@ -174,7 +174,7 @@ Prenderà il controllo dei tesori d'oro e d'argento e di tutte le ricchezze dell
 
 ## Daniele 11:44
 
-Ma le notizie dall'est e dal nord lo allarmano, e invece si metterà in marcia furioso: per distruggere e annientare molti.
+Ma le notizie dall'est e dal nord lo allarmeranno, ed egli si metterà in marcia furioso per distruggere e annientare molti.
 
 ## Daniele 11:45
 

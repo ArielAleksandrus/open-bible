@@ -36,8 +36,8 @@
 
 ## Salmo 149:7
 
-> Per portare giustizia alle nazioni,  
-> E correzione ai popoli,
+> Per infliggere vendetta alle nazioni,  
+> E punizione ai popoli,
 
 ## Salmo 149:8
 

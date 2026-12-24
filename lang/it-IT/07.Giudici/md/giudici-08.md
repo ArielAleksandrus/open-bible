@@ -70,7 +70,7 @@ Prese gli anziani della città e disciplinò gli uomini di Succot con le spine e
 
 ## Giudici 8:17
 
-Abbatté anche la torre di Penuel e trattò con gli uomini della città.
+Abbatté anche la torre di Penuel e uccise gli uomini della città.
 
 ## Giudici 8:18
 

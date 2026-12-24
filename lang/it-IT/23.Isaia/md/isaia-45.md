@@ -26,7 +26,7 @@ affinché dal sorgere del sole fino al suo tramonto si sappia che non c'è nessu
 
 ## Isaia 45:7
 
-Io creo la luce e formo le tenebre, porto prosperità e permetto sfide; io, il Signore, faccio tutte queste cose.
+Io creo la luce e formo le tenebre, porto prosperità e creo la calamità; io, il Signore, faccio tutte queste cose.
 
 ## Isaia 45:8
 

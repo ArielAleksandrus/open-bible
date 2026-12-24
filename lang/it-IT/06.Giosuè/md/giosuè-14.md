@@ -34,7 +34,7 @@ Ed ora, ecco, il Signore mi ha mantenuto in vita, proprio come aveva promesso, q
 Sono ancora forte oggi come lo ero il giorno in cui Mosè mi mandò; la mia forza ora è come lo era allora, per la battaglia e per uscire e entrare.
 
 ## Giosuè 14:12
-Ora dammi questa regione montuosa che il Signore mi ha promesso quel giorno. Allora hai sentito che gli Anakiti erano lì, con grandi città fortificate, ma con l'aiuto del Signore, li scaccerò come Egli ha detto.”
+Ora dammi questa regione montuosa che il Signore mi ha promesso quel giorno. Allora hai sentito che gli Anakiti erano lì, con grandi città fortificate, ma forse con l'aiuto del Signore li scaccerò come Egli ha detto.”
 
 ## Giosuè 14:13
 Giosuè allora benedisse Caleb figlio di Gefunne e gli concesse Hebron come sua eredità.
