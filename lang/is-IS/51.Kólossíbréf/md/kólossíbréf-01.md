@@ -1,7 +1,7 @@
 # Kólossubréfið Kafli 1
 
 ## Kólossubréfið 1:1
-Páll, sendiboði Krists Jesú samkvæmt vilja Guðs, ásamt Tímóteusi bróður okkar,
+Páll, postuli Krists Jesú samkvæmt vilja Guðs, ásamt Tímóteusi bróður okkar,
 
 ## Kólossubréfið 1:2
 Til hinna heilögu og trúuðu bræðra og systra í Kristi í Kólossu: Náð og friður sé með yður frá Guði föður okkar.
@@ -40,16 +40,16 @@ styrkist með öllum mætti samkvæmt dýrðlegu veldi hans svo að þér megið
 Því að hann hefur frelsað oss frá veldi myrkursins og flutt oss inn í ríki sonar síns, sem hann elskar,
 
 ## Kólossubréfið 1:14
-í hverjum vér höfum endurlausn og fyrirgefningu.
+í hverjum vér höfum endurlausn, fyrirgefningu syndanna.
 
 ## Kólossubréfið 1:15
-Sonurinn endurspeglar hinn ósýnilega Guð, frumburður allrar sköpunar.
+Sonurinn er mynd hins ósýnilega Guðs, frumburður allrar sköpunar.
 
 ## Kólossubréfið 1:16
 Því að í honum voru allar hlutir skapaðar: hlutir á himni og á jörðu, sýnilegir og ósýnilegir, hvort sem það eru hásæti eða veldi eða höfðingjar eða yfirvöld; allt hefur verið skapað fyrir hann og í honum.
 
 ## Kólossubréfið 1:17
-Hann var til áður en allt, og í honum heldur allt saman.
+Hann er á undan öllu, og í honum heldur allt saman.
 
 ## Kólossubréfið 1:18
 Og hann er höfuð líkamans, kirkjunnar; hann er upphafið og frumburðurinn frá dauðum, svo að hann megi hafa yfirburði í öllu.

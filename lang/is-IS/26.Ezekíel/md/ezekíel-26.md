@@ -26,7 +26,7 @@ og byggðir hennar á meginlandinu munu verða drepnar með sverði. Þá munu �
 
 ## Esekíel 26:7
 
-Því svo segir Drottinn Guð: Sjá, ég ætla að leiða gegn Týrus Nebúkadnesar konung Babýlonar, konung konunganna, með hesta, vagna, riddara og mikinn her.
+Því svo segir Drottinn Guð: Sjá, ég ætla að leiða gegn Týrus úr norðri Nebúkadnesar konung Babýlonar, konung konunganna, með hesta, vagna, riddara og mikinn her.
 
 ## Esekíel 26:8
 

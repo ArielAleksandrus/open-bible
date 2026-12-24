@@ -50,7 +50,7 @@ Og ef andi hans, sem vakti Jesú frá dauðum, býr í ykkur, þá mun hann, sem
 
 ## Rómverjabréfið 8:13
 
-því að ef þið lifið eftir holdinu, munuð þið deyja; en ef þið með andanum deyðið verk holdsins, munuð þið lifa.
+því að ef þið lifið eftir holdinu, munuð þið deyja; en ef þið með andanum deyðið verk líkamans, munuð þið lifa.
 
 ## Rómverjabréfið 8:14
 

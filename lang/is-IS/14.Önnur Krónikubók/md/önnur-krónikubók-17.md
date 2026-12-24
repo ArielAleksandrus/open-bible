@@ -2,7 +2,7 @@
 
 ## 2 Kroníkubók 17:1
 
-Jósafat sonur hans varð síðan konungur í hans stað, og hann reyndist sterkur yfir Ísrael.
+Jósafat sonur hans varð síðan konungur í hans stað, og hann styrkti sig gegn Ísrael.
 
 ---
 

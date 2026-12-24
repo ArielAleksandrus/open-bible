@@ -15,7 +15,7 @@ Salómon hélt fast við þessar í ást.
 ## 1. Konungabók 11:3
 
 Hann átti sjö hundruð konur af konungsætt og þrjú hundruð hjákonur,  
-og konur hans höfðu áhrif á hjarta hans.
+og konur hans leiddu hjarta hans afvega.
 
 ## 1. Konungabók 11:4
 
@@ -31,7 +31,7 @@ og Milkom, skurðgoði Ammóníta.
 
 ## 1. Konungabók 11:6
 
-Salómon breytti á þann hátt sem Drottni mislíkaði,  
+Salómon gerði það sem illt var í augum Drottins,  
 og fylgdi ekki Drottni algerlega,  
 eins og Davíð faðir hans hafði gert.
 

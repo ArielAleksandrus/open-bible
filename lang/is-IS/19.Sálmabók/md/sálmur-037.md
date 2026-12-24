@@ -84,7 +84,7 @@
 
 ## Sálmur 37:14
 
-> Hinir óguðlegu búa til vopn sín  
+> Hinir óguðlegu bregða sverði og spenna bogann  
 > Til að fella hina fátæku og þurfandi,  
 > Til að skaða þá sem ganga réttlátlega.
 

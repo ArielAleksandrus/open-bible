@@ -110,7 +110,7 @@ Gíbeon, og Rama, og byggðin Beerót,
 
 ## Jósúa 18:26
 
-Mispa, og Kefíra, og byggðin Mósa,
+Mispe, og Kefíra, og byggðin Mósa,
 
 ## Jósúa 18:27
 

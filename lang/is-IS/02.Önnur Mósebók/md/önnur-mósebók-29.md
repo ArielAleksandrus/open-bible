@@ -67,7 +67,7 @@ Taktu nokkuð af blóði af altarinu og nokkuð af smurningarolíunni og stökkv
 „Taktu af þessum hrút fituna, fitu rófuna, fituna sem hylur innyflin, langa flipa lifrarinnar, báða nýrun með fitunni á þeim, og hægra lærið. (Þetta er vígsluhrúturinn.)
 
 ## 2. Mósebók 29:23
-Úr körfunni með ósýrðu brauðunum skaltu taka eitt brauð, eina köku af brauði blandaðri við olíu, og eina köku.
+Úr körfunni með ósýrðu brauðunum, sem er frammi fyrir Drottni, skaltu taka eitt brauð, eina köku af brauði blandaðri við olíu, og eina köku.
 
 ## 2. Mósebók 29:24
 Settu allt þetta í hendur Arons og sona hans og veifaðu því sem veifafórn fyrir Drottni.

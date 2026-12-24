@@ -115,7 +115,7 @@ Synir Merarí voru:
 
 Af Gerson:
 
-> Líbní sem gat, Jahat sem gat, Simma
+> Líbní sem gat, Jahat sem gat, Simma sem gat,
 
 ## 1 Kroníkubók 6:21
 
@@ -127,11 +127,11 @@ Af Gerson:
 
 Ætt Kahat samanstóð af:
 
-> Ammínadab sem gat, Kóra sem gat, Assír,
+> Ammínadab sem gat, Kóra sem gat, Assír sem gat,
 
 ## 1 Kroníkubók 6:23
 
-> Elkana sem gat, Ebíasaf sem gat, Assír,
+> Elkana sem gat, Ebíasaf sem gat, Assír sem gat,
 
 ## 1 Kroníkubók 6:24
 
@@ -231,11 +231,11 @@ Af sonum Kahatíta:
 
 ## 1 Kroníkubók 6:40
 
-> faðir hans var Míkael, sem var faðir Baaseía, faðir hans var Malkía,
+> faðir hans var Míkael, faðir hans var Baaseía, faðir hans var Malkía,
 
 ## 1 Kroníkubók 6:41
 
-> faðir hans var Etni, sem var faðir Serah, faðir hans var Adaja,
+> faðir hans var Etni, faðir hans var Serah, faðir hans var Adaja,
 
 ## 1 Kroníkubók 6:42
 
@@ -243,7 +243,7 @@ Af sonum Kahatíta:
 
 ## 1 Kroníkubók 6:43
 
-> faðir hans var Jahat, sem var faðir Gerson, faðir hans var Leví.
+> faðir hans var Jahat, faðir hans var Gerson, faðir hans var Leví.
 
 ---
 
@@ -251,19 +251,19 @@ Af sonum Kahatíta:
 
 Á vinstri hönd voru ættingjar þeirra,
 
-> synir Merarí: Etan faðir hans var Kísi, sem var faðir Abdí, faðir hans var Mallúk,
+> synir Merarí: Etan faðir hans var Kísi, faðir hans var Abdí, faðir hans var Mallúk,
 
 ## 1 Kroníkubók 6:45
 
-> faðir hans var Hasabía, sem var faðir Amasía, faðir hans var Hilkía,
+> faðir hans var Hasabía, faðir hans var Amasía, faðir hans var Hilkía,
 
 ## 1 Kroníkubók 6:46
 
-> faðir hans var Amzí, sem var faðir Baní, faðir hans var Semer,
+> faðir hans var Amzí, faðir hans var Baní, faðir hans var Semer,
 
 ## 1 Kroníkubók 6:47
 
-> faðir hans var Mahli, sem var faðir Músí, faðir hans var Merarí, faðir hans var Leví.
+> faðir hans var Mahli, faðir hans var Músí, faðir hans var Merarí, faðir hans var Leví.
 
 ---
 

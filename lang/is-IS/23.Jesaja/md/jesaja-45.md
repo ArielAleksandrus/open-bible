@@ -26,7 +26,7 @@ svo að frá sólarupprás til sólarlags megi menn vita að enginn er fyrir uta
 
 ## Jesaja 45:7
 
-Ég skapa ljós og móta myrkur, ég veiti velgengni og leyfi áskoranir; ég, Drottinn, geri öll þessi verk.
+Ég skapa ljós og móta myrkur, ég veiti velgengni og skapa ógæfu; ég, Drottinn, geri öll þessi verk.
 
 ## Jesaja 45:8
 

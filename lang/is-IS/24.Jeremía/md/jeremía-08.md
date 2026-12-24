@@ -80,7 +80,7 @@ Hlýðið á hróp þjóðar minnar úr fjarlægu landi: „Er Drottinn ekki í 
 
 ## Jeremía 8:20
 
-„Uppskerutíminn er liðinn, sumarið er ekki liðið, og enn höfum við ekki verið bjargað.“
+„Uppskerutíminn er liðinn, sumarið er á enda, og enn hefur okkur ekki verið bjargað.“
 
 ## Jeremía 8:21
 

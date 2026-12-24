@@ -106,7 +106,7 @@ og hélt veislu fyrir alla þjóna sína.
 
 ## 1. Konungabók 3:16
 
-Eftir það komu tvær konur, sem voru þekktar fyrir starf sitt, til konungsins og stóðu fyrir honum.
+Eftir það komu tvær vændiskonur til konungsins og stóðu fyrir honum.
 
 ## 1. Konungabók 3:17
 

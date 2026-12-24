@@ -2,7 +2,7 @@
 
 ## Postulasagan 25:1
 
-Nokkrum dögum eftir að hann kom til héraðsins, ferðaðist Festus til Jerúsalem frá Sesareu.
+Þremur dögum eftir að hann kom til héraðsins, ferðaðist Festus til Jerúsalem frá Sesareu.
 
 ## Postulasagan 25:2
 

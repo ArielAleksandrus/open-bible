@@ -67,7 +67,7 @@ Boðskapur spámannanna samræmist þessu, eins og það er skrifað:
 ## Postulasagan 15:16
 
 > ‘Eftir þetta mun ég koma aftur
-> og endurreisa fallna hús Davíðs.
+> og endurreisa fallið skjól Davíðs.
 > Ég mun endurreisa rústir þess,
 > og ég mun setja það upp aftur,
 

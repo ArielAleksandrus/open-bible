@@ -78,7 +78,7 @@ en hann fór ekki niður til húss síns.
 
 ## 2. Samúelsbók 11:14
 
-Um morguninn gaf Davíð Jóab bréf sem hann sendi með Úría.
+Um morguninn skrifaði Davíð Jóab bréf og sendi það með Úría.
 
 ## 2. Samúelsbók 11:15
 

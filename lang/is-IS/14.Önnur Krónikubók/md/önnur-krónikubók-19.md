@@ -9,7 +9,7 @@ Jósafat, konungur í Júda, kom heill á húfi aftur til húss síns í Jerúsa
 ## 2 Kroníkubók 19:2
 
 Og Jehú, sonur Hanani sjáanda, fór út til móts við hann og sagði við Jósafat konung,  
-"Ættir þú að hjálpa hinum óguðlegu og elska þá sem hata Drottin, og þannig koma reiði yfir þig frá Drottni?
+"Ættir þú að hjálpa hinum óguðlegu og elska þá sem hata Drottin? Vegna þessa er reiði komin yfir þig frá Drottni.
 
 ---
 

@@ -74,7 +74,7 @@ En rís upp og stattu á fótum þínum; því ég hef birst þér til að setja
 
 ## Postulasagan 26:18
 
-til að opna augu þeirra og snúa þeim frá myrkri til ljóss, og frá valdi Satans til Guðs, svo að þeir fái fyrirgefningu synda og hlutdeild meðal þeirra sem helgaðir eru með trú á mig.’
+til að opna augu þeirra og snúa þeim frá myrkri til ljóss, og frá valdi Satans til Guðs, svo að þeir fái fyrirgefningu synda og arf meðal þeirra sem helgaðir eru með trú á mig.’
 
 ---
 

@@ -160,7 +160,7 @@ og hönnun alls sem hann hafði hugsað sér,
 ## 1. Kroníkubók 28:19
 
 > „Allar þessar upplýsingar,” sagði Davíð,  
-> „lét Drottinn mig skilja með leiðsögn sinni,  
+> „lét Drottinn mig skilja skriflega með hendi sinni,  
 > allar flækjur þessarar hönnunar.”
 
 ---

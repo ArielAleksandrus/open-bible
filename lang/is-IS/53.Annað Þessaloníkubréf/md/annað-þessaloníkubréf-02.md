@@ -42,7 +42,7 @@ og með öllum svikum illskunnar fyrir þá sem glatast, því þeir tóku ekki 
 
 ## 2. Þessaloníkubréf 2:11
 
-Vegna þessa mun Guð leyfa þeim að verða fyrir sterkri blekkingu, svo að þeir trúi því sem er rangt,
+Vegna þessa mun Guð senda þeim sterka blekkingu, svo að þeir trúi því sem er rangt,
 
 ## 2. Þessaloníkubréf 2:12
 

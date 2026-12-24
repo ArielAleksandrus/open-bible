@@ -61,7 +61,7 @@ Hefndarmaður blóðsins skal taka morðingjann af lífi; þegar hefndarmaðurin
 Ef einhver ýtir öðrum af hatri, eða kastar einhverju á hann með illvilja, sem leiðir til dauða,
 
 ## Fjórða Mósebók 35:21
-eða ef einhver slær annan með fjandskap, sem veldur dauða, er gerandinn morðingi og verður að deyja. Hefndarmaður blóðsins skal taka morðingjann af lífi þegar þeir hittast.
+eða ef einhver slær annan með hendi sinni af fjandskap, sem veldur dauða, er gerandinn morðingi og verður að deyja. Hefndarmaður blóðsins skal taka morðingjann af lífi þegar þeir hittast.
 
 ## Fjórða Mósebók 35:22
 „‘Hins vegar, ef einhver ýtir öðrum skyndilega án fjandskapar, eða kastar einhverju á hann án illvilja,

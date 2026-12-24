@@ -54,8 +54,6 @@ En sá sem hatar bróður sinn eða systur er í myrkrinu og gengur í myrkrinu,
 > Ég skrifa ykkur, feður,  
 > því að þið þekkið hann sem hefur verið frá upphafi.  
 > Ég skrifa ykkur, ungu menn,  
-> því að þið hafið sigrað hinn vonda.  
-> Ég hef skrifað ykkur, ungu menn,  
 > því að þið hafið sigrað hinn vonda.
 
 ## 1 Jóhannes 2:14

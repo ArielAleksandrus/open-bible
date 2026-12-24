@@ -96,7 +96,7 @@ Annar sagði: ‘Ég er nýbúinn að kvænast, svo ég get ekki komið.’
 
 ## Lúkas 14:23
 
-Þá sagði húsráðandinn við þjón sinn: ‘Farðu út á vegi og sveitastíga og hvet þá til að koma inn, svo að hús mitt verði fullt.
+Þá sagði húsráðandinn við þjón sinn: ‘Farðu út á vegi og sveitastíga og neyddu þá til að koma inn, svo að hús mitt verði fullt.
 
 ## Lúkas 14:24
 

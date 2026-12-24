@@ -134,7 +134,7 @@ Drottinn talaði einnig við Móse og Aron og sagði:
 
 ## 3. Mósebók 14:34
 
-„Þegar þið komið inn í land Kanaans, sem ég gef ykkur til eignar, og ég leyfi að útbreiðsla myglu verði í húsi í því landi,
+„Þegar þið komið inn í land Kanaans, sem ég gef ykkur til eignar, og ég læt myglu breiðast út í húsi í því landi,
 
 ## 3. Mósebók 14:35
 

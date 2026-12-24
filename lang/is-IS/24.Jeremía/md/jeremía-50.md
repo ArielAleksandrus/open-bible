@@ -109,7 +109,7 @@ En lausnari þeirra er sterkur; Drottinn allsherjar er nafn hans. Hann mun ákaf
 Sverð gegn spámönnum hennar! Þeir munu verða fífl. Sverð gegn stríðsmönnum hennar! Þeir munu fyllast skelfingu.
 
 ## Jeremía 50:37
-Sverð gegn hestum hennar og vögnum og öllum útlendingum í röðum hennar! Þeir munu verða máttlausir. Sverð gegn fjársjóðum hennar! Þeir munu verða rændir.
+Sverð gegn hestum hennar og vögnum og öllum útlendingum í röðum hennar! Þeir munu verða eins og konur. Sverð gegn fjársjóðum hennar! Þeir munu verða rændir.
 
 ## Jeremía 50:38
 Þurrkur á vötnum hennar! Þau munu þorna upp. Því að það er land skurðgoða, og þau fara af vitinu af skelfingu.

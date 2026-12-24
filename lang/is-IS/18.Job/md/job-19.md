@@ -26,8 +26,8 @@
 
 ## Job 19:6
 
-> þá skiljið að mér finnst ég vera órétti beittur af Guði
-> og umkringdur af neti hans.
+> þá skiljið að Guð hefur beitt mig órétti
+> og umkringt mig neti sínu.
 
 ---
 

@@ -90,7 +90,7 @@ Ester hafði ekki upplýst um fjölskyldubakgrunn sinn eða þjóð sína, eins 
 
 ## Ester 2:21
 
-Meðan Mordekai var við konungshliðið, urðu Bigþana og Teres, tveir af embættismönnum konungsins sem gættu inngangsins, reiðir og gerðu samsæri um að skaða Xerxes konung.
+Meðan Mordekai var við konungshliðið, urðu Bigþan og Teres, tveir af embættismönnum konungsins sem gættu inngangsins, reiðir og gerðu samsæri um að skaða Xerxes konung.
 
 ## Ester 2:22
 

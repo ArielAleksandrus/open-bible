@@ -40,7 +40,7 @@ En nú mun ég koma fram við leif þessa fólks á annan hátt en áður,“ se
 Eins og þér hafið verið bölvun meðal þjóðanna, hús Júda og hús Ísraels, svo mun ég frelsa yður, og þér munuð vera blessun. Óttist ekki, en verið sterkir í höndum ykkar.“
 
 ## Sakaría 8:14
-Svo segir Drottinn allsherjar: „Eins og ég hafði ákveðið að koma ógæfu yfir yður þegar forfeður yðar reittu mig til reiði,“ segir Drottinn allsherjar,
+Svo segir Drottinn allsherjar: „Eins og ég hafði ákveðið að koma ógæfu yfir yður þegar forfeður yðar reittu mig til reiði, og mig iðraði þess ekki,“ segir Drottinn allsherjar,
 
 ## Sakaría 8:15
 „svo hef ég ákveðið að gera gott aftur við Jerúsalem og hús Júda. Óttist ekki.

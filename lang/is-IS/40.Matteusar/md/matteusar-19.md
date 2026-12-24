@@ -82,7 +82,7 @@ Hann svaraði: „Hvers vegna spyrðu mig um hvað er gott? Það er aðeins ein
 
 ## Matteus 19:19
 
-virða föður þinn og móður, og annast náunga þinn eins og sjálfan þig.“
+heiðra föður þinn og móður, og elska náunga þinn eins og sjálfan þig.“
 
 ## Matteus 19:20
 

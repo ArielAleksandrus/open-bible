@@ -46,7 +46,7 @@ Aðeins Lúkas er með mér. Tak Markús og komdu með hann, því að hann er m
 
 ## 2. Tímóteusarbréf 4:12
 
-Því að ég hef sent Týkíkus til Efesus.
+En ég hef sent Týkíkus til Efesus.
 
 ## 2. Tímóteusarbréf 4:13
 

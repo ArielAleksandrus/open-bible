@@ -118,7 +118,7 @@ Viku síðar voru lærisveinarnir aftur í húsinu, og Tómas var með þeim. Þ
 
 ## Jóhannes 20:28
 
-Tómas hrópaði til hans: „Þú ert Drottinn minn og Guð minn!“
+Tómas hrópaði til hans: „Drottinn minn og Guð minn!“
 
 ## Jóhannes 20:29
 

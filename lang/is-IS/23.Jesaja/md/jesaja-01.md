@@ -82,7 +82,7 @@ en ef þið neitið og gerið uppreisn, skuluð þið falla fyrir sverði.“ Þ
 
 ## Jesaja 1:21
 
-Hvernig hefur hin trúfasta borg orðið ótrú! Hún sem var full réttlætis! Réttlæti bjó einu sinni í henni, en nú morðingjar.
+Hvernig hefur hin trúfasta borg orðið að skækju! Hún sem var full réttlætis! Réttlæti bjó einu sinni í henni, en nú morðingjar.
 
 ## Jesaja 1:22
 

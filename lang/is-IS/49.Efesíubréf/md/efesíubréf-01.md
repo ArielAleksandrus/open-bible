@@ -26,7 +26,7 @@ til lofs dýrðar náðar sinnar, sem hann hefur gefið oss í hinum elskaða.
 
 ## Efesusbréfið 1:7
 
-Í honum höfum vér endurlausn fyrir fórn hans, fyrirgefningu synda, í samræmi við auðlegð náðar hans
+Í honum höfum vér endurlausn fyrir blóð hans, fyrirgefningu synda, í samræmi við auðlegð náðar hans
 
 ## Efesusbréfið 1:8
 

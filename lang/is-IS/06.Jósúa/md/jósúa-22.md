@@ -90,7 +90,7 @@ Gerði ekki Akan, son Serahs, ótrúmennsku varðandi helguðu hlutina, og reið
 
 ## Jósúa 22:22
 
-„Hinn voldugi, Guð, Drottinn! Hann veit, og lát Ísrael vita. Ef þetta hefur verið í uppreisn eða óhlýðni við Drottin, þá skulið þér ekki hlífa okkur í dag.
+„Hinn voldugi, Guð, Drottinn! Hinn voldugi, Guð, Drottinn! Hann veit, og lát Ísrael vita. Ef þetta hefur verið í uppreisn eða óhlýðni við Drottin, þá skulið þér ekki hlífa okkur í dag.
 
 ## Jósúa 22:23
 

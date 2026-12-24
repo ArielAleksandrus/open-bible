@@ -142,7 +142,7 @@ Allar þessar bölvanir munu koma yfir þig. Þær munu elta þig og ná þér �
 Því að þú þjónaðir ekki Drottni Guði þínum með gleði og fagnaði á tímum velmegunar,
 
 ## 5. Mósebók 28:48
-þess vegna munt þú í hungri og þorsta, í nekt og mikilli fátækt, þjóna óvinum sem Drottinn sendir gegn þér. Hann mun leggja þungt ok á háls þinn þar til hann hefur eyðilagt þig.
+þess vegna munt þú í hungri og þorsta, í nekt og mikilli fátækt, þjóna óvinum sem Drottinn sendir gegn þér. Hann mun leggja járnok á háls þinn þar til hann hefur eyðilagt þig.
 
 ## 5. Mósebók 28:49
 Drottinn mun koma með þjóð gegn þér frá fjarlægum stað, frá endimörkum jarðarinnar, eins og örn sem steypir sér niður, þjóð sem þú munt ekki skilja tungumál þeirra,

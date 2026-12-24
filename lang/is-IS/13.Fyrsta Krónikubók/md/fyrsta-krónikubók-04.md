@@ -277,7 +277,7 @@ og allar byggðir þeirra sem voru í kringum þessar borgir allt til Baal.
 
 ## 1 Kroníkubók 4:34
 
-Mesóbab, Jamlek og Jósa, faðir Amasía,
+Mesóbab, Jamlek og Jósa, sonur Amasía,
 
 ## 1 Kroníkubók 4:35
 

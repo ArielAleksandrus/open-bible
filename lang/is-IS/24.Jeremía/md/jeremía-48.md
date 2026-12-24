@@ -91,7 +91,7 @@ Við höfum heyrt um dramb Móabs—hversu mikil er hroki hennar!— um oflæti 
 Ég þekki oflæti hennar,“ segir Drottinn, „en það er gagnslaust; hrós hennar áorkar engu.
 
 ## Jeremía 48:31
-Þess vegna harma ég Móab, fyrir alla Móab græt ég, ég styn fyrir fólkið í Kír Hareset.
+Þess vegna harma ég Móab, fyrir alla Móab græt ég, ég styn fyrir fólkið í Kír Heres.
 
 ## Jeremía 48:32
 Ég græt fyrir þér, eins og Jaser grætur, þú vínvið Sibma. Greinar þínar breiðast yfir hafið; þær náðu allt til Jaser. Eyðandinn hefur fallið á þroskaða ávexti þína og vínber.
@@ -106,7 +106,7 @@ Harmljóðið bergmálar frá Hesbon til Elealeh og Jahas, frá Sóar allt til H
 Í Móab mun ég binda enda á þá sem færa fórnir á háum stöðum og brenna reykelsi til guða sinna,“ segir Drottinn.
 
 ## Jeremía 48:36
-„Þannig harmar hjarta mitt Móab eins og flaututónar; það harmar eins og pípa fyrir fólkið í Kír Hareset. Auðurinn sem þau öfluðu er horfinn.
+„Þannig harmar hjarta mitt Móab eins og flaututónar; það harmar eins og pípa fyrir fólkið í Kír Heres. Auðurinn sem þau öfluðu er horfinn.
 
 ## Jeremía 48:37
 Hvert höfuð er rakað og hvert skegg klippt af; það eru skurðir á öllum höndum og sekkklæði um mittin.

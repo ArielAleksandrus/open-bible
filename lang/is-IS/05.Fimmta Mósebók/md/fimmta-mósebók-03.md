@@ -31,7 +31,7 @@ En allt búfénaðinn og herfangið úr borgunum tókum við fyrir okkur sjálf.
 Við tókum allar borgir á hásléttunni, allt Gíleað og allt Basan allt til Saleka og Edrei, borgir konungsríkis Ógs í Basan.
 
 ## Fimmta Mósebók 3:11
-(Óg konungur í Basan var síðasti Refaítinn. Rúm hans var úr járni og var meira en níu álnir langt og fjórar álnir breitt. Það er enn í Rabba hjá Ammónítum.)
+(Óg konungur í Basan var síðasti Refaítinn. Rúm hans var úr járni og var níu álnir langt og fjórar álnir breitt. Það er enn í Rabba hjá Ammónítum.)
 
 ## Fimmta Mósebók 3:12
 Af landinu sem við tókum yfir á þeim tíma gaf ég Rúbenítum og Gaðítum svæðið norðan við Aroer við Arnondal, þar með talinn helming hæðalands Gíleaðs, ásamt borgum þess.

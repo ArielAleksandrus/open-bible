@@ -148,7 +148,7 @@ Samt sem áður, ég verð að halda áfram ferð minni í dag, á morgun, og n�
 
 ## Lúkas 13:34
 
-Ó Jerúsalem, Jerúsalem, þú sem skaðar spámennina og grýtir þá sem sendir eru til þín, hversu oft hef ég viljað safna börnum þínum saman, eins og hæna safnar ungum sínum undir vængi sér, en þið vilduð ekki.
+Ó Jerúsalem, Jerúsalem, þú sem drepur spámennina og grýtir þá sem sendir eru til þín, hversu oft hef ég viljað safna börnum þínum saman, eins og hæna safnar ungum sínum undir vængi sér, en þið vilduð ekki.
 
 ## Lúkas 13:35
 

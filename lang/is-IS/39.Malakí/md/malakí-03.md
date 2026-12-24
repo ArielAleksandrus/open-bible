@@ -2,7 +2,7 @@
 
 ## Malakí 3:1
 
-"Sjá, ég mun senda sendiboða minn á undan þér, sem mun búa veg þinn fyrir mér. Skyndilega mun Drottinn, sem þér leitið, koma til musteris síns; sendiboði sáttmálans, sem þér gleðjist við, sjá, hann kemur," segir Drottinn allsherjar.
+"Sjá, ég mun senda sendiboða minn, sem mun búa veginn fyrir mér. Skyndilega mun Drottinn, sem þér leitið, koma til musteris síns; sendiboði sáttmálans, sem þér gleðjist við, sjá, hann kemur," segir Drottinn allsherjar.
 
 ## Malakí 3:2
 
@@ -18,7 +18,7 @@ Hann mun sitja sem silfursmiður og hreinsa silfur, og hann mun hreinsa Leví sy
 
 ## Malakí 3:5
 
-"Og ég mun koma nærri yður til dóms; og ég mun vera skjótur vitni gegn töframönnum, gegn hórkörlum, gegn lygurum, og gegn þeim sem kúga launþega, ekkjur og munaðarlausa, og sem neita útlendingum réttlætis og hafna að óttast mig," segir Drottinn allsherjar.
+"Og ég mun koma nærri yður til dóms; og ég mun vera skjótt vitni gegn töframönnum, gegn hórkörlum, gegn lygurum, og gegn þeim sem kúga launþega, ekkjur og munaðarlausa, og sem neita útlendingum um réttlæti og hafna að óttast mig," segir Drottinn allsherjar.
 
 ## Malakí 3:6
 

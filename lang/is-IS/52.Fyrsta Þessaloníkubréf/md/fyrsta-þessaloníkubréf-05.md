@@ -102,7 +102,7 @@ Kæru vinir, biðjið fyrir okkur.
 
 ## Fyrsta Þessaloníkubréf 5:26
 
-Sendið hlýjar kveðjur til allra bræðra og systra.
+Heilsið öllum bræðrum og systrum með heilögum kossi.
 
 ## Fyrsta Þessaloníkubréf 5:27
 

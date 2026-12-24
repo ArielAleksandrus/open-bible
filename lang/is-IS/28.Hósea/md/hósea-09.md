@@ -65,7 +65,7 @@
 ## Hósea 9:10
 
 > Ég fann Ísrael eins og vínber í eyðimörk;  
-> Ég met forföður ykkar sem fyrstu ávexti á fíkjutré á fyrstu árstíð þess.  
+> Ég met forfeður ykkar sem fyrstu ávexti á fíkjutré á fyrstu árstíð þess.  
 > En þeir fóru til Baal-peór til að helga sig skömm,  
 > Og þeir urðu mér jafn andstyggilegir og allt sem þeir elskuðu þar.
 

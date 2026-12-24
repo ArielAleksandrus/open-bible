@@ -54,7 +54,7 @@ En Akas svaraði, „Ég mun ekki biðja um tákn. Ég mun ekki freista Drottins
 
 ## Jesaja 7:14
 
-Þess vegna mun Drottinn sjálfur veita ykkur tákn: Sjá, hin unga mey mun verða þunguð og fæða son, og mun kalla nafn hans Immanúel.
+Þess vegna mun Drottinn sjálfur veita ykkur tákn: Sjá, meyjan mun verða þunguð og fæða son, og mun kalla nafn hans Immanúel.
 
 ## Jesaja 7:15
 

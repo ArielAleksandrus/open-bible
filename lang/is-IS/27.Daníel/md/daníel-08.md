@@ -28,7 +28,7 @@ Geithafurinn varð afar mikill, en þegar hann var í hámarki valds síns, var 
 Úr einu þeirra kom lítið horn, sem varð afar mikið í átt til suðurs, austurs og Hina fagra lands.
 
 ## Daníel 8:10
-Það óx upp til hers himins, og það kastaði nokkrum stjörnum niður til jarðar og tróð á þeim.
+Það óx upp til hers himins, og það kastaði nokkrum af hernum og nokkrum af stjörnunum niður til jarðar og tróð á þeim.
 
 ## Daníel 8:11
 Það upphóf sig til að vera eins mikið og foringi Drottins hers; það fjarlægði daglegt fórn frá Drottni, og helgidómur hans var umturnaður.

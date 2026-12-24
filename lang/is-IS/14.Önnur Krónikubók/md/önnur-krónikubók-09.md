@@ -50,7 +50,7 @@ Blessaður sé Drottinn Guð þinn sem hafði yndi af þér, til að setja þig 
 
 ## 2 Kroníkubók 9:9
 
-Þá gaf hún konunginum hundrað og tuttugu talentur af gulli, og mjög mikið magn af kryddi og dýrmætum steinum. Aldrei aftur komu slík krydd inn, eins og þau sem drottningin af Saba gaf Salómon konungi.
+Þá gaf hún konunginum hundrað og tuttugu talentur af gulli, og mjög mikið magn af kryddi og dýrmætum steinum. Aldrei áður höfðu verið til slík krydd eins og þau sem drottningin af Saba gaf Salómon konungi.
 
 ---
 

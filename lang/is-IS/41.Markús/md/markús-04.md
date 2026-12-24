@@ -66,7 +66,7 @@ Sáðmaðurinn sáir orðinu.
 
 ## Markús 4:15
 
-Sumir eru eins og fræ við veginn þar sem orðið er sáð. Um leið og þeir heyra það, kemur andstæðingurinn og tekur burt orðið sem var sáð í þá.
+Sumir eru eins og fræ við veginn þar sem orðinu er sáð. Um leið og þeir heyra það, kemur Satan og tekur burt orðið sem var sáð í þá.
 
 ## Markús 4:16
 

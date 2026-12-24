@@ -54,7 +54,7 @@ Fátækir og harðstjórar eiga þetta sameiginlegt: Drottinn lýsir upp augu be
 
 ## Orðskviðir 29:14
 
-Þegar konungur dæmir fátæka með sanngirni, verður ríki hans traustlega staðfest.
+Þegar konungur dæmir fátæka með sanngirni, verður ríki hans traustlega staðfest að eilífu.
 
 ---
 

@@ -112,7 +112,7 @@ En ég tel líf mitt einskis virði fyrir mér; eina markmið mitt er að ljúka
 
 ## Postulasagan 20:26
 
-Þess vegna lýsi ég því yfir fyrir ykkur í dag að ég er laus við ábyrgð á nokkrum ykkar.
+Þess vegna lýsi ég því yfir fyrir ykkur í dag að ég er saklaus af blóði allra manna.
 
 ## Postulasagan 20:27
 

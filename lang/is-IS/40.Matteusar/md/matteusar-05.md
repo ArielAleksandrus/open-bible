@@ -21,12 +21,12 @@ og Hann byrjaði að kenna þeim og sagði:
 ## Matteus 5:5
 
 > Sælir eru hógværir,
-> þeir munu jörðina erfa.
+> því að þeir munu jörðina erfa.
 
 ## Matteus 5:6
 
-> Sælir eru þeir sem þrá réttlæti,
-> því að þeir munu fullnægja.
+> Sælir eru þeir sem hungrar og þyrstir eftir réttlæti,
+> því að þeir munu saddir verða.
 
 ## Matteus 5:7
 
@@ -214,4 +214,4 @@ Og ef þér heilsið aðeins yðar eigin fólki, hvað gerið þér þá meira e
 
 ## Matteus 5:48
 
-Þess vegna, leitist við að vera eins fullkomin og himneskur Faðir yðar er fullkominn.
+Verið því fullkomin, eins og himneskur Faðir yðar er fullkominn.

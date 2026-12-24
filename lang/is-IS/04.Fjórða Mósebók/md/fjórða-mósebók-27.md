@@ -66,7 +66,7 @@ Drottinn sagði við Móse: „Farðu upp á þetta fjall í Abarímfjöllum og 
 
 ## Fjórða Mósebók 27:17
 
-einhvern sem mun leiða þá út og koma þeim inn, svo að fólk Drottins verði ekki eins og sauðir án hirðis.“
+einhvern sem mun ganga út og inn fyrir þeim, og sem mun leiða þá út og koma þeim inn, svo að fólk Drottins verði ekki eins og sauðir án hirðis.“
 
 ## Fjórða Mósebók 27:18
 

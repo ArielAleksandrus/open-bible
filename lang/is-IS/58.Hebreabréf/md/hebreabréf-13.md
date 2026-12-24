@@ -43,7 +43,7 @@ Látið ekki leiðast af fjölbreyttum og undarlegum kenningum; það er gagnleg
 
 ## Hebreabréfið 13:10
 
-Við höfum heilagt stað þar sem þeim sem þjóna tjaldbúðinni er ekki leyft að neyta.
+Við höfum altari sem þeim er þjóna tjaldbúðinni er ekki leyft að neyta af.
 
 ## Hebreabréfið 13:11
 
@@ -71,7 +71,7 @@ Munið að gera gott og deila með öðrum, því að slíkar fórnir eru Guði 
 
 ## Hebreabréfið 13:17
 
-Hafið traust á leiðtogum ykkar og lútið valdi þeirra, því að þeir vaka yfir sálum ykkar eins og þeir sem verða að gefa reikningsskil. Látið þá gera þetta með gleði og ekki með stunum, því að það væri ykkur ekki til gagns.
+Hlýðið leiðtogum ykkar og lútið valdi þeirra, því að þeir vaka yfir sálum ykkar eins og þeir sem verða að gefa reikningsskil. Látið þá gera þetta með gleði og ekki með stunum, því að það væri ykkur ekki til gagns.
 
 ## Hebreabréfið 13:18
 

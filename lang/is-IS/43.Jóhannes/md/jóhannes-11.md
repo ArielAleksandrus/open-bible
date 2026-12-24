@@ -108,7 +108,7 @@ Jesús sagði við hana: „Ég er upprisan og lífið. Sá sem trúir á mig mu
 
 ## Jóhannes 11:26
 
-og hver sem lifir með því að hafa trú á mig mun aldrei raunverulega deyja. Trúir þú þessu?“
+og hver sem lifir og trúir á mig mun aldrei deyja. Trúir þú þessu?“
 
 ## Jóhannes 11:27
 
@@ -218,7 +218,7 @@ Ef við leyfum honum að halda áfram, munu allir trúa á hann, og þá munu R�
 
 ## Jóhannes 11:51
 
-Hann sagði þetta ekki af sjálfum sér, í raun hafði hann sem æðsti prestur spáð það árið að Jesús myndi deyja fyrir þjóð Gyðinga,
+Hann sagði þetta ekki af sjálfum sér, heldur spáði hann, sem æðsti prestur það árið, að Jesús myndi deyja fyrir þjóð Gyðinga,
 
 ## Jóhannes 11:52
 

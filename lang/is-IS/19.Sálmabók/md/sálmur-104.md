@@ -70,7 +70,7 @@
 
 ## Sálmur 104:13
 
-> Hann vökvar fjöllin úr hásætum sínum;  
+> Hann vökvar fjöllin úr hásölum sínum;  
 > Jörðin er full af ávexti verka hans.
 
 ## Sálmur 104:14

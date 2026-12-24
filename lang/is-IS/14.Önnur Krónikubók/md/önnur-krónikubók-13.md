@@ -29,7 +29,7 @@ Abía stóð á fjalli Semaraím, sem er í hæðalandi Efraíms, og lýsti yfir
 
 ## 2 Kroníkubók 13:5
 
-Vitið þér ekki að Drottinn, Guð Ísraels, gaf Davíð og niðjum hans konungdóminn yfir Ísrael að eilífu með bindandi sáttmála?
+Vitið þér ekki að Drottinn, Guð Ísraels, gaf Davíð og niðjum hans konungdóminn yfir Ísrael að eilífu með saltsáttmála?
 
 ---
 

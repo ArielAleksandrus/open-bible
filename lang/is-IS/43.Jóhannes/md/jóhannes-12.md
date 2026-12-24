@@ -110,7 +110,7 @@ Sannlega, sannlega segi ég yður, nema hveitikorn falli til jarðar og deyi, ve
 
 ## Jóhannes 12:25
 
-Sá sem elskar líf sitt mun týna því, en sá sem lítilsvirðir líf sitt í þessum heimi mun varðveita það til eilífs lífs.
+Sá sem elskar líf sitt mun týna því, en sá sem hatar líf sitt í þessum heimi mun varðveita það til eilífs lífs.
 
 ## Jóhannes 12:26
 

@@ -166,8 +166,8 @@ Upphafinn til hægri handar Guðs, hefur hann tekið við frá Föðurnum hinum 
 
 ## Postulasagan 2:35
 
-> þar til ég set óvini þína
-> undir fætur þína.”’
+> þar til ég geri óvini þína
+> að fótskör fyrir fætur þína.”’
 
 ## Postulasagan 2:36
 

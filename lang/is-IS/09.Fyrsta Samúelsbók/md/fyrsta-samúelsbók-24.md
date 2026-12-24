@@ -81,7 +81,7 @@ Eins og fornt máltæki segir,
 ## 1. Samúelsbók 24:14
 
 Eftir hvern hefur konungur Ísraels komið út?  
-Hvern ertu að elta? Einfaldan hund, eina fló?
+Hvern ertu að elta? Dauðan hund, eina fló?
 
 ## 1. Samúelsbók 24:15
 

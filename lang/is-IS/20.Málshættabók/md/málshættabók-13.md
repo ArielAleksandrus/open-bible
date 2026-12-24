@@ -78,7 +78,7 @@ Löngun sem er uppfyllt er sæt fyrir sálina, en heimskingjar hafa andstyggð �
 
 ## Orðskviðir 13:20
 
-Hafðu samneyti við vitra og verðu vitur, því félagi heimskingja líður skaða.
+Hafðu samneyti við vitra og verðu vitur, en félagi heimskingja líður skaða.
 
 ## Orðskviðir 13:21
 

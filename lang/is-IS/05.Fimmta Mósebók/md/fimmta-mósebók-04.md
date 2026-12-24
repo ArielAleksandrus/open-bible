@@ -86,7 +86,7 @@ Drottinn reiddist mér vegna ykkar, og hann sór að ég myndi ekki fara yfir J�
 
 ## 5. Mósebók 4:22
 
-Ég mun dvelja í þessu landi; ég mun ekki fara yfir Jórdan; en þið eruð að fara yfir og taka í eign það góða land.
+Ég verð að deyja í þessu landi; ég mun ekki fara yfir Jórdan; en þið eruð að fara yfir og taka í eign það góða land.
 
 ## 5. Mósebók 4:23
 

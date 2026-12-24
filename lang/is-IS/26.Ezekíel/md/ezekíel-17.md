@@ -43,7 +43,7 @@ Hann tók meðlim úr konungsættinni og gerði sáttmála við hann, setti hann
 svo að ríkið yrði auðmýkt, ekki upphafið sjálft, heldur haldið sáttmálanum til að lifa af.
 
 ## Esekíel 17:15
-En hann gerði uppreisn gegn honum með því að senda sendiboða sína til Egyptalands eftir hestum og stórum her. Mun hann ná árangri? Getur hann rofið sáttmálann og sloppið?
+En hann gerði uppreisn gegn honum með því að senda sendiboða sína til Egyptalands eftir hestum og stórum her. Mun hann ná árangri? Mun sá sem gerir slíkt sleppa? Getur hann rofið sáttmálann og sloppið?
 
 ## Esekíel 17:16
 Svo sannarlega sem ég lifi, segir Drottinn Guð, hann skal deyja í Babýlon, í landi konungsins sem setti hann á hásætið, sem hann fyrirliti eið hans og braut sáttmála hans.

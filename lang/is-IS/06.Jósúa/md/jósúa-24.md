@@ -82,7 +82,7 @@ Drottinn rak út fyrir okkur allar þjóðir, þar á meðal Amoríta, sem bjugg
 
 ## Jósúa 24:19
 
-Jósúa sagði við fólkið: „Þið gætuð átt erfitt með að þjóna Drottni. Hann er heilagur Guð; hann er vandlátur Guð. Hann mun ekki líta framhjá uppreisn ykkar og syndum.
+Jósúa sagði við fólkið: „Þið getið ekki þjónað Drottni. Hann er heilagur Guð; hann er vandlátur Guð. Hann mun ekki líta framhjá uppreisn ykkar og syndum.
 
 ## Jósúa 24:20
 

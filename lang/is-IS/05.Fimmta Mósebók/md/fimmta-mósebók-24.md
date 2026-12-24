@@ -25,7 +25,7 @@ Ef einhver finnst ræna Ísraelsmanni og meðhöndla hann sem verslunarvöru eð
 Vertu mjög varkár í tilfellum af saurguðum húðsjúkdómum að gera nákvæmlega eins og levítaprestarnir leiðbeina þér. Fylgdu vandlega því sem ég hef boðið þeim.
 
 ## Fimmta Mósebók 24:9
-Minnstu þess sem gerðist Míríam af Drottni Guði þínum á ferð ykkar út úr Egyptalandi.
+Minnstu þess sem Drottinn Guð þinn gerði við Míríam á ferð ykkar út úr Egyptalandi.
 
 ## Fimmta Mósebók 24:10
 Þegar þú lánar náunga þínum lán af einhverju tagi, skaltu ekki fara inn í hús þeirra til að sækja veðið.

@@ -46,7 +46,7 @@ Sá sem hefur eyra, hann heyri hvað andinn segir við kirkjurnar.
 Ég veit um verk þín, að þú ert hvorki kaldur né heitur. Ég vildi að þú værir annað hvort kaldur eða heitur!
 
 ## Opinberunarbókin 3:16
-Þess vegna, þar sem þú ert volgur—hvorki heitur né kaldur—er ég við það að hafna þér.
+Þess vegna, þar sem þú ert volgur—hvorki heitur né kaldur—er ég við það að æla þér út úr munni mínum.
 
 ## Opinberunarbókin 3:17
 Þú segir, 'Ég er ríkur; ég hef aflað auðs og þarf ekkert.' En þú gerir þér ekki grein fyrir að þú ert aumur, aumkunarverður, fátækur, blindur og nakinn.

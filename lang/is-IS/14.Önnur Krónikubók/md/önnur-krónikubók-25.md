@@ -112,7 +112,7 @@ hné niður fyrir þeim og brenndi reykelsi til þeirra.
 ## 2 Kroníkubók 25:16
 
 Meðan hann talaði við hann, sagði konungurinn:  
-"Hver skipaði þig sem konunglegan ráðgjafa? Hættu að tala! Eða þú verður sleginn niður!"  
+"Hver skipaði þig sem konunglegan ráðgjafa? Hættu að tala! Hvers vegna ættir þú að verða sleginn niður?"  
 Þá hætti spámaðurinn og sagði:  
 "Ég veit að Guð hefur áformað að tortíma þér, því þú hefur gert þetta og ekki hlustað á ráð mitt."
 

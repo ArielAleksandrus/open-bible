@@ -66,7 +66,7 @@ Verið því mjög varkárir, hvernig þér lifið — breytið skynsamlega,
 
 ## Efesusbréfið 5:16
 
-nýtið hvert tækifæri, því að tímarnir eru erfiðir.
+nýtið hvert tækifæri, því að tímarnir eru vondir.
 
 ## Efesusbréfið 5:17
 
@@ -94,7 +94,7 @@ Konur, verið undirgefnar eiginmönnum yðar, eins og Drottni.
 
 ## Efesusbréfið 5:23
 
-Því að eiginmaðurinn er leiðtogi konunnar eins og Kristur er leiðtogi kirkjunnar, líkama hans, sem hann er frelsari.
+Því að eiginmaðurinn er höfuð konunnar eins og Kristur er höfuð kirkjunnar, líkama hans, sem hann er frelsari.
 
 ## Efesusbréfið 5:24
 

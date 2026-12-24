@@ -264,7 +264,7 @@ Kiríat-baal (það er Kiríat-jearím) og Rabba — tvær borgir ásamt þorpum
 
 ## Jósúa 15:62
 
-Nibsjan, Saltborgin, og Engedí — sex borgir, borgir ásamt þorpum þeirra.
+Nibsjan, Saltborgin, og Engedí — sex borgir ásamt þorpum þeirra.
 
 ## Jósúa 15:63
 

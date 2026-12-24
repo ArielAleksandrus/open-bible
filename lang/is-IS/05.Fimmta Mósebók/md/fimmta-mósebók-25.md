@@ -10,7 +10,7 @@ Ef hinn seki á skilið að fá högg, skal dómarinn láta hann leggjast niður
 Dómarinn má ekki leggja á meira en fjörutíu högg, svo að samlandinn verði ekki fyrirlitinn í augum þínum með því að vera barinn of mikið.
 
 ## Fimmta Mósebók 25:4
-Ekki hindra uxann frá að éta meðan hann vinnur við að þreska korn.
+Þú skalt ekki múlbinda uxann meðan hann vinnur við að þreska korn.
 
 ## Fimmta Mósebók 25:5
 Ef bræður búa saman og einn þeirra deyr án þess að eiga son, má ekkjan ekki giftast út fyrir fjölskylduna. Bróðir hins látna skal giftast henni og gegna skyldum mágs við hana.
@@ -34,7 +34,7 @@ Fjölskylda hans skal vera þekkt í Ísrael sem Hús hins óskóaða.
 Ef tveir menn eru að berjast og eiginkona annars grípur inn í til að bjarga eiginmanni sínum frá árásarmanni hans, og hún teygir sig út og grípur hann um kynfærin,
 
 ## Fimmta Mósebók 25:12
-skaltu taka viðeigandi aðgerðir. Sýndu enga miskunn.
+skaltu höggva af henni höndina. Sýndu enga miskunn.
 
 ## Fimmta Mósebók 25:13
 Ekki hafðu mismunandi vogir í töskunni þinni—eina þunga, eina létta.

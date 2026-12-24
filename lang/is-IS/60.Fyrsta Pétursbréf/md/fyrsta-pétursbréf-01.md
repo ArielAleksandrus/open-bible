@@ -7,7 +7,7 @@ Til þeirra sem búa sem útlendingar, dreifðir um Pontus, Galatíu, Kappadók�
 
 ## 1 Pétursbréf 1:2
 
-samkvæmt fyrirframþekkingu Guðs föður, í gegnum helgunarverk Anda, til að hlýða Jesú Kristi og hreinsast með blóði hans:  
+samkvæmt fyrirframþekkingu Guðs föður, í gegnum helgunarverk Anda, til að hlýða Jesú Kristi og fá blóði hans stökkt á sig:  
 Náð og friður sé ykkur ríkulega gefin.
 
 ## 1 Pétursbréf 1:3

@@ -10,7 +10,7 @@ Nú nálgaðist hátíð ósýrðra brauða, sem kölluð er páskar.
 
 ## Lúkas 22:3
 
-Þá hafði Satan áhrif á Júdas, kallaðan Ískaríot, sem var einn af Tólf.
+Þá fór Satan inn í Júdas, kallaðan Ískaríot, sem var einn af Tólf.
 
 ## Lúkas 22:4
 

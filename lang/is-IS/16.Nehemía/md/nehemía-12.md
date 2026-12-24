@@ -68,7 +68,7 @@ Frá Íddó, Sakaría; frá Ginneþón, Mesúllam;
 
 ## Nehemía 12:17
 
-Frá Abía, Síkri; frá Móadía, Piltæ, af landi Míníamín;
+Frá Abía, Síkri; frá Míníamín og Móadía, Piltæ;
 
 ## Nehemía 12:18
 

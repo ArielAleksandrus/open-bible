@@ -34,7 +34,7 @@ Og svínið, þótt það hafi klaufir, alveg klaufskipt, jórtrar ekki; það e
 
 ## 3. Mósebók 11:9
 
-Af öllum skepnum sem lifa í vatni megið þið eta þær sem hafa ugga og hreistur.
+Af öllum skepnum sem lifa í vatni, hvort sem er í sjó eða í ám, megið þið eta þær sem hafa ugga og hreistur.
 
 ## 3. Mósebók 11:10
 

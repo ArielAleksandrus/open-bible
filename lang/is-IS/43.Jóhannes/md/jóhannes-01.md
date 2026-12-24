@@ -18,7 +18,7 @@ Allt varð til fyrir hann, og án hans varð ekki neitt til af því sem til er.
 
 ## Jóhannes 1:5
 
-Ljósð skín svo bjart í myrkrinu, að myrkrið getur ekki sigrað það.
+Ljósið skín í myrkrinu, og myrkrið getur ekki sigrað það.
 
 ---
 
@@ -72,7 +72,7 @@ Af fyllingu hans höfum við öll þegið náð ofan á náð.
 
 ## Jóhannes 1:17
 
-Því að eins og lögmálið var gefið fyrir Móse; náðin og sannleikurinn komu fyrir Jesú Krist.
+Því að lögmálið var gefið fyrir Móse; náðin og sannleikurinn komu fyrir Jesú Krist.
 
 ## Jóhannes 1:18
 

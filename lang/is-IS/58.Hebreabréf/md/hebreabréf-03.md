@@ -79,7 +79,7 @@ Og við hverja var Guð óánægður í fjörutíu ár? Var það ekki við þá
 
 ## Hebreabréfið 3:18
 
-Og við hverja lýsti hann því yfir að þeir myndu ekki inn í hvíld hans, ef ekki við þá sem voru óhlýðnir?
+Og hverjum sór hann að þeir myndu ekki komast inn í hvíld hans, ef ekki þeim sem voru óhlýðnir?
 
 ## Hebreabréfið 3:19
 

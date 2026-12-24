@@ -53,7 +53,7 @@ Svo Drottinn talaði við Manasse og þjóð hans, en þeir virtu hann ekki.
 
 ## 2 Kroníkubók 33:11
 
-Þess vegna leyfði Drottinn hershöfðingjum konungs Assýríu að koma gegn þeim,  
+Þess vegna leiddi Drottinn hershöfðingja konungs Assýríu gegn þeim,  
 og þeir tóku Manasse með krókum, bundu hann með eirkeðjum og fluttu hann til Babýlon.
 
 ## 2 Kroníkubók 33:12

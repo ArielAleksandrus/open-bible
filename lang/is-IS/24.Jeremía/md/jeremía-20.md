@@ -44,7 +44,7 @@ En ef ég segi: „Ég mun ekki nefna hann eða tala meira í hans nafni,“ þ�
 
 ## Jeremía 20:11
 
-En Drottinn er með mér eins og voldugur stríðsmaður; þess vegna munu ofsækjendur mínir hrasa og ekki sigra. Þeir munu verða fyrir mikilli skömm, smán þeirra verður aldrei gleymd.
+En Drottinn er með mér eins og voldugur stríðsmaður; þess vegna munu ofsækjendur mínir hrasa og ekki sigra. Þeir munu verða fyrir mikilli skömm, því að þeim tókst það ekki; smán þeirra verður aldrei gleymd.
 
 ## Jeremía 20:12
 
@@ -56,7 +56,7 @@ Syngið Drottni, lofið Drottin! Því að hann bjargar lífi hinna þurfandi ú
 
 ## Jeremía 20:14
 
-Megi dagur fæðingar minnar gleymast! Megi dagurinn sem móðir mín fæddi mig ekki vera haldinn hátíðlegur!
+Bölvaður sé fæðingardagur minn! Megi dagurinn sem móðir mín fæddi mig ekki vera haldinn hátíðlegur!
 
 ## Jeremía 20:15
 

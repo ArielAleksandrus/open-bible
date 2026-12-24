@@ -25,7 +25,7 @@ Komdu, vinsamlegast, og bölvaðu þessu fólki fyrir mig, því það er of má
 Bíleam sagði við þá: „Dveljið hér í nótt, og ég mun færa ykkur svar sem Drottinn gefur mér.“ Svo dvöldu leiðtogar Móabs hjá honum.
 
 ## Fjórða Mósebók 22:9
-Drottinn kom til Bíleams og spurði: „Hverjir eru þessir menn með þér?“
+Guð kom til Bíleams og spurði: „Hverjir eru þessir menn með þér?“
 
 ## Fjórða Mósebók 22:10
 Bíleam svaraði Guði: „Balak, sonur Sippórs, konungur Móabs, sendi mér þessi skilaboð:

@@ -62,7 +62,7 @@ Eins og hirðir lítur eftir dreifðri hjörð sinni þegar hann er með þeim, 
 
 ## Esekíel 34:16
 
-Ég mun leita að hinum týndu og leiða aftur þá sem villst hafa. Ég mun binda um hina særðu og styrkja hina veiku, en ég mun fást við hina feita og sterku. Ég mun hirða hjörðina með réttlæti.
+Ég mun leita að hinum týndu og leiða aftur þá sem villst hafa. Ég mun binda um hina særðu og styrkja hina veiku, en ég mun eyða hinum feitu og sterku. Ég mun hirða hjörðina með réttlæti.
 
 ## Esekíel 34:17
 

@@ -138,7 +138,7 @@ svo hafa þeir nú orðið óhlýðnir svo að þeir líka megi nú fá miskunn 
 
 ## Rómverjabréfið 11:32
 
-Því að Guð hefur leyft öllum að vera óhlýðnum svo að hann megi sýna þeim öllum miskunn.
+Því að Guð hefur lokað alla inni í óhlýðni svo að hann megi sýna þeim öllum miskunn.
 
 ## Rómverjabréfið 11:33
 

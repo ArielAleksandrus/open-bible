@@ -67,7 +67,7 @@ Samt hef ég þetta á móti þér: Þú umberð konuna Jesebel, sem kallar sig 
 Sjá, ég mun kasta henni á sjúkrabeð, og þá sem drýgja hór með henni munu þjást mikið, nema þeir gjöri iðrun af verkum hennar.
 
 ## Opinberun 2:23
-Ég mun koma með dóm yfir börn hennar. Þá munu allir söfnuðir vita að ég er sá sem rannsakar hjörtu og huga, og ég mun endurgjalda hverjum og einum samkvæmt verkum ykkar.
+Ég mun deyða börn hennar. Þá munu allir söfnuðir vita að ég er sá sem rannsakar hjörtu og huga, og ég mun endurgjalda hverjum og einum samkvæmt verkum ykkar.
 
 ## Opinberun 2:24
 En nú segi ég við ykkur hina í Þýatíru, við ykkur sem ekki haldið kenningu hennar og hafið ekki lært það sem sumir kalla djúpu leyndardóma Satans, ég mun ekki leggja á ykkur neina aðra byrði,

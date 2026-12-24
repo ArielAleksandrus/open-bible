@@ -76,7 +76,7 @@ En ég hafði áhyggjur af heilögu nafni mínu, sem hús Ísraels hafði vanhel
 Ég mun stökkva hreinu vatni yfir yður, og þér munuð verða hreinir; ég mun hreinsa yður frá öllum yðar óhreinleika og frá öllum yðar skurðgoðum.
 
 ## Esekíel 36:26
-Ég mun veita yður endurnýjað hjarta og innræta ferskan anda í yður; ég mun taka burt yðar ósveigjanlega hjarta og gefa yður viðbragðshjarta.
+Ég mun gefa yður nýtt hjarta og setja nýjan anda innan í yður; ég mun taka burt steinhjarta yðar og gefa yður hjarta af holdi.
 
 ## Esekíel 36:27
 Og ég mun setja anda minn í yður og láta yður fylgja fyrirmælum mínum og vera vandvirk að halda lög mín.

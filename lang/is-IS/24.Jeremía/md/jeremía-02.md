@@ -58,7 +58,7 @@ Hvers vegna fara til Egyptalands til að drekka vatn Nílar? Og hvers vegna fara
 Ógæfa þín mun leiðrétta þig, og fráhvarf þitt mun ávíta þig. Hugleiddu þá og skildu hversu illt og beiskt það er fyrir þig að yfirgefa Drottin Guð þinn og hafa enga lotningu fyrir mér,“ segir Drottinn, Guð hersveitanna.
 
 ## Jeremía 2:20
-„Löngu síðan braust þú af þér ok þitt og sleit af þér böndin; þú sagðir, ‘Ég mun ekki þjóna þér!’ Sannarlega, á hverjum háum hæð og undir hverju útbreiddu tré lagðir þú þig niður sem ótrú.
+„Löngu síðan braust þú af þér ok þitt og sleit af þér böndin; þú sagðir, ‘Ég mun ekki þjóna þér!’ Sannarlega, á hverri hárri hæð og undir hverju útbreiddu tré lagðir þú þig niður sem skækja.
 
 ## Jeremía 2:21
 Ég hafði gróðursett þig eins og úrvals vínvið, fullkomlega trúfast fræ. Hvernig breyttist þú þá í spilltan, villtan vínvið gegn mér?

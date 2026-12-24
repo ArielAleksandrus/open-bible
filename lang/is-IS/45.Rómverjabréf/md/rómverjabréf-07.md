@@ -73,4 +73,4 @@ en ég sé annað lögmál í verki í mér, sem berst gegn lögmáli hugar mín
 Hversu kvalinn maður ég er! Hver mun frelsa mig frá þessum líkama sem er háður dauðanum?
 
 ## Rómverjabréfið 7:25
-Guði sé þakkir, sem frelsar mig fyrir Jesú Krist, Drottin vorn! Svo þá, ég sjálfur í huga mínum er þræll lögmáls Guðs, en í holdi mínu þræll lögmáls syndarinnar.
+Guði séu þakkir í gegnum Jesú Krist, Drottin vorn! Svo þá, ég sjálfur í huga mínum er þræll lögmáls Guðs, en í holdi mínu þræll lögmáls syndarinnar.

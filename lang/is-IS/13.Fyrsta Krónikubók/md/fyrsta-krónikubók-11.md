@@ -173,7 +173,7 @@ Og hann sagði:
 
 ## 1 Kroníkubók 11:20
 
-Hvað Absaí bróður Jóabs varðar, þá var hann höfðingi hinna þrjátíu.
+Hvað Abísaí bróður Jóabs varðar, þá var hann höfðingi hinna þrjátíu.
 
 > Hann beitti spjóti sínu gegn þrjú hundruð og drap þá,  
 > og hann hafði nafn sem jafnaðist á við hina þrjá.

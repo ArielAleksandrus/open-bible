@@ -2,7 +2,7 @@
 
 ## Rómverjabréfið 1:1
 
-Páll, trúr fylgjandi Krists Jesú, skipaður postuli, útnefndur fyrir fagnaðarerindi Guðs—
+Páll, þjónn Krists Jesú, skipaður postuli, útnefndur fyrir fagnaðarerindi Guðs—
 
 ## Rómverjabréfið 1:2
 

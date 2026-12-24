@@ -84,7 +84,7 @@ En sumir þeirra, menn frá Kýpur og Kýrene, fóru til Antíokkíu og byrjuðu
 
 ## Postulasagan 11:21
 
-Leiðsögn Drottins var með þeim, og mikill fjöldi fólks trúði og sneri sér til Drottins.
+Hönd Drottins var með þeim, og mikill fjöldi fólks trúði og sneri sér til Drottins.
 
 ## Postulasagan 11:22
 

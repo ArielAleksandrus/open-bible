@@ -181,7 +181,7 @@ Svo er það með upprisu dauðra. Líkami er sáður forgengilegur, hann er rei
 
 ## 1. Korintubréf 15:45
 
-Eins og það er skrifað: „Fyrsti maðurinn, Adam, varð lifandi.“ og síðasti Adam varð lífgefandi andi.
+Eins og það er skrifað: „Fyrsti maðurinn, Adam, varð lifandi sál“; síðasti Adam varð lífgefandi andi.
 
 ## 1. Korintubréf 15:46
 

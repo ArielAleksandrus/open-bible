@@ -37,10 +37,10 @@ og maður hennar heyrir það og þegir, þá verða öll heit hennar gild.
 En ef maður hennar ógildir þau þegar hann heyrir þau, þá eru þau ekki bindandi. Drottinn mun leysa hana.
 
 ## Fjórða Mósebók 30:13
-Maður hennar getur staðfest eða ógilt sérhvert heit eða eið sem hún gerir.
+Maður hennar getur staðfest eða ógilt sérhvert heit eða eið sem hún gerir til að afneita sjálfri sér.
 
 ## Fjórða Mósebók 30:14
-Ef hann þegir dag eftir dag, staðfestir hann öll heit hennar og loforð.
+Ef hann þegir dag eftir dag, staðfestir hann öll heit hennar og loforð. Hann hefur staðfest þau, því að hann sagði ekkert við hana á þeim degi sem hann heyrði um þau.
 
 ## Fjórða Mósebók 30:15
 En ef hann ógildir þau síðar, ber hann ábyrgð á sekt hennar.

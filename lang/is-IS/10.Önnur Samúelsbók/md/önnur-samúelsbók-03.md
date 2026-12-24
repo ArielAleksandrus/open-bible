@@ -214,7 +214,7 @@ Og konungurinn söng sorgarsöng fyrir Abner og sagði,
 
 ## 2. Samúelsbók 3:35
 
-Þá kom allt fólkið til að veita Davíð mat í sorg sinni,  
+Þá kom allt fólkið til að veita Davíð mat í sorg hans meðan enn var dagur,  
 en Davíð sór og sagði,  
 "Megi Guð gera svo við mig, og meira til,  
 ef ég smakka brauð eða neitt annað áður en sólin gengur niður."

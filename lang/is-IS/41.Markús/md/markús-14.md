@@ -96,7 +96,7 @@ Mannssonurinn fer eins og um hann er ritað. En vei þeim manni sem svíkur Mann
 
 ## Markús 14:22
 
-Meðan þeir voru að borða, tók Jesús brauð, og þegar hann hafði gefið þakkir, braut hann það og gaf lærisveinum sínum, og sagði: „Takið það; þetta táknar líkama minn.“
+Meðan þeir voru að borða, tók Jesús brauð, og þegar hann hafði gefið þakkir, braut hann það og gaf lærisveinum sínum, og sagði: „Takið það; þetta er líkami minn.“
 
 ## Markús 14:23
 
@@ -104,7 +104,7 @@ Síðan tók hann bikar, og eftir að hafa gefið þakkir, bauð hann þeim hann
 
 ## Markús 14:24
 
-„Þetta táknar blóð mitt sáttmálans, sem úthellt er fyrir marga,“ sagði hann við þá.
+„Þetta er blóð mitt, blóð sáttmálans, sem úthellt er fyrir marga,“ sagði hann við þá.
 
 ## Markús 14:25
 
@@ -205,7 +205,7 @@ Mennirnir gripu Jesú og tóku hann í varðhald.
 
 ## Markús 14:47
 
-Þá dró einn af þeim sem stóðu nálægt sverð sitt og sló þjón æðsta prestsins, svo eyra hans skaðaðist.
+Þá dró einn af þeim sem stóðu nálægt sverð sitt, sló þjón æðsta prestsins og hjó af honum eyrað.
 
 ## Markús 14:48
 
@@ -227,7 +227,7 @@ Ungur maður, klæddur aðeins í línflík, fylgdi Jesú. Þegar þeir gripu ha
 
 ## Markús 14:52
 
-flúði hann án flíkar sinnar, skildi hana eftir.
+flúði hann nakinn og skildi flík sína eftir.
 
 ---
 

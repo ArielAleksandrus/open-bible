@@ -86,7 +86,7 @@ Nei, heldur segi ég að það sem heiðingjarnir fórna, fórna þeir illum ön
 
 ## Fyrra Korintubréf 10:22
 
-Eða ætlum við að ögra þolinmæði Drottins? Vissulega erum við ekki sterkari en hann.
+Eða ætlum við að vekja afbrýði Drottins? Erum við sterkari en hann?
 
 ## Fyrra Korintubréf 10:23
 

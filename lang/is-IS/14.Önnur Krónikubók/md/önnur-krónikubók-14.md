@@ -86,4 +86,4 @@ Asa og fólkið sem var með honum elti þá allt til Gerar; og svo margir Eþí
 
 ## 2 Kroníkubók 14:15
 
-Þeir slógu einnig þá sem áttu búfénað, og þeir tóku með sér mikinn fjölda kinda og úlfalda. Síðan sneru þeir aftur til Jerúsalem.
+Þeir réðust einnig á tjöld þeirra sem áttu búfénað, og þeir tóku með sér mikinn fjölda kinda og úlfalda. Síðan sneru þeir aftur til Jerúsalem.

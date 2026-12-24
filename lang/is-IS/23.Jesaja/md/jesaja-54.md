@@ -37,7 +37,7 @@ Drottinn hefur kallað þig aftur eins og konu yfirgefna og harmandi í anda, ei
 Ég mun gera víggirðingar þínar úr rúbínum, hlið þín úr kristalli og alla veggi þína úr dýrmætum steinum.
 
 ## Jesaja 54:13
-Öll börn þín munu vera leidd af Drottni, og friður þeirra mun vera mikill.
+Öll börn þín munu verða frædd af Drottni, og friður þeirra mun vera mikill.
 
 ## Jesaja 54:14
 Í réttlæti munt þú verða staðfest; þú munt vera langt frá kúgun, og þú munt ekki óttast; skelfing verður langt í burtu; hún mun ekki koma nálægt þér.

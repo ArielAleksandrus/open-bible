@@ -148,7 +148,7 @@ Jesús sagði við þá: „Sannlega, sannlega segi ég yður, það var ekki M�
 
 ## Jóhannes 6:35
 
-Jesús sagði við þá: „Ég er brauð lífsins. Sá sem kemur til mín og trúir á mig, mun aldrei hungra, né mun hann nokkru sinni þyrsta.
+Jesús sagði við þá: „Ég er brauð lífsins. Þann sem kemur til mín mun aldrei hungra, og þann sem trúir á mig mun aldrei þyrsta.
 
 ## Jóhannes 6:36
 

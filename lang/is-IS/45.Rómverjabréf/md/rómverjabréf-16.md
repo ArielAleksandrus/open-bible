@@ -78,7 +78,7 @@ Hlýðni ykkar er öllum kunn, og ég gleðst yfir ykkur; en ég vil að þið s
 
 ## Rómverjabréfið 16:20
 
-Guð friðarins mun brátt setja Satan undir fætur ykkar. Náð Drottins okkar Jesú sé með ykkur.
+Guð friðarins mun brátt mola Satan undir fótum ykkar. Náð Drottins okkar Jesú sé með ykkur.
 
 ## Rómverjabréfið 16:21
 
@@ -106,4 +106,4 @@ en nú opinberaður og gerður kunnur í gegnum spámannleg rit með skipun eil�
 
 ## Rómverjabréfið 16:27
 
-Honum einum sanna Guði, vitrum og verðugum dýrðar um aldur í gegnum Jesú Krist. Amen.
+Hinum eina vitra Guði sé dýrð um aldur í gegnum Jesú Krist. Amen.

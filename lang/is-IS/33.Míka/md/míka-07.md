@@ -38,9 +38,9 @@
 
 ## Míka 7:6
 
-> Að setja son á móti föður sínum,  
-> dóttur á móti móður sinni,  
-> og tengdadóttur á móti tengdamóður sinni;  
+> Því að sonur vanvirðir föður sinn,  
+> dóttir rís gegn móður sinni,  
+> og tengdadóttir gegn tengdamóður sinni;  
 > Óvinir manns eru heimilisfólk hans.
 
 ## Míka 7:7

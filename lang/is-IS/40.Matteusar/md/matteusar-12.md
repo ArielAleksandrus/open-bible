@@ -30,7 +30,7 @@ Ef þið hefðuð skilið hvað þetta merkir: ‘Mér er annt um miskunn, ekki 
 
 ## Matteus 12:8
 
-Því Mannssonurinn hefur vald yfir hvíldardeginum.“
+Því Mannssonurinn er Drottinn hvíldardagsins.“
 
 ---
 
@@ -76,8 +76,8 @@ og hann varaði þá við að segja ekki frá hver hann væri.
 
 > „Sjá, þjónn minn sem ég hef útvalið,
 > hinn elskaði sem sál mín hefur velþóknun á;
-> ég hef lagt anda minn yfir hann,
-> hann mun flytja réttlæti til þjóðanna.
+> ég mun leggja anda minn yfir hann,
+> og hann mun boða þjóðunum réttlæti.
 
 ## Matteus 12:19
 

@@ -126,7 +126,7 @@ svo að öll konungsríki jarðarinnar megi vita að þú einn, Drottinn, ert Gu
 
 ## 2. Konungabók 19:22
 
-> Gegn hverjum hefur þú hafið rödd þína og lyft augum þínum í hroka?  
+> Hvern hefur þú spottað og lastað? Gegn hverjum hefur þú hafið rödd þína og lyft augum þínum í hroka?  
 > Gegn hinum heilaga Ísraels!
 
 ## 2. Konungabók 19:23
