@@ -2,10 +2,7 @@
 
 ## Psaume 113:1
 
-> Louez le Seigneur !
-
----
-
+> Louez le Seigneur !  
 > Louez, vous serviteurs du Seigneur,  
 > Louez le nom du Seigneur.
 

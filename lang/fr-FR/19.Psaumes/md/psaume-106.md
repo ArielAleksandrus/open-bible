@@ -2,10 +2,7 @@
 
 ## Psaume 106:1
 
-> Louez le Seigneur !
-
----
-
+> Louez le Seigneur !  
 > Rendez grâce au Seigneur, car Il est bon ;  
 > Car Sa miséricorde est éternelle.
 

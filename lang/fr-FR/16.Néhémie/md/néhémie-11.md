@@ -15,9 +15,6 @@ Voici les chefs des provinces qui s'installèrent à Jérusalem. Dans les villes
 ## Néhémie 11:4
 
 Certains des fils de Juda et de Benjamin résidaient à Jérusalem.
-
----
-
 Parmi les fils de Juda :
 
 > Athaïa fils d'Uzziah, fils de Zacharie, fils d'Amaria, fils de Shephathia, fils de Mahalalel, de la lignée de Pérets ;

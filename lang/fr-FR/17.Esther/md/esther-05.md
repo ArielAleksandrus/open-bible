@@ -43,9 +43,6 @@ Haman sortit ce jour-là joyeux et le cœur content. Mais lorsqu'il vit Mardoch�
 ## Esther 5:10
 
 Néanmoins, Haman se retint et rentra chez lui.
-
----
-
 Il convoqua ses amis et Zéresh, sa femme,
 
 ## Esther 5:11

@@ -10,18 +10,12 @@
 ## Psaume 101:2
 
 > Je m'efforcerai de suivre le chemin de l'intégrité.  
-> Quand viendras-Tu à moi ?
-
----
-
+> Quand viendras-Tu à moi ?  
 > Je marcherai dans les salles de ma maison avec un cœur sincère.
 
 ## Psaume 101:3
 
-> Je ne placerai rien de vain devant mes yeux ;
-
----
-
+> Je ne placerai rien de vain devant mes yeux ;  
 > Je méprise les actes de ceux qui s'égarent ;  
 > Cela ne s'attachera pas à moi.
 

@@ -90,7 +90,7 @@ Tout cela arriva afin que s'accomplisse ce que le Seigneur avait annoncé par le
 
 ## Matthieu 1:23
 
-« Voici, la jeune vierge sera enceinte et enfantera un fils, et on l'appellera Emmanuel, » ce qui signifie « Dieu avec nous. »
+« Voici, la vierge sera enceinte et enfantera un fils, et on l'appellera Emmanuel, » ce qui signifie « Dieu avec nous. »
 
 ## Matthieu 1:24
 

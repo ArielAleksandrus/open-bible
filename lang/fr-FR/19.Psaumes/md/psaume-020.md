@@ -29,10 +29,7 @@
 ## Psaume 20:5
 
 > Nous chanterons de joie pour ta victoire,  
-> Et au nom de notre Dieu nous dresserons nos bannières.
-
----
-
+> Et au nom de notre Dieu nous dresserons nos bannières.  
 > Que le Seigneur accomplisse toutes tes demandes.
 
 ---

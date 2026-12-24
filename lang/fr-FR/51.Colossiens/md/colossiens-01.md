@@ -43,7 +43,7 @@ Car il nous a délivrés de la domination des ténèbres et nous a transférés 
 en qui nous avons la rédemption, le pardon des péchés.
 
 ## Colossiens 1:15
-Le Fils reflète le Dieu invisible, le premier-né de toute la création.
+Le Fils est l'image du Dieu invisible, le premier-né de toute la création.
 
 ## Colossiens 1:16
 Car en lui toutes choses ont été créées : choses dans le ciel et sur la terre, visibles et invisibles, trônes ou dominations ou autorités ou pouvoirs ; toutes choses ont été créées par lui et pour lui.

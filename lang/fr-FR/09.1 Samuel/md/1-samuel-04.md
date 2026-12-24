@@ -2,10 +2,7 @@
 
 ## 1 Samuel 4:1
 
-Et la parole de Samuel fut répandue dans tout Israël.
-
----
-
+Et la parole de Samuel fut répandue dans tout Israël.  
 Alors les Israélites sortirent pour combattre les Philistins. Ils campèrent à Ében-Ézer, et les Philistins établirent leur camp à Aphek.
 
 ## 1 Samuel 4:2
