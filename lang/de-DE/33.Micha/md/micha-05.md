@@ -9,9 +9,9 @@
 
 ## Micha 5:2
 
-> „Und du, Bethlehem, im Land Juda,  
-> bist keineswegs die geringste unter den Fürsten Judas;  
-> denn aus dir wird ein Herrscher hervorgehen, der mein Volk Israel weiden wird.  
+> „Du aber, Bethlehem Ephrata,  
+> klein unter den Sippen Judas,  
+> aus dir wird mir der hervorgehen, der über Israel herrschen wird.  
 > Seine Zeiten des Hervortretens sind von langer Zeit her,  
 > Aus den Tagen der Ewigkeit.“
 

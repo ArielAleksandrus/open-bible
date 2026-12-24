@@ -2,10 +2,7 @@
 
 ## 1. Samuel 4:1
 
-Und das Wort Samuels erging an ganz Israel.
-
----
-
+Und das Wort Samuels erging an ganz Israel.  
 Nun zogen die Israeliten aus, um gegen die Philister zu kämpfen. Sie lagerten bei Eben-Eser, und die Philister lagerten bei Aphek.
 
 ## 1. Samuel 4:2

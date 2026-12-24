@@ -43,7 +43,7 @@ Denn er hat uns aus der Herrschaft der Finsternis gerettet und uns in das Reich 
 in dem wir die Erlösung haben, die Vergebung der Sünden.
 
 ## Kolosser 1:15
-Der Sohn spiegelt den unsichtbaren Gott wider, der Erstgeborene über die ganze Schöpfung.
+Der Sohn ist das Bild des unsichtbaren Gottes, der Erstgeborene über die ganze Schöpfung.
 
 ## Kolosser 1:16
 Denn in ihm wurde alles geschaffen: Dinge im Himmel und auf Erden, Sichtbares und Unsichtbares, seien es Throne oder Herrschaften oder Mächte oder Gewalten; alles ist durch ihn und für ihn geschaffen.
