@@ -82,7 +82,7 @@ Herra ajoi pois meidän edestämme kaikki kansat, mukaan lukien amorilaiset, jot
 
 ## Joosua 24:19
 
-Joosua sanoi kansalle: "Te saatatte löytää vaikeaksi palvella Herraa. Hän on pyhä Jumala; Hän on kiivas Jumala. Hän ei jätä huomioimatta teidän kapinointianne ja syntejänne.
+Joosua sanoi kansalle: "Te ette pysty palvelemaan Herraa. Hän on pyhä Jumala; Hän on kiivas Jumala. Hän ei jätä huomioimatta teidän kapinointianne ja syntejänne.
 
 ## Joosua 24:20
 

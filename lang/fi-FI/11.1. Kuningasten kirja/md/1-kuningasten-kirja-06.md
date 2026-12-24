@@ -63,7 +63,7 @@ ja ne kiinnitettiin temppeliin setripuiden kanssa.
 
 ## 1 Kuninkaiden kirja 6:11
 
-Sitten Herra tuli Salomon luo sanoen,
+Sitten Herran sana tuli Salomolle sanoen,
 
 ## 1 Kuninkaiden kirja 6:12
 

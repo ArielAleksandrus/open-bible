@@ -92,7 +92,7 @@ opettaakseni sinulle totta ja luotettavia sanoja, jotta voisit antaa oikean vast
 
 ## Sananlaskut 22:23
 
-sillä Herra ajaa heidän asiaansa ja tuo oikeuden.
+sillä Herra ajaa heidän asiaansa ja ryöstää ne, jotka ryöstävät heitä.
 
 ---
 

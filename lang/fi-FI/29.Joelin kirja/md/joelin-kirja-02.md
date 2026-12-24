@@ -148,7 +148,7 @@ Herra vastasi kansalleen:
 
 ## Joel 2:21
 
-> Älä pelkää, Juudan maa;
+> Älä pelkää, sinä maa;
 > iloitse ja riemuitse,
 > sillä Herra on tehnyt suuria!
 

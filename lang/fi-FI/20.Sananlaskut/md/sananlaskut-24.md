@@ -72,7 +72,7 @@ sillä vaikka vanhurskas kaatuisi seitsemän kertaa, hän nousee jälleen, mutta
 
 ## Sananlaskut 24:18
 
-ettei Herra huomaisi ja kääntäisi huomiotaan pois hänestä.
+ettei Herra huomaisi ja paheksuisi sitä ja kääntäisi vihaansa pois hänestä.
 
 ## Sananlaskut 24:19
 

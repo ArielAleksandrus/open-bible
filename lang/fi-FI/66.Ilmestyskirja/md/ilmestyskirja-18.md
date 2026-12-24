@@ -72,7 +72,7 @@ kultaa, hopeaa, jalokiviä ja helmiä; hienoa pellavaa, purppuraa, silkkiä ja h
 
 ## Ilmestyskirja 18:13
 
-aromaattisia mausteita, hajusteita ja suitsukkeita; viiniä, oliiviöljyä, hienoa jauhoa ja vehnää; karjaa ja vaunuja, ja ihmisiä, joita kaupataan orjina.
+kanelia, maustetta, suitsuketta, mirhaa ja olibaania; viiniä, oliiviöljyä, hienoa jauhoa ja vehnää; karjaa, lampaita, hevosia ja vaunuja; ja orjien ruumiita ja sieluja.
 
 ## Ilmestyskirja 18:14
 

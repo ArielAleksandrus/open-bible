@@ -10,7 +10,7 @@ Heidän vieressään Jerikon miehet rakensivat viereisen osan, ja Zakkur, Imrin 
 Hassenaahin pojat rakensivat uudelleen Kalaportin, asettaen sen palkit ja asentaen sen ovet, salvat ja teljet.
 
 ## Nehemia 3:4
-Heidän vieressään korjauksia teki Meremot, Urjan poika, Hakkosin poika. Hänen vieressään korjauksia teki Mesullam, Berekjan poika, Mesesabelin poika, ja hänen vieressään korjauksia teki Baana, Saadokin poika.
+Heidän vieressään korjauksia teki Meremot, Urjan poika, Hakkosin poika. Hänen vieressään korjauksia teki Mesullam, Berekjan poika, Mesesabelin poika, ja hänen vieressään korjauksia teki Saadok, Baanan poika.
 
 ## Nehemia 3:5
 Tekoalaiset korjasivat seuraavan osan, vaikka heidän ylimyksensä eivät tukeneet työnjohtajiensa työtä.

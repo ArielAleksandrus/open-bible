@@ -68,7 +68,7 @@ Daavid otti paljon pronssia,
 
 ## 1. Aikakirja 18:9
 
-Kun Tou kuuli Daavidin voitosta Hadadezerin, Soban kuninkaan, koko armeijasta,
+Kun Hamatin kuningas Tou kuuli Daavidin voitosta Hadadezerin, Soban kuninkaan, koko armeijasta,
 
 ---
 

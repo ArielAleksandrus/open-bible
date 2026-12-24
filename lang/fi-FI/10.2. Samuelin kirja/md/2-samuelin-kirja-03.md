@@ -214,7 +214,7 @@ Ja kuningas lauloi surulaulun Abnerille ja sanoi,
 
 ## 2. Samuel 3:35
 
-Sitten kaikki ihmiset tulivat tarjoamaan ruokaa Daavidille hänen ahdistuksessaan,  
+Sitten kaikki ihmiset tulivat tarjoamaan ruokaa Daavidille hänen ahdistuksessaan, kun vielä oli päivä,  
 mutta Daavid vannoi, sanoen,  
 "Jumala tehköön niin minulle ja enemmänkin,  
 jos maistan leipää tai mitään muuta ennen kuin aurinko laskee."

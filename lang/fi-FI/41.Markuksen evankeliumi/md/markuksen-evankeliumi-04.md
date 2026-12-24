@@ -66,7 +66,7 @@ Kylväjä kylvää sanan.
 
 ## Markus 4:15
 
-Jotkut ovat kuin siemen tien ohella, johon sana kylvetään. Heti kun he kuulevat sen, vastustaja tulee ja vie pois sanan, joka on kylvetty heihin.
+Jotkut ovat kuin siemen tien ohella, johon sana kylvetään. Heti kun he kuulevat sen, Saatana tulee ja vie pois sanan, joka on kylvetty heihin.
 
 ## Markus 4:16
 

@@ -7,7 +7,7 @@ Paavali, Jumalan palvelija ja Jeesuksen Kristuksen apostoli, Jumalan valittujen 
 iankaikkisen elämän toivossa, jonka Jumala, joka ei valehtele, on luvannut kauan sitten,
 
 ## Titus 1:3
-ja nyt oikeaan aikaan on ilmoittanut julistuksen kautta, joka on uskottu minulle Jumalan, meidän Vapahtajamme, käskystä,
+ja nyt oikeaan aikaan on ilmoittanut sanansa julistuksen kautta, joka on uskottu minulle Jumalan, meidän Vapahtajamme, käskystä,
 
 ## Titus 1:4
 Titukselle, todelliselle pojalleni yhteisessä uskossamme: Armo ja rauha Jumalalta, Isältä, ja Kristukselta Jeesukselta, meidän Vapahtajaltamme.

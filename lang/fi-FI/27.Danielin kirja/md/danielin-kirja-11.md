@@ -78,7 +78,7 @@ Tämän jälkeen hän kääntyy takaisin oman maansa linnoituksiin, mutta kompas
 
 ## Daniel 11:20
 
-Hänen seuraajansa lähettää virkamiehen keräämään veroja kuninkaallisen loiston ylläpitämiseksi. Muutaman vuoden kuluttua hän kuitenkin tuhoutuu, mutta ei vihassa eikä taistelussa.
+Hänen seuraajansa lähettää virkamiehen keräämään veroja kuninkaallisen loiston ylläpitämiseksi. Muutaman päivän kuluessa hän kuitenkin tuhoutuu, mutta ei vihassa eikä taistelussa.
 
 ## Daniel 11:21
 
@@ -118,7 +118,7 @@ Määrätyllä ajalla hän hyökkää jälleen etelään, mutta tällä kertaa l
 
 ## Daniel 11:30
 
-Länsialueiden laivat vastustavat häntä, ja hän menettää rohkeutensa. Sitten hän kääntyy takaisin ja purkaa raivonsa pyhää liittoa vastaan. Hän palaa ja osoittaa suosiota niille, jotka hylkäävät pyhän liiton.
+Kittimin laivat vastustavat häntä, ja hän menettää rohkeutensa. Sitten hän kääntyy takaisin ja purkaa raivonsa pyhää liittoa vastaan. Hän palaa ja osoittaa suosiota niille, jotka hylkäävät pyhän liiton.
 
 ## Daniel 11:31
 

@@ -25,7 +25,7 @@ Jos joku tavataan sieppaamassa israelilaista veljeään ja kohtelemassa häntä 
 Ole hyvin varovainen saastuttavien ihotautien tapauksissa ja tee tarkalleen niin kuin leeviläispapit opettavat sinua. Noudata tarkasti sitä, mitä olen heille käskenyt.
 
 ## 5. Mooseksen kirja 24:9
-Muista, mitä tapahtui Mirjamille Herran, sinun Jumalasi, johdattaessa teitä pois Egyptistä.
+Muista, mitä Herra, sinun Jumalasi, teki Mirjamille matkallanne pois Egyptistä.
 
 ## 5. Mooseksen kirja 24:10
 Kun annat lainaa naapurillesi, älä mene hänen taloonsa ottamaan panttia.

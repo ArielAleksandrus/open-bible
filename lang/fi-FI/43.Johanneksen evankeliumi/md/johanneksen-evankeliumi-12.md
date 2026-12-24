@@ -110,7 +110,7 @@ Totisesti, totisesti minä sanon teille: ellei vehnänjyvä putoa maahan ja kuol
 
 ## Johannes 12:25
 
-Jokainen, joka rakastaa elämäänsä, kadottaa sen, mutta jokainen, joka halveksii elämäänsä tässä maailmassa, säilyttää sen iankaikkiseen elämään.
+Jokainen, joka rakastaa elämäänsä, kadottaa sen, mutta jokainen, joka vihaa elämäänsä tässä maailmassa, säilyttää sen iankaikkiseen elämään.
 
 ## Johannes 12:26
 

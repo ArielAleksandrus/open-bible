@@ -70,7 +70,7 @@ Salomo sanoi Jumalalle,
 
 ## 2. Aikakirja 1:9
 
-> Ja nyt, Herra Jumala, lupauksesi isälleni Daavidille on täyttynyt,  
+> Ja nyt, Herra Jumala, täyttyköön lupauksesi isälleni Daavidille,  
 > sillä sinä olet tehnyt minut kuninkaaksi kansalle, jota on yhtä paljon kuin maan tomua.
 
 ---

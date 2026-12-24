@@ -78,7 +78,7 @@ Täyttynyt kaipuu on sielulle suloinen, mutta tyhmät inhoavat pahasta luopumist
 
 ## Sananlaskut 13:20
 
-Pidä seuraa viisaiden kanssa ja tule viisaaksi, sillä tyhmien kumppani kärsii vahinkoa.
+Pidä seuraa viisaiden kanssa ja tule viisaaksi, mutta tyhmien kumppani kärsii vahinkoa.
 
 ## Sananlaskut 13:21
 

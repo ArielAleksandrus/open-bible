@@ -277,7 +277,7 @@ ja kaikki heidän asutuksensa, jotka olivat näiden kaupunkien ympärillä aina 
 
 ## 1. Aikakirja 4:34
 
-Mesobab, Jamlek ja Josa, Amasjan isä,
+Mesobab, Jamlek ja Josa, Amasjan poika,
 
 ## 1. Aikakirja 4:35
 
@@ -289,7 +289,7 @@ ja Eljoenai, Jaakoba, Jesohaja, Asaja, Adiel, Jesimiel ja Benaja,
 
 ## 1. Aikakirja 4:37
 
-ja Sisa, joka oli Sifin poika, joka oli Allonin, joka oli Jedajan, joka oli Simrin, joka oli Semajan —
+ja Sisa, Sifin poika, Allonin poika, Jedajan poika, Simrin poika, Semajan poika —
 
 ---
 

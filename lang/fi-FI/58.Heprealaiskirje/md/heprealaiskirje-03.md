@@ -79,7 +79,7 @@ Ja keihin Jumala oli tyytymätön neljänkymmenen vuoden ajan? Eivätkö he olle
 
 ## Heprealaiskirje 3:18
 
-Ja kenelle hän julisti, etteivät he pääse hänen lepopaikkaansa, ellei niille, jotka olivat tottelemattomia?
+Ja kenelle hän vannoi, etteivät he pääse hänen lepopaikkaansa, ellei niille, jotka olivat tottelemattomia?
 
 ## Heprealaiskirje 3:19
 

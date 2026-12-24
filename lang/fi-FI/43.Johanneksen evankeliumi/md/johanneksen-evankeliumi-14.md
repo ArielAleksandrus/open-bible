@@ -62,7 +62,7 @@ Jos pyydätte minulta mitä tahansa minun nimessäni, minä sen täytän.
 
 ## Johannes 14:15
 
-“Sillä jos rakastatte minua, noudatatte minun käskyjäni.
+“Jos rakastatte minua, noudatatte minun käskyjäni.
 
 ## Johannes 14:16
 
@@ -74,7 +74,7 @@ totuuden Hengen. Maailma ei voi häntä hyväksyä, koska se ei näe häntä eik
 
 ## Johannes 14:18
 
-En jätä teitä yksin ilman huolenpitoa; tulen luoksenne.
+En jätä teitä orvoiksi; tulen luoksenne.
 
 ## Johannes 14:19
 

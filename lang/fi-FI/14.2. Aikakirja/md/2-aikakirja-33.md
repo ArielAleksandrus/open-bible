@@ -53,7 +53,7 @@ Niin Herra puhui Manasselle ja hänen kansalleen, mutta he eivät kuunnelleet.
 
 ## 2. Aikakirja 33:11
 
-Tämän seurauksena Herra antoi Assyrian kuninkaan armeijan päälliköiden tulla heidän kimppuunsa,  
+Tämän seurauksena Herra toi Assyrian kuninkaan armeijan päälliköt heidän kimppuunsa,  
 ja he vangitsivat Manassen koukuilla, sitoivat hänet pronssikahleilla ja veivät hänet Babyloniin.
 
 ## 2. Aikakirja 33:12

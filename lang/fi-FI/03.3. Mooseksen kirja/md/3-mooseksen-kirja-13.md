@@ -2,7 +2,7 @@
 
 ## 3. Mooseksen kirja 13:1
 
-Herra puhui Moosekselle sanoen:
+Herra puhui Moosekselle ja Aaronille sanoen:
 
 ## 3. Mooseksen kirja 13:2
 

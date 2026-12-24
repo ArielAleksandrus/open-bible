@@ -74,7 +74,7 @@ He tekivät liiton etsiäkseen isiensä Herraa Jumalaa kaikesta sydämestään j
 
 ## 2. Aikakirja 15:13
 
-ja ne, jotka eivät etsineet Israelin Herraa Jumalaa, kohtasivat ankaria seurauksia, riippumatta heidän asemastaan tai sukupuolestaan.
+ja ne, jotka eivät etsineet Israelin Herraa Jumalaa, oli surmattava, olivatpa he pieniä tai suuria, miehiä tai naisia.
 
 ---
 

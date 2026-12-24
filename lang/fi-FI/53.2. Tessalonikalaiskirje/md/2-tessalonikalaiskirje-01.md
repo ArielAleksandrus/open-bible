@@ -3,7 +3,7 @@
 ## 2. Tessalonikalaiskirje 1:1
 
 Paavalilta, Silvanukselta ja Timoteukselta,  
-Thessalonikalaisten seurakunnalle, Jumalan, meidän Isämme, ja Herran Jeesuksen Kristuksen nimessä:
+Thessalonikalaisten seurakunnalle, joka on Jumalassa, meidän Isässämme, ja Herrassa Jeesuksessa Kristuksessa:
 
 ## 2. Tessalonikalaiskirje 1:2
 

@@ -106,7 +106,7 @@ ja järjesti pidot kaikille palvelijoilleen.
 
 ## 1. Kuningasten kirja 3:16
 
-Sen jälkeen kaksi naista, jotka olivat tunnettuja ammatistaan, tuli kuninkaan luo ja seisoivat hänen edessään.
+Sen jälkeen kaksi naista, jotka olivat prostituoituja, tulivat kuninkaan luo ja seisoivat hänen edessään.
 
 ## 1. Kuningasten kirja 3:17
 

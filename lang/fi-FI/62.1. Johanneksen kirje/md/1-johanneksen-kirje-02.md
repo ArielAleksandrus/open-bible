@@ -54,8 +54,6 @@ Mutta joka vihaa veljeään tai sisartaan, on pimeydessä ja vaeltaa pimeydessä
 > Kirjoitan teille, isät,  
 > koska te tunnette hänet, joka on ollut alusta asti.  
 > Kirjoitan teille, nuorukaiset,  
-> koska te olette voittaneet pahan.  
-> Olen kirjoittanut teille, nuorukaiset,  
 > koska te olette voittaneet pahan.
 
 ## 1. Johanneksen kirje 2:14

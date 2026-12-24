@@ -10,7 +10,7 @@ Kiitän teitä siitä, että muistatte minua kaikessa ja pidätte kiinni perinte
 
 ## 1. Korinttilaiskirje 11:3
 
-Haluan teidän ymmärtävän, että Kristus on jokaisen miehen johtaja, mies on naisen johtaja, ja Jumala on Kristuksen johtaja.
+Haluan teidän ymmärtävän, että Kristus on jokaisen miehen pää, mies on naisen pää, ja Jumala on Kristuksen pää.
 
 ## 1. Korinttilaiskirje 11:4
 

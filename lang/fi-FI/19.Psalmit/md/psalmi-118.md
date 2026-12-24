@@ -142,7 +142,7 @@
 
 ## Psalmi 118:26
 
-> Onnellinen on se, joka tulee Herran nimessä;  
+> Siunattu olkoon hän, joka tulee Herran nimessä;  
 > Me siunaamme teitä Herran huoneesta.
 
 ## Psalmi 118:27

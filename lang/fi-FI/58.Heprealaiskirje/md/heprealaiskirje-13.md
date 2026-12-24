@@ -43,7 +43,7 @@ Jeesus Kristus on sama eilen, tänään ja iankaikkisesti.
 
 ## Heprealaiskirje 13:10
 
-Meillä on pyhä paikka, josta ne, jotka palvelevat majaa, eivät saa syödä.
+Meillä on alttari, josta ne, jotka palvelevat majaa, eivät saa syödä.
 
 ## Heprealaiskirje 13:11
 
@@ -71,7 +71,7 @@ Hänen kauttaan uhratkaamme siis alati Jumalalle kiitoksen uhria, se on niiden h
 
 ## Heprealaiskirje 13:17
 
-Olkaa kuuliaisia johtajillenne ja totelkaa heitä, sillä he valvovat teidän sielujanne kuin ne, joiden on tehtävä siitä tili. Tehkää se ilolla eikä huokaillen, sillä siitä ei olisi teille hyötyä.
+Olkaa kuuliaisia johtajillenne ja totelkaa heitä, sillä he valvovat teidän sielujanne kuin ne, joiden on tehtävä siitä tili. Tehkööt he sen ilolla eikä huokaillen, sillä siitä ei olisi teille hyötyä.
 
 ## Heprealaiskirje 13:18
 

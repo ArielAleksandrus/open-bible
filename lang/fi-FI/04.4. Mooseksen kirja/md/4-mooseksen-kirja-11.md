@@ -76,7 +76,7 @@ Mooses meni ulos ja kertoi kansalle, mitä Herra oli sanonut. Hän kokosi seitse
 Sitten Herra laskeutui pilvessä ja puhui hänelle, ja otti osan Hengestä, joka oli hänessä, ja antoi sen seitsemällekymmenelle vanhimmalle. Kun Henki laskeutui heidän päälleen, he profetoivat, mutta eivät tehneet sitä enää uudelleen.
 
 ## Numeri 11:26
-Kuitenkin kaksi miestä oli jäänyt leiriin; toisen nimi oli Eldad ja toisen Medad. Henki laskeutui myös heidän päälleen, ja he profetoivat leirissä.
+Kuitenkin kaksi miestä oli jäänyt leiriin; toisen nimi oli Eldad ja toisen Medad. Henki laskeutui myös heidän päälleen. He olivat luetteloitujen joukossa, mutta eivät olleet menneet teltalle, ja he profetoivat leirissä.
 
 ## Numeri 11:27
 Nuori mies juoksi kiireesti Mooseksen luo ja kertoi hänelle: "Eldad ja Medad profetoivat leirissä."

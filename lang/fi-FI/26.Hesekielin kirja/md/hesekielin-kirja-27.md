@@ -30,8 +30,8 @@ Sano Tyyrolle, joka istuu meren portilla, kansojen kauppias monille rannoille: '
 
 > Basanin tammista
 > he tekivät airot;
-> kansiasi koristeltiin norsunluulla puksipuusta
-> Kyproksen rannoilta.
+> kantesi, joka oli puksipuuta Kyproksen rannoilta,
+> koristeltiin norsunluulla.
 
 ## Hesekiel 27:7
 

@@ -34,7 +34,7 @@ Ja nyt, katso, Herra on pitänyt minut elossa, niin kuin Hän lupasi, nämä nel
 Olen yhä yhtä vahva tänään kuin sinä päivänä, kun Mooses lähetti minut matkaan; voimani on nyt sama kuin silloin, taisteluun ja ulos ja sisään menemiseen.
 
 ## Joosua 14:12
-Anna siis minulle tämä vuorimaa, jonka Herra lupasi minulle sinä päivänä. Sinä kuulit silloin, että siellä olivat anakilaiset, suurine linnoitettuine kaupunkeineen, mutta Herran avulla minä karkotan heidät, niin kuin Hän sanoi."
+Anna siis minulle tämä vuorimaa, jonka Herra lupasi minulle sinä päivänä. Sinä kuulit silloin, että siellä olivat anakilaiset, suurine linnoitettuine kaupunkeineen, mutta ehkä Herran avulla minä karkotan heidät, niin kuin Hän sanoi."
 
 ## Joosua 14:13
 Joosua siunasi sitten Kaalebin, Jefunnen pojan, ja antoi hänelle Hebronin perintöosaksi.

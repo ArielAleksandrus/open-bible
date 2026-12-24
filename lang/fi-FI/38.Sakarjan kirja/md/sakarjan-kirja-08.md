@@ -40,7 +40,7 @@ Kuitenkin, minä kohtelen nyt tämän kansan jäännöstä eri tavalla kuin menn
 Niin kuin te olette olleet kirous kansojen keskuudessa, Juudan heimo ja Israelin heimo, niin minä pelastan teidät, ja te olette oleva siunaus. Älkää pelätkö, vaan olkaa lujat käsiltänne."
 
 ## Sakarja 8:14
-Näin sanoo Herra Sebaot: "Niin kuin minä olin päättänyt tuoda onnettomuuden teidän yllenne, kun teidän esi-isänne herättivät minun vihani," sanoo Herra Sebaot,
+Näin sanoo Herra Sebaot: "Niin kuin minä olin päättänyt tuoda onnettomuuden teidän yllenne, kun teidän esi-isänne herättivät minun vihani, enkä minä katunut," sanoo Herra Sebaot,
 
 ## Sakarja 8:15
 "niin minä olen päättänyt tehdä hyvää jälleen Jerusalemin ja Juudan heimolle. Älkää pelätkö.

@@ -218,7 +218,7 @@ Ettekö ymmärrä, että teille on parempi, että yksi mies kuolee kansan puoles
 
 ## Johannes 11:51
 
-Hän ei sanonut tätä omasta aloitteestaan, vaan ylipappina hän oli jo ennustanut sinä vuonna, että Jeesus kuolisi juutalaisten kansan puolesta,
+Hän ei sanonut tätä omasta aloitteestaan, vaan sen vuoden ylipappina hän ennusti, että Jeesus kuolisi juutalaisten kansan puolesta,
 
 ## Johannes 11:52
 

@@ -30,7 +30,7 @@ Pitäkää siis minun käskyni ja säädökseni, sillä se, joka ne täyttää, 
 
 ## 3. Mooseksen kirja 18:8
 
-Älä riisu isäsi vaimoa, se on kuin tekisit isäsi alastomaksi.
+Älä paljasta isäsi vaimon alastomuutta, se on kuin tekisit isäsi alastomaksi.
 
 ## 3. Mooseksen kirja 18:9
 
@@ -62,7 +62,7 @@ Isäsi vaimon tyttären, joka on sisaresi, alastomuutta älä paljasta.
 
 ## 3. Mooseksen kirja 18:16
 
-Älä riisu veljesi vaimoa, sillä se häpäisisi veljesi.
+Älä paljasta veljesi vaimon alastomuutta, sillä se häpäisisi veljesi.
 
 ## 3. Mooseksen kirja 18:17
 

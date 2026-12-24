@@ -54,7 +54,7 @@ Köyhällä ja tyrannilla on tämä yhteistä: Herra valaisee molempien silmät.
 
 ## Sananlaskut 29:14
 
-Kun kuningas tuomitsee köyhät oikeudenmukaisesti, hänen valtakuntansa vakiintuu lujasti.
+Kun kuningas tuomitsee köyhät oikeudenmukaisesti, hänen valtakuntansa vakiintuu lujasti ikuisiksi ajoiksi.
 
 ---
 

@@ -137,7 +137,7 @@ taistelemaan Israelin huonetta vastaan palauttaakseen valtakunnan Rehabeamille, 
 
 ## 1. Kuningasten kirja 12:22
 
-Kuitenkin Herran sana tuli Semajalle, Jumalan miehelle, sanoen,
+Kuitenkin Jumalan sana tuli Semajalle, Jumalan miehelle, sanoen,
 
 ## 1. Kuningasten kirja 12:23
 

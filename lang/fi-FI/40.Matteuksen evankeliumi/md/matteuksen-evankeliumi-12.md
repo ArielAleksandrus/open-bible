@@ -76,7 +76,7 @@ Tämä tapahtui, jotta toteutuisi, mitä profeetta Jesaja oli puhunut:
 
 > "Katso, palvelijani, jonka olen valinnut,
 > rakkaani, johon sieluni mieltyy;
-> olen pannut henkeni hänen ylleen,
+> minä panen henkeni hänen ylleen,
 > hän julistaa oikeutta kansoille.
 
 ## Matteus 12:19

@@ -28,7 +28,7 @@ Paetkaa, kääntykää takaisin, asukaa syvyyksissä, te Dedanin asukkaat, sill�
 Jos viininkorjaajat tulisivat luoksesi, eivätkö he jättäisi jälkikorjuuta? Jos varkaat tulisivat yöllä, eivätkö he varastaisi vain niin paljon kuin haluavat?
 
 ## Jeremia 49:10
-Mutta minä riisun Esaun alastomaksi; minä paljastan hänen piilopaikkansa, niin ettei hän voi piiloutua. Hänen jälkeläisensä ja veljensä tuhotaan, eikä häntä enää ole.
+Mutta minä riisun Esaun alastomaksi; minä paljastan hänen piilopaikkansa, niin ettei hän voi piiloutua. Hänen jälkeläisensä, veljensä ja naapurinsa tuhotaan, eikä häntä enää ole.
 
 ## Jeremia 49:11
 Jätä orposi; minä pidän heidät elossa. Myös leskesi voivat luottaa minuun."

@@ -74,7 +74,7 @@ Minä pelastan sinut omalta kansaltasi ja pakanoilta. Minä lähetän sinut heid
 
 ## Apostolien teot 26:18
 
-avaamaan heidän silmänsä ja kääntämään heidät pimeydestä valoon ja Saatanan vallasta Jumalan puoleen, jotta he saisivat syntien anteeksiannon ja paikan niiden joukossa, jotka on pyhitetty uskon kautta minuun.'
+avaamaan heidän silmänsä ja kääntämään heidät pimeydestä valoon ja Saatanan vallasta Jumalan puoleen, jotta he saisivat syntien anteeksiannon ja perintöosan niiden joukossa, jotka on pyhitetty uskon kautta minuun.'
 
 ---
 

@@ -7,7 +7,7 @@ Olkaa tarkkoja noudattamaan kaikkia käskyjä, jotka minä annan teille tänää
 Ja muistakaa koko matka, jonka Herra, teidän Jumalanne, on johdattanut teidät erämaassa nämä neljäkymmentä vuotta, nöyryyttääkseen teitä ja koetellakseen teitä, tietääkseen, mitä sydämessänne on, pidättekö Hänen käskynsä vai ette.
 
 ## 5. Mooseksen kirja 8:3
-Hän nöyryytti teitä antamalla teidän nähdä nälkää ja sitten ruokki teitä mannulla, jota te ette tunteneet, eivätkä teidän isännekään tunteneet, tehdäkseen teille tiettäväksi, ettei ihminen elä ainoastaan leivästä, vaan jokaisesta sanasta, joka lähtee Herran suusta.
+Hän nöyryytti teitä antamalla teidän nähdä nälkää ja sitten ruokki teitä mannalla, jota te ette tunteneet, eivätkä teidän isännekään tunteneet, tehdäkseen teille tiettäväksi, ettei ihminen elä ainoastaan leivästä, vaan jokaisesta sanasta, joka lähtee Herran suusta.
 
 ## 5. Mooseksen kirja 8:4
 Teidän vaatteenne eivät kuluneet, eivätkä jalkanne turvonneet näinä neljänäkymmenenä vuotena.
@@ -46,7 +46,7 @@ silloin sydämenne tulee ylpeäksi ja unohdatte Herran, teidän Jumalanne, joka 
 Hän johdatti teidät läpi suuren ja pelottavan erämaan, jossa oli tulisia käärmeitä ja skorpioneja, ja janoavaa maata, jossa ei ollut vettä; Hän toi teille vettä piikivestä.
 
 ## 5. Mooseksen kirja 8:16
-Hän ruokki teitä mannulla erämaassa, jota teidän isänne eivät tunteneet, nöyryyttääkseen teitä ja koetellakseen teitä, tehdäkseen teille hyvää lopulta.
+Hän ruokki teitä mannalla erämaassa, jota teidän isänne eivät tunteneet, nöyryyttääkseen teitä ja koetellakseen teitä, tehdäkseen teille hyvää lopulta.
 
 ## 5. Mooseksen kirja 8:17
 Saatatte sanoa sydämessänne: 'Oma voimani ja käteni voima on tuottanut minulle tämän rikkauden.'

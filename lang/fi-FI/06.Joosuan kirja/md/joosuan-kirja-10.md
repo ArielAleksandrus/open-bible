@@ -156,7 +156,7 @@ Sen jälkeen Joosua ja koko Israel hänen kanssaan menivät Eglonista Hebroniin 
 
 ## Joosua 10:37
 
-He valloittivat sen ja löivät sen miekalla, yhdessä sen kuninkaan, sen kylien ja kaikkien siellä olevien kanssa. Hän ei jättänyt ketään eloon, aivan kuten he olivat tehneet Eglonille.
+He valloittivat sen ja löivät sen miekalla, yhdessä sen kuninkaan, sen kylien ja kaikkien siellä olevien kanssa. Hän ei jättänyt ketään eloon, aivan kuten he olivat tehneet Eglonille; hän tuhosi täysin sen ja kaikki siellä olevat.
 
 ## Joosua 10:38
 

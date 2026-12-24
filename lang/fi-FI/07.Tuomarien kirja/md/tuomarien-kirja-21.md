@@ -64,7 +64,7 @@ Benjaminilaiset palasivat silloin, ja he antoivat heille Jaabes-Gileadin naiset,
 
 ## Tuomarit 21:15
 
-Kansa suri Benjaminia, sillä Herra oli sallinut tyhjyyden syntyä Israelin heimojen keskuuteen.
+Kansa suri Benjaminia, sillä Herra oli tehnyt aukon Israelin heimojen keskuuteen.
 
 ## Tuomarit 21:16
 

@@ -7,7 +7,7 @@ niille, jotka asuvat muukalaisina hajallaan Pontoksessa, Galatiassa, Kappadokias
 
 ## 1 Pietari 1:2
 
-Jumalan, Isän, ennaltatietämisen mukaan, Hengen pyhittävän työn kautta, tottelemaan Jeesusta Kristusta ja puhdistumaan Hänen verellään:  
+Jumalan, Isän, ennaltatietämisen mukaan, Hengen pyhittävän työn kautta, tottelemaan Jeesusta Kristusta ja tulemaan vihmotuiksi Hänen verellään:  
 Olkoon armo ja rauha runsain määrin teidän.
 
 ## 1 Pietari 1:3

@@ -76,7 +76,7 @@ Olemme kuulleet heistä kertomuksia, ja kätemme ovat heikot. Tuska on vallannut
 Vältä menemästä pelloille tai kävelemästä teillä, sillä vihollisella on miekka, ja kauhua on joka puolella.
 
 ## Jeremia 6:26
-Pukeutukaa säkkikankaaseen ja peittäkää itsenne tuhkaan; valittakaa syvästi kuin ainoasta pojasta, sillä äkkiä tuhoaja tulee meidän päällemme.
+Oi kansani tytär, pukeudu säkkikankaaseen ja peitä itsesi tuhkaan; valita syvästi kuin ainoasta pojasta, sillä äkkiä tuhoaja tulee meidän päällemme.
 
 ## Jeremia 6:27
 'Olen tehnyt sinusta metallien testaajan ja kansani malmin, jotta voisit tarkkailla ja tutkia heidän teitään.

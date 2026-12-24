@@ -31,7 +31,7 @@ Maa murehtii ja kuihtuu, Libanon häpeää ja lakastuu; Sharon on kuin autiomaa,
 "Nyt minä toimin," sanoo Herra. "Nyt minut korotetaan; nyt minut nostetaan ylös.
 
 ## Jesaja 33:11
-Te siitätte akanoita, synnytätte olkia; minun hengitykseni kuluttaa teidät kuin tuli.
+Te siitätte akanoita, synnytätte olkia; teidän hengityksenne kuluttaa teidät kuin tuli.
 
 ## Jesaja 33:12
 Kansat poltetaan kalkiksi, kuin leikatut orjantappurat sytytetään tuleen.

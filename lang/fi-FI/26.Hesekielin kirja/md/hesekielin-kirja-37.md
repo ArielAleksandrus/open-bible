@@ -50,7 +50,7 @@ Siksi ennusta ja sano heille: 'Näin sanoo suvereeni Herra: Minun kansani, minä
 
 ## Hesekiel 37:13
 
-Sitten te tunnette, että minä olen Herra, kun avaan teidän hautanne ja nostan teidät ylös niistä.
+Sitten te, minun kansani, tunnette, että minä olen Herra, kun avaan teidän hautanne ja nostan teidät ylös niistä.
 
 ## Hesekiel 37:14
 

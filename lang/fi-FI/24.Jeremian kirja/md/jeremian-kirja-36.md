@@ -31,7 +31,7 @@ Joojakimin, Josian pojan, Juudan kuninkaan, viidennen hallitusvuoden yhdeksänne
 Sitten Baaruk luki Jeremian sanat kirjakääröstä kaikelle kansalle Herran temppelissä, kirjuri Gemarjan, Safanin pojan, kammiossa, yläpihalla, Herran temppelin uuden portin sisäänkäynnillä.
 
 ## Jeremia 36:11
-Kun Miikaja, Gemarjan poika, Safanin poika, kuuli kaikki sanat kirjakääröstä,
+Kun Miikaja, Gemarjan poika, Safanin poika, kuuli kaikki Herran sanat kirjakääröstä,
 
 ## Jeremia 36:12
 hän meni alas kuninkaan palatsin kirjurin kammioon, missä kaikki virkamiehet istuivat: kirjuri Elisama, Delaja, Semajan poika, Elnatan, Akborin poika, Gemarja, Safanin poika, Sidkia, Hananjan poika, ja kaikki muut virkamiehet.

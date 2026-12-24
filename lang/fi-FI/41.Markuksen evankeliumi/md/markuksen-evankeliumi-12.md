@@ -159,7 +159,7 @@ Daavid, puhuen Pyhän Hengen kautta, sanoi:
 
 ## Markus 12:37
 
-Jos Daavid itse kutsuu häntä 'Herraksi.' Kuinka hän sitten voi olla hänen poikansa?" Suuri joukko kuunteli häntä iloisina.
+Daavid itse kutsuu häntä 'Herraksi.' Kuinka hän sitten voi olla hänen poikansa?" Suuri joukko kuunteli häntä iloisina.
 
 ## Markus 12:38
 

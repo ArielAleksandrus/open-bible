@@ -102,7 +102,7 @@ Viides arpa lankesi Asserin heimolle heidän sukujensa mukaan.
 
 ## Joosua 19:25
 
-Heidän alueensa käsitti Helkatin, Haliin, Betenin ja Aksafin,
+Heidän alueensa käsitti Helkatin, Halin, Betenin ja Aksafin,
 
 ## Joosua 19:26
 

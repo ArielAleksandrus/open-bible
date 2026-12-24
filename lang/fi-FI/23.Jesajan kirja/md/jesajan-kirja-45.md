@@ -26,7 +26,7 @@ jotta auringon noususta sen laskuun ihmiset tietäisivät, ettei ole muuta kuin 
 
 ## Jesaja 45:7
 
-Minä luon valon ja muovaan pimeyden, minä tuon menestyksen ja sallin haasteet; minä, Herra, teen kaikki nämä.
+Minä luon valon ja muovaan pimeyden, minä tuon menestyksen ja luon onnettomuuden; minä, Herra, teen kaikki nämä.
 
 ## Jesaja 45:8
 

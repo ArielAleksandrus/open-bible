@@ -68,7 +68,7 @@ Iddon suvusta Sakarja; Ginnetonin suvusta Mesullam;
 
 ## Nehemia 12:17
 
-Abian suvusta Sikri; Moadjan suvusta Piltai, Miniamin maasta;
+Abian suvusta Sikri; Miniaminin ja Moadjan suvuista Piltai;
 
 ## Nehemia 12:18
 

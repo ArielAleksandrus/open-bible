@@ -172,7 +172,7 @@ ja meni Sakariaan kotiin ja tervehti Elisabetia.
 
 ## Luukas 1:41
 
-Kun Elisabet kuuli Marian tervehdyksen, lapsi liikahti hänen kohdussaan, ja Elisabet täyttyi Pyhällä Hengellä.
+Kun Elisabet kuuli Marian tervehdyksen, lapsi hypähti hänen kohdussaan, ja Elisabet täyttyi Pyhällä Hengellä.
 
 ## Luukas 1:42
 

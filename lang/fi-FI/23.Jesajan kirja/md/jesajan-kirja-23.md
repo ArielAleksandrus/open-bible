@@ -49,7 +49,7 @@ Sinä aikana Tyyros unohdetaan seitsemänkymmeneksi vuodeksi, kuin yhden kuninka
 "Ota harppu, kierrä kaupunkia, sinä unohdettu portto; soita harppua hyvin, laula monta laulua, jotta sinut muistettaisiin."
 
 ## Jesaja 23:17
-Seitsemänkymmenen vuoden lopussa Herra huomioi Tyyroksen. Hän palaa kauppaansa ja harjoittaa kaupankäyntiä kaikkien maan kasvojen valtakuntien kanssa.
+Seitsemänkymmenen vuoden lopussa Herra huomioi Tyyroksen. Hän palaa portonpalkkaansa ja harjoittaa haureutta kaikkien maan päällä olevien valtakuntien kanssa.
 
 ## Jesaja 23:18
 Kuitenkin hänen ansionsa ja palkkansa asetetaan Herralle; niitä ei varastoida tai koota, vaan hänen voittonsa tarjoavat runsasta ruokaa ja loistavia vaatteita niille, jotka asuvat Herran läsnäolossa.

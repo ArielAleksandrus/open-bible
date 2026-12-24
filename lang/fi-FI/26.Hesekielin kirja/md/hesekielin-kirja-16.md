@@ -6,7 +6,7 @@ Herran sana tuli minulle:
 
 ## Hesekiel 16:2
 
-"Ihminen, ilmoita Jerusalemille sen iljettävät teot.
+"Ihmislapsi, ilmoita Jerusalemille sen iljettävät teot.
 
 ## Hesekiel 16:3
 

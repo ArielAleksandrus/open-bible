@@ -10,7 +10,7 @@ Mutta se, joka menee sisään portista, on lampaiden paimen.
 
 ## Johanneksen 10:3
 
-Portinvartija päästää hänet sisään, ja lampaat tulevat, kun ne kuulevat hänen äänensä. Hän kutsuu omia lampaitaan nimeltä, ja ne seuraavat häntä.
+Portinvartija päästää hänet sisään, ja lampaat kuuntelevat hänen ääntään. Hän kutsuu omia lampaitaan nimeltä ja johtaa ne ulos.
 
 ## Johanneksen 10:4
 
@@ -32,7 +32,7 @@ Niinpä Jeesus sanoi taas: "Totisesti, totisesti minä sanon teille: minä olen 
 
 ## Johanneksen 10:8
 
-Kaikki, jotka ovat tulleet ennen minua, ovat olleet kuin varkaita ja rosvoja, mutta lampaat eivät ole kuunnelleet heitä.
+Kaikki, jotka ovat tulleet ennen minua, ovat olleet varkaita ja rosvoja, mutta lampaat eivät ole kuunnelleet heitä.
 
 ## Johanneksen 10:9
 

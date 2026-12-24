@@ -96,7 +96,7 @@ Palvelija palasi ja kertoi tämän isännälleen. Talon omistaja vihastui ja kä
 
 ## Luukas 14:23
 
-Sitten isäntä käski palvelijaansa: 'Mene teille ja maanteille ja kehottele heitä tulemaan sisään, jotta taloni täyttyisi.
+Sitten isäntä käski palvelijaansa: 'Mene teille ja maanteille ja pakota heidät tulemaan sisään, jotta taloni täyttyisi.
 
 ## Luukas 14:24
 

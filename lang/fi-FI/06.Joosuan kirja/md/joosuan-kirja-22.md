@@ -90,7 +90,7 @@ Sitten ruubenilaiset, gadilaiset ja Manassen puolikas heimo vastasivat israelila
 
 ## Joosua 22:22
 
-"Väkevä, Jumala, Herra! Hän tietää, ja antakoon Israelin tietää. Jos tämä on ollut kapinassa tai tottelemattomuudessa Herraa vastaan, älkää säästäkö meitä tänä päivänä.
+"Väkevä, Jumala, Herra! Väkevä, Jumala, Herra! Hän tietää, ja antakoon Israelin tietää. Jos tämä on ollut kapinassa tai tottelemattomuudessa Herraa vastaan, älkää säästäkö meitä tänä päivänä.
 
 ## Joosua 22:23
 

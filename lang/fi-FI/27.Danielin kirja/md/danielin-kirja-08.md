@@ -28,7 +28,7 @@ Vuohi tuli erittäin suureksi, mutta kun se oli voimansa huipulla, suuri sarvi m
 Yhdestä niistä tuli pieni sarvi, joka kasvoi erittäin suureksi etelään, itään ja Kauniiseen maahan päin.
 
 ## Daniel 8:10
-Se kasvoi taivaan joukkoon asti, ja se heitti joitakin tähtiä maahan ja tallasi ne.
+Se kasvoi taivaan joukkoon asti, ja se heitti osan joukosta ja osan tähdistä maahan ja tallasi ne.
 
 ## Daniel 8:11
 Se korotti itsensä Herran armeijan komentajan vertaiseksi; se poisti Herralta päivittäisen uhrin, ja Hänen pyhäkkönsä kaadettiin.

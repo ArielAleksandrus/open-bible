@@ -151,7 +151,7 @@ Nämä olivat kaikki Joktanin pojat.
 ## 1. Aikakirja 1:28
 
 > Abrahamin pojat olivat:  
-> nimeltään Iisak ja Ismael.
+> Iisak ja Ismael.
 
 ## 1. Aikakirja 1:29
 

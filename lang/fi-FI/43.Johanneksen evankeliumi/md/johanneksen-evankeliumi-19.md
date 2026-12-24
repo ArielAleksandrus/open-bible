@@ -60,7 +60,7 @@ Oli pääsiäisen valmistuspäivä, noin kuudes tunti. Hän sanoi juutalaisille:
 
 ## Johannes 19:15
 
-He huusivat: "Pois hänet! Ristiinnaulitse hänet!" Pilatus kysyi: "Ristiinnaulitanko teidän kuninkaanne?" Ylipapit vastasivat: "Meillä ei ole kuningasta, vaan keisari."
+He huusivat: "Pois hänet! Pois hänet! Ristiinnaulitse hänet!" Pilatus kysyi: "Ristiinnaulitanko teidän kuninkaanne?" Ylipapit vastasivat: "Meillä ei ole kuningasta, vaan keisari."
 
 ---
 

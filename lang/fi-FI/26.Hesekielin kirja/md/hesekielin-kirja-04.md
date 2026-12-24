@@ -34,7 +34,7 @@ Ruoka, jota syöt, punnitaan, kaksikymmentä sekeliä päivässä; sinä syöt s
 Vesi, jota juot, on kuudesosa hiinistä mitattuna; sinä juot sitä määrättyinä aikoina.
 
 ## Hesekiel 4:12
-Sinä syöt sen ohrakakkuna, paistaen sen heidän nähtensä epätavallisella polttoaineella."
+Sinä syöt sen ohrakakkuna, paistaen sen heidän nähtensä kuivatuilla ihmisen ulosteilla."
 
 ## Hesekiel 4:13
 Herra sanoi: "Tällä tavalla Israelin pojat syövät leipänsä saastuneena niiden kansojen keskuudessa, joihin minä heidät hajotan."

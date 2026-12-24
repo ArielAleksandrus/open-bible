@@ -54,7 +54,7 @@ Silloin Jesaja sanoi: "Kuulkaa nyt, Daavidin huone! Eikö riitä, että koettele
 
 ## Jesaja 7:14
 
-Sen tähden Herra itse antaa teille merkin: Katso, nuori neitsyt tulee raskaaksi ja synnyttää pojan, ja antaa hänelle nimen Immanuel.
+Sen tähden Herra itse antaa teille merkin: Katso, neitsyt tulee raskaaksi ja synnyttää pojan, ja antaa hänelle nimen Immanuel.
 
 ## Jesaja 7:15
 

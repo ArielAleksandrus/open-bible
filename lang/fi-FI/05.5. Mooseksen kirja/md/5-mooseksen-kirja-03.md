@@ -31,7 +31,7 @@ Silloin me otimme maan kahdelta amorilaisten kuninkaalta, jotka olivat Jordanin 
 Me otimme kaikki ylängön kaupungit, koko Gileadin ja koko Basanin Salekaan ja Edreiin asti, Ogin valtakunnan kaupungit Basanissa.
 
 ## 5. Mooseksen kirja 3:11
-(Basanin kuningas Og oli viimeinen refalaisista. Hänen vuoteensa oli tehty raudasta ja oli yli yhdeksän kyynärää pitkä ja neljä kyynärää leveä. Se on yhä ammonilaisten Rabbassa.)
+(Basanin kuningas Og oli viimeinen refalaisista. Hänen vuoteensa oli tehty raudasta ja oli yhdeksän kyynärää pitkä ja neljä kyynärää leveä. Se on yhä ammonilaisten Rabbassa.)
 
 ## 5. Mooseksen kirja 3:12
 Siitä maasta, jonka me silloin otimme, annoin ruubenilaisille ja gadilaisille alueen Aroerin pohjoispuolelta Arnonin laaksosta, mukaan lukien puolet Gileadin vuoristosta, sen kaupunkeineen.

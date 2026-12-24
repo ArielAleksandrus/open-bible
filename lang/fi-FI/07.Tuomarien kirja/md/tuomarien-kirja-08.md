@@ -70,7 +70,7 @@ Hän otti kaupungin vanhimmat ja kuritti Sukkotin miehiä erämaan orjantappuroi
 
 ## Tuomarit 8:17
 
-Hän myös kaatoi Penuelin tornin ja kohteli kaupungin miehiä.
+Hän myös kaatoi Penuelin tornin ja tappoi kaupungin miehet.
 
 ## Tuomarit 8:18
 

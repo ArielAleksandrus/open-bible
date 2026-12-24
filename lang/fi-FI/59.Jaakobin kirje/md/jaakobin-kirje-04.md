@@ -57,7 +57,7 @@ Kuulkaa nyt, te jotka sanotte: "Tänään tai huomenna menemme siihen tai tähä
 
 ## Jaakobin kirje 4:14
 
-Ettehän te tiedä, millainen teidän elämänne on huomenna. Te olette kuin sumu, joka hetken näkyy ja sitten haihtuu.
+Ettehän te tiedä, millainen teidän elämänne on huomenna. Mitä teidän elämänne on? Te olette kuin sumu, joka hetken näkyy ja sitten haihtuu.
 
 ## Jaakobin kirje 4:15
 

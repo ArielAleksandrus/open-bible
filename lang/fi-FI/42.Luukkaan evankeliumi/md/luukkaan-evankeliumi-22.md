@@ -10,7 +10,7 @@ Ylipapit ja kirjanoppineet etsivät keinoa surmata Jeesus, sillä he pelkäsivä
 
 ## Luukas 22:3
 
-Silloin Saatana vaikutti Juudakseen, jota kutsuttiin Iskariotiksi, ja joka oli yksi kahdestatoista.
+Silloin Saatana meni Juudakseen, jota kutsuttiin Iskariotiksi, ja joka oli yksi kahdestatoista.
 
 ## Luukas 22:4
 

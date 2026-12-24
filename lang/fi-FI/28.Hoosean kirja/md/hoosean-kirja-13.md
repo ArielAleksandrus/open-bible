@@ -75,14 +75,14 @@
 
 ## Hoosea 13:13
 
-> Hän on kuin poika, jolta puuttuu viisautta,  
+> Synnytyskivut kohtaavat hänet, mutta hän on poika, jolta puuttuu viisautta,  
 > Sillä hän viivyttelee, kun on aika syntyä.
 
 ## Hoosea 13:14
 
 > Pelastanko heidät tuonelan vallasta?  
 > Lunastanko heidät kuolemasta?  
-> Kuolema, missä ovat piikkisi?  
+> Kuolema, missä ovat vitsauksesi?  
 > Tuonela, missä on pistoksesi?  
 > Myötätunto on kätketty minun katseeltani.
 

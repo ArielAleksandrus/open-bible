@@ -86,7 +86,7 @@ Herra vihastui minuun teidän takianne, ja Hän vannoi, etten minä ylittäisi J
 
 ## 5. Mooseksen kirja 4:22
 
-Minä jään tähän maahan; en ylitä Jordania; mutta te olette ylittämässä ja ottamassa haltuunne sen hyvän maan.
+Minun on kuoltava tässä maassa; en ylitä Jordania; mutta te olette ylittämässä ja ottamassa haltuunne sen hyvän maan.
 
 ## 5. Mooseksen kirja 4:23
 

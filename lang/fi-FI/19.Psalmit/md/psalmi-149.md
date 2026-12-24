@@ -36,8 +36,8 @@
 
 ## Psalmi 149:7
 
-> tuodakseen oikeuden kansoille,  
-> ja kurituksen kansakunnille,
+> kostaakseen kansoille  
+> ja rangaistakseen kansakuntia,
 
 ## Psalmi 149:8
 

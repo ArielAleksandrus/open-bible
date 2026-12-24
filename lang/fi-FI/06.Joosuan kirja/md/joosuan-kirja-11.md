@@ -10,7 +10,7 @@ ja pohjoisille kuninkaille vuoristossa, Kinneretin eteläpuolella Arabassa, alan
 
 ## Joosua 11:3
 
-kanaanealaisille idässä ja lännessä, amorilaisille, heettiläisille, perissiläisille ja jebusilaisille vuoristossa, ja hivviläisille Hermonin alapuolella Mispen maassa.
+kanaanilaisille idässä ja lännessä, amorilaisille, heettiläisille, perissiläisille ja jebusilaisille vuoristossa, ja hivviläisille Hermonin alapuolella Mispen maassa.
 
 ## Joosua 11:4
 

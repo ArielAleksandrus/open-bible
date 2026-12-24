@@ -132,11 +132,11 @@ kuten Herran palvelija Mooses oli käskenyt israelilaisille, kuten on kirjoitett
 
 ## Joosua 8:32
 
-Israelilaisten nähden Joosua kirjoitti kiville kopion Mooseksen laista.
+Israelilaisten nähden Joosua kirjoitti kiville kopion Mooseksen laista, jonka tämä oli kirjoittanut.
 
 ## Joosua 8:33
 
-Koko Israel, vanhimpineen, virkamiehineen ja tuomareineen, seisoi kummallakin puolella Herran liitonarkkua, vastapäätä leeviläispappeja, jotka kantoivat sitä. Sekä heidän keskuudessaan asuvat muukalaiset että syntyperäiset olivat läsnä. Puolet kansasta seisoi Gerisim-vuoren edessä ja puolet Ebal-vuoren edessä, kuten Herran palvelija Mooses oli käskenyt, kun hän siunasi Israelin kansaa.
+Koko Israel, vanhimpineen, virkamiehineen ja tuomareineen, seisoi kummallakin puolella Herran liitonarkkua, vastapäätä leeviläispappeja, jotka kantoivat sitä. Sekä heidän keskuudessaan asuvat muukalaiset että syntyperäiset olivat läsnä. Puolet kansasta seisoi Gerisim-vuoren edessä ja puolet Ebal-vuoren edessä, kuten Herran palvelija Mooses oli käskenyt Israelin kansan siunaamiseksi.
 
 ## Joosua 8:34
 

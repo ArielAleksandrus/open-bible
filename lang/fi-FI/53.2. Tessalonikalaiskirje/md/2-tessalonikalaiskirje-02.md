@@ -42,7 +42,7 @@ ja kaikella vääryyden petoksella niille, jotka ovat tuhoutumassa, koska he eiv
 
 ## 2. Tessalonikalaiskirje 2:11
 
-Tämän vuoksi Jumala sallii heidän joutua voimakkaan eksytyksen valtaan, jotta he uskoisivat valheeseen,
+Tämän vuoksi Jumala lähettää heille voimakkaan eksytyksen, jotta he uskoisivat valheeseen,
 
 ## 2. Tessalonikalaiskirje 2:12
 

@@ -13,7 +13,7 @@ heidän pahojen tekojensa vuoksi, jotka saivat minut vihastumaan, kun he polttiv
 Lähetin kaikki palvelijani, profeetat, teidän luoksenne toistuvasti, sanoen: 'Älkää tehkö tätä kauhistuttavaa tekoa, jota minä vihaan.'
 
 ## Jeremia 44:5
-Mutta te ette kuunnelleet ettekä kallistaneet korvianne kääntyäksenne pahuudestanne, lopettaaksenne uhraamisen muille jumalille.
+Mutta he eivät kuunnelleet eivätkä kallistaneet korviaan kääntyäkseen pahuudestaan, lopettaakseen uhraamisen muille jumalille.
 
 ## Jeremia 44:6
 Siksi vihani ja kiivauteni vuodatettiin ja paloivat Juudan kaupungeissa ja Jerusalemin kaduilla, jättäen ne raunioiksi ja autioiksi, kuten ne ovat tänään.

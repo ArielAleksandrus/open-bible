@@ -116,7 +116,7 @@ He eivät ymmärtäneet, että Hän puhui heille Isästään.
 
 ## Johanneksen 8:28
 
-Jeesus sanoi: "Kun Isä on korottanut Ihmisen Pojan, silloin te tiedätte ja ymmärrätte, että minä olen Hän - ja että en tee mitään omasta aloitteestani, vaan puhun vain sen, mitä Isä on minulle opettanut.
+Jeesus sanoi: "Kun te olette korottaneet Ihmisen Pojan, silloin te tiedätte ja ymmärrätte, että minä olen Hän - ja että en tee mitään omasta aloitteestani, vaan puhun vain sen, mitä Isä on minulle opettanut.
 
 ## Johanneksen 8:29
 

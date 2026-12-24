@@ -28,15 +28,15 @@ Susan linnoituksessa juutalaiset tappoivat ja tuhosivat viisisataa miestä.
 
 ## Ester 9:7
 
-Parsandata, Dalfon, Aspata,
+He tappoivat Parsandatan, Dalfonin, Aspatan,
 
 ## Ester 9:8
 
-Porata, Adalja ja Aridata,
+Poratan, Adaljan, Aridatan,
 
 ## Ester 9:9
 
-Parmashta, ja Arisai, Aridai ja Vaisata,
+Parmashtan, Arisain, Aridain ja Vaisatan,
 
 ## Ester 9:10
 

@@ -118,7 +118,7 @@ Sitten h채n sanoi Tuomaalle: "Pist채 sormesi t채h채n; katso k채si채ni. Ojenna k�
 
 ## Johannes 20:28
 
-Tuomas huudahti h채nelle: "Sin채 olet minun Herrani ja minun Jumalani!"
+Tuomas huudahti h채nelle: "Minun Herrani ja minun Jumalani!"
 
 ## Johannes 20:29
 

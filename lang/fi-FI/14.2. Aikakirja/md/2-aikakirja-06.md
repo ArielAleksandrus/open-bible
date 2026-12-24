@@ -25,7 +25,7 @@ kun koko Israelin seurakunta seisoi.
 
 Hän julisti:  
 "Siunattu olkoon Herra, Israelin Jumala,  
-joka puhui isälleni Daavidille  
+joka puhui suullaan isälleni Daavidille  
 ja on toteuttanut sen käsillään, sanoen:
 
 ---
@@ -124,7 +124,7 @@ olet puhunut suullasi ja täyttänyt sen kädelläsi, kuten on tänä päivänä
 
 Nyt siis, Herra, Israelin Jumala, pidä palvelijallesi, isälleni Daavidille,  
 se, minkä olet luvannut hänelle, sanoen:  
-'Ei sinulta puutu miestä, joka istuu Israelin valtaistuimella,  
+'Ei sinulta puutu miestä, joka istuu minun edessäni Israelin valtaistuimella,  
 jos vain poikasi pitävät huolta tiestään,  
 vaeltaakseen minun lakini mukaan, kuten sinä olet vaeltanut minun edessäni.'
 

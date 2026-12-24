@@ -2,7 +2,7 @@
 
 ## Aamos 3:1
 
-Kuulkaa tämä sana, jonka Herra on puhunut teitä vastaan, Israelin kansa, koko perhettä vastaan, jonka Hän toi ylös Egyptin maasta:
+Kuulkaa tämä sana, jonka Herra on puhunut teitä vastaan, Israelin kansa, koko perhettä vastaan, jonka minä toin ylös Egyptin maasta:
 
 ## Aamos 3:2
 

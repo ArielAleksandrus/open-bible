@@ -9,7 +9,7 @@ Jehoshafat, Juudan kuningas, saapui turvallisesti takaisin kotiinsa Jerusalemiin
 ## 2. Aikakirja 19:2
 
 Ja Jeehu, Hananin poika, näkijä, meni häntä vastaan ja sanoi kuningas Jehoshafatille:  
-"Tulisiko sinun auttaa jumalattomia ja rakastaa niitä, jotka vihaavat Herraa, ja siten tuoda vihaa itsellesi Herralta?
+"Tulisiko sinun auttaa jumalattomia ja rakastaa niitä, jotka vihaavat Herraa? Tämän vuoksi Herran viha on tullut sinun päällesi.
 
 ---
 

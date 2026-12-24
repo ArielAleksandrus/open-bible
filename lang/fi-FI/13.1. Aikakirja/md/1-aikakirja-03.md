@@ -34,11 +34,11 @@ Nämä olivat hänen poikansa, jotka syntyivät Jerusalemissa:
 
 ## 1. Aikakirja 3:6
 
-> ja Jibhar, Elisama ja Elifelet, syntyivät
+> ja Jibhar, Elisama ja Elifelet,
 
 ## 1. Aikakirja 3:7
 
-> Nogah, Nefeg ja Jafia, syntyivät
+> Nogah, Nefeg ja Jafia,
 
 ## 1. Aikakirja 3:8
 

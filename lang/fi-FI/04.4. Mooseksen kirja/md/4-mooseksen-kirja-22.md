@@ -25,7 +25,7 @@ Mooabin ja Midianin vanhimmat lähtivät, mukanaan palkkio ennustamisesta. Kun h
 Bileam sanoi heille: "Viettäkää yö täällä, ja minä tuon teille vastauksen, jonka Herra antaa minulle." Niin moabilaisten johtajat jäivät hänen luokseen.
 
 ## 4. Mooseksen kirja 22:9
-Herra lähestyi Bileamia ja kysyi: "Keitä nämä miehet ovat, jotka ovat kanssasi?"
+Jumala lähestyi Bileamia ja kysyi: "Keitä nämä miehet ovat, jotka ovat kanssasi?"
 
 ## 4. Mooseksen kirja 22:10
 Bileam vastasi Jumalalle: "Balak, Sipporin poika, Mooabin kuningas, lähetti minulle tämän viestin:

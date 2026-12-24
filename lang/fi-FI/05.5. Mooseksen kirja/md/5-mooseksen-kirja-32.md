@@ -66,7 +66,7 @@ He herättivät hänen kiivautensa vierailla jumalilla; iljettävillä teoilla h
 
 ## 5. Mooseksen kirja 32:17
 
-He uhrasivat hengille, jotka eivät ole jumalia, jumalille, joita he eivät tunteneet, uusille jumalille, jotka olivat hiljattain ilmestyneet, joita teidän isänne eivät pelänneet.
+He uhrasivat demoneille, jotka eivät ole jumalia, jumalille, joita he eivät tunteneet, uusille jumalille, jotka olivat hiljattain ilmestyneet, joita teidän isänne eivät pelänneet.
 
 ## 5. Mooseksen kirja 32:18
 

@@ -54,9 +54,7 @@ Kaikki nämä olivat isänsä johdolla
 ## 1. Aikakirja 25:7
 
 Heidän lukumääränsä, jotka oli koulutettu laulamaan Herralle,  
-heidän sukulaisensa, kaikki taitavat, oli
-
-> 288.
+heidän sukulaisensa, kaikki taitavat, oli 288.
 
 ---
 

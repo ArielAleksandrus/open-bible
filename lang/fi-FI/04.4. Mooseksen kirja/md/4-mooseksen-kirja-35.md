@@ -61,7 +61,7 @@ Veren kostaja on surmattava murhaaja; kun kostaja kohtaa murhaajan, hänen on su
 Jos joku työntää toista vihasta tai heittää jotain häntä kohti pahantahtoisesti, aiheuttaen kuoleman,
 
 ## 4. Mooseksen kirja 35:21
-tai jos joku lyö toista vihamielisesti aiheuttaen kuoleman, tekijä on murhaaja ja on surmattava. Veren kostaja on surmattava murhaaja, kun he kohtaavat.
+tai jos joku lyö toista kädellään vihamielisesti aiheuttaen kuoleman, tekijä on murhaaja ja on surmattava. Veren kostaja on surmattava murhaaja, kun he kohtaavat.
 
 ## 4. Mooseksen kirja 35:22
 "Jos kuitenkin joku työntää toista äkisti ilman vihamielisyyttä tai heittää esineen häntä kohti ilman pahantahtoisuutta,

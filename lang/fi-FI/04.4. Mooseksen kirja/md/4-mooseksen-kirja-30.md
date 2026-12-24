@@ -37,10 +37,10 @@ ja hänen miehensä kuulee sen ja pysyy vaiti, silloin kaikki hänen lupauksensa
 Mutta jos hänen miehensä mitätöi ne kuullessaan ne, ne eivät ole sitovia. Herra vapauttaa hänet.
 
 ## 4. Mooseksen kirja 30:13
-Hänen miehensä voi vahvistaa tai peruuttaa minkä tahansa hänen tekemänsä lupauksen tai valan.
+Hänen miehensä voi vahvistaa tai peruuttaa minkä tahansa hänen tekemänsä lupauksen tai valan kieltäytyä jostakin.
 
 ## 4. Mooseksen kirja 30:14
-Jos hän pysyy vaiti päivästä toiseen, hän vahvistaa kaikki hänen lupauksensa ja sitoumuksensa.
+Jos hän pysyy vaiti päivästä toiseen, hän vahvistaa kaikki hänen lupauksensa ja sitoumuksensa. Hän on vahvistanut ne, koska hän ei sanonut hänelle mitään sinä päivänä, jona kuuli niistä.
 
 ## 4. Mooseksen kirja 30:15
 Mutta jos hän peruuttaa ne myöhemmin, hän kantaa vastuun hänen syyllisyydestään.

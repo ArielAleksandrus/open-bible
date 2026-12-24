@@ -44,7 +44,7 @@ Kuulen monien kuiskivan, "Kauhuksi kaikkialla! Ilmiantakaa hänet! Ilmiantakaamm
 
 ## Jeremia 20:11
 
-Mutta Herra on kanssani kuin voimallinen soturi; siksi vainoojani kompastuvat eivätkä voita. He joutuvat suureen häpeään, heidän häväistyksensä ei koskaan unohdu.
+Mutta Herra on kanssani kuin voimallinen soturi; siksi vainoojani kompastuvat eivätkä voita. He joutuvat suureen häpeään, sillä he eivät ole onnistuneet; heidän häväistyksensä ei koskaan unohdu.
 
 ## Jeremia 20:12
 
@@ -56,7 +56,7 @@ Laulakaa Herralle, ylistäkää Herraa! Sillä hän pelastaa köyhän hengen jum
 
 ## Jeremia 20:14
 
-Olkoon syntymäpäiväni unohdettu! Älköön sitä päivää juhlittako, jolloin äitini synnytti minut!
+Kirottu olkoon syntymäpäiväni! Älköön sitä päivää juhlittako, jolloin äitini synnytti minut!
 
 ## Jeremia 20:15
 

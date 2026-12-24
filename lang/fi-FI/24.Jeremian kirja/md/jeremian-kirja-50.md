@@ -109,7 +109,7 @@ Kuitenkin heidän Lunastajansa on vahva; Herra Sebaot on Hänen nimensä. Hän p
 Miekka hänen oraakkelipappejaan vastaan! Heistä tulee houkkia. Miekka hänen sotureitaan vastaan! He täyttyvät kauhulla.
 
 ## Jeremia 50:37
-Miekka hänen hevosiaan ja vaunujaan vastaan ja kaikkia muukalaisia hänen riveissään vastaan! Heistä tulee heikkoja. Miekka hänen aarteitaan vastaan! Ne ryöstetään.
+Miekka hänen hevosiaan ja vaunujaan vastaan ja kaikkia muukalaisia hänen riveissään vastaan! Heistä tulee naisten kaltaisia. Miekka hänen aarteitaan vastaan! Ne ryöstetään.
 
 ## Jeremia 50:38
 Kuivuus hänen vesilleen! Ne kuivuvat. Sillä se on epäjumalien maa, ja he menevät hulluiksi kauhusta.

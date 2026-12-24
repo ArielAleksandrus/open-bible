@@ -235,7 +235,7 @@ Heemanin sukulainen Asaf seisoi hänen oikealla puolellaan,
 
 ## 1. Aikakirja 6:41
 
-> Etniin poika, Serahin poika, Adajan poika,
+> Etnin poika, Serahin poika, Adajan poika,
 
 ## 1. Aikakirja 6:42
 

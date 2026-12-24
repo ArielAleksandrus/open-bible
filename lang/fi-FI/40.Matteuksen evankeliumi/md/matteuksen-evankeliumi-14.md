@@ -140,7 +140,7 @@ Kun he nousivat veneeseen, tuuli tyyntyi.
 
 ## Matteus 14:33
 
-Silloin veneessä olijat kunnioittivat Häntä sanoen: "Totisesti sinä olet Jumalan Poika."
+Silloin veneessä olijat kumarsivat Häntä sanoen: "Totisesti sinä olet Jumalan Poika."
 
 ---
 

@@ -2,7 +2,7 @@
 
 ## Malakia 3:1
 
-"Katso, minä lähetän sanansaattajani sinun edelläsi, joka valmistaa tien sinun eteesi. Yhtäkkiä tulee temppeliinsä Herra, jota te etsitte; liiton sanansaattaja, josta te iloitsette, katso, hän tulee," sanoo Herra Sebaot.
+"Katso, minä lähetän sanansaattajani, joka valmistaa tien minun eteeni. Yhtäkkiä tulee temppeliinsä Herra, jota te etsitte; liiton sanansaattaja, josta te iloitsette, katso, hän tulee," sanoo Herra Sebaot.
 
 ## Malakia 3:2
 

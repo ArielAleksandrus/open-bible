@@ -82,7 +82,7 @@ mutta jos kieltäydytte ja kapinoitte, teidät syödään miekan kautta." Sillä
 
 ## Jesaja 1:21
 
-Kuinka uskollinen kaupunki onkaan tullut uskottomaksi! Hän, joka oli täynnä oikeutta! Vanhurskaus asui hänessä, mutta nyt murhaajat.
+Kuinka uskollinen kaupunki onkaan tullut portoksi! Hän, joka oli täynnä oikeutta! Vanhurskaus asui hänessä, mutta nyt murhaajat.
 
 ## Jesaja 1:22
 
