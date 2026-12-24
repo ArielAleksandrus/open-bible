@@ -2,7 +2,7 @@
 
 ## Efesos 2:1
 
-Idinkuna waxaad ahaan jirteen kuwo ruux ahaan dhintay xadgudubyadiinna iyo dembiyadiinna,
+Idinkuna waxaad ahaan jirteen kuwo ku dhintay xadgudubyadiinna iyo dembiyadiinna,
 
 ## Efesos 2:2
 
@@ -18,7 +18,7 @@ Laakiin Eebbe, oo hodan ku ah naxariista, jacaylkiisa weyn ee uu inagu jeclaaday
 
 ## Efesos 2:5
 
-xataa markaan ruux ahaan dhintay xadgudubyadeenna, wuxuu inagu soo nooleeyay Masiixa—waa nimco inaad ku badbaaddeen—
+xataa markaan ku dhintay xadgudubyadeenna, wuxuu inagu soo nooleeyay Masiixa—waa nimco inaad ku badbaaddeen—
 
 ## Efesos 2:6
 

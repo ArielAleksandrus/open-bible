@@ -72,7 +72,7 @@ Ha ku farxin marka cadowgaagu dhaco, qalbigaagana ha ku farxin marka ay ku turun
 
 ## Maahmaahyadii 24:18
 
-si Eebbe uusan u arkin oo uusan uga jeesan iyaga.
+si Eebbe uusan u arkin oo uusan uga xumaan, oo uusan cadhadiisa iyaga uga jeedin.
 
 ## Maahmaahyadii 24:19
 

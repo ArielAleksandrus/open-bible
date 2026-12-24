@@ -223,4 +223,4 @@ Sidaas darteed Absaloom wuu cararay oo wuxuu tegey Geshur, halkaasna wuxuu jooga
 ## 2 Samuu'eel 13:39
 
 Boqor Daa'uudna qalbigiisu wuxuu u xiisay inuu u baxo Absaloom;  
-wuxuuna ku jiray murugo ku saabsan dhimashadii wiilkiisii Amnoon.
+waayo, waa laga qalbi qaboojiyey dhimashadii wiilkiisii Amnoon.

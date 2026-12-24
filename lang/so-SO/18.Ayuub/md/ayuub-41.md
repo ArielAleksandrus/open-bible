@@ -74,7 +74,7 @@
 
 ## Ayuub 41:15
 
-> Miisaankiisa adag waa kibirkiisa,  
+> Qolfihiisa adag waa kibirkiisa,  
 > Si adag ayaa loo wada xidhay.
 
 ## Ayuub 41:16

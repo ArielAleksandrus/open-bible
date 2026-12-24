@@ -10,7 +10,7 @@ Haddii qofka dambiilaha ah uu mudan yahay in la garaaco, garsooruhu waa inuu u j
 Garsooruhu waa inuusan ku soo rogin wax ka badan afartan jeedal, si walaalkaaga reer binu Israa'iil uusan u noqon mid la quursado indhihiinna iyadoo si xad dhaaf ah loo garaacay.
 
 ## Sharciga Kunoqoshadiisa 25:4
-Ha ka hor istaagin dibiga inuu wax cuno intuu shaqaynayo inuu hadhuudhka tumo.
+Ha afxirin dibiga intuu shaqaynayo oo uu hadhuudhka tumayo.
 
 ## Sharciga Kunoqoshadiisa 25:5
 Haddii walaalo wada nool yihiin oo midkood dhinto isagoo aan lahayn wiil, carmalka waa inaanay guursan qof ka baxsan qoyska. Walaalka ninka dhintay waa inuu guursadaa iyada oo u guta waajibaadka walaalnimada.
@@ -34,7 +34,7 @@ Qoyskiisa waxaa lagu magacaabi doonaa Israa'iil Guriga Kab-la'aanta.
 Haddii laba nin ay diriraan oo naagta midkood ay soo farageliso si ay ninkeeda uga badbaadiso weeraryahankiisa, oo ay gacanta u fidiso oo qabato xubintiisa gaarka ah,
 
 ## Sharciga Kunoqoshadiisa 25:12
-waa inaad qaaddaa tallaabo ku habboon. Ha muujin wax naxariis ah.
+waa inaad gacanteeda goysaa. Ha muujin wax naxariis ah.
 
 ## Sharciga Kunoqoshadiisa 25:13
 Ha yeelan miisaanno kala duwan oo ku jira boorsadaada—mid culus, mid fudud.

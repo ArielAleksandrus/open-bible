@@ -119,4 +119,4 @@ si uu u qabto adeeggan iyo rasuulnimadan, taasoo Yuudas ka tegey si uu meeshiisa
 
 ## Falimaha Rasuullada 1:26
 
-Markaasay kuraas tuureen, waxaana la doortay Matias; sidaas daraaddeed waxaa lagu daray kow iyo tobankii rasuul.
+Markaasay qori tuureen, waxaana la doortay Matias; sidaas daraaddeed waxaa lagu daray kow iyo tobankii rasuul.

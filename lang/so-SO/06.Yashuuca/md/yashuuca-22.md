@@ -90,7 +90,7 @@ Markaasaa reer Ruubeen, reer Gaad, iyo badhkii qabiilka Manaseh waxay ugu jawaab
 
 ## Yashuuca 22:22
 
-“Kan Awoodda Leh, Eebbe, Sayidka! Isagu waa ogyahay, oo ha ogaado Israa'iil. Haddii tan ay ahayd ku caasidaan ama caasinimada Eebbe, ha na cafiyin maanta.
+“Kan Awoodda Leh, Eebbe, Sayidka! Kan Awoodda Leh, Eebbe, Sayidka! Isagu waa ogyahay, oo ha ogaado Israa'iil. Haddii tan ay ahayd ku caasidaan ama caasinimada Eebbe, ha na cafiyin maanta.
 
 ## Yashuuca 22:23
 

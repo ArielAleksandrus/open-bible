@@ -899,7 +899,7 @@
 
 ## Sabuurka 119:164
 
-> Waxaan ku ammaanayaa maalinta oo dhan  
+> Waxaan ku ammaanayaa toddoba jeer maalintii  
 > Sababta oo ah xukummadaada xaqa ah.
 
 ## Sabuurka 119:165

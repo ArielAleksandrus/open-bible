@@ -115,7 +115,7 @@ Wiilashii Merari waxay ahaayeen:
 
 Kuwa Geyshoom:
 
-> Libni oo dhalay, Yaaxat oo dhalay, Simmah
+> Libni oo dhalay, Yaaxat oo dhalay, Simmah oo dhalay,
 
 ## 1 Taariikhdii 6:21
 
@@ -127,11 +127,11 @@ Kuwa Geyshoom:
 
 Nasabkii Qohaad wuxuu ka koobnaa:
 
-> Cammiinaadaab oo dhalay, Qooraax oo dhalay, Asiir,
+> Cammiinaadaab oo dhalay, Qooraax oo dhalay, Asiir oo dhalay,
 
 ## 1 Taariikhdii 6:23
 
-> Elqaanaah oo dhalay, Ebyaasaaf oo dhalay, Asiir,
+> Elqaanaah oo dhalay, Ebyaasaaf oo dhalay, Asiir oo dhalay,
 
 ## 1 Taariikhdii 6:24
 
@@ -307,7 +307,7 @@ Kuwani waa wiilashii Haaruun:
 Haddaba kuwani waa deegaannadoodii sida xeradoodii xuduudahooda:  
 Wiilashii Haaruun, qoysaskii reer Qohaad,
 
-> waayo, kuraasidu waxay ugu horreeyeen iyaga.
+> waayo, qoriga ayaa markii hore ku dhacay iyaga.
 
 ---
 

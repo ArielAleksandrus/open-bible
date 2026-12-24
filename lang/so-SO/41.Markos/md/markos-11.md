@@ -41,7 +41,7 @@ Kuwa hor socday iyo kuwa daba socdayba waxay ku qaylinayeen,
 
 ## Markos 11:10
 
-> “Waxaa barakaysan imaatinka boqortooyada Daa'uud!
+> “Waxaa barakaysan imaatinka boqortooyada aabbeheen Daa'uud!
 > Hosanna meelaha ugu sarreeya!”
 
 ## Markos 11:11
@@ -92,7 +92,7 @@ Subaxdii, markay socdeen, waxay arkeen geedkii berde oo ka engegay xididdada.
 
 ## Markos 11:21
 
-Butros ayaa xusuustay oo ku yidhi Ciise, “Macallinow, eeg! Geedkii berde ee aad ku hadashay wuu engegay!”
+Butros ayaa xusuustay oo ku yidhi Ciise, “Macallinow, eeg! Geedkii berde ee aad habaartay wuu engegay!”
 
 ## Markos 11:22
 

@@ -10,7 +10,7 @@ Saa'uul ayaa maalintaas qaatay oo uma oggolaan inuu ku laabto guriga aabbihiis.
 
 ## 1 Samuu'eel 18:3
 
-Markaasaa Yoonaataan axdi la galay Daa'uud oo wuxuu u heellanaa isaga; sida naftiisa oo kale.
+Markaasaa Yoonaataan axdi la galay Daa'uud maxaa yeelay, wuxuu u heellanaa isaga, sida naftiisa oo kale.
 
 ## 1 Samuu'eel 18:4
 
@@ -133,4 +133,4 @@ Cabsida Saa'uul ee Daa'uud ayaa korodhay. Sidaas darteed, Saa'uul wuxuu ahaa cad
 
 ## 1 Samuu'eel 18:30
 
-Markaasaa taliyayaasha Filistiin waxay u baxeen dagaal, waxayna noqotay, mar kasta oo ay baxaan, in Daa'uud uu ka guuleysto dhammaan addoommada Saa'uul.
+Markaasaa taliyayaasha Filistiin waxay u baxeen dagaal, waxayna noqotay, mar kasta oo ay baxaan, in Daa'uud uu ka guuleysto dhammaan addoommada Saa'uul, sidaas darteed magiciisa aad baa loo qaddariyey.

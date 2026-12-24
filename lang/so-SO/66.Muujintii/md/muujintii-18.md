@@ -72,7 +72,7 @@ alaabta dahabka, qalinka, dhagxaanta qaaliga ah, iyo luulka; dhar wanaagsan, gud
 
 ## Muujintii 18:13
 
-udgoon, cadar, iyo foox; khamri, saliid saytuun, bur wanaagsan, iyo sarreen; xoolo iyo gaadiid, iyo dad loo ganacsado sidii addoommo.
+qorfe, udgoon, foox, malmal, iyo beeyo; khamri, saliid saytuun, bur wanaagsan, iyo sarreen; lo', ido, fardo, iyo gaadiid; iyo jidhadhka iyo nafaha addoommada.
 
 ## Muujintii 18:14
 

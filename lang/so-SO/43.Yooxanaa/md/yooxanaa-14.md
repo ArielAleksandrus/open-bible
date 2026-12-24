@@ -74,7 +74,7 @@ Ruuxa runta. Dunidu ma aqbali karto isaga, maxaa yeelay ma aragto isaga mana gar
 
 ## Yooxanaa 14:18
 
-Kuma dayn doono kaligiin la'aan; waan idiin iman doonaa.
+Idinka tegi maayo idinkoo agoon ah; waan idiin iman doonaa.
 
 ## Yooxanaa 14:19
 

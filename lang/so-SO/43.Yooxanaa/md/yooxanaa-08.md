@@ -116,7 +116,7 @@ Kumay garanayn inuu la hadlayay iyaga oo ku saabsan Aabbihiis.
 
 ## Yooxanaa 8:28
 
-Markaasaa Ciise wuxuu yidhi, “Markii Aabbuhu kor u qaado Wiilka Aadanaha, markaas ayaad garan doontaan oo fahmi doontaan inaan anigu ahay - iyo inaanan waxba kaligay ka samayn, laakiin waxaan ku hadlaa waxa Aabbuhu i baray.
+Markaasaa Ciise wuxuu yidhi, “Markaad kor u qaaddaan Wiilka Aadanaha, markaas ayaad garan doontaan oo fahmi doontaan inaan anigu ahay - iyo inaanan waxba kaligay ka samayn, laakiin waxaan ku hadlaa waxa Aabbuhu i baray.
 
 ## Yooxanaa 8:29
 

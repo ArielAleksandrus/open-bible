@@ -31,7 +31,7 @@ Dhulku waa barooranayaa oo wuu itaal darnaanayaa, Lubnaan waa ceeboobay oo wuu e
 “Hadda waxaan qaadi doonaa tallaabo,” ayuu leeyahay Sayidku. “Hadda waa la i sarraysiin doonaa; hadda waa la i kor qaadi doonaa.
 
 ## Ishacyaah 33:11
-Waxaad uuraysataan xaab, waxaad dhashaan qoryo engegan; neeftaydu waxay idinku gubi doontaa sida dab.
+Waxaad uuraysataan xaab, waxaad dhashaan qoryo engegan; neeftiinnu waxay idinku gubi doontaa sida dab.
 
 ## Ishacyaah 33:12
 Dadyowga waxaa lagu gubi doonaa lime, sida qodxan la jaray oo la shiday.

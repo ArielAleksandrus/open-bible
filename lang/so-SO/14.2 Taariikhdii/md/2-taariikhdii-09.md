@@ -50,7 +50,7 @@ Waxaa barakaysan Eebbe Ilaahaaga oo kugu farxay, inuu ku saaro carshigiisa sida 
 
 ## 2 Taariikhdii 9:9
 
-Markaasay siisay boqorka boqol iyo labaatan talanti oo dahab ah, iyo xawaashyo aad u badan iyo dhagaxyo qaali ah. Mar dambe ma iman xawaashyo sida kuwaas oo boqoraddii Sheba siisay Boqor Sulaymaan.
+Markaasay siisay boqorka boqol iyo labaatan talanti oo dahab ah, iyo xawaashyo aad u badan iyo dhagaxyo qaali ah. Hore weligood uma ay jirin xawaashyo sida kuwaas oo boqoraddii Sheba siisay Boqor Sulaymaan.
 
 ---
 

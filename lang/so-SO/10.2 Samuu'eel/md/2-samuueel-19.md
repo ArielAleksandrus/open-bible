@@ -99,7 +99,7 @@ si ay boqorka uga gudbiyaan Webiga Urdun.
 ## 2 Samuu'eel 19:16
 
 Markaasaa Shiimey ina Geeraah, oo ahaa reer Benyaamiin oo ka yimid Bahuurim,  
-wuxuu degdeg ugu yimid nimankii Yahuudah si uu ula kulmo Boqor Daa'uud.
+wuxuu degdeg ula yimid nimankii Yahuudah si uu ula kulmo Boqor Daa'uud.
 
 ## 2 Samuu'eel 19:17
 

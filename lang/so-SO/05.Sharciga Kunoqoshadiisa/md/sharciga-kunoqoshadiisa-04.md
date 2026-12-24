@@ -86,7 +86,7 @@ Rabbigu wuu igu cadhooday daraaddiina, wuxuuna ku dhaartay inaanan ka gudbi doon
 
 ## Sharciga Kunoqoshadiisa 4:22
 
-Anigu waxaan ku sii nagaan doonaa dhulkan; ma gudbi doono Urdun; laakiin idinku waxaad ku dhowdihiin inaad gudubtaan oo aad hantidaan dalka wanaagsan.
+Anigu waxaan ku dhiman doonaa dhulkan; ma gudbi doono Urdun; laakiin idinku waxaad ku dhowdihiin inaad gudubtaan oo aad hantidaan dalka wanaagsan.
 
 ## Sharciga Kunoqoshadiisa 4:23
 

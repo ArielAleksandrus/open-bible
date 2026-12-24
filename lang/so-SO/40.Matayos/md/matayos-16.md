@@ -24,7 +24,7 @@ Markii xertiisu u gudbeen dhinaca kale ee badda, ayay ogaadeen inay hilibka hilm
 
 ## Matayos 16:6
 
-Ciise ayaa uga digay, “Ka digtoonow oo feejignaada saamaynta Farisiyiinta iyo Sadukiiyiinta.”
+Ciise ayaa uga digay, “Ka digtoonow oo feejignaada khamiirka Farisiyiinta iyo Sadukiiyiinta.”
 
 ## Matayos 16:7
 
@@ -78,7 +78,7 @@ Waxaan kuu sheegayaa inaad tahay Butros, oo dhagaxan ayaan kaniisaddayda ku dhis
 
 ## Matayos 16:19
 
-Waxaan ku aaminayaa xukunka boqortooyada samada; waxaad dhulka ku xidhid, samada waa lagu xidhayaa, waxaadna dhulka ku furto, samada waa lagu furi doonaa.”
+Waxaan ku siin doonaa furayaasha boqortooyada samada; waxaad dhulka ku xidhid, samada waa lagu xidhayaa, waxaadna dhulka ku furto, samada waa lagu furi doonaa.”
 
 ## Matayos 16:20
 

@@ -60,7 +60,7 @@ Waxay ahayd maalintii Diyaargarowga Kormaridda, qiyaastii saacaddii lixaad. Wuxu
 
 ## Yooxanaa 19:15
 
-Way ku qayliyeen, “Ka fogeeya! Iskutallaabta ku qod!” Bilaatos wuxuu weyddiiyey, “Boqorkiinna ma iskutallaabta ku qodaa?” Wadaaddadii sare waxay ugu jawaabeen, “Qaysar mooyaane boqor ma lihin.”
+Way ku qayliyeen, “Ka fogeeya! Ka fogeeya! Iskutallaabta ku qod!” Bilaatos wuxuu weyddiiyey, “Boqorkiinna ma iskutallaabta ku qodaa?” Wadaaddadii sare waxay ugu jawaabeen, “Qaysar mooyaane boqor ma lihin.”
 
 ---
 
@@ -102,7 +102,7 @@ Markii askartii Ciise iskutallaabta ku qodeen, waxay qaateen dharkiisii oo u qay
 
 ## Yooxanaa 19:24
 
-Waxay isku yidhaahdeen, “Aynu kala goyn, laakiin aynu tuurista ku go’aansano kii heli lahaa.” Tani waxay ahayd in la oofiyo Qorniinka: “Dharkaygii ayay qaybsadeen, dharkaygiina waxay ku tuureen tuurista.” Sidaasay askartii yeeleen.
+Waxay isku yidhaahdeen, “Aynu kala goyn, laakiin aynu qori tuur ku go’aansanno kii heli lahaa.” Tani waxay ahayd in la oofiyo Qorniinka: “Dharkaygii ayay qaybsadeen, dharkaygiina qori bay u tuureen.” Sidaasay askartii yeeleen.
 
 ---
 

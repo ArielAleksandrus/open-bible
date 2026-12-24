@@ -66,7 +66,7 @@ Markaasaa Muuse la hadlay Eebbe,
 
 ## Tirinta 27:17
 
-mid iyaga hogaamin doona oo soo celin doona, si dadkii Eebbe aysan u noqon sida ido aan adhijir lahayn.”
+mid hortooda ka bixi doona oo hortooda ka soo geli doona, oo iyaga dibadda u hogaamin doona oo soo celin doona, si dadkii Eebbe aysan u noqon sida ido aan adhijir lahayn.”
 
 ## Tirinta 27:18
 

@@ -112,7 +112,7 @@ Si kastaba ha ahaatee, noloshayda wax qiimo ah uma arko; ujeeddadayda kaliya waa
 
 ## Falimaha Rasuullada 20:26
 
-Sidaas darteed, maanta waxaan idiin sheegayaa inaan ka xor ahay mas'uuliyadda midkiin kasta.
+Sidaas darteed, maanta waxaan idiin sheegayaa inaanan waxba ka galabsan dhiigga dadka oo dhan.
 
 ## Falimaha Rasuullada 20:27
 

@@ -34,11 +34,11 @@ Waa inaadan cunin hilibkooda ama taabanin meydkooda; waxaa loo arkaa nijaas idin
 
 ## Laawiyiintii 11:9
 
-“‘Dhammaan makhluuqaadka ku nool biyaha, waxaad cuni kartaan kuwa leh baalal iyo miisaanno.
+“‘Dhammaan makhluuqaadka ku nool biyaha, ha ahaadaan kuwa badaha ama kuwa webiyada, waxaad cuni kartaan kuwa leh baalal iyo qolfo.
 
 ## Laawiyiintii 11:10
 
-Laakiin dhammaan makhluuqaadka ku nool badaha ama webiyada ee aan lahayn baalal iyo miisaanno—dhammaan waxyaalaha ku dhaqdhaqaaqa ama makhluuqaadka kale ee ku nool biyaha—waa karaahiyo idinka.
+Laakiin dhammaan makhluuqaadka ku nool badaha ama webiyada ee aan lahayn baalal iyo qolfo—dhammaan waxyaalaha ku dhaqdhaqaaqa ama makhluuqaadka kale ee ku nool biyaha—waa karaahiyo idinka.
 
 ## Laawiyiintii 11:11
 
@@ -46,7 +46,7 @@ Maadaama ay karaahiyo idinka yihiin, waa inaadan cunin hilibkooda oo waa inaad u
 
 ## Laawiyiintii 11:12
 
-Wax kasta oo ku nool biyaha ee aan lahayn baalal iyo miisaanno waa in loo arkaa karaahiyo idinka.
+Wax kasta oo ku nool biyaha ee aan lahayn baalal iyo qolfo waa in loo arkaa karaahiyo idinka.
 
 ## Laawiyiintii 11:13
 

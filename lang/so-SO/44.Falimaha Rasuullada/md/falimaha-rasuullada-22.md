@@ -14,7 +14,7 @@ Markay maqleen isaga oo kula hadlayo lahjadda Cibraaniga, way aamuseen; markaasu
 
 ## Falimaha Rasuullada 22:4
 
-Waxaan si aan naxariis lahayn u eryaday Jidkan, anigoo xidhay oo xabsiga dhigay rag iyo dumarba,
+Jidkan waan silciyey ilaa dhimasho, anigoo xidhay oo xabsiga dhigay rag iyo dumarba,
 
 ## Falimaha Rasuullada 22:5
 

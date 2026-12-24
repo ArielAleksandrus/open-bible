@@ -38,9 +38,9 @@
 
 ## Miikaah 7:6
 
-> In wiil laga horkeeno aabbihiis,  
-> gabadhna hooyadeed,  
-> iyo dumaashina hooyadeed;  
+> Waayo, wiilku aabbihiis buu ceebeeyaa,  
+> gabadhuna hooyadeed bay ku kacdaa,  
+> gabadha soddohda ahina soddohdeed;  
 > Cadowga qofku waa dadka gurigiisa.
 
 ## Miikaah 7:7

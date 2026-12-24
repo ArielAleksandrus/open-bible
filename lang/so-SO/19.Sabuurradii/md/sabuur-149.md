@@ -36,8 +36,8 @@
 
 ## Sabuurka 149:7
 
-> Si ay cadaalad ugu fuliyaan quruumaha,  
-> Iyo toosin dadka,
+> Si ay uga aargutaan quruumaha,  
+> Oo ay u ciqaabaan dadyowga,
 
 ## Sabuurka 149:8
 

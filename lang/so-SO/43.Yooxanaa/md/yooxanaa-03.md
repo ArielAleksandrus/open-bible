@@ -82,7 +82,7 @@ Tani waa xukunka: Iftiinka ayaa dunida yimid, laakiin dadku waxay ka jeclaadeen 
 
 ## Yooxanaa 3:20
 
-Kuwa shar sameeya waxay ka fogaadaan iftiinka, iyagoo ka cabsanaya in falimahooda la muujiyo.
+Kuwa shar sameeya way neceb yihiin iftiinka oo way ka fogaadaan, iyagoo ka cabsanaya in falimahooda la muujiyo.
 
 ## Yooxanaa 3:21
 

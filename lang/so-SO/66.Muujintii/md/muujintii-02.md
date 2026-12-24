@@ -67,7 +67,7 @@ Waxaan siisay waqti ay uga tagto sinadeeda, laakiin ma doonayso.
 Bal eeg, waxaan ku tuuri doonaa sariir xanuun, kuwa sinada la sameeya iyadana waxay la kulmi doonaan xanuun daran, haddii aysan ka toobad keenin dariiqeeda.
 
 ## Muujintii 2:23
-Waxaan xukumi doonaa carruurteeda. Markaas kiniisadaha oo dhan waxay ogaan doonaan inaan ahay Kan baara qalbiyada iyo maanka, oo waxaan idiin abaal marin doonaa midkiin kasta sida falimihiinna.
+Carruurteeda waan dili doonaa. Markaas kiniisadaha oo dhan waxay ogaan doonaan inaan ahay Kan baara qalbiyada iyo maanka, oo waxaan idiin abaal marin doonaa midkiin kasta sida falimihiinna.
 
 ## Muujintii 2:24
 Hadda waxaan idinku leeyahay inta kale ee Tiyatira ku sugan, kuwa aan raacin bariddeeda oo aan baran waxa qaar ugu yeeraan sirta Shaydaan, ma saari doono culeys kale idinka,

@@ -58,7 +58,7 @@ Haddaba maxaad Masar ugu tagaysaan inaad cabtaan biyaha Niil? Oo maxaad Ashuur u
 Sharkaaga ayaa ku toosin doona, iyo dib u noqoshadaada ayaa ku canaanan doonta. Markaas ka fiirso oo ogaada sida ay u xun tahay oo u qadhaadh tahay inaad ka tagto Eebbe Ilaahiinna oo aanad i ixtiraamin,” ayaa yiri Eebbe, Ilaaha ciidammada.
 
 ## Yeremyaah 2:20
-“Waqti hore ayaad jebisay harqoodkaaga oo aad jeexday xadhkahaaga; waxaad tidhi, ‘Kuma adeegi doono!’ Runtii, buur kasta oo dheer iyo geed kasta oo ballaadhan hoostiisa waxaad u jiiftaa sida mid aan daacad ahayn.
+“Waqti hore ayaad jebisay harqoodkaaga oo aad jeexday xadhkahaaga; waxaad tidhi, ‘Kuma adeegi doono!’ Runtii, buur kasta oo dheer iyo geed kasta oo ballaadhan hoostiisa waxaad u jiiftaa sida dhillo.
 
 ## Yeremyaah 2:21
 Waxaan idinku beeray sida canab la doortay, abuur gebi ahaanba daacad ah. Haddaba sidee baad iiga soo jeedsatay oo aad u noqotay canab qalloocan, duurjoog ah?

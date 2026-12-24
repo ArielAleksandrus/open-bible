@@ -31,7 +31,7 @@ Bishii sagaalaad ee sannaddii shanaad ee Yehooyaaqiim ina Yoosiyaah, boqorkii Ya
 Markaasaa Baruuk ka akhriyay duubka erayadii Yeremyaah dhammaan dadka ku sugan guriga Eebbe, qolka Gemaryaah ina Shaafan qoraaga, oo ku yaal barxadda sare, albaabka cusub ee guriga Eebbe.
 
 ## Yeremyaah 36:11
-Markii Miikaayah ina Gemaryaah, ina Shaafan, uu maqlay dhammaan erayadii duubka,
+Markii Miikaayah ina Gemaryaah, ina Shaafan, uu maqlay dhammaan erayadii Rabbiga ee duubka,
 
 ## Yeremyaah 36:12
 wuxuu u degay qolka qoraaga ee qasriga boqortooyada, halkaas oo ay fadhiyeen dhammaan saraakiisha: Eliishaama qoraaga, Delaayaah ina Shemayaah, Elnataan ina Akboor, Gemaryaah ina Shaafan, Seedekiyaah ina Xanaanyaah, iyo dhammaan saraakiisha kale.

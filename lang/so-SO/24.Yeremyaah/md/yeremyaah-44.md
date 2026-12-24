@@ -13,7 +13,7 @@ sababta oo ah falalkooda shar ee igu kiciyey cadhada iyagoo u gubaya allabariyo 
 Waxaan idiin soo diray dhammaan addoommadayda nebiyada si joogto ah, anigoo leh, ‘Ha samaynina falkaas karaahiyada ah ee aan necbahay.’
 
 ## Yeremyaah 44:5
-Laakiin idinku ma aydaan maqlin ama dhegta u jalaq siin si aad uga leexataan sharkiinna, oo aad u joojisaan gubista allabariyada ilaahyo kale.
+Laakiin iyagu ma ay maqlin ama dhegta uma ay jalaq siin si ay uga leexdaan sharkooda, oo ay u joojiyaan gubista allabariyada ilaahyo kale.
 
 ## Yeremyaah 44:6
 Sidaas darteed, cadhadayda iyo xanaaqayga waxaa lagu shubay oo lagu gubay magaalooyinka Yahuudah iyo jidadka Yeruusaalem, iyagoo ka tagay burbur iyo cidla sida ay maanta yihiin.

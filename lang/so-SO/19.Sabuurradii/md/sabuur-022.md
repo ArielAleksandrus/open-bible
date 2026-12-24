@@ -106,7 +106,7 @@
 ## Sabuurka 22:18
 
 > Dharkayga ayay isku qaybsadaan,  
-> Waxayna u tuuraan quraarad dharkayga.
+> Waxayna qori u tuuraan dharkayga.
 
 ---
 

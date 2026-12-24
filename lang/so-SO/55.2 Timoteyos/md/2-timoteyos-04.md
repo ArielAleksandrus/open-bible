@@ -26,7 +26,7 @@ Waayo, anigu hore ayaan u bixinayaa, wakhtigii bixitaankayguna waa dhow yahay.
 
 ## 2 Timoteyos 4:7
 
-Waxaan ku dadaalay inaan la dagaallamo dagaalka wanaagsan, waxaan dhammeeyey tartanka, waxaan haystay iimaanka;
+Waxaan dagaallamay dagaalka wanaagsan, waxaan dhammeeyey tartanka, waxaan haystay iimaanka;
 
 ## 2 Timoteyos 4:8
 
@@ -46,7 +46,7 @@ Kaliya Luukos ayaa ila jooga. Qaado Markos oo la keen, waayo, wuxuu ii yahay mid
 
 ## 2 Timoteyos 4:12
 
-Sida aan Tiikikos ugu diray Efesos.
+Laakiin Tiikikos waxaan u diray Efesos.
 
 ## 2 Timoteyos 4:13
 

@@ -72,7 +72,7 @@ Buuxnaantiisa waxaan ka wada helnay nimco iyo nimco.
 
 ## Yooxanaa 1:17
 
-Sida sharciga loogu soo dhiibay Muuse; nimco iyo run waxaa lagu keenay Ciise Masiix.
+Waayo, sharciga waxaa lagu soo dhiibay Muuse; nimco iyo run waxaa lagu keenay Ciise Masiix.
 
 ## Yooxanaa 1:18
 

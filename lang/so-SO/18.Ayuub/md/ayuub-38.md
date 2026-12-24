@@ -89,7 +89,7 @@ Markaasaa Rabbigu wuxuu la hadlay Ayuub isagoo dabayl xoog leh ku jira, oo wuxuu
 
 ## Ayuub 38:17
 
-> Ma waxaa lagu tusay siraha dhimashada?
+> Ma waxaa lagu tusay albaabbada dhimashada?
 > Ma waxaad aragtay albaabbada meesha hadhka leh?
 
 ## Ayuub 38:18

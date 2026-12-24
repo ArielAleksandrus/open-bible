@@ -102,7 +102,7 @@ Saaxiibbayaal qaali ah, noo tukada.
 
 ## 1 Tesaloniika 5:26
 
-Salaama dhammaan walaalaha iyo walaalaha.
+Dhammaan walaalaha ku salaama dhunkasho quduus ah.
 
 ## 1 Tesaloniika 5:27
 

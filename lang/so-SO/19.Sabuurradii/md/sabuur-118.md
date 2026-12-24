@@ -142,7 +142,7 @@
 
 ## Sabuurka 118:26
 
-> Waxaa nasiib leh kii ku yimaada magaca Eebbe;  
+> Waxaa barakaysan kan ku yimaada magaca Eebbe;  
 > Waxaan ka soo duceynaynaa guriga Eebbe.
 
 ## Sabuurka 118:27

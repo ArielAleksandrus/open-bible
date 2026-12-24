@@ -148,7 +148,7 @@ Si kastaba ha ahaatee, waa inaan sii wataa safarkayga maanta, berrito, iyo maali
 
 ## Luukos 13:34
 
-Yaa Yeruusaalem, Yeruusaalem, adigoo waxyeellaysa nebiyada oo dhagax ku tuurta kuwa kuu soo diran, sidee marar badan ayaan u doonay inaan carruurtaada isu ururiyo, sida digaag ay ciyayaasheeda baalasha hoostooda ugu ururiso, laakiin ma aydnaan doonaynin.
+Yaa Yeruusaalem, Yeruusaalem, adigoo disha nebiyada oo dhagax ku tuurta kuwa kuu soo diran, sidee marar badan ayaan u doonay inaan carruurtaada isu ururiyo, sida digaag ay ciyayaasheeda baalasha hoostooda ugu ururiso, laakiin ma aydnaan doonaynin.
 
 ## Luukos 13:35
 

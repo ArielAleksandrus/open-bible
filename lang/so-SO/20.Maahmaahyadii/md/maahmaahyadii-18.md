@@ -52,7 +52,7 @@ Hadiyaddu waxay u gogol xaadhaysaa bixiyaha oo waxay keentaa hortiisa kuwa waawe
 Qofka ugu horreeya ee soo bandhiga kiiskooda wuxuu u muuqdaa sax, ilaa mid kale yimaado oo baadho.
 
 ## Maahmaahyadii 18:18
-Saaridda lots waxay soo afjartaa murannada waxayna kala saartaa kuwa awoodda leh.
+Qori tuurku wuxuu soo afjaraa murannada wuxuuna kala saaraa kuwa awoodda leh.
 
 ## Maahmaahyadii 18:19
 Walaal la dhibay waa ka adkaysi badan yahay magaalo la adkeeyey, murannaduna waa sida albaabada xiran ee qalcad.

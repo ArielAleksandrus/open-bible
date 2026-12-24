@@ -28,7 +28,7 @@ Carara, dib u noqda, dega meelaha hoose, dadka deggan Dedaan, waayo, waxaan ku s
 Haddii kuwa canabka gooya ay idiin yimaadaan, miyaanay ka tegi doonin wax yar? Haddii tuugo ay habeen yimaadaan, miyaanay xadi doonin intay doonaan?
 
 ## Yeremyaah 49:10
-Laakiin waxaan ka dhigi doonaa Esau mid qaawan; waxaan soo bandhigi doonaa meelaha uu ku dhuunto, si aanu isu qarin karin. Farcankiisa iyo walaalihiis waa la baabbi'iyey, mana jiro.
+Laakiin waxaan ka dhigi doonaa Esau mid qaawan; waxaan soo bandhigi doonaa meelaha uu ku dhuunto, si aanu isu qarin karin. Farcankiisa, walaalihiis, iyo deriskiisa waa la baabbi'iyey, mana jiro.
 
 ## Yeremyaah 49:11
 Ka tag agoontaada; waan sii noolayn doonaa. Carmalladiinnuna waxay igu kalsoonaan karaan.”

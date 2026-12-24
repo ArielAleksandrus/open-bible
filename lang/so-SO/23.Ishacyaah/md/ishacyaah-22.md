@@ -50,7 +50,7 @@ Maalintaas, Rabbiga, Eebbe ciidammadu wuxuu idinku yeedhay oohin, baroor, xiirid
 
 ## Ishacyaah 22:13
 
-Laakiin taa beddelkeeda, waxaa jira farxad iyo rayrayn, gowraca lo'da iyo gowraca idaha, cunidda hilibka iyo cabidda khamriga: “Aan cunno oo aan cabno, waayo, berri waannu dhiman karnaa.”
+Laakiin taa beddelkeeda, waxaa jira farxad iyo rayrayn, gowraca lo'da iyo gowraca idaha, cunidda hilibka iyo cabidda khamriga: “Aan cunno oo aan cabno, waayo, berri waannu dhiman doonnaa.”
 
 ## Ishacyaah 22:14
 

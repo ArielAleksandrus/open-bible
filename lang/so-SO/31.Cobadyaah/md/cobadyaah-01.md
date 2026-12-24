@@ -76,7 +76,7 @@ Kanu waa waxa uu Eebbe yidhi oo ku saabsan Edom—
 > Maalintii aad iska taagtay,  
 > Maalintii shisheeyayaal qaadeen maalkiisa,  
 > Iyo ajaanib galeen iriddiisa  
-> Oo kuraas u tuureen Yeruusaalem—  
+> Oo qori u tuureen Yeruusaalem—  
 > Adiguna waxaad ahayd mid ka mid ah iyaga.
 
 ## Cumar Badiya 1:12

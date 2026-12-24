@@ -277,7 +277,7 @@ iyo dhammaan deegaannadoodii oo ku wareegsanaa magaaloyinkaas ilaa Baal.
 
 ## 1 Taariikhdii 4:34
 
-Meshobaab, Yaamleeg, iyo Yooshaah, oo ahaa aabbihii Amasyaah,
+Meshobaab, Yaamleeg, iyo Yooshaah ina Amasyaah,
 
 ## 1 Taariikhdii 4:35
 
@@ -289,7 +289,7 @@ iyo Eliyoocnaay, Yaacoobaah, Yeshooxaayaah, Casayaah, Cadi'eel, Yesim'eel, iyo B
 
 ## 1 Taariikhdii 4:37
 
-iyo Siisaah, oo ahaa wiilkii Shifci, oo ahaa Alloon, oo ahaa Yedaayaah, oo ahaa Shimric, oo ahaa Shemaayaah—
+iyo Siisaah ina Shifci, ina Alloon, ina Yedaayaah, ina Shimric, ina Shemaayaah—
 
 ---
 

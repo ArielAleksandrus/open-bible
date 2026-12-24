@@ -43,7 +43,7 @@ Waayo, wuxuu naga samatabbixiyey xukunkii mugdiga oo wuxuu na geeyey boqortooyad
 kaas oo aan ku leenahay samatabbixin iyo dembidhaaf.
 
 ## Kolosay 1:15
-Wiilku wuxuu ka tarjumayaa Eebbe aan la arki karin, curadka abuurka oo dhan.
+Wiilku waa sawirka Eebbe aan la arki karin, curadka abuurka oo dhan.
 
 ## Kolosay 1:16
 Waayo, isaga dhexdiisa ayaa wax walba lagu abuuray: waxyaalaha jannada ku jira iyo kuwa dhulka ku jira, kuwa la arki karo iyo kuwa aan la arki karin, ha ahaadaan carshiyo ama xukunno ama taliyayaal ama amarro; wax walba waxaa lagu abuuray isaga iyo isaga aawadiis.

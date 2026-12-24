@@ -6,7 +6,7 @@ Si kastaba ha ahaatee, ma jiri doonto marnaba madow dheeraad ah kuwa ku jiray ci
 
 ## Ishacyaah 9:2
 
-Dadkii ku socday gudcur waxay arkeen iftiin weyn; kuwa ku noolaa dhul gudcur qoto dheer, iftiin baa ku soo baxay.
+Dadkii ku socday gudcur waxay arkeen iftiin weyn; kuwa ku noolaa dhulka hooska dhimashada, iftiin baa ku soo baxay.
 
 ## Ishacyaah 9:3
 

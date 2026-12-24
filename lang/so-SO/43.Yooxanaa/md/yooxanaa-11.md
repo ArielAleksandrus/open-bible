@@ -108,7 +108,7 @@ Ciise wuxuu ku yidhi, “Anigu waxaan ahay sarakicidda iyo nolosha. Kii i rumays
 
 ## Yooxanaa 11:26
 
-oo kii i rumaysta oo noolaanaya marna si dhab ah uma dhiman doono. Ma rumaysan tahay tan?”
+oo kii i rumaysta oo noolaanaya marna ma dhiman doono. Ma rumaysan tahay tan?”
 
 ## Yooxanaa 11:27
 

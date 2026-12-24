@@ -53,8 +53,8 @@ Markaasaa Eebbe la hadlay Manaseh iyo dadkiisa, laakiin way iska dhego tireen is
 
 ## Taariikhdii Labaad 33:11
 
-Natiijadii, Eebbe wuxuu u oggolaaday taliyayaasha ciidanka boqorka Ashuur inay ku soo weeraraan,  
-oo waxay qabsadeen Manaseh iyagoo ku xidhay silsilado naxaas ah, oo waxay u kaxeeyeen Baabuloon.
+Natiijadii, Eebbe wuxuu ku soo kiciyey taliyayaasha ciidanka boqorka Ashuur,  
+oo waxay Manaseh ku qabsadeen jillaabyo iyagoo ku xidhay silsilado naxaas ah, oo waxay u kaxeeyeen Baabuloon.
 
 ## Taariikhdii Labaad 33:12
 

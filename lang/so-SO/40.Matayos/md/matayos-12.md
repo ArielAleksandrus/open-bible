@@ -30,7 +30,7 @@ Haddii aad fahmi lahaydeen waxa ay tani ka dhigan tahay: ‘Waxaan doonayaa naxa
 
 ## Matayos 12:8
 
-Waayo, Wiilka Aadanahu wuxuu leeyahay amar uu ku sarreeyo Sabtida.”
+Waayo, Wiilka Aadanahu waa Sayidka Sabtida.”
 
 ---
 
@@ -76,8 +76,8 @@ Tani waxay ahayd in la fuliyo wixii uu nebi Isayos ku hadlay:
 
 > “Bal eega, Addoonkayga aan doortay,
 > Midka aan jeclahay ee naftaydu ku faraxsan tahay;
-> Waxaan dul saaray Ruuxayga,
-> wuxuu caddaalad u keeni doonaa quruumaha.
+> Waxaan dul saari doonaa Ruuxayga,
+> wuxuu caddaalad ugu dhawaaqi doonaa quruumaha.
 
 ## Matayos 12:19
 

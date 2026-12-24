@@ -100,7 +100,7 @@ Keena weylaha la semay oo gowraca. Aan cunno oo aan faraxno.
 
 ## Luukos 15:24
 
-Waayo, wiilkan aan leeyahay wuxuu ahaa sidii mid dhintay oo haddana nool; wuxuu lumay oo waa la helay.’ Markaasay bilaabeen inay farxaan.
+Waayo, wiilkan aan leeyahay wuu dhintay, haddana waa nool yahay; wuxuu lumay oo waa la helay.’ Markaasay bilaabeen inay farxaan.
 
 ---
 
@@ -134,4 +134,4 @@ Laakiin markuu wiilkanaga soo noqday, kaasoo hantidaada ku lumiyey dhillooyin, w
 
 ## Luukos 15:32
 
-Laakiin waxaa lagama maarmaan ahayd inaan faraxno oo aan reyn reynno, maxaa yeelay, walaalkaa wuxuu ahaa sidii mid dhintay laakiin hadda wuu nool yahay; wuxuu lumay oo waa la helay.’”
+Laakiin waxaa lagama maarmaan ahayd inaan faraxno oo aan reyn reynno, maxaa yeelay, walaalkaa wuu dhintay, haddana waa nool yahay; wuxuu lumay oo waa la helay.’”

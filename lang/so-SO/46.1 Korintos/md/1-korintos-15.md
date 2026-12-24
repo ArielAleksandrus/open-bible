@@ -18,7 +18,7 @@ iyo in la aasay, oo maalintii saddexaadna la sara kiciyey, sida Qorniinku sheega
 
 ## 1 Korintos 15:5
 
-Waayo, wuxuu u muuqday Kefa, dabadeedna Tobanka iyo Laba.
+iyo inuu u muuqday Kefa, dabadeedna Tobanka iyo Laba.
 
 ## 1 Korintos 15:6
 
@@ -181,7 +181,7 @@ In kasta oo la beero sida jidh dabiici ah, waa la sara kiciyaa sida jidh ruuxi a
 
 ## 1 Korintos 15:45
 
-Sida qoran: “Ninkii ugu horreeyey, Aadan, wuxuu noqday mid nool.” iyo Aadan kii ugu dambeeyey wuxuu noqday ruux nolol bixinaya.
+Sida qoran: “Ninkii ugu horreeyey, Aadan, wuxuu noqday naf nool.” iyo Aadan kii ugu dambeeyey wuxuu noqday ruux nolol bixinaya.
 
 ## 1 Korintos 15:46
 

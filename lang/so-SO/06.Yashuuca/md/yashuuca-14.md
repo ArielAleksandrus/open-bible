@@ -34,7 +34,7 @@ Haddaba, bal eeg, Eebbe wuxuu i hayay nool, sida uu ballan qaaday, tan iyo afart
 Weli waxaan ahay xoog leh maanta sida aan ahaa maalintii uu Muuse i soo diray; xooggeygu hadda waa sidii markaas, dagaal iyo socod iyo soo noqosho.
 
 ## Yashuuca 14:12
-Haddaba i sii buurahaas uu Eebbe maalintaas ii ballan qaaday. Waad maqashay markaas in Anakim halkaas joogeen, oo ay lahaayeen magaalooyin waaweyn oo qalcado leh, laakiin aniga oo kaashanaya Eebbe, waan ka eryi doonaa sida uu sheegay.”
+Haddaba i sii buurahaas uu Eebbe maalintaas ii ballan qaaday. Waad maqashay markaas in Anakim halkaas joogeen, oo ay lahaayeen magaalooyin waaweyn oo qalcado leh, laakiin waxaa laga yaabaa inaan, aniga oo kaashanaya Eebbe, ka eryo sida uu sheegay.”
 
 ## Yashuuca 14:13
 Markaasaa Yashuuca wuxuu barakeeyey Kaleb ina Yefuneh, oo wuxuu siiyey Xebroon inuu dhaxlo.

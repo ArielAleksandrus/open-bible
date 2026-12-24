@@ -66,7 +66,7 @@ Si aad u taxaddar badan, haddaba, sida aad u nooshahay—si xikmad leh,
 
 ## Efesos 5:16
 
-ka faa'iidaysta fursad kasta, maxaa yeelay wakhtiyada waa adag yihiin.
+ka faa'iidaysta fursad kasta, maxaa yeelay wakhtiyadu waa shar.
 
 ## Efesos 5:17
 

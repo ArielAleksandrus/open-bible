@@ -19,9 +19,9 @@ Ku hadal oo waxaad tidhaahdaa, ‘Kanu waa waxa Sayidka Eebbe leeyahay:
 ## Xeseki'eel 29:4
 
 > Waxaan ku dhigi doonaa jillaab daankaaga
-> oo waxaan ka dhigi doonaa kalluunka webiyadaada inuu ku dheganaado miisaankaaga.
+> oo waxaan ka dhigi doonaa kalluunka webiyadaada inuu ku dheganaado qolfahaaga.
 > Waxaan kaa soo saari doonaa webiyadaada,
-> adiga oo leh kalluunka oo dhan oo ku dheggan miisaankaaga.
+> adiga oo leh kalluunka oo dhan oo ku dheggan qolfahaaga.
 
 ## Xeseki'eel 29:5
 
@@ -94,4 +94,4 @@ Waxaan siiyey Masar abaalmarin dadaalkiisa maxaa yeelay isaga iyo ciidankiisuba 
 
 ## Xeseki'eel 29:21
 
-“Maalintaas, waxaan awood u yeelan doonaa reer binu Israa'iil, oo waxaan kuu oggolaan doonaa inaad dhexdeeda ka hadasho. Markaasay ogaan doonaan inaan anigu ahay Rabbiga.”
+“Maalintaas, gees baan u soo bixin doonaa reer binu Israa'iil, oo afkaaga ayaan ku furi doonaa dhexdooda. Markaasay ogaan doonaan inaan anigu ahay Rabbiga.”

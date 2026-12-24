@@ -44,7 +44,7 @@ Waxaan maqlayaa dad badan oo iska sheekaynaya, “Dhibic kasta dhinac! Ku eedeey
 
 ## Yeremyaah 20:11
 
-Laakiin Rabbigu wuu ila jiraa sida geesi xoog leh; sidaas darteed kuwa i silcinaya way ku turunturoon doonaan oo ma guulaysan doonaan. Waxaa lagu ceebeeyaa si weyn, ceebtoodana weligeed lama ilaawi doono.
+Laakiin Rabbigu wuu ila jiraa sida geesi xoog leh; sidaas darteed kuwa i silcinaya way ku turunturoon doonaan oo ma guulaysan doonaan. Waxaa lagu ceebeeyaa si weyn, waayo, ma ay guulaysan; ceebtoodana weligeed lama ilaawi doono.
 
 ## Yeremyaah 20:12
 
@@ -56,7 +56,7 @@ U heesa Rabbiga, ammaana Rabbiga! Waayo, wuxuu ka samatabbixiyaa nolosha kuwa ba
 
 ## Yeremyaah 20:14
 
-Ha la ilaawo maalintii aan dhashay! Ha la xuso maalintii hooyaday i dhashay!
+Ha habaarnaato maalintii aan dhashay! Yaan la xusin maalintii hooyaday i dhashay!
 
 ## Yeremyaah 20:15
 

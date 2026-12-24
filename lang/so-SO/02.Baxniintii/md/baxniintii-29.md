@@ -67,7 +67,7 @@ Qaado qaar ka mid ah dhiigga allabariga iyo qaar ka mid ah saliidda subagga oo k
 “Ka qaado wankan baruurta, dabada baruurta leh, baruurta daboolaysa mindhicirada, qaybta dheer ee beerka, labada kelyood oo leh baruurtooda, iyo bowdada midig. (Kani waa wanka meeleynta.)
 
 ## Keluaran 29:23
-Dambiisha kibista aan khamiirka lahayn ka qaado hal kibis, hal keeg oo kibis ah oo saliid lagu daray, iyo hal buskud.
+Dambiisha kibista aan khamiirka lahayn ee Rabbiga hortiisa taal ka qaado hal kibis, hal keeg oo kibis ah oo saliid lagu daray, iyo hal buskud.
 
 ## Keluaran 29:24
 Kuwaas oo dhan ku rid gacmaha Aroon iyo wiilashiisa oo u lul sida allabari lulid ah hortiisa Eebbe.

@@ -15,7 +15,7 @@
 
 ## Yo'eel 3:3
 
-> Waxay u qeybiyeen dadkayga,
+> Waxay qori u tuureen dadkayga,
 > wiil bay dhilley u badaleen,
 > oo gabadh bay khamri u iibiyeen inay cabbaan.
 

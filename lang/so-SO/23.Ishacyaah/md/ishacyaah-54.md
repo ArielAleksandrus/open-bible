@@ -37,7 +37,7 @@ In kasta oo buuraha laga qaado iyo buurooyinka la ruxo, haddana jacaylka aan kuu
 Waxaan ka dhigi doonaa gidaarradaada rubies, albaabbadaada crystal, iyo gidaarradaada oo dhan dhagaxyo qaali ah.
 
 ## Ishacyaah 54:13
-Carruurtaada oo dhan waxaa hagi doona Rabbiga, nabaddooduna waa badnaan doontaa.
+Carruurtaada oo dhan waxaa wax bari doona Rabbiga, nabaddooduna waa badnaan doontaa.
 
 ## Ishacyaah 54:14
 Xaqnimada waxaad ku dhismi doontaa; waxaad ka fogaan doontaa dulmi, ma baqi doontid; argagaxna waa laga fogaan doonaa; kuu soo dhowaan maayo.

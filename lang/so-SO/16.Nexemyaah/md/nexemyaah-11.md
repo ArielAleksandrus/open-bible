@@ -2,7 +2,7 @@
 
 ## Nehemyaah 11:1
 
-Hoggaamiyeyaasha dadku waxay degeen Yeruusaalem, intii kalena waxay tuureen kuraa si ay ugu keenaan mid ka mid ah tobankii qofba inuu dego Yeruusaalem, magaalada quduuska ah, sagaalka kalena waxay joogeen magaalooyinkoodii.
+Hoggaamiyeyaasha dadku waxay degeen Yeruusaalem, intii kalena waxay tuureen qori si ay ugu keenaan mid ka mid ah tobankii qofba inuu dego Yeruusaalem, magaalada quduuska ah, sagaalka kalena waxay joogeen magaalooyinkoodii.
 
 ## Nehemyaah 11:2
 

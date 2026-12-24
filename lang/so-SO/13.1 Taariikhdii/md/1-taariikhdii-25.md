@@ -54,9 +54,7 @@ Kuwani oo dhammu waxay ahaayeen kuwo uu aabbahood hagayo
 ## 1 Taariikhdii 25:7
 
 Tiradoodii kuwaas oo lagu tababaray inay u heesaan Eebbe,  
-iyagoo la socda ehelkoodii, dhammaantoodna waxay ahaayeen kuwo xirfad leh, waxayna ahaayeen
-
-> 288.
+iyagoo la socda ehelkoodii, dhammaantoodna waxay ahaayeen kuwo xirfad leh, waxayna ahaayeen 288.
 
 ---
 

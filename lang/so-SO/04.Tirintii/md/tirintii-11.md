@@ -76,7 +76,7 @@ Markaasaa Muuse u baxay oo u sheegay dadka wixii Eebbe yidhi. Wuxuu soo ururiyey
 Markaasaa Eebbe ku soo degay daruurta oo la hadlay, oo wuxuu ka qaaday xoogaa Ruuxaaga oo saaray toddobaatanka waayeellada. Markii Ruuxu ku degay iyaga, waxay bilaabeen inay wax sheegeen, laakiin mar dambe ma ay samayn.
 
 ## Tirintii 11:26
-Si kastaba ha ahaatee, laba nin ayaa ku hadhay xerada; mid waxaa la odhan jiray Eldaad, kan kalena Medaad. Ruuxuna wuxuu ku degay iyaga, waxayna ku wax sheegeen xerada.
+Si kastaba ha ahaatee, laba nin ayaa ku hadhay xerada; mid waxaa la odhan jiray Eldaad, kan kalena Medaad. Ruuxuna wuxuu ku degay iyaga. Waxay ka mid ahaayeen kuwii la qoray, laakiin teendhada uma ay bixin, waxayna ku wax sheegeen xerada.
 
 ## Tirintii 11:27
 Wiil dhallinyaro ah ayaa u soo orday Muuse oo u sheegay, “Eldaad iyo Medaad waxay wax ku sheegayaan xerada.”

@@ -82,7 +82,7 @@ laakiin haddii aad diidaan oo caasidaan, waxaad ku dhici doontaan seef.” Waayo
 
 ## Ishacyaah 1:21
 
-Sida ay magaalada aamin ahayd u noqotay mid aan aamin ahayn! Iyadu oo caddaalad ka buuxday! Xaqnimadu mar baa ku hoyatay, laakiin hadda waa dilaayaal.
+Sida ay magaalada aamin ahayd u noqotay dhillo! Iyadu oo caddaalad ka buuxday! Xaqnimadu mar baa ku hoyatay, laakiin hadda waa dilaayaal.
 
 ## Ishacyaah 1:22
 

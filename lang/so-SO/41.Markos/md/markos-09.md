@@ -211,7 +211,7 @@ halkaas oo
 
 ## Markos 9:49
 
-Waayo, qof kasta waxaa lagu nadiifin doonaa dab.
+Waayo, qof kasta waxaa lagu cusbayn doonaa dab.
 
 ## Markos 9:50
 

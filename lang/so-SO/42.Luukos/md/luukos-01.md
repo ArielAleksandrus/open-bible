@@ -114,7 +114,7 @@ Bishii lixaad, Eebbe wuxuu malaa'igtii Gabya'eel u diray magaalada Galili oo la 
 
 ## Luukos 1:27
 
-gabadh u dhaxaysa nin la odhan jiray Yuusuf, oo ka yimid reer Daa'uud. Gabadhii magaceeduna wuxuu ahaa Maryan.
+gabadh bikrad ah oo u dhaxaysa nin la odhan jiray Yuusuf, oo ka yimid reer Daa'uud. Gabadhii bikradda ahayd magaceeduna wuxuu ahaa Maryan.
 
 ## Luukos 1:28
 
@@ -172,7 +172,7 @@ oo waxay gashay gurigii Sekaryaah oo salaantay Elisabed.
 
 ## Luukos 1:41
 
-Markii ay maqashay salaanta Maryan, ilmaha ayaa caloosheeda ku dhaqaaqay, oo Elisabed waxaa lagu buuxiyey Ruuxa Quduuska ah.
+Markii ay maqashay salaanta Maryan, ilmaha ayaa caloosheeda ku booday, oo Elisabed waxaa lagu buuxiyey Ruuxa Quduuska ah.
 
 ## Luukos 1:42
 
@@ -293,7 +293,7 @@ Sekaryaah, aabbihiis, waxaa lagu buuxiyey Ruuxa Quduuska ah oo wuxuu bilaabay in
 
 ## Luukos 1:69
 
-> Wuxuu noo kiciyey badbaadiye xoog leh
+> Wuxuu noo kiciyey geeska badbaadada
 > guriga addoonkiisa Daa'uud,
 
 ## Luukos 1:70

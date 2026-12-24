@@ -96,7 +96,7 @@ Wiilka Aadanahu wuxuu tegi doonaa sidii laga qoray isaga. Laakiin hoogay ninka k
 
 ## Markos 14:22
 
-Iyagoo wax cunaya, Ciise wuxuu qaaday kibis, markuu mahadnaqay ayuu jejebiyey oo xertiisa siiyey, isagoo leh, “Qaata; tani waxay astaan u tahay jidhkayga.”
+Iyagoo wax cunaya, Ciise wuxuu qaaday kibis, markuu mahadnaqay ayuu jejebiyey oo xertiisa siiyey, isagoo leh, “Qaata; kani waa jidhkayga.”
 
 ## Markos 14:23
 
@@ -104,7 +104,7 @@ Markaasuu qaaday koob, oo markuu mahadnaqay ayuu u dhiibay, wayna wada cabbeen.
 
 ## Markos 14:24
 
-“Tani waxay u taagan tahay dhiiggayga axdiga, oo loo shubay qaar badan,” ayuu ku yidhi.
+“Kani waa dhiiggayga axdiga, oo loo shubay qaar badan,” ayuu ku yidhi.
 
 ## Markos 14:25
 
@@ -205,7 +205,7 @@ Raggii ayaa qabtay Ciise oo xidhay.
 
 ## Markos 14:47
 
-Markaasaa mid ka mid ah kuwii ag taagnaa seeftiisa soo bixiyey oo ku dhuftay addoonkii wadaadka sare, isagoo dhegtiisa dhaawacay.
+Markaasaa mid ka mid ah kuwii ag taagnaa seeftiisa soo bixiyey oo ku dhuftay addoonkii wadaadka sare, isagoo dhegtiisii ka gooyay.
 
 ## Markos 14:48
 
@@ -227,7 +227,7 @@ Nin dhallinyaro ah, oo kaliya dhar linen ah xiran, ayaa Ciise raacay. Markay qab
 
 ## Markos 14:52
 
-wuxuu cararay isagoo dharkiisii ka tagay.
+wuxuu cararay isagoo qaawan oo dharkiisii ka tagay.
 
 ---
 

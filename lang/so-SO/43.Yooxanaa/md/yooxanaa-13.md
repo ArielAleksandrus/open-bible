@@ -70,7 +70,7 @@ Runtii, runtii waxaan idinku leeyahay, addoonna ma aha mid ka weyn sayidkiisa, m
 
 ## Yooxanaa 13:17
 
-Haddii aad waxyaalahan ogaataan, waad barakaysan tihiin markaad samaysaan.
+Haddii aad waxyaalahan ogaataan, waad barakaysan tihiin haddii aad samaysaan.
 
 ---
 

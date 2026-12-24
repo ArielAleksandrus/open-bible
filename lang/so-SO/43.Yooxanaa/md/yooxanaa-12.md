@@ -110,7 +110,7 @@ Runtii, runtii waxaan idinku leeyahay, haddii iniin sarreen ah dhulka ku dhici o
 
 ## Yooxanaa 12:25
 
-Qof kasta oo noloshiisa jecel wuxuu lumin doonaa, halka qof kasta oo noloshiisa adduunkan ku xasiloobi waaya uu ku hayn doono nolosha weligeed ah.
+Qof kasta oo noloshiisa jecel wuxuu lumin doonaa, halka qof kasta oo noloshiisa adduunkan neceb uu ku hayn doono nolosha weligeed ah.
 
 ## Yooxanaa 12:26
 

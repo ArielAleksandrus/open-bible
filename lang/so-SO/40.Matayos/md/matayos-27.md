@@ -148,7 +148,7 @@ waxay Ciise siiyeen khamri qadhaadh lagu daray inuu cabo; laakiin markuu dhadham
 
 ## Matayos 27:35
 
-Markay iskutallaabta ku qodeen dabadeed, waxay dharkiisii qaybsadeen iyagoo kuraas ku tuuray.
+Markay iskutallaabta ku qodeen dabadeed, waxay dharkiisii qaybsadeen iyagoo qori tuuraya.
 
 ## Matayos 27:36
 

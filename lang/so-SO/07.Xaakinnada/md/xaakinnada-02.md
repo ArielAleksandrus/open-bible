@@ -70,7 +70,7 @@ Markaasaa Rabbigu u magacaabay xaakinnada oo iyaga ka badbaadiyey kuwa bililiqay
 
 ## Xaakinnada 2:17
 
-Laakiin ma ay dhegaysan xaakinnadood, waxayna u galmoodaan ilaahyo kale oo caabudaan. Si dhaqso ah ayay uga leexdeen jidkii awowayaashood oo addeecay amarradii Rabbiga.
+Laakiin ma ay dhegaysan xaakinnadood, waxayna u galmoodaan ilaahyo kale oo caabudaan. Si dhaqso ah ayay uga leexdeen jidkii awowayaashood oo addeecay amarradii Rabbiga; ma ay samayn sidii awowayaashood sameeyeen.
 
 ## Xaakinnada 2:18
 

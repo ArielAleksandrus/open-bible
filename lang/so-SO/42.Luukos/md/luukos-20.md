@@ -64,7 +64,7 @@ Markaasay ka saareen beerta canabka oo dileen. Maxaa haddaba milkiilihii beerta 
 
 ## Luukos 20:16
 
-Wuxuu iman doonaa oo la macaamili doonaa beeraleydaas oo beerta canabka siin doonaa kuwo kale.” Markii dadkii maqleen taas, waxay yidhaahdeen, “Ha dhicin!”
+Wuxuu iman doonaa oo dili doonaa beeraleydaas oo beerta canabka siin doonaa kuwo kale.” Markii dadkii maqleen taas, waxay yidhaahdeen, “Ha dhicin!”
 
 ## Luukos 20:17
 

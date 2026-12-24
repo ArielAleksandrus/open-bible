@@ -132,11 +132,11 @@ sida uu Muuse, addoonkii Rabbiga, u amray reer binu Israa'iil, sida ku qoran Buu
 
 ## Yashuuca 8:32
 
-Hortooda reer binu Israa'iil, Yashuuca wuxuu ku qoray dhagaxaan nuqul ka mid ah sharciga Muuse.
+Hortooda reer binu Israa'iil, Yashuuca wuxuu ku qoray dhagaxaan nuqul ka mid ah sharciga Muuse, kii uu isagu qoray.
 
 ## Yashuuca 8:33
 
-Dhammaan reer binu Israa'iil, oo ay la socdaan waayeelladooda, saraakiishooda, iyo xaakinnadooda, waxay istaageen labada dhinac ee sanduuqa axdiga Rabbiga, iyagoo wajiga u jeediyey wadaaddada Laawiyiinta ee sida. Labada ajnabi ee ku dhex nool iyo kuwa dhashayba way joogeen. Nus ka mid ah dadka waxay istaageen hortooda Buur Gerisiim iyo nus ka mid ah hortooda Buur Eebal, sida uu Muuse, addoonkii Rabbiga, u amray markii uu barakeeyey dadka Israa'iil.
+Dhammaan reer binu Israa'iil, oo ay la socdaan waayeelladooda, saraakiishooda, iyo xaakinnadooda, waxay istaageen labada dhinac ee sanduuqa axdiga Rabbiga, iyagoo wajiga u jeediyey wadaaddada Laawiyiinta ee sida. Ajnabiga ku dhex nool iyo kuwa dhashayba way joogeen. Nus ka mid ah dadka waxay istaageen hortooda Buur Gerisiim iyo nus ka mid ah hortooda Buur Eebal, sida uu Muuse, addoonkii Rabbiga, u amray, si dadka Israa'iil loogu barakeeyo.
 
 ## Yashuuca 8:34
 

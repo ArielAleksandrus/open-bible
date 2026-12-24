@@ -73,4 +73,4 @@ laakiin waxaan arkaa sharci kale oo igu dhex jira, oo dagaal kula jira sharciga 
 Nin dhibban ayaan ahay! Yaa iga samatabbixin doona jidhkan dhimashada u xukuman?
 
 ## Rooma 7:25
-Mahad waxaa leh Eebbe, oo i badbaadiya Ciise Masiix, Rabbigeenna! Sidaas darteed, anigu waxaan maskaxdayda ku ahay addoon u ah sharciga Eebbe, laakiin jidhkayga waxaan ahay addoon u ah sharciga dembiga.
+Mahad waxaa leh Eebbe, iyada oo loo marayo Ciise Masiix, Rabbigeenna! Sidaas darteed, anigu waxaan maskaxdayda ku ahay addoon u ah sharciga Eebbe, laakiin jidhkayga waxaan ahay addoon u ah sharciga dembiga.

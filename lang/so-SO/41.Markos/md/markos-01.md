@@ -15,7 +15,7 @@ sida ku qoran nebi Isayaah:
 
 > Cod baa ka yeedhaya cidlada:
 > ‘Jidka Rabbiga diyaariya;
-> oo cidlada jid toosan u sameeya Eebbeheen’”
+> oo waddooyin toosan isaga u sameeya’”
 
 ## Markos 1:4
 

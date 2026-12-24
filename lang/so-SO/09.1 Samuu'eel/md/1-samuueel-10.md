@@ -85,7 +85,7 @@ Laakiin maanta waxaad diideen Eebbe, kaasoo idinka samatabbixiya dhammaan masiib
 
 ## 1 Samuu'eel 10:20
 
-Markaasaa Samuu'eel wuxuu soo dhoweeyey qabiilooyinkii Israa'iil oo dhan, oo qabiilkii Benyaamiin ayaa la soo qaatay.
+Markaasaa Samuu'eel wuxuu soo dhoweeyey qabiilooyinkii Israa'iil oo dhan, oo qabiilkii Benyaamiin ayaa qori tuur lagu soo qaatay.
 
 ## 1 Samuu'eel 10:21
 

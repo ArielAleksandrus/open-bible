@@ -93,10 +93,10 @@ Markuu xertiisa u jeestay, wuxuu yidhi:
 
 ## Luukos 6:21
 
-> Waxaa nasiib leh kuwa haatan gaajaysan,
+> Waxaa barakaysan kuwa haatan gaajaysan,
 > waayo, waa la idin dherjin doonaa.
-> Waxaa nasiib leh kuwa haatan ooyaya,
-> waayo, waxaad heli doontaan farxad.
+> Waxaa barakaysan kuwa haatan ooyaya,
+> waayo, waad qosli doontaan.
 
 ## Luukos 6:22
 

@@ -81,7 +81,7 @@ Sida maahmaahdii hore u tidhi,
 ## 1 Samuu'eel 24:14
 
 Boqorka Israa'iil wuxuu u soo baxay yaa?  
-Yaa aad eryanaysaa? Eey yar, kaneeco keliya?
+Yaa aad eryanaysaa? Eey dhintay, boodo keliya?
 
 ## 1 Samuu'eel 24:15
 

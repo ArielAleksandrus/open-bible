@@ -76,7 +76,7 @@ Waxaan ka maqalnay warbixin iyaga ku saabsan, oo gacmahayagu way daciifeen. Dhib
 Ka fogow inaad u baxdo beeraha ama aad ku socoto jidadka, waayo, cadowgu wuxuu haystaa seef, iyo cabsi ayaa ku hareeraysan.
 
 ## Yeremyaah 6:26
-Guntada dhar joonyad ah oo isku daboola dambas; barooro baroor weyn sida mid wiil keliya u barooranaya, waayo, si kedis ah burburiyaha ayaa inagu soo degi doona.
+Gabadhii dadkayga, guntada dhar joonyad ah oo isku daboola dambas; barooro baroor weyn sida mid wiil keliya u barooranaya, waayo, si kedis ah burburiyaha ayaa inagu soo degi doona.
 
 ## Yeremyaah 6:27
 ‘Waxaan kaa dhigay tijaabiyaha biraha iyo dadkayga macdanta, si aad u aragto oo aad u baadho jidadkooda.

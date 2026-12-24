@@ -86,4 +86,4 @@ Waxay burburiyeen dhammaan magaalooyinkii ku wareegsanaa Gerar, waayo, cabsi Eeb
 
 ## Taariikhdii Labaad 14:15
 
-Waxay sidoo kale dileen kuwa xoolaha lahaa, waxayna qaadeen tiro badan oo idaad iyo geel ah. Markaasay ku noqdeen Yeruusaalem.
+Waxay sidoo kale weerareen teendhooyinkii kuwa xoolaha lahaa, waxayna qaadeen tiro badan oo idaad iyo geel ah. Markaasay ku noqdeen Yeruusaalem.

@@ -106,7 +106,7 @@ Waayo, dhammaantiin waxaad tihiin carruurta Eebbe rumaysadka Ciise Masiix dhexdi
 
 ## Galatiya 3:27
 
-Waayo, dhammaantiin kuwa Masiix ku dhex baabtiismay waxay galeen Masiix.
+Waayo, dhammaantiin kuwa Masiix ku dhex baabtiismay waxay huwadeen Masiix.
 
 ## Galatiya 3:28
 

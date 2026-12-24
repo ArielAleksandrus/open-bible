@@ -78,7 +78,7 @@ Intaas kadib, wuxuu ku soo noqon doonaa qalcadaha dalkiisa laakiin wuu ku dhici 
 
 ## Daanyeel 11:20
 
-Kii isaga beddela wuxuu diri doonaa sarkaal si uu u ururiyo cashuuraha si uu u ilaaliyo quruxda boqortooyada. Sanado yar gudahood, si kastaba ha ahaatee, waa la baabbi'in doonaa, laakiin ma aha cadhada ama dagaalka.
+Kii isaga beddela wuxuu diri doonaa sarkaal si uu u ururiyo cashuuraha si uu u ilaaliyo quruxda boqortooyada. Maalmo yar gudahood, si kastaba ha ahaatee, waa la baabbi'in doonaa, laakiin ma aha cadhada ama dagaalka.
 
 ## Daanyeel 11:21
 
@@ -118,7 +118,7 @@ Wakhtiga la cayimay wuxuu mar kale weerari doonaa Koonfureed, laakiin markan nat
 
 ## Daanyeel 11:30
 
-Maraakiibta gobollada galbeedka ayaa ka hor iman doona isaga, wuuna niyad jabi doonaa. Markaasuu dib ugu soo noqon doonaa oo wuxuu cadho ka qaadi doonaa axdiga quduuska ah. Wuxuu ku soo noqon doonaa oo wuxuu muujin doonaa raalli ahaansho kuwa ka tagey axdiga quduuska ah.
+Maraakiibta Kittim ayaa ka hor iman doona isaga, wuuna niyad jabi doonaa. Markaasuu dib ugu soo noqon doonaa oo wuxuu cadho ka qaadi doonaa axdiga quduuska ah. Wuxuu ku soo noqon doonaa oo wuxuu muujin doonaa raalli ahaansho kuwa ka tagey axdiga quduuska ah.
 
 ## Daanyeel 11:31
 
@@ -174,7 +174,7 @@ Wuxuu gacanta ku dhigi doonaa khasnadaha dahabka iyo lacagta iyo dhammaan hodant
 
 ## Daanyeel 11:44
 
-Laakiin wararka ka imanaya bari iyo waqooyi ayaa cabsi gelin doona isaga, halkii wuxuu u bixi doonaa cadho: inuu burburiyo oo baabbi'iyo qaar badan.
+Laakiin wararka ka imanaya bari iyo waqooyi ayaa cabsi gelin doona isaga, oo wuxuu la bixi doonaa cadho inuu burburiyo oo baabbi'iyo qaar badan.
 
 ## Daanyeel 11:45
 

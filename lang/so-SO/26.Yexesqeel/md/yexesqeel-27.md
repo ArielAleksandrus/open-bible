@@ -30,8 +30,9 @@ U sheeg Tyros, oo ku fadhida albaabka badda, ganacsatada dadyowga xeebaha badan,
 
 > Geedaha oak ka yimid Baashaan
 > waxay ka sameeyeen ulahaaga;
-> sagxaddaada waxaa lagu dhejiyay fool maroodi ka yimid geed boxwood
-> xeebaha Qubrus.
+> sagxaddaada oo ka samaysan geed boxwood oo ka yimid
+> xeebaha Qubrus,
+> waxaa lagu dhejiyay fool maroodi.
 
 ## Xeseki'eel 27:7
 

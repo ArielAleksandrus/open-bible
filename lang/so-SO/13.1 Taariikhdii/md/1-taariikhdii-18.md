@@ -68,7 +68,7 @@ Daa'uud wuxuu qaatay naxaas aad u badan,
 
 ## Taariikhdii Kowaad 18:9
 
-Markuu maqlay guushii Daa'uud ee uu ka gaaray ciidankii oo dhan ee Xadaadezer boqorkii Sooba,
+Markii Tow oo ahaa boqorkii Xamaad uu maqlay guushii Daa'uud ee uu ka gaaray ciidankii oo dhan ee Xadaadezer boqorkii Sooba,
 
 ---
 

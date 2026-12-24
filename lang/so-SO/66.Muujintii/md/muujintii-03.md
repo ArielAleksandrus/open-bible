@@ -46,7 +46,7 @@ Kii dhego leh, ha maqlo waxa Ruuxu ku leeyahay kiniisadaha.
 Waxaan ogahay falimihiinna, inaad tahay mid aan qabow ahayn ama kulul. Waxaan jeclaan lahaa inaad qabow ama kulul tahay!
 
 ## Muujintii 3:16
-Sidaa darteed, maadaama aad tahay mid diirran—aan kululayn ama qabownayn—waxaan ku dhowahay inaan ku tuuro.
+Sidaa darteed, maadaama aad tahay mid diirran—aan kululayn ama qabownayn—waxaan ku dhowahay inaan afkayga kaa soo matago.
 
 ## Muujintii 3:17
 Waxaad tidhaahdaa, ‘Waxaan ahay hodan; waxaan helay maal oo uma baahni waxba.’ Laakiin ma ogid inaad tahay mid liita, u baahan naxariis, faqiir, indhoole, oo qaawan.

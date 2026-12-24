@@ -96,7 +96,7 @@ Addoonkii baa soo noqday oo u sheegay sayidkiisii. Milkiilihii guriga ayaa cadho
 
 ## Luukos 14:23
 
-Markaasaa sayidkii wuxuu addoonkiisii ku amray, ‘U bax waddooyinka iyo dariiqyada miyiga oo ku dhiirrigeli inay soo galaan, si gurigaygu u buuxsamo.
+Markaasaa sayidkii wuxuu addoonkiisii ku amray, ‘U bax waddooyinka iyo dariiqyada miyiga oo ku qasab inay soo galaan, si gurigaygu u buuxsamo.
 
 ## Luukos 14:24
 

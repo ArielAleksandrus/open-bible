@@ -146,7 +146,7 @@ oo waxay ku dileen gurigiisa dhexdiisa.
 
 ## 2 Boqorradii 21:24
 
-Markaas dadkii dalka waxay la macaamileen kuwii Boqor Aamon ku shirqoolay,  
+Markaas dadkii dalka waxay laayeen dhammaan kuwii Boqor Aamon ku shirqoolay,  
 oo waxay boqor ka dhigeen wiilkiisii Yoosiyaah meeshiisii.
 
 ---

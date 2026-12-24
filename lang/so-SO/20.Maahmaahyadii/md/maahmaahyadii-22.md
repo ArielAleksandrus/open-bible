@@ -92,7 +92,7 @@ Ha dulmin miskiinka maxaa yeelay waa miskiin, hana cadaadin kuwa baahan albaabka
 
 ## Maahmaahyadii 22:23
 
-waayo, Eebbe ayaa u doodi doona dacwadooda oo wuxuu keeni doonaa caddaalad.
+waayo, Eebbe ayaa u doodi doona dacwadooda oo wuxuu dhici doonaa kuwa iyaga dhaca.
 
 ---
 

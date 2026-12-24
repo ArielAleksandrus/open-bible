@@ -160,7 +160,7 @@ iyo naqshadda dhammaan wixii uu ku fikiray,
 ## 1 Taariikhdii 28:19
 
 > “Faahfaahintaas oo dhan,” ayuu yidhi Daa'uud,  
-> “Eebbe wuxuu igu fahamsiiyey hanuunkiisa,  
+> “Eebbe wuxuu igu fahamsiiyey qoraal gacantiisa ka yimid,  
 > dhammaan faahfaahinta naqshaddan.”
 
 ---

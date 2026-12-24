@@ -57,7 +57,7 @@ Imika, kuwiinna leh, “Maanta ama berrito waxaan tegi doonaa magaaladaas ama ta
 
 ## Yacquub 4:14
 
-Hase yeeshee ma ogidin waxa noloshiinnu noqon doonto berrito. Waxaad tihiin ceeryaamo muuqata muddo yar ka dibna baaba'aysa.
+Hase yeeshee ma ogidin waxa noloshiinnu noqon doonto berrito. Waa maxay noloshiinnu? Waxaad tihiin ceeryaamo muuqata muddo yar ka dibna baaba'aysa.
 
 ## Yacquub 4:15
 

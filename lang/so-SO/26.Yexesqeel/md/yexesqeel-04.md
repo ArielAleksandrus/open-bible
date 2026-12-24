@@ -34,7 +34,7 @@ Cuntada aad cunayso waa in la miisaamaa, labaatan sheqel maalintii; waxaad ku cu
 Biyaha aad cabto waa in ay ahaadaan lix meelood oo hin ah cabbir ahaan; waxaad ku cabi doontaa waqtiyada la dejiyey.
 
 ## Xeeqi'eel 4:12
-Waxaad ku cuni doontaa sida keega shaciirka, adigoo ku dubtay aragtidooda shidaal aan caadi ahayn.”
+Waxaad ku cuni doontaa sida keega shaciirka, adigoo ku dubtay aragtidooda saxaro bini'aadam oo qallalan.”
 
 ## Xeeqi'eel 4:13
 Eebbe wuxuu yidhi, “Sidaas oo kale wiilasha Israa'iil waxay ku cuni doonaan kibistooda wasakhaysan quruumaha aan ku kala firdhin doono.”

@@ -66,7 +66,7 @@ Ninka wax beera wuxuu faafiyaa erayga.
 
 ## Markos 4:15
 
-Qaar baa la mid ah abuurkii jidka dhinaciisa lagu beeray. Markay maqlaan, cadowgu wuxuu yimaadaa oo qaadaa eraygii lagu beeray iyaga.
+Qaar baa la mid ah abuurkii jidka dhinaciisa lagu beeray. Markay maqlaan, Shayddaanku wuxuu yimaadaa oo qaadaa eraygii lagu beeray iyaga.
 
 ## Markos 4:16
 

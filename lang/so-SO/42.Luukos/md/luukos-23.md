@@ -145,7 +145,7 @@ Markay gaareen meeshii loo yaqaanay Kafad, waxay halkaas ku qodbeen isaga iyo da
 
 ## Luukos 23:34
 
-Ciise wuxuu yidhi, “Aabbow, iyaga cafi, waayo, ma oga waxay samaynayaan.” Waxayna qaybsadeen dharkiisii iyagoo kuraas ku tuuraya.
+Ciise wuxuu yidhi, “Aabbow, iyaga cafi, waayo, ma oga waxay samaynayaan.” Waxayna qaybsadeen dharkiisii iyagoo qori tuuraya.
 
 ## Luukos 23:35
 

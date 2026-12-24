@@ -80,7 +80,7 @@
 
 ## Sabuurka 34:15
 
-> Eebbe wuxuu ilaaliyaa kuwa xaqa ah,  
+> Indhaha Eebbe waxay ku jeedaan kuwa xaqa ah,  
 > Dhegahihiisana waa u furan yihiin qayladooda.
 
 ## Sabuurka 34:16

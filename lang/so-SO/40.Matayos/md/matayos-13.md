@@ -193,7 +193,7 @@ Wiilka Aadanaha wuxuu soo diri doonaa malaa'igihiisa, waxayna ka soo ururin doon
 
 ## Matayos 13:42
 
-Waxay ku tuuri doonaan foornada ololaysa, halkaas oo ay ka jiri doonto murugo iyo ilko jirrid.
+Waxay ku tuuri doonaan foornada ololaysa, halkaas oo ay ka jiri doonto oohin iyo ilko jirriqsi.
 
 ## Matayos 13:43
 
@@ -225,7 +225,7 @@ Tani waa waxa dhici doona dhammaadka wakhtiga. Malaa'igahu waxay iman doonaan oo
 
 ## Matayos 13:50
 
-oo waxay ku tuuri doonaan foornada dabka, halkaas oo ay ka jiri doonto murugo iyo ilko jirrid.
+oo waxay ku tuuri doonaan foornada dabka, halkaas oo ay ka jiri doonto oohin iyo ilko jirriqsi.
 
 ---
 

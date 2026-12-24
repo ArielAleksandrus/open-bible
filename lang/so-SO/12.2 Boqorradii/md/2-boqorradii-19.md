@@ -129,7 +129,7 @@ Kanu waa farriinta Rabbigu ku hadlay isaga ka gees ah:
 
 ## 2 Boqorradii 19:22
 
-> Kii aad codkaaga u qaadday oo aad indhahaaga ku kibirtay waa kuma?  
+> Kii aad cayday oo aad caayday waa kuma? Kii aad codkaaga u qaadday oo aad indhahaaga ku kibirtay waa kuma?  
 > Waa Kan Quduuska ah ee reer binu Israa'iil!
 
 ## 2 Boqorradii 19:23

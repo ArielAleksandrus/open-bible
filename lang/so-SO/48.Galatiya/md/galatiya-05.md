@@ -94,7 +94,7 @@ debecsanaan, iyo is-xakameyn. Waxyaalahan ka gees ah ma jiro sharci.
 
 ## Galatiya 5:24
 
-Kuwa Masiixa Ciise iska leh waxay dileen jidhka oo ay la jiraan damacyadiisa iyo hawadiisa.
+Kuwa Masiixa Ciise iska leh waxay iskutallaabta ku qodbeen jidhka oo ay la jiraan damacyadiisa iyo hawadiisa.
 
 ## Galatiya 5:25
 

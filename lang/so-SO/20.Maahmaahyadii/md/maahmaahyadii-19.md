@@ -106,7 +106,7 @@ Kii dhaca aabbihiis oo erya hooyadiis waa wiil ceeb iyo sharaf darro leh.
 
 ## Maahmaahyadii 19:27
 
-Haddii aad joojiso inaad dhagaysato edbinta, waxaad ka leexan doontaa erayada aqoonta.
+Haddii aad joojiso inaad dhagaysato edbinta, wiilkaygiiyow, waxaad ka leexan doontaa erayada aqoonta.
 
 ## Maahmaahyadii 19:28
 

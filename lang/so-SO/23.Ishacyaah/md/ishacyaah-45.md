@@ -26,7 +26,7 @@ si laga soo bilaabo soo baxa qorraxda ilaa dhacdeeda ay dadku u ogaadaan inaan m
 
 ## Ishacyaah 45:7
 
-Anigu waxaan abuuray iftiinka oo sameeyey gudcurka, waxaan keenaa barwaaqada oo oggolaadaa caqabadaha; aniga, Rabbiga, ayaan sameeyaa waxyaalahan oo dhan.
+Anigu waxaan abuuray iftiinka oo sameeyey gudcurka, waxaan keenaa barwaaqada oo abuuraa masiibada; aniga, Rabbiga, ayaan sameeyaa waxyaalahan oo dhan.
 
 ## Ishacyaah 45:8
 
