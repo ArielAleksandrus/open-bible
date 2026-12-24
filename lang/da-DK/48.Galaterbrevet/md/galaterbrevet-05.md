@@ -26,7 +26,7 @@ I Kristus Jesus har hverken omskærelse eller uomskærelse nogen betydning. Det,
 
 ## Galaterne 5:7
 
-I gik godt fremad. Hvem hindrede jer i at følge sandheden?
+I løb godt. Hvem hindrede jer i at følge sandheden?
 
 ## Galaterne 5:8
 

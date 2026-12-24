@@ -7,7 +7,7 @@ Paulus, Guds tjener og Jesu Kristi apostel, for Guds udvalgte tros skyld og erke
 i håbet om evigt liv, som Gud, der ikke kan lyve, lovede for lang tid siden,
 
 ## Titus 1:3
-og nu, på den fastsatte tid, har åbenbaret gennem den forkyndelse, der blev betroet mig ved Guds, vor Frelsers, befaling,
+og nu, på den fastsatte tid, har åbenbaret sit ord gennem den forkyndelse, der blev betroet mig ved Guds, vor Frelsers, befaling,
 
 ## Titus 1:4
 Til Titus, min ægte søn i vores fælles tro: Nåde og fred fra Gud Faderen og Kristus Jesus, vor Frelser.

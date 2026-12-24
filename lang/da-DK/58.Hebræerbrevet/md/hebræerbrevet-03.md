@@ -79,7 +79,7 @@ Og hvem var Gud utilfreds med i fyrre år? Var det ikke dem, der syndede, hvis k
 
 ## Hebræerne 3:18
 
-Og til hvem erklærede han, at de ikke skulle komme ind til hans hvile, hvis ikke til dem, der var ulydige?
+Og til hvem svor han, at de ikke skulle komme ind til hans hvile, hvis ikke til dem, der var ulydige?
 
 ## Hebræerne 3:19
 

@@ -26,7 +26,7 @@ Jeg kiggede ind i det og så firbenede dyr på jorden, vilde dyr, krybdyr og him
 
 ## Apostlenes Gerninger 11:7
 
-Så hørte jeg en stemme, der sagde til mig: 'Rejs dig, Peter; tilbered og spis.'
+Så hørte jeg en stemme, der sagde til mig: 'Rejs dig, Peter; slagt og spis.'
 
 ## Apostlenes Gerninger 11:8
 
@@ -84,7 +84,7 @@ Men nogle af dem, mænd fra Cypern og Kyrene, gik til Antiokia og begyndte også
 
 ## Apostlenes Gerninger 11:21
 
-Herrens vejledning var med dem, og et stort antal mennesker troede og vendte sig til Herren.
+Herrens hånd var med dem, og et stort antal mennesker troede og vendte sig til Herren.
 
 ## Apostlenes Gerninger 11:22
 

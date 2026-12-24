@@ -66,7 +66,7 @@ Hvis din bror eller søster er bedrøvet på grund af det, du spiser, handler du
 
 ## Romerne 14:16
 
-Sørg for, at dine gode handlinger ikke bliver kaldt forkerte af andre.
+Sørg for, at dine gode handlinger ikke bliver omtalt som onde af andre.
 
 ## Romerne 14:17
 

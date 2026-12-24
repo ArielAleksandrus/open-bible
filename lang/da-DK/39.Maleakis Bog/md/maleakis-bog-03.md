@@ -2,7 +2,7 @@
 
 ## Malakias 3:1
 
-"Se, jeg vil sende min budbringer foran dig, som vil forberede din vej foran mig. Pludselig skal Herren, som I søger, komme til sit tempel; pagtsbudbringeren, som I glæder jer over, se, han kommer," siger Hærskarers Herre.
+"Se, jeg vil sende min budbringer, som vil forberede vejen foran mig. Pludselig skal Herren, som I søger, komme til sit tempel; pagtsbudbringeren, som I glæder jer over, se, han kommer," siger Hærskarers Herre.
 
 ## Malakias 3:2
 
@@ -18,7 +18,7 @@ Da skal Judas og Jerusalems offer være Herren til behag, som i gamle dage og i 
 
 ## Malakias 3:5
 
-"Og jeg vil komme nær til jer for dom; og jeg vil være et hurtigt vidne mod troldmændene, mod ægteskabsbryderne, mod løgnere, og mod dem, der undertrykker hans tjener hans løn, enken og den faderløse, og som nægter den fremmede retfærdighed, og som nægter at frygte mig," siger Hærskarers Herre.
+"Og jeg vil komme nær til jer for dom; og jeg vil være et hurtigt vidne mod troldmændene, mod ægteskabsbryderne, mod løgnere, og mod dem, der undertrykker daglejeren i hans løn, enken og den faderløse, og som nægter den fremmede retfærdighed, og som nægter at frygte mig," siger Hærskarers Herre.
 
 ## Malakias 3:6
 

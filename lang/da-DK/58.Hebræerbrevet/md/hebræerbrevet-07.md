@@ -38,7 +38,7 @@ Så at sige, gennem Abraham har endda Levi, som modtager tiender, betalt tiender
 
 ## Hebræerne 7:10
 
-for han var endnu ikke født, endnu ikke frembragt af sine forfædre, da Melkisedek mødte ham.
+for han var endnu i sin forfaders legeme, da Melkisedek mødte ham.
 
 ## Hebræerne 7:11
 

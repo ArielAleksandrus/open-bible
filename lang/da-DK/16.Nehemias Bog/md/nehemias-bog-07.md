@@ -227,7 +227,7 @@ Zihas, Hasufas, Tabbaots slægt,
 
 ## Nehemias 7:52
 
-> Besais, Meunims og tempeltjeneren Nefusheims slægt,
+> Besais, Meunims og Nefusheims slægt,
 
 ## Nehemias 7:53
 
@@ -257,7 +257,7 @@ efterkommerne af Jaala, Darkon og Giddel,
 
 ## Nehemias 7:59
 
-efterkommerne af Sefatja, Hattil, Pocheret-Hazzebaim og tempeltjeneren Amon.
+efterkommerne af Sefatja, Hattil, Pocheret-Hazzebaim og Amon.
 
 ## Nehemias 7:60
 

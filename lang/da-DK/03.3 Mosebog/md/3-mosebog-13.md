@@ -2,7 +2,7 @@
 
 ## 3 Mosebog 13:1
 
-Herren talte derefter til Moses og sagde,
+Herren talte derefter til Moses og Aron og sagde,
 
 ## 3 Mosebog 13:2
 

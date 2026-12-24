@@ -223,4 +223,4 @@ Så Absalom var flygtet og taget til Geshur, og han var der i tre år.
 ## 2 Samuel 13:39
 
 Og kong Davids hjerte længtes efter at gå ud til Absalom;  
-og han var i kval over sin søn Amnons død.
+for han var blevet trøstet over sin søn Amnons død.

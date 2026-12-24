@@ -89,7 +89,7 @@ Da talte Herren til Job fra stormen og sagde:
 
 ## Job 38:17
 
-> Er dødens hemmeligheder blevet vist dig?
+> Er dødens porte blevet vist dig?
 > Har du set skyggerigets porte?
 
 ## Job 38:18

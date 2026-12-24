@@ -57,7 +57,7 @@ Kom nu, I, der siger: “I dag eller i morgen vil vi tage til den eller den by, 
 
 ## Jakobsbrevet 4:14
 
-Men I ved ikke, hvordan jeres liv vil være i morgen. I er en tåge, der viser sig en kort stund og så forsvinder.
+Men I ved ikke, hvordan jeres liv vil være i morgen. Hvad er jeres liv? I er en tåge, der viser sig en kort stund og så forsvinder.
 
 ## Jakobsbrevet 4:15
 

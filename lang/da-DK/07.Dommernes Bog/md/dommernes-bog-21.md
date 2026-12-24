@@ -64,7 +64,7 @@ Benjaminitterne vendte tilbage på det tidspunkt, og de gav dem kvinderne fra Ja
 
 ## Dommerbogen 21:15
 
-Folket sørgede over Benjamin, da Herren havde tilladt et tomrum at opstå blandt Israels stammer.
+Folket sørgede over Benjamin, da Herren havde skabt et tomrum blandt Israels stammer.
 
 ## Dommerbogen 21:16
 

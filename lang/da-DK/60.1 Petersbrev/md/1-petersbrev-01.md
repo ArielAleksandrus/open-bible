@@ -7,7 +7,7 @@ Til dem, der lever som fremmede, spredt over Pontus, Galatien, Kappadokien, Asie
 
 ## 1 Peter 1:2
 
-i overensstemmelse med Gud Faders forudviden, ved Åndens helliggørende værk, til at adlyde Jesus Kristus og blive renset ved Hans blod:  
+i overensstemmelse med Gud Faders forudviden, ved Åndens helliggørende værk, til at adlyde Jesus Kristus og blive bestænket med Hans blod:  
 Må nåde og fred være jer rigt til del.
 
 ## 1 Peter 1:3

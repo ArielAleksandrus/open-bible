@@ -61,7 +61,7 @@ Blodhævneren skal henrette morderen; når hævneren møder morderen, skal hævn
 Hvis nogen skubber en anden ud af had eller kaster noget på dem med ond hensigt, der resulterer i død,
 
 ## Fjerde Mosebog 35:21
-eller hvis nogen slår en anden med fjendtlighed, der forårsager død, er gerningsmanden en morder og skal dø. Blodhævneren skal henrette morderen, når de mødes.
+eller hvis nogen slår en anden med sin hånd i fjendtlighed, der forårsager død, er gerningsmanden en morder og skal dø. Blodhævneren skal henrette morderen, når de mødes.
 
 ## Fjerde Mosebog 35:22
 "Men hvis nogen skubber en anden pludseligt uden fjendtlighed eller kaster en genstand på dem uden ond hensigt,

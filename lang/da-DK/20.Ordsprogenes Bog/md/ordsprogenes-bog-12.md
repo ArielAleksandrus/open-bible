@@ -61,7 +61,7 @@ Sandfærdig tale er varig, men bedrageriske ord er kortvarige.
 De, der gemmer bedrag i deres hjerter, planlægger ondt, men de, der fremmer fred, oplever glæde.
 
 ## Ordsprogene 12:21
-De retfærdige møder ingen varig skade, men de ugudelige er fyldt med problemer.
+De retfærdige møder ingen skade, men de ugudelige er fyldt med problemer.
 
 ## Ordsprogene 12:22
 Herren afskyr løgnagtige læber, men Han glæder sig over dem, der er troværdige.

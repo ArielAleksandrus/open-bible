@@ -58,7 +58,7 @@ Derfor blev selv den første pagt ikke indviet uden blod.
 Da Moses havde forkyndt hver befaling i loven for hele folket, tog han blodet fra kalve og geder, med vand, skarlagenrødt uld og isop, og stænkede lovbogen og hele folket.
 
 ## Hebræerne 9:20
-Han erklærede: "Dette repræsenterer pagtens blod, som Gud har befalet jer at overholde."
+Han erklærede: "Dette er pagtens blod, som Gud har befalet jer at overholde."
 
 ## Hebræerne 9:21
 På samme måde stænkede han med blod både tabernaklet og alle de kar, der blev brugt i dets ceremonier.

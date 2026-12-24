@@ -24,7 +24,7 @@ Da disciplene gik over til den anden side af søen, indså de, at de havde glemt
 
 ## Matthæus 16:6
 
-Jesus advarede dem, “Vær forsigtige og hold jer på vagt mod farisæernes og saddukæernes indflydelse.”
+Jesus advarede dem, “Vær forsigtige og hold jer på vagt mod farisæernes og saddukæernes surdej.”
 
 ## Matthæus 16:7
 

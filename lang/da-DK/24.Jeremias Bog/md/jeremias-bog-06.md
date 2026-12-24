@@ -76,7 +76,7 @@ Vi har hørt rapporter om dem, og vores hænder er svage. Angst har grebet os, s
 Undgå at gå ud på markerne eller gå på vejene, for fjenden har et sværd, og der er rædsel på alle sider.
 
 ## Jeremias 6:26
-Klæd jer i sæk og dæk jer med aske; klag med dyb sorg som for en enebarn, for pludselig vil ødelæggeren komme over os.
+Mit folks datter, klæd jer i sæk og dæk jer med aske; klag med dyb sorg som for et enebarn, for pludselig vil ødelæggeren komme over os.
 
 ## Jeremias 6:27
 'Jeg har gjort dig til en tester af metaller og mit folk til malm, så du kan observere og undersøge deres veje.

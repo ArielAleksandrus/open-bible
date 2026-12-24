@@ -28,7 +28,7 @@ Inden for borgen i Susa dræbte og ødelagde jøderne fem hundrede mænd.
 
 ## Esther 9:7
 
-Parshandatha, Dalphon, Aspatha,
+De dræbte Parshandatha, Dalphon, Aspatha,
 
 ## Esther 9:8
 

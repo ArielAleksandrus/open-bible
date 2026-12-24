@@ -28,7 +28,7 @@ Gedebukken blev overordentlig stor, men da den var på højden af sin magt, blev
 Ud af et af dem kom et lille horn, som voksede overordentlig stort mod syd, øst og det Skønne Land.
 
 ## Daniel 8:10
-Det voksede op til himmelens hær, og det kastede nogle af stjernerne ned til jorden og trampede på dem.
+Det voksede op til himmelens hær, og det kastede nogle af hæren og nogle af stjernerne ned til jorden og trampede på dem.
 
 ## Daniel 8:11
 Det ophøjede sig til at være lige så stort som Herren hærens anfører; det fjernede det daglige offer fra Herren, og Hans helligdom blev omstyrtet.

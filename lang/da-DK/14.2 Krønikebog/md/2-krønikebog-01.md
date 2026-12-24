@@ -70,7 +70,7 @@ Salomon sagde til Gud,
 
 ## 2 Krønikebog 1:9
 
-> Og nu, Herre Gud, er Dit løfte til min far David opfyldt,  
+> Og nu, Herre Gud, lad Dit løfte til min far David blive opfyldt,  
 > for Du har gjort mig til konge over et folk så talrigt som jordens støv.
 
 ---

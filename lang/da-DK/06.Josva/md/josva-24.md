@@ -82,7 +82,7 @@ Herren drev alle folkene ud foran os, inklusive amoritterne, som boede i landet.
 
 ## Josva 24:19
 
-Josva sagde til folket: "I kan finde det svært at tjene Herren. Han er en hellig Gud; han er en nidkær Gud. Han vil ikke overse jeres oprør og jeres synder.
+Josva sagde til folket: "I er ikke i stand til at tjene Herren. Han er en hellig Gud; han er en nidkær Gud. Han vil ikke overse jeres oprør og jeres synder.
 
 ## Josva 24:20
 

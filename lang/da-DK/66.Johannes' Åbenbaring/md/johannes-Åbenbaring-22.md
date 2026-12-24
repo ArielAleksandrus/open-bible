@@ -58,7 +58,7 @@ Salige er de, der vasker deres klæder, så de må få ret til livets træ og m�
 
 ## Åbenbaringen 22:15
 
-Udenfor er de, der driver trolddom, umoral, mord, afgudsdyrkelse, og alle, der elsker og praktiserer løgn.
+Udenfor er hundene og de, der driver trolddom, umoral, mord, afgudsdyrkelse, og alle, der elsker og praktiserer løgn.
 
 ## Åbenbaringen 22:16
 

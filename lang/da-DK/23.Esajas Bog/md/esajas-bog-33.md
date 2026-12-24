@@ -31,7 +31,7 @@ Landet sørger og vansmægter, Libanon skammer sig og visner; Sharon er som en �
 "Nu vil jeg handle," siger Herren. "Nu vil jeg blive ophøjet; nu vil jeg blive løftet op.
 
 ## Esajas 33:11
-I undfanger avner, I føder strå; min ånde vil fortære jer som ild.
+I undfanger avner, I føder strå; jeres ånde vil fortære jer som ild.
 
 ## Esajas 33:12
 Folkene vil blive brændt til kalk, som afskårne tjørnebuske sat i brand.

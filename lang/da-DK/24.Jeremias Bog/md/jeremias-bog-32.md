@@ -86,7 +86,7 @@ Du befriede Dit folk Israel fra Egypten med mirakuløse tegn og undere, ved Din 
 
 ## Jeremias 32:22
 
-Du gav dem dette land, Du havde lovet deres forfædre, et land rigt og overflodsrigt.
+Du gav dem dette land, Du havde lovet deres forfædre, et land, der flyder med mælk og honning.
 
 ## Jeremias 32:23
 

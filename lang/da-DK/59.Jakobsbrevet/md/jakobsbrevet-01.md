@@ -66,7 +66,7 @@ Lad jer ikke vildlede, mine kære brødre og søstre.
 
 ## Jakob 1:17
 
-Enhver god og fuldkommen gave er fra oven, nedstigende fra himmellysenes Fader, som forbliver konstant og uforanderlig.
+Enhver god og fuldkommen gave er fra oven, nedstigende fra himmellysenes Fader, hos hvem der ikke er forandring eller skiftende skygge.
 
 ## Jakob 1:18
 

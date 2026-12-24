@@ -114,7 +114,7 @@ I den sjette måned sendte Gud englen Gabriel til en by i Galilæa ved navn Naza
 
 ## Lukas 1:27
 
-til en ung kvinde, der var forlovet med en mand ved navn Josef, af Davids hus. Den unge kvindes navn var Maria.
+til en jomfru, der var forlovet med en mand ved navn Josef, af Davids hus. Jomfruens navn var Maria.
 
 ## Lukas 1:28
 
@@ -172,7 +172,7 @@ hvor hun gik ind i Zakarias' hus og hilste på Elisabeth.
 
 ## Lukas 1:41
 
-Da Elisabeth hørte Marias hilsen, bevægede barnet sig i hendes liv, og Elisabeth blev fyldt med Helligånden.
+Da Elisabeth hørte Marias hilsen, sprang barnet i hendes liv, og Elisabeth blev fyldt med Helligånden.
 
 ## Lukas 1:42
 
@@ -293,7 +293,7 @@ Zakarias, hans far, blev fyldt med Helligånden og begyndte at profetere:
 
 ## Lukas 1:69
 
-> Han har oprejst en mægtig frelser for os
+> Han har oprejst et frelsens horn for os
 > i sin tjener Davids hus,
 
 ## Lukas 1:70
@@ -303,7 +303,7 @@ Zakarias, hans far, blev fyldt med Helligånden og begyndte at profetere:
 ## Lukas 1:71
 
 > for at frelse os fra vore fjender
-> fra hånden af alle, der hader os—
+> og fra hånden af alle, der hader os—
 
 ## Lukas 1:72
 

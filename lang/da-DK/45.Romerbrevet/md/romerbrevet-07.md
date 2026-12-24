@@ -73,4 +73,4 @@ men jeg ser en anden lov i arbejde i mig, der fører krig mod mit sinds lov og g
 Hvilken forpint person jeg er! Hvem vil redde mig fra dette legeme, der er underlagt døden?
 
 ## Romerne 7:25
-Tak være Gud, som befrier mig gennem Jesus Kristus, vor Herre! Så jeg selv i mit sind er en slave af Guds lov, men i mit kød en slave af syndens lov.
+Tak være Gud ved Jesus Kristus, vor Herre! Så jeg selv i mit sind er en slave af Guds lov, men i mit kød en slave af syndens lov.

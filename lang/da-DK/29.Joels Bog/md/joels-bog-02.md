@@ -148,7 +148,7 @@ Herren svarede sit folk:
 
 ## Joel 2:21
 
-> Frygt ikke, Judas land;
+> Frygt ikke, land;
 > vær glad og fryd dig,
 > for Herren har gjort store ting!
 

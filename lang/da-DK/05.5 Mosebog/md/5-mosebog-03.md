@@ -31,7 +31,7 @@ På det tidspunkt tog vi landet fra de to amoritkonger, der var hinsides Jordan,
 Vi tog alle byerne på højsletten, hele Gilead og hele Bashan så langt som til Salka og Edrei, byer i Ogs kongerige i Bashan.
 
 ## Femte Mosebog 3:11
-(Og, kongen af Bashan, var den sidste af refaitterne. Hans seng var lavet af jern og var mere end ni alen lang og fire alen bred. Den er stadig i Rabba hos ammonitterne.)
+(Og, kongen af Bashan, var den sidste af refaitterne. Hans seng var lavet af jern og var ni alen lang og fire alen bred. Den er stadig i Rabba hos ammonitterne.)
 
 ## Femte Mosebog 3:12
 Af det land, vi overtog på det tidspunkt, gav jeg rubenitterne og gaditterne området nord for Aroer ved Arnon-dalen, inklusive halvdelen af Gileads bjerge, sammen med dets byer.

@@ -91,4 +91,4 @@ Den, der bringer problemer over sin familie, vil kun arve vind, og tåben vil tj
 De retfærdiges frugt er et livets træ, og de vise redder liv.
 
 ## Ordsprogene 11:31
-Hvis de retfærdige belønnes på jorden, hvor meget mere de ugudelige og synderen!
+Hvis de retfærdige får deres gengæld på jorden, hvor meget mere de ugudelige og synderen!

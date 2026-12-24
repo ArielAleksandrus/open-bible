@@ -145,7 +145,7 @@ de skal dele lige.”
 
 ## 1 Samuel 30:25
 
-Fra den dag fremadrettet blev det fastlagt som en lov og en forordning for Israel.
+Fra den dag fremadrettet blev det fastlagt som en lov og en forordning for Israel til den dag i dag.
 
 ---
 

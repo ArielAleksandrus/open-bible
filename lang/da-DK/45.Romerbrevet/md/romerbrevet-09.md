@@ -50,7 +50,7 @@ ikke ved gerninger, men ved ham, som kalder, blev der sagt til hende: "Den ældr
 
 ## Romerne 9:13
 
-Som det er udtrykt i Skriften: "Jakob elskede jeg, men Esau fandt jeg ikke behag i."
+Som det er udtrykt i Skriften: "Jakob elskede jeg, men Esau hadede jeg."
 
 ## Romerne 9:14
 

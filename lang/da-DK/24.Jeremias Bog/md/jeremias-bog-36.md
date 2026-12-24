@@ -31,7 +31,7 @@ I den niende måned i det femte år af Jojakim, Josias søn, Judas konge, blev e
 Så læste Baruk fra skriftrullen Jeremias' ord for alt folket i Herrens hus, i Gemarjas, Shafans søns, kammer, i den øvre gård, ved indgangen til Herrens hus' Nye Port.
 
 ## Jeremias 36:11
-Da Mika, Gemarjas søn, Shafans søn, hørte alle ordene fra skriftrullen,
+Da Mika, Gemarjas søn, Shafans søn, hørte alle Herrens ord fra skriftrullen,
 
 ## Jeremias 36:12
 gik han ned til skriverens kammer i det kongelige palads, hvor alle embedsmændene sad: Elisjama skriveren, Delaja, Shemajas søn, Elnatan, Akbors søn, Gemarja, Shafans søn, Zedekias, Hananjas søn, og alle de andre embedsmænd.

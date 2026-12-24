@@ -162,4 +162,4 @@ Så vil I huske at adlyde alle Mine befalinger og være dedikeret til jeres Gud.
 
 ## 4 Mosebog 15:41
 
-Jeg er Herren jeres Gud, som udfriede jer fra Egypten for at være jeres Gud."
+Jeg er Herren jeres Gud, som udfriede jer fra Egypten for at være jeres Gud. Jeg er Herren jeres Gud."

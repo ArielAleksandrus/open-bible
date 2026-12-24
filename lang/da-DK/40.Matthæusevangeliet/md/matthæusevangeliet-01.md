@@ -90,7 +90,7 @@ Alt dette skete for at opfylde, hvad Herren havde talt ved profeten:
 
 ## Matthæus 1:23
 
-"Se, den unge jomfru skal blive med barn og føde en søn, og de skal kalde hans navn Immanuel," hvilket betyder "Gud med os."
+"Se, jomfruen skal blive med barn og føde en søn, og de skal kalde hans navn Immanuel," hvilket betyder "Gud med os."
 
 ## Matthæus 1:24
 

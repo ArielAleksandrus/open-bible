@@ -18,7 +18,7 @@ og at Han blev lagt til hvile, og på den tredje dag blev Han oprejst, som forud
 
 ## 1 Korintherbrev 15:5
 
-For Han viste sig for Kefas, og derefter for de Tolv.
+og at Han viste sig for Kefas, og derefter for de Tolv.
 
 ## 1 Korintherbrev 15:6
 
@@ -181,7 +181,7 @@ Selvom den er plantet som en naturlig krop, oprejses den som en åndelig krop. H
 
 ## 1 Korintherbrev 15:45
 
-Som det er skrevet: “Det første menneske, Adam, blev levende.” og den sidste Adam blev en livgivende ånd.
+Som det er skrevet: “Det første menneske, Adam, blev en levende sjæl.” og den sidste Adam blev en livgivende ånd.
 
 ## 1 Korintherbrev 15:46
 

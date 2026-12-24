@@ -146,7 +146,7 @@ og dræbte kongen i hans eget hus.
 
 ## 2 Kongebog 21:24
 
-Så tog landets folk sig af dem, der havde konspireret mod kong Amon,  
+Så dræbte landets folk alle dem, der havde konspireret mod kong Amon,  
 og de indsatte hans søn Josias som konge i hans sted.
 
 ---

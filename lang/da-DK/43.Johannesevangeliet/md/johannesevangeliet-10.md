@@ -10,7 +10,7 @@ Men den, der går ind gennem porten, er fårenes hyrde.
 
 ## Johannes 10:3
 
-Portvagten lader ham komme ind, og fårene kommer, når de hører hans stemme. Han kalder sine egne får ved navn, og de følger ham.
+Portvagten lader ham komme ind, og fårene lytter til hans stemme. Han kalder sine egne får ved navn, og fører dem ud.
 
 ## Johannes 10:4
 
@@ -32,7 +32,7 @@ Så Jesus sagde igen: "Sandelig, sandelig siger jeg jer, jeg er porten for fåre
 
 ## Johannes 10:8
 
-Alle, der kom før mig, var som tyve og røvere, men fårene lyttede ikke til dem.
+Alle, der kom før mig, var tyve og røvere, men fårene lyttede ikke til dem.
 
 ## Johannes 10:9
 
@@ -46,7 +46,7 @@ Tyven kommer kun for at stjæle, dræbe og ødelægge; jeg er kommet, så de kan
 
 ## Johannes 10:11
 
-"Jeg er den gode hyrde. Den gode hyrde er villig til at give sit liv for fårene.
+"Jeg er den gode hyrde. Den gode hyrde giver sit liv for fårene.
 
 ## Johannes 10:12
 
@@ -62,7 +62,7 @@ Han flygter, fordi han er en lejet, og han har ingen omsorg for fårene.
 
 ## Johannes 10:15
 
-ligesom Faderen kender mig, og jeg kender Faderen; og jeg er villig til at give mit liv for fårene.
+ligesom Faderen kender mig, og jeg kender Faderen; og jeg giver mit liv for fårene.
 
 ## Johannes 10:16
 
@@ -156,7 +156,7 @@ hvad så med den, som Faderen har helliget og sendt til verden? Hvorfor anklager
 
 ## Johannes 10:37
 
-Hvis jeg ikke kan gøre min Faders gerninger, så tro mig ikke.
+Hvis jeg ikke gør min Faders gerninger, så tro mig ikke.
 
 ## Johannes 10:38
 

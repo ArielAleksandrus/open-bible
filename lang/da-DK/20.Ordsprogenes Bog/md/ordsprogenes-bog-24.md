@@ -72,7 +72,7 @@ Glæd dig ikke, når din fjende falder, og lad ikke dit hjerte fryde sig, når d
 
 ## Ordsprogene 24:18
 
-for at Herren ikke skal lægge mærke til det og vende sin opmærksomhed væk fra dem.
+for at Herren ikke skal lægge mærke til det, misbillige det og vende sin vrede bort fra dem.
 
 ## Ordsprogene 24:19
 

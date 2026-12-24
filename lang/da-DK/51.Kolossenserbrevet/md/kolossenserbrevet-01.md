@@ -1,7 +1,7 @@
 # Kolossenserne Kapitel 1
 
 ## Kolossenserne 1:1
-Paulus, en udsending af Kristus Jesus gennem Guds vilje, sammen med Timotheus, vores bror,
+Paulus, en apostel af Kristus Jesus gennem Guds vilje, sammen med Timotheus, vores bror,
 
 ## Kolossenserne 1:2
 Til de hellige og trofaste brødre og søstre i Kristus i Kolossæ: Nåde og fred til jer fra Gud, vores Fader.
@@ -40,16 +40,16 @@ takkende Faderen, som har kvalificeret jer til at dele i de helliges arv i lyset
 For han har reddet os fra mørkets herredømme og overført os til det rige, som hans elskede Søn tilhører,
 
 ## Kolossenserne 1:14
-i hvem vi har forløsning og tilgivelse.
+i hvem vi har forløsning, syndernes forladelse.
 
 ## Kolossenserne 1:15
-Sønnen afspejler den usynlige Gud, den førstefødte over hele skabningen.
+Sønnen er den usynlige Guds billede, den førstefødte over hele skabningen.
 
 ## Kolossenserne 1:16
 For i ham blev alle ting skabt: ting i himlen og på jorden, synlige og usynlige, hvad enten troner eller herredømmer eller magter eller myndigheder; alle ting er skabt gennem ham og for ham.
 
 ## Kolossenserne 1:17
-Han eksisterede før alle ting, og ved ham holdes alle ting sammen.
+Han er før alle ting, og ved ham holdes alle ting sammen.
 
 ## Kolossenserne 1:18
 Og han er hovedet for legemet, kirken; han er begyndelsen og den førstefødte fra de døde, så han kan have forrang i alt.

@@ -118,7 +118,7 @@ Så sagde han til Thomas: “Sæt din finger her; se mine hænder. Ræk din hån
 
 ## Johannes 20:28
 
-Thomas råbte til ham: “Du er min Herre og min Gud!”
+Thomas råbte til ham: “Min Herre og min Gud!”
 
 ## Johannes 20:29
 

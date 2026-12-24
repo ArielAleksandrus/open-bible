@@ -25,7 +25,7 @@ Hvis nogen findes skyldig i at have bortført en medisraelit og behandlet dem so
 Vær meget omhyggelig i tilfælde af besmittende hudsygdomme for at gøre præcis som de levitiske præster instruerer dig. Følg nøje, hvad jeg har befalet dem.
 
 ## Femte Mosebog 24:9
-Husk, hvad der skete med Mirjam ved Herren din Gud under jeres rejse ud af Egypten.
+Husk, hvad Herren din Gud gjorde ved Mirjam under jeres rejse ud af Egypten.
 
 ## Femte Mosebog 24:10
 Når du yder et lån af enhver art til din nabo, må du ikke gå ind i deres hus for at hente pantet.

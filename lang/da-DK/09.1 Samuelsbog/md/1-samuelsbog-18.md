@@ -10,7 +10,7 @@ Saul tog ham den dag og tillod ham ikke at vende tilbage til sin fars hus.
 
 ## 1 Samuel 18:3
 
-Så lavede Jonathan en pagt med David, og han var hengiven til ham; som til sin egen sjæl.
+Så lavede Jonathan en pagt med David, fordi han var hengiven til ham, som til sin egen sjæl.
 
 ## 1 Samuel 18:4
 
@@ -133,4 +133,4 @@ Da Saul observerede og forstod, at Herren var med David, og at Michal, Sauls dat
 
 ## 1 Samuel 18:30
 
-Så gik filisternes kommandører ud i kamp, og det skete, så ofte de gik ud, at David var mere succesfuld end alle Sauls tjenere.
+Så gik filisternes kommandører ud i kamp, og det skete, så ofte de gik ud, at David var mere succesfuld end alle Sauls tjenere, så hans navn blev højt agtet.

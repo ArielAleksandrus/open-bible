@@ -78,7 +78,7 @@ Vandet herskede meget over jorden, og alle de høje bjerge under hele himlen ble
 
 ## Første Mosebog 7:20
 
-Vandet steg og oversvømmede bjergene til en dybde af mere end femten alen.
+Vandet steg og oversvømmede bjergene til en dybde af femten alen.
 
 ## Første Mosebog 7:21
 

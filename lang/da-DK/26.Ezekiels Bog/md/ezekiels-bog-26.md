@@ -26,7 +26,7 @@ og hendes bosættelser på fastlandet vil blive dræbt med sværdet. Så vil de 
 
 ## Ezekiel 26:7
 
-For dette siger den suveræne Herre: Se, jeg vil bringe imod Tyrus Nebukadnezar, Babylons konge, kongernes konge, med heste, vogne, kavaleri og en stor hær.
+For dette siger den suveræne Herre: Se, jeg vil bringe imod Tyrus fra nord Nebukadnezar, Babylons konge, kongernes konge, med heste, vogne, kavaleri og en stor hær.
 
 ## Ezekiel 26:8
 

@@ -86,7 +86,7 @@ Herren var vred på mig på grund af jer, og Han svor, at jeg ikke skulle gå ov
 
 ## Femte Mosebog 4:22
 
-Jeg vil forblive i dette land; jeg vil ikke gå over Jordan; men I er ved at gå over og tage det gode land i besiddelse.
+Jeg skal dø i dette land; jeg vil ikke gå over Jordan; men I er ved at gå over og tage det gode land i besiddelse.
 
 ## Femte Mosebog 4:23
 

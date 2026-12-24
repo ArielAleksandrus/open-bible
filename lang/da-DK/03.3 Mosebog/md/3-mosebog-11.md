@@ -34,7 +34,7 @@ I må ikke spise deres kød eller røre ved deres ådsler; de betragtes som uren
 
 ## 3 Mosebog 11:9
 
-"'Af alle de skabninger, der lever i vandet, må I spise dem, der har finner og skæl.
+"'Af alle de skabninger, der lever i vandet, hvad enten det er i havene eller i floderne, må I spise dem, der har finner og skæl.
 
 ## 3 Mosebog 11:10
 

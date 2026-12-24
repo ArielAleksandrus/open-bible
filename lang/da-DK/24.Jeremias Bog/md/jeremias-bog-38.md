@@ -1,7 +1,7 @@
 # Jeremias Kapitel 38
 
 ## Jeremias 38:1
-Shefatja, Mattans søn, Gedalja, Pashhurs søn, Jekalija, Shelemjas søn, og Pashhur, Malkijas søn, hørte de ord, som Jeremias talte til hele folket og sagde,
+Shefatja, Mattans søn, Gedalja, Pashhurs søn, Jehukal, Shelemjas søn, og Pashhur, Malkijas søn, hørte de ord, som Jeremias talte til hele folket og sagde,
 
 ## Jeremias 38:2
 "Dette siger Herren: 'Den, der bliver i denne by, vil dø ved sværd, sult eller pest, men den, der overgiver sig til kaldæerne, vil leve. De vil undslippe med deres liv og vil leve.'
@@ -70,7 +70,7 @@ Men hvis du vælger ikke at overgive dig, har Herren vist mig dette:
 "Alle dine koner og børn vil blive bragt ud til kaldæerne. Du selv vil ikke undslippe fra deres hænder, men vil blive fanget af Babylons konge; og denne by vil blive brændt ned."
 
 ## Jeremias 38:24
-Så sagde Zedekias til Jeremias: "Lad ingen vide om denne samtale, ellers kan du være i fare.
+Så sagde Zedekias til Jeremias: "Lad ingen vide om denne samtale, ellers vil du dø.
 
 ## Jeremias 38:25
 Hvis embedsmændene hører, at jeg har talt med dig og kommer til dig og siger: 'Fortæl os, hvad du sagde til kongen, og hvad kongen sagde til dig; skjul det ikke for os, ellers dræber vi dig,'

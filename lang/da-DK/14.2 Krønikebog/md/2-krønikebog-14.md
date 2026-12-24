@@ -86,4 +86,4 @@ De ødelagde alle byerne omkring Gerar, for Herrens frygt var faldet over dem; o
 
 ## 2 Krønikebog 14:15
 
-De slog også dem, der ejede husdyr, ihjel, og de tog et stort antal får og kameler med sig. Så vendte de tilbage til Jerusalem.
+De slog også teltene hos dem, der ejede husdyr, og de tog et stort antal får og kameler med sig. Så vendte de tilbage til Jerusalem.

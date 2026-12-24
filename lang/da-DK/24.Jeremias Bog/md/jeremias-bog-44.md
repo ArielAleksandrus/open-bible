@@ -13,7 +13,7 @@ på grund af deres onde gerninger, som provokerede mig til vrede ved at brænde 
 Jeg sendte alle mine tjenere, profeterne, til jer gentagne gange og sagde: ‘Begå ikke denne afskyelige handling, som jeg afskyr.’
 
 ## Jeremias 44:5
-Men I lyttede ikke eller bøjede jeres ører for at vende jer fra jeres ondskab, for at ophøre med at brænde ofre til andre guder.
+Men de lyttede ikke eller bøjede deres ører for at vende sig fra deres ondskab, for at ophøre med at brænde ofre til andre guder.
 
 ## Jeremias 44:6
 Derfor blev min vrede og harme udøst og brændte i Judas byer og Jerusalems gader, så de blev til ruiner og ødelæggelse, som de er i dag.

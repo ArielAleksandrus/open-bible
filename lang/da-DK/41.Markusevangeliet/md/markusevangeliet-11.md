@@ -41,7 +41,7 @@ De, der gik foran, og de, der fulgte, råbte:
 
 ## Markus 11:10
 
-> "Velsignet er Davids riges komme!
+> "Velsignet er vor far Davids riges komme!
 > Hosianna i det højeste!"
 
 ## Markus 11:11
@@ -92,7 +92,7 @@ Om morgenen, mens de gik forbi, så de figentræet visnet fra roden op.
 
 ## Markus 11:21
 
-Peter huskede og sagde til Jesus: "Rabbi, se! Figentræet, du talte imod, er visnet!"
+Peter huskede og sagde til Jesus: "Rabbi, se! Figentræet, du forbandede, er visnet!"
 
 ## Markus 11:22
 

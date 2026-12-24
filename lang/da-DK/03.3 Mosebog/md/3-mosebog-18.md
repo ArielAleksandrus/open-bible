@@ -30,7 +30,7 @@ Du må ikke blotte din fars nøgenhed, som er din mors nøgenhed. Hun er din mor
 
 ## 3 Mosebog 18:8
 
-Du må ikke hjælpe med at klæde din fars hustru af, det er som om du gør din far nøgen.
+Du må ikke blotte din fars hustrus nøgenhed; det er som om du gør din far nøgen.
 
 ## 3 Mosebog 18:9
 
@@ -58,11 +58,11 @@ Du må ikke blotte din fars brors hustrus nøgenhed; hun er din tante.
 
 ## 3 Mosebog 18:15
 
-Du må ikke hjælpe med at klæde din svigerdatter af, da hun er din søns hustru.
+Du må ikke blotte din svigerdatters nøgenhed, da hun er din søns hustru; du må ikke blotte hendes nøgenhed.
 
 ## 3 Mosebog 18:16
 
-Du må ikke hjælpe med at klæde din brors hustru af, da det ville vanære din bror.
+Du må ikke blotte din brors hustrus nøgenhed, da det ville vanære din bror.
 
 ## 3 Mosebog 18:17
 

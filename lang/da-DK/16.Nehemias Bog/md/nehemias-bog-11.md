@@ -53,7 +53,7 @@ Seraja, søn af Hilkija, søn af Mesjullam, søn af Zado, søn af Merajot, søn 
 
 ## Nehemias 11:12
 
-og deres associerede, som udførte arbejdet i templet—822 mænd; Adaia, søn af Jerojam, søn af Pelalja, søn af Amzi, søn af Zekarja, søn af Pashhur, søn af Malkija,
+og deres associerede, som udførte arbejdet i templet—822 mænd; Adaia, søn af Jeroham, søn af Pelalja, søn af Amzi, søn af Zekarja, søn af Pashhur, søn af Malkija,
 
 ## Nehemias 11:13
 

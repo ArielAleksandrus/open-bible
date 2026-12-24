@@ -115,7 +115,7 @@ Meraris sønner var:
 
 Af Gershom:
 
-> Libni som blev far til, Jahat som blev far til, Zimma
+> Libni som blev far til, Jahat som blev far til, Zimma som blev far til,
 
 ## 1 Krønikebog 6:21
 
@@ -127,11 +127,11 @@ Af Gershom:
 
 Kehats slægt omfattede:
 
-> Amminadab som blev far til, Korah som blev far til, Assir,
+> Amminadab som blev far til, Korah som blev far til, Assir som blev far til,
 
 ## 1 Krønikebog 6:23
 
-> Elkana som blev far til, Ebiasaf som blev far til, Assir,
+> Elkana som blev far til, Ebiasaf som blev far til, Assir som blev far til,
 
 ## 1 Krønikebog 6:24
 
@@ -231,11 +231,11 @@ Hemans slægtning Asaf stod ved hans højre hånd,
 
 ## 1 Krønikebog 6:40
 
-> hvis far var Mikael, som var far til Baaseja, hvis far var Malkija,
+> hvis far var Mikael, hvis far var Baaseja, hvis far var Malkija,
 
 ## 1 Krønikebog 6:41
 
-> hvis far var Etni, som var far til Zerah, hvis far var Adaja,
+> hvis far var Etni, hvis far var Zerah, hvis far var Adaja,
 
 ## 1 Krønikebog 6:42
 
@@ -243,7 +243,7 @@ Hemans slægtning Asaf stod ved hans højre hånd,
 
 ## 1 Krønikebog 6:43
 
-> hvis far var Jahat, som var far til Gershom, hvis far var Levi.
+> hvis far var Jahat, hvis far var Gershom, hvis far var Levi.
 
 ---
 
@@ -251,19 +251,19 @@ Hemans slægtning Asaf stod ved hans højre hånd,
 
 På venstre hånd var deres slægtninge,
 
-> Meraris sønner: Etan hvis far var Kishi, som var far til Abdi, hvis far var Malluk,
+> Meraris sønner: Etan hvis far var Kishi, hvis far var Abdi, hvis far var Malluk,
 
 ## 1 Krønikebog 6:45
 
-> hvis far var Hashabja, som var far til Amasja, hvis far var Hilkija,
+> hvis far var Hashabja, hvis far var Amasja, hvis far var Hilkija,
 
 ## 1 Krønikebog 6:46
 
-> hvis far var Amzi, som var far til Bani, hvis far var Shemer,
+> hvis far var Amzi, hvis far var Bani, hvis far var Shemer,
 
 ## 1 Krønikebog 6:47
 
-> hvis far var Mahli, som var far til Mushi, hvis far var Merari, hvis far var Levi.
+> hvis far var Mahli, hvis far var Mushi, hvis far var Merari, hvis far var Levi.
 
 ---
 

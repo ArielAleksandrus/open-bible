@@ -44,7 +44,7 @@ Jeg hører mange hviske, “Rædsel på alle sider! Anklag ham! Lad os anklage h
 
 ## Jeremias 20:11
 
-Men Herren er med mig som en mægtig kriger; derfor vil mine forfølgere snuble og ikke sejre. De vil blive gjort til stor skam, deres vanære vil aldrig blive glemt.
+Men Herren er med mig som en mægtig kriger; derfor vil mine forfølgere snuble og ikke sejre. De vil blive gjort til stor skam, for de har ikke haft succes; deres vanære vil aldrig blive glemt.
 
 ## Jeremias 20:12
 
@@ -56,7 +56,7 @@ Syng for Herren, pris Herren! For han redder den nødlidendes liv fra de ondes h
 
 ## Jeremias 20:14
 
-Må dagen for min fødsel blive glemt! Må den dag, min mor fødte mig, ikke blive fejret!
+Forbandet være dagen for min fødsel! Må den dag, min mor fødte mig, ikke blive fejret!
 
 ## Jeremias 20:15
 

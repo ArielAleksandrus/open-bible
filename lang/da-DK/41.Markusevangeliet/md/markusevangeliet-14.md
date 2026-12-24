@@ -96,7 +96,7 @@ Menneskesønnen går bort, som der er skrevet om ham. Men ve det menneske, der f
 
 ## Markus 14:22
 
-Mens de spiste, tog Jesus brød, og da han havde takket, brød han det og gav det til sine disciple og sagde: "Tag det; dette symboliserer mit legeme."
+Mens de spiste, tog Jesus brød, og da han havde takket, brød han det og gav det til sine disciple og sagde: "Tag det; dette er mit legeme."
 
 ## Markus 14:23
 
@@ -104,7 +104,7 @@ Så tog han et bæger, og efter at have takket, gav han det til dem, og de drak 
 
 ## Markus 14:24
 
-"Dette repræsenterer mit blod, pagtens blod, som udgydes for mange," sagde han til dem.
+"Dette er mit blod, pagtens blod, som udgydes for mange," sagde han til dem.
 
 ## Markus 14:25
 
@@ -205,7 +205,7 @@ Mændene greb Jesus og tog ham i forvaring.
 
 ## Markus 14:47
 
-Så trak en af dem, der stod nær, sit sværd og slog ypperstepræstens tjener og skadede hans øre.
+Så trak en af dem, der stod nær, sit sværd og slog ypperstepræstens tjener og huggede hans øre af.
 
 ## Markus 14:48
 
@@ -227,7 +227,7 @@ En ung mand, kun iført et linnedklæde, fulgte Jesus. Da de greb ham,
 
 ## Markus 14:52
 
-flygtede han uden sit klæde og efterlod det.
+flygtede han nøgen og efterlod sit klæde.
 
 ---
 
@@ -305,7 +305,7 @@ Da tjenestepigen så ham der, sagde hun igen til dem, der stod omkring: "Denne m
 
 ## Markus 14:70
 
-Igen nægtede Peter det. Kun lidt senere sagde de, der stod blandt ham, til ham: "Sikkert er du en af dem, for du er en galilæer."
+Igen nægtede Peter det. Kun lidt senere sagde de, der stod i nærheden, til ham: "Sikkert er du en af dem, for du er en galilæer."
 
 ## Markus 14:71
 

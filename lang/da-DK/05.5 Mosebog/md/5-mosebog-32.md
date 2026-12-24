@@ -10,7 +10,7 @@ Må min undervisning falde som regn, mine ord dryppe som dug, som blid regn på 
 
 ## Femte Mosebog 32:3
 
-For jeg vil forkynde Herrens navn; tilskrive vor Gud storhed!
+For jeg vil forkynde Herrens navn; tilskriv vor Gud storhed!
 
 ## Femte Mosebog 32:4
 
@@ -66,7 +66,7 @@ De vakte hans skinsyge med fremmede guder; med afskyelige handlinger gjorde de h
 
 ## Femte Mosebog 32:17
 
-De ofrede til ånder, der ikke var guder, til guder, de ikke havde kendt, til nye guder, der for nylig var dukket op, som jeres forfædre ikke frygtede.
+De ofrede til dæmoner, der ikke var guder, til guder, de ikke havde kendt, til nye guder, der for nylig var dukket op, som jeres forfædre ikke frygtede.
 
 ## Femte Mosebog 32:18
 

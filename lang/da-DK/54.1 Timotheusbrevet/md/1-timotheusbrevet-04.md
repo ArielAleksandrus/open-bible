@@ -2,7 +2,7 @@
 
 ## 1 Timotheus 4:1
 
-Men Ånden siger tydeligt, at i de sidste tider vil nogle falde fra troen og give agt på vildledende ånder og onde lærdomme,
+Men Ånden siger tydeligt, at i de sidste tider vil nogle falde fra troen og give agt på vildledende ånder og dæmoners lærdomme,
 
 ## 1 Timotheus 4:2
 
@@ -34,7 +34,7 @@ for fysisk træning har nogen værdi, men gudfrygtighed er værdifuld på alle m
 
 ## 1 Timotheus 4:9
 
-Dette er en udsagn værdig til fuld accept.
+Dette er et troværdigt udsagn, værdigt til fuld accept.
 
 ## 1 Timotheus 4:10
 

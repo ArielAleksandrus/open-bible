@@ -82,7 +82,7 @@ men hvis I nægter og gør oprør, skal I falde for sværdet." For Herren har er
 
 ## Esajas 1:21
 
-Hvordan er den trofaste by blevet utro! Hun, der var fuld af retfærdighed! Retfærdighed boede engang i hende, men nu mordere.
+Hvordan er den trofaste by blevet en skøge! Hun, der var fuld af retfærdighed! Retfærdighed boede engang i hende, men nu mordere.
 
 ## Esajas 1:22
 

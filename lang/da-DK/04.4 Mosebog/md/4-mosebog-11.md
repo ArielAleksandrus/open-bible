@@ -76,7 +76,7 @@ Så Moses gik ud og fortalte folket, hvad Herren havde sagt. Han samlede halvfje
 Så kom Herren ned i skyen og talte til ham, og tog noget af den Ånd, der var over ham, og lagde den på de halvfjerds ældste. Da Ånden hvilede over dem, profeterede de, men gjorde det ikke igen.
 
 ## 4 Mosebog 11:26
-Dog var to mænd blevet i lejren; den ene hed Eldad og den anden Medad. Ånden hvilede også over dem, og de profeterede i lejren.
+Dog var to mænd blevet i lejren; den ene hed Eldad og den anden Medad. Ånden hvilede også over dem. De var blandt de opskrevne, men de var ikke gået ud til teltet, og de profeterede i lejren.
 
 ## 4 Mosebog 11:27
 En ung mand skyndte sig til Moses og informerede ham: “Eldad og Medad profeterer i lejren.”

@@ -264,7 +264,7 @@ I ørkenområdet: Beth-araba, Middin, og Sekaka,
 
 ## Josva 15:62
 
-Nibshan, Saltbyen, og En-gedi — seks byer, byer med deres landsbyer.
+Nibshan, Saltbyen, og En-gedi — seks byer med deres landsbyer.
 
 ## Josva 15:63
 

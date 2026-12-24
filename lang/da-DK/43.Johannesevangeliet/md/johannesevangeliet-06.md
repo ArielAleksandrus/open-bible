@@ -148,7 +148,7 @@ De sagde til ham: "Herre, giv os altid dette brød."
 
 ## Johannes 6:35
 
-Jesus erklærede: "Jeg er livets brød. Den, der kommer til mig og tror på mig, skal aldrig hungre, og de skal aldrig tørste igen.
+Jesus erklærede: "Jeg er livets brød. Den, der kommer til mig, skal aldrig hungre, og den, der tror på mig, skal aldrig tørste.
 
 ## Johannes 6:36
 
@@ -186,7 +186,7 @@ Jesus svarede: "Hold op med at knurre indbyrdes.
 
 ## Johannes 6:44
 
-Ingen kan komme til mig, medmindre Faderen, som har sendt mig, først kalder dem, og jeg vil oprejse dem på den sidste dag.
+Ingen kan komme til mig, medmindre Faderen, som har sendt mig, drager dem, og jeg vil oprejse dem på den sidste dag.
 
 ## Johannes 6:45
 

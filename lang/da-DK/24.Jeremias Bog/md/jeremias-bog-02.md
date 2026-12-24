@@ -58,7 +58,7 @@ Hvorfor går I nu til Egypten for at drikke Nilens vand? Og hvorfor går I til A
 Jeres ondskab vil rette jer, og jeres frafald vil irettesætte jer. Overvej da og indse, hvor ondt og bittert det er for jer at forlade Herren jeres Gud og ikke have ærefrygt for mig," erklærer Herren, hærskarernes Gud.
 
 ## Jeremias 2:20
-"For længe siden brød I jeres åg og rev jeres bånd af; I sagde, 'Jeg vil ikke tjene dig!' Faktisk, på hver høj bakke og under hvert bredt træ lagde I jer som en utro.
+"For længe siden brød I jeres åg og rev jeres bånd af; I sagde, 'Jeg vil ikke tjene dig!' Faktisk, på hver høj bakke og under hvert bredt træ lagde I jer som en skøge.
 
 ## Jeremias 2:21
 Jeg havde plantet dig som en udsøgt vinstok, en fuldstændig trofast sæd. Hvordan vendte du dig så mod mig til en korrupt, vild vinstok?

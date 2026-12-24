@@ -112,7 +112,7 @@ Dog anser jeg ikke mit liv for noget værd; mit eneste mål er at fuldføre løb
 
 ## Apostlenes Gerninger 20:26
 
-Derfor erklærer jeg for jer i dag, at jeg er fri fra ansvaret for nogen af jer.
+Derfor erklærer jeg for jer i dag, at jeg er uskyldig i alles blod.
 
 ## Apostlenes Gerninger 20:27
 

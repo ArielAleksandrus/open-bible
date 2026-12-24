@@ -40,7 +40,7 @@ Men nu vil jeg behandle resterne af dette folk anderledes end tidligere,” erkl
 Ligesom I har været en forbandelse blandt nationerne, Judas hus og Israels hus, så vil jeg frelse jer, og I vil være en velsignelse. Frygt ikke, men lad jeres hænder være stærke.”
 
 ## Zakarias 8:14
-Dette siger Hærskarers Herre: “Ligesom jeg havde besluttet at bringe ulykke over jer, da jeres forfædre provokerede mig til vrede,” siger Hærskarers Herre,
+Dette siger Hærskarers Herre: “Ligesom jeg havde besluttet at bringe ulykke over jer, da jeres forfædre provokerede mig til vrede, og jeg ikke fortrød det,” siger Hærskarers Herre,
 
 ## Zakarias 8:15
 “så har jeg besluttet at gøre godt igen mod Jerusalem og Judas hus. Frygt ikke.

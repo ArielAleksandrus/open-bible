@@ -24,8 +24,8 @@ som der står skrevet i bogen med profeten Esajas' ord:
 
 > Hver dal skal fyldes,
 > og hvert bjerg og hver høj skal sænkes.
-> det ujævne skal blive jævnt,
-> og det bakkede terræn en slette.
+> De krogede veje skal blive lige,
+> og de ujævne veje jævne.
 
 ## Lukas 3:6
 

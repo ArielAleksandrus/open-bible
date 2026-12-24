@@ -58,7 +58,7 @@ Ved middagstid, o konge, så jeg et lys fra himlen, klarere end solen, skinne om
 
 ## Apostlenes Gerninger 26:14
 
-Vi faldt alle til jorden, og jeg hørte en stemme tale til mig på hebraisk, ‘Saul, Saul, hvorfor forfølger du mig? Det er hårdt for dig at modstå stikkene.’
+Vi faldt alle til jorden, og jeg hørte en stemme tale til mig på hebraisk, ‘Saul, Saul, hvorfor forfølger du mig? Det er hårdt for dig at sparke mod brodden.’
 
 ## Apostlenes Gerninger 26:15
 
@@ -74,7 +74,7 @@ Jeg vil redde dig fra dit eget folk og fra hedningerne. Jeg sender dig til dem
 
 ## Apostlenes Gerninger 26:18
 
-for at åbne deres øjne og vende dem fra mørke til lys, og fra Satans magt til Gud, så de kan modtage syndernes forladelse og en plads blandt dem, der er helliget ved tro på mig.’
+for at åbne deres øjne og vende dem fra mørke til lys, og fra Satans magt til Gud, så de kan modtage syndernes forladelse og en arv blandt dem, der er helliget ved tro på mig.’
 
 ---
 

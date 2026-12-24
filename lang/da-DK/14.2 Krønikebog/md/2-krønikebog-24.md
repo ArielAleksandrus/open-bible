@@ -35,7 +35,7 @@ Men levitterne handlede ikke hurtigt.
 ## 2 Krønikebog 24:6
 
 Så kongen tilkaldte Jehoiada, ypperstepræsten, og sagde til ham:  
-"Hvorfor har du ikke krævet, at levitterne bringer ind fra Juda og fra Jerusalem den indsamling, som Moses, Herrens tjener, foreskrev til vidnesbyrdets telt?"
+"Hvorfor har du ikke krævet, at levitterne bringer ind fra Juda og fra Jerusalem den indsamling, som Moses, Herrens tjener, og Israels forsamling foreskrev til vidnesbyrdets telt?"
 
 ---
 

@@ -138,7 +138,7 @@ så de også nu er blevet ulydige, så de også nu kan modtage barmhjertighed so
 
 ## Romerne 11:32
 
-For Gud har tilladt alle at være ulydige, så Han kan have barmhjertighed med dem alle.
+For Gud har indesluttet alle i ulydighed, så Han kan have barmhjertighed med dem alle.
 
 ## Romerne 11:33
 

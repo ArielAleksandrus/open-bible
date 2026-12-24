@@ -67,7 +67,7 @@ Profeternes budskab stemmer overens med dette, som det er skrevet:
 ## Apostlenes Gerninger 15:16
 
 > 'Efter dette vil jeg vende tilbage
-> og genopbygge Davids faldne hus.
+> og genopbygge Davids faldne husly.
 > Jeg vil genopbygge dets ruiner,
 > og jeg vil rejse det igen,
 

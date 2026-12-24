@@ -28,7 +28,7 @@ Flygt, vend om, bo i dybet, I indbyggere i Dedan, for jeg vil bringe ulykke over
 Hvis vinhøstere kom til dig, ville de ikke efterlade nogle druer? Hvis tyve kom om natten, ville de ikke stjæle kun så meget, som de ønskede?
 
 ## Jeremias 49:10
-Men jeg vil klæde Esau af; jeg vil afdække hans skjulesteder, så han ikke kan skjule sig. Hans afkom og hans brødre er ødelagt, og han er ikke mere.
+Men jeg vil klæde Esau af; jeg vil afdække hans skjulesteder, så han ikke kan skjule sig. Hans afkom, hans brødre og hans naboer er ødelagt, og han er ikke mere.
 
 ## Jeremias 49:11
 Efterlad dine forældreløse; jeg vil holde dem i live. Dine enker kan også stole på mig.”

@@ -46,7 +46,7 @@
 
 ## Salme 17:8
 
-> Bevar mig som den kære;  
+> Bevar mig som din øjesten;  
 > Skjul mig under dine vinges skygge
 
 ## Salme 17:9

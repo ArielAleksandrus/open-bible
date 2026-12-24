@@ -50,7 +50,7 @@ Derfor profetér og sig til dem: ‘Dette siger den Suveræne Herre: Mit folk, j
 
 ## Ezekiel 37:13
 
-Så vil I erkende, at jeg er Herren, når jeg åbner jeres grave og bringer jer op fra dem.
+Så vil I, mit folk, erkende, at jeg er Herren, når jeg åbner jeres grave og bringer jer op fra dem.
 
 ## Ezekiel 37:14
 

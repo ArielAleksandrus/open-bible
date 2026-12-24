@@ -54,7 +54,7 @@ De fattige og tyrannen deler dette: Herren oplyser begge deres øjne.
 
 ## Ordsprogene 29:14
 
-Når en konge dømmer de fattige med retfærdighed, vil hans regeringstid blive fast etableret.
+Når en konge dømmer de fattige med retfærdighed, vil hans regeringstid blive fast etableret for evigt.
 
 ---
 

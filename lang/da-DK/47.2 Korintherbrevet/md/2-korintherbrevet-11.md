@@ -30,7 +30,7 @@ Eller begik jeg en fejl ved at ydmyge mig selv, så I kunne blive ophøjet, ford
 
 ## 2 Korintherbrev 11:8
 
-Jeg tog støtte fra andre kirker, accepterede deres hjælp for at tjene jer;
+Jeg plyndrede andre kirker, accepterede deres hjælp for at tjene jer;
 
 ## 2 Korintherbrev 11:9
 

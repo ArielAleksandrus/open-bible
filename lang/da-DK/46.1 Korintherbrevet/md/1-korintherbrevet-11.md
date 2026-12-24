@@ -10,7 +10,7 @@ Jeg roser jer for at huske mig i alle ting og for at holde fast ved traditionern
 
 ## 1 Korintherbrev 11:3
 
-Jeg ønsker, at I skal forstå, at Kristus er leder af enhver mand, manden er leder af en kvinde, og Gud er leder af Kristus.
+Jeg ønsker, at I skal forstå, at Kristus er hoved for enhver mand, manden er hoved for en kvinde, og Gud er hoved for Kristus.
 
 ## 1 Korintherbrev 11:4
 
@@ -98,7 +98,7 @@ Og efter at have takket, brød Han det og sagde: “Dette er Mit legeme, som er 
 
 ## 1 Korintherbrev 11:25
 
-På samme måde tog Han bægeret efter måltidet og sagde: “Dette bæger repræsenterer den nye pagt i Mit blod; gør dette, hver gang I drikker det, til ihukommelse af Mig.”
+På samme måde tog Han bægeret efter måltidet og sagde: “Dette bæger er den nye pagt i Mit blod; gør dette, hver gang I drikker det, til ihukommelse af Mig.”
 
 ## 1 Korintherbrev 11:26
 

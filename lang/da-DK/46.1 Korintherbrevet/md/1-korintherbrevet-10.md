@@ -86,7 +86,7 @@ I kan ikke dele Herrens bæger og dæmoners bæger; I kan ikke deltage i Herrens
 
 ## 1 Korintherbrev 10:22
 
-Eller vil vi provokere Herrens tålmodighed? Vi er da ikke stærkere end Ham.
+Eller vil vi provokere Herren til jalousi? Er vi stærkere end Ham?
 
 ## 1 Korintherbrev 10:23
 

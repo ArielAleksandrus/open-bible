@@ -129,7 +129,7 @@ Dette er det budskab, som Herren har talt imod ham:
 
 ## 2 Kongebog 19:22
 
-> Mod hvem har du løftet din stemme og løftet dine øjne i stolthed?  
+> Hvem har du hånet og bespottet? Mod hvem har du løftet din stemme og løftet dine øjne i stolthed?  
 > Mod Israels Hellige!
 
 ## 2 Kongebog 19:23

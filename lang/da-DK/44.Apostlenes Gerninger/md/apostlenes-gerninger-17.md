@@ -116,7 +116,7 @@ så de skulle søge Gud, om de måske kunne føle sig frem til ham og finde ham,
 
 ## Apostlenes Gerninger 17:28
 
-For gennem ham lever vi, bevæger os og er til, som endda nogle af jeres egne digtere har sagt: ‘For vi er faktisk hans afkom.’
+For i ham lever vi, bevæger os og er til, som endda nogle af jeres egne digtere har sagt: ‘For vi er faktisk hans afkom.’
 
 ## Apostlenes Gerninger 17:29
 

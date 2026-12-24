@@ -50,7 +50,7 @@ Derfor, brødre og søstre, har vi en forpligtelse, men den er ikke overfor kød
 
 ## Romerne 8:13
 
-for hvis I lever efter kødet, vil I møde døden; men hvis I ved Ånden dræber kødets gerninger, vil I have liv.
+for hvis I lever efter kødet, vil I møde døden; men hvis I ved Ånden dræber legemets gerninger, vil I have liv.
 
 ## Romerne 8:14
 
@@ -134,7 +134,7 @@ Hvem vil bringe nogen anklage mod dem, Gud har udvalgt? Det er Gud, der retfærd
 
 ## Romerne 8:34
 
-Hvem er så den, der fordømmer? Ingen. Kristus Jesus, som døde—og mere end det, som blev oprejst til liv—er ved Guds højre hånd og går også i forbøn for os.
+Hvem er så den, der fordømmer? Kristus Jesus, som døde—og mere end det, som blev oprejst til liv—er ved Guds højre hånd og går også i forbøn for os.
 
 ## Romerne 8:35
 

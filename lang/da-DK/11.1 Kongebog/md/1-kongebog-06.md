@@ -63,7 +63,7 @@ og de blev fastgjort til huset med cedertræsbjælker.
 
 ## 1 Kongebog 6:11
 
-Så kom Herren til Salomo og sagde,
+Så kom Herrens ord til Salomo og sagde,
 
 ## 1 Kongebog 6:12
 

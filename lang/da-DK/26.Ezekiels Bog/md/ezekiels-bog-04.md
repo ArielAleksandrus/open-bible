@@ -34,7 +34,7 @@ Den mad, du spiser, skal vejes, tyve sekel om dagen; du skal spise det på beste
 Det vand, du drikker, skal måles til en sjettedel af en hin; du skal drikke det på bestemte tidspunkter.
 
 ## Ezekiel 4:12
-Du skal spise det som en bygkage, bagt i deres påsyn over et usædvanligt brændstof."
+Du skal spise det som en bygkage, bagt i deres påsyn over tørret menneskegødning."
 
 ## Ezekiel 4:13
 Herren sagde: "På denne måde vil Israels sønner spise deres brød besmittet blandt de nationer, hvor jeg vil sprede dem."

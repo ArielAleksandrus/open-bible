@@ -76,7 +76,7 @@ men han gik ikke ned til sit hus.
 
 ## 2 Samuel 11:14
 
-Om morgenen gav David et brev til Joab, som han sendte med Urias.
+Om morgenen skrev David et brev til Joab og sendte det med Urias.
 
 ## 2 Samuel 11:15
 

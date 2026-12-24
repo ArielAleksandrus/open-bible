@@ -214,7 +214,7 @@ Og kongen sang en sørgesang for Abner og sagde,
 
 ## 2 Samuel 3:35
 
-Så kom alle folkene for at give David mad i hans nød,  
+Så kom alle folkene for at give David mad i hans nød, mens det endnu var dag,  
 men David svor og sagde,  
 "Må Gud gøre således mod mig, og mere til,  
 hvis jeg smager brød eller noget andet, før solen går ned."

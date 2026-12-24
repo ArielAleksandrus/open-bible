@@ -139,7 +139,7 @@ Hananiah, og Elam, og Anthothijah,
 
 ## 1 Krønikebog 8:25
 
-Iphdeiah, og Penuel -sønner af Shashak.
+Iphdeiah, og Penuel var sønner af Shashak.
 
 ---
 

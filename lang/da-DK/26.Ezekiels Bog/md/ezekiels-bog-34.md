@@ -62,7 +62,7 @@ Jeg vil personligt tage mig af mine får og få dem til at ligge, siger den Suve
 
 ## Ezekiel 34:16
 
-Jeg vil opsøge de fortabte og bringe de vildfarne tilbage. Jeg vil forbinde de sårede og styrke de svage, men jeg vil tage mig af de fede og de stærke. Jeg vil vogte hjorden med retfærdighed.
+Jeg vil opsøge de fortabte og bringe de vildfarne tilbage. Jeg vil forbinde de sårede og styrke de svage, men jeg vil udrydde de fede og de stærke. Jeg vil vogte hjorden med retfærdighed.
 
 ## Ezekiel 34:17
 

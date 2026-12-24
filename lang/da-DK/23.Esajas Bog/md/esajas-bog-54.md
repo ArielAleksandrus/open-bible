@@ -37,7 +37,7 @@ Selvom bjergene fjernes og bakkerne rystes, vil min standhaftige kærlighed til 
 Jeg vil gøre dine brystværn af rubiner, dine porte af krystal, og alle dine mure af kostbare sten.
 
 ## Esajas 54:13
-Alle dine børn vil blive vejledt af Herren, og deres fred vil være rigelig.
+Alle dine børn vil blive undervist af Herren, og deres fred vil være rigelig.
 
 ## Esajas 54:14
 I retfærdighed vil du blive etableret; du vil være langt fra undertrykkelse, og du vil ikke frygte; rædsel vil være langt borte; den vil ikke komme nær dig.

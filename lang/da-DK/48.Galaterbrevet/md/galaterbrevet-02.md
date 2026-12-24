@@ -42,7 +42,7 @@ De bad os kun om at huske de fattige, hvilket netop var det, jeg var ivrig efter
 
 ## Galaterne 2:11
 
-Men da Kefas kom til Antiokia, talte jeg åbent til ham, for han var tydeligvis i den forkerte.
+Men da Kefas kom til Antiokia, trådte jeg op imod ham ansigt til ansigt, for han havde tydeligvis uret.
 
 ## Galaterne 2:12
 

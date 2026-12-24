@@ -160,7 +160,7 @@ Jesus sagde: “Du har nu set Ham; det er faktisk Ham, der taler med dig.”
 
 ## Johannes 9:38
 
-Manden svarede: “Herre, jeg tror,” og han ærede Ham.
+Manden svarede: “Herre, jeg tror,” og han tilbad Ham.
 
 ---
 

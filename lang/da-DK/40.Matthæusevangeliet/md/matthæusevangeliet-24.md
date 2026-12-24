@@ -225,4 +225,4 @@ Den tjeners herre vil komme på en dag, hvor han ikke forventer det, og på en t
 
 ## Matthæus 24:51
 
-Han vil straffe ham hårdt og tildele ham en plads med hyklerne, hvor der vil være gråd og tænderskæren.
+Han vil hugge ham i stykker og tildele ham en plads med hyklerne, hvor der vil være gråd og tænderskæren.

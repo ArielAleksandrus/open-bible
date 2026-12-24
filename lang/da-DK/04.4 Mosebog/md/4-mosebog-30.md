@@ -37,10 +37,10 @@ og hendes mand hører det og forbliver tavs, så vil alle hendes løfter være g
 Men hvis hendes mand annullerer dem, når han hører dem, så er de ikke bindende. Herren vil frigøre hende.
 
 ## Fjerde Mosebog 30:13
-Hendes mand kan bekræfte eller annullere ethvert løfte eller ed, hun aflægger.
+Hendes mand kan bekræfte eller annullere ethvert løfte eller ed, hun aflægger for at fornægte sig selv.
 
 ## Fjerde Mosebog 30:14
-Hvis han forbliver tavs dag efter dag, bekræfter han alle hendes løfter og forpligtelser.
+Hvis han forbliver tavs dag efter dag, bekræfter han alle hendes løfter og forpligtelser. Han har bekræftet dem, fordi han ikke sagde noget til hende den dag, han hørte om dem.
 
 ## Fjerde Mosebog 30:15
 Men hvis han annullerer dem senere, bærer han ansvaret for hendes skyld.

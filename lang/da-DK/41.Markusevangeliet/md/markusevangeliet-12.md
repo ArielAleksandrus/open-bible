@@ -159,7 +159,7 @@ David, der talte ved Helligånden, sagde:
 
 ## Markus 12:37
 
-Hvis David selv kalder ham ‘Herre.’ Hvordan kan han så være hans søn?” Den store skare lyttede til ham med glæde.
+David selv kalder ham ‘Herre.’ Hvordan kan han så være hans søn?” Den store skare lyttede til ham med glæde.
 
 ## Markus 12:38
 

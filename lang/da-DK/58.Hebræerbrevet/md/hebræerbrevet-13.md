@@ -43,7 +43,7 @@ Lad jer ikke føre på afveje af forskellige og fremmede lærdomme; det er gavnl
 
 ## Hebræerne 13:10
 
-Vi har et helligt sted, som dem, der tjener ved tabernaklet, ikke har lov til at deltage i.
+Vi har et alter, som dem, der tjener ved tabernaklet, ikke har lov til at deltage i.
 
 ## Hebræerne 13:11
 
@@ -71,7 +71,7 @@ Husk at gøre godt og at dele med andre, for sådanne ofre er til behag for Gud.
 
 ## Hebræerne 13:17
 
-Hav tillid til jeres ledere og underordn jer deres myndighed, for de våger over jeres sjæle som dem, der skal aflægge regnskab. Lad dem gøre dette med glæde og ikke med suk, for det ville ikke være til gavn for jer.
+Adlyd jeres ledere og underordn jer deres myndighed, for de våger over jeres sjæle som dem, der skal aflægge regnskab. Lad dem gøre dette med glæde og ikke med suk, for det ville ikke være til gavn for jer.
 
 ## Hebræerne 13:18
 

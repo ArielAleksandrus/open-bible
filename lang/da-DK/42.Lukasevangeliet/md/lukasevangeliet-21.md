@@ -142,7 +142,7 @@ Sandelig siger jeg jer, denne generation vil bestemt ikke forgå, før alle diss
 
 ## Lukas 21:33
 
-Selvom himmel og jord kan forgå, vil mine ord aldrig forgå.
+Himmel og jord skal forgå, men mine ord skal aldrig forgå.
 
 ---
 

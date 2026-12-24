@@ -78,7 +78,7 @@ Jeres lydighed er kendt af alle, og jeg glæder mig over jer; men jeg ønsker, a
 
 ## Romerne 16:20
 
-Fredens Gud vil snart bringe Satan under jeres fødder. Vor Herre Jesu nåde være med jer.
+Fredens Gud vil snart knuse Satan under jeres fødder. Vor Herre Jesu nåde være med jer.
 
 ## Romerne 16:21
 
@@ -106,4 +106,4 @@ men nu åbenbaret og gjort kendt gennem de profetiske skrifter ved den evige Gud
 
 ## Romerne 16:27
 
-Til den ene sande Gud, vis og værdig til ære for evigt gennem Jesus Kristus. Amen.
+Til den eneste vise Gud være ære for evigt gennem Jesus Kristus. Amen.

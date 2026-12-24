@@ -78,7 +78,7 @@ Efter dette vil han vende tilbage mod sit eget lands fæstninger, men vil snuble
 
 ## Daniel 11:20
 
-Hans efterfølger vil sende en embedsmand ud for at opkræve skatter for at opretholde den kongelige pragt. I løbet af få år vil han dog blive ødelagt, dog ikke i vrede eller i kamp.
+Hans efterfølger vil sende en embedsmand ud for at opkræve skatter for at opretholde den kongelige pragt. I løbet af få dage vil han dog blive ødelagt, dog ikke i vrede eller i kamp.
 
 ## Daniel 11:21
 
@@ -118,7 +118,7 @@ På det fastsatte tidspunkt vil han invadere Syden igen, men denne gang vil udfa
 
 ## Daniel 11:30
 
-Skibe fra de vestlige regioner vil modsætte sig ham, og han vil miste modet. Derefter vil han vende tilbage og udøse sin vrede mod den hellige pagt. Han vil vende tilbage og vise gunst til dem, der svigter den hellige pagt.
+Skibe fra Kittim vil modsætte sig ham, og han vil miste modet. Derefter vil han vende tilbage og udøse sin vrede mod den hellige pagt. Han vil vende tilbage og vise gunst til dem, der svigter den hellige pagt.
 
 ## Daniel 11:31
 
@@ -174,7 +174,7 @@ Han vil få kontrol over skattene af guld og sølv og alle Egyptens rigdomme, me
 
 ## Daniel 11:44
 
-Men rapporterne fra øst og nord vil alarmere ham, i stedet vil han sætte ud i raseri: for at ødelægge og tilintetgøre mange.
+Men rapporterne fra øst og nord vil alarmere ham, og han vil drage ud i raseri for at ødelægge og tilintetgøre mange.
 
 ## Daniel 11:45
 
