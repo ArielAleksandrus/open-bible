@@ -30,7 +30,7 @@ Móse setti stafina fyrir Drottni í vitnisburðartjaldinu.
 
 ## Fjórða Mósebók 17:8
 
-Næsta dag gekk Móse inn í tjaldið og sá að stafur Arons, sem táknaði ættkvísl Leví, hafði spírað, blómstrað og borið möndlur.
+Næsta dag gekk Móse inn í tjaldið og sá að stafur Arons, sem táknaði ættkvísl Leví, hafði spírað, fengið brum, blómstrað og borið möndlur.
 
 ## Fjórða Mósebók 17:9
 

@@ -28,7 +28,7 @@ Innan virkisins í Súsu drápu og eyðilögðu Gyðingar fimm hundruð menn.
 
 ## Ester 9:7
 
-Parsandata, Dalfon, Aspata,
+Þeir drápu Parsandata, Dalfon, Aspata,
 
 ## Ester 9:8
 

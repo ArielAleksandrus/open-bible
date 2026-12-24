@@ -159,7 +159,7 @@ Davíð, talandi af Heilögum Anda, sagði:
 
 ## Markús 12:37
 
-Ef Davíð sjálfur kallar hann ‘Drottin.’ Hvernig getur hann þá verið sonur hans?“ Fjöldinn hlustaði á hann með ánægju.
+Davíð sjálfur kallar hann ‘Drottin.’ Hvernig getur hann þá verið sonur hans?“ Fjöldinn hlustaði á hann með ánægju.
 
 ## Markús 12:38
 

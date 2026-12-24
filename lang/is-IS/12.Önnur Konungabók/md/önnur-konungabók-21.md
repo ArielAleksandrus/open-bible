@@ -146,7 +146,7 @@ og drápu konunginn í húsi sínu.
 
 ## 2 Konungabók 21:24
 
-Þá gerðu landsmenn út við þá sem höfðu samsæri gegn Amons konungi,  
+Þá drápu landsmenn alla þá sem höfðu gert samsæri gegn Amon konungi,  
 og þeir settu son hans Jósía sem konung í hans stað.
 
 ---

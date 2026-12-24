@@ -28,7 +28,7 @@ Flýið, snúið aftur, búið í djúpinu, þér íbúar Dedan, því að ég m
 Ef vínberjaskerar kæmu til þín, myndu þeir ekki skilja eftir nokkur afgangsber? Ef þjófar kæmu á nóttunni, myndu þeir ekki stela aðeins því sem þeir vildu?
 
 ## Jeremía 49:10
-En ég mun afklæða Esaú; ég mun afhjúpa felustaði hans, svo að hann getur ekki falið sig. Afkomendur hans og bræður eru eyðilagðir, og hann er ekki lengur til.
+En ég mun afklæða Esaú; ég mun afhjúpa felustaði hans, svo að hann getur ekki falið sig. Afkomendur hans, bræður og nágrannar eru eyðilagðir, og hann er ekki lengur til.
 
 ## Jeremía 49:11
 Skildu eftir munaðarleysingja þína; ég mun halda þeim á lífi. Ekkjur þínar geta einnig treyst á mig.“

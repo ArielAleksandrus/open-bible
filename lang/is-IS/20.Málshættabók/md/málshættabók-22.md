@@ -92,7 +92,7 @@ Ekki misnota fátæka vegna þess að þeir eru fátækir, né kremja hina þurf
 
 ## Orðskviðir 22:23
 
-því Drottinn mun taka upp málstað þeirra og mun koma fram réttlæti.
+því Drottinn mun taka upp málstað þeirra og mun sjálfur ræna þá sem þá ræna.
 
 ---
 

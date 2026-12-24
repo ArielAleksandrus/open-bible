@@ -148,8 +148,8 @@ Drottinn svaraði fólki sínu:
 
 ## Jóel 2:21
 
-> Óttast ekki, Júdaland;
-> gleðstu og fagnið,
+> Óttast ekki, þú land;
+> gleðstu og fagnaðu,
 > því Drottinn hefur gert mikla hluti!
 
 ## Jóel 2:22

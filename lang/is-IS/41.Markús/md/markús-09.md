@@ -211,7 +211,7 @@ Og ef auga þitt leiðir þig til að hrasa, plokkaðu það út. Betra er að g
 
 ## Markús 9:49
 
-Því allir munu verða hreinsaðir með eldi.
+Því allir munu verða saltaðir með eldi.
 
 ## Markús 9:50
 

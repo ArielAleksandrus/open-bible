@@ -100,7 +100,7 @@ Komið með alikálfið og slátrið honum. Látum okkur eta og halda veislu.
 
 ## Lúkas 15:24
 
-Því þessi sonur minn var eins og dauður og er lifandi aftur; hann var týndur og er fundinn.’ Og þeir hófu að halda veislu.
+Því þessi sonur minn var dauður og er lifandi aftur; hann var týndur og er fundinn.’ Og þeir hófu að halda veislu.
 
 ---
 
@@ -134,4 +134,4 @@ En þegar þessi sonur þinn kemur aftur, sem hefur sóað eignum þínum með s
 
 ## Lúkas 15:32
 
-En það var nauðsynlegt að halda veislu og gleðjast, því þessi bróðir þinn var eins og dauður en nú er hann lifandi aftur; hann var týndur og er fundinn.’”
+En það var nauðsynlegt að halda veislu og gleðjast, því þessi bróðir þinn var dauður og er lifandi aftur; hann var týndur og er fundinn.’”

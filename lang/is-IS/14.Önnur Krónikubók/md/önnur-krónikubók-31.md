@@ -94,7 +94,7 @@ sem trúlega útdeildu skömmtum til bræðra sinna eftir deildum, hvort sem þe
 
 ## 2 Kroníkubók 31:16
 
-án tillits til ættartals þeirra, til karlmanna frá þrítugu og upp úr—  
+án tillits til ættartals þeirra, til karlmanna frá þriggja ára aldri og upp úr—  
 hver sem gekk inn í hús Drottins fyrir daglegar skyldur sínar—  
 fyrir verk þeirra í skyldum sínum eftir deildum sínum;
 

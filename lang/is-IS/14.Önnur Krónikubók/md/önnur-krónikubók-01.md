@@ -70,7 +70,7 @@ Salómon sagði við Guð,
 
 ## 2 Kroníkubók 1:9
 
-> Og nú, Drottinn Guð, er fyrirheiti þitt við föður minn Davíð uppfyllt,  
+> Og nú, Drottinn Guð, lát fyrirheiti þitt við föður minn Davíð rætast,  
 > því að þú hefur gert mig að konungi yfir lýð eins fjölmennan og duft jarðarinnar.
 
 ---

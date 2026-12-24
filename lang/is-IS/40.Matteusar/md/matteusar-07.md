@@ -44,7 +44,7 @@ Eða ef hann biður um fisk, gefur honum höggorm?
 
 ## Matteus 7:11
 
-Ef þér, sem eruð ófullkomnir, vitið hvernig á að gefa börnum yðar góðar gjafir, hversu miklu fremur mun faðir yðar á himnum gefa þeim sem biðja hann góða hluti!
+Ef þér, sem eruð vondir, vitið hvernig á að gefa börnum yðar góðar gjafir, hversu miklu fremur mun faðir yðar á himnum gefa þeim sem biðja hann góða hluti!
 
 ---
 

@@ -76,7 +76,7 @@ Drottinn sagði við Móse: "Er einhver takmörk fyrir krafti Drottins? Nú skal
 Þá kom Drottinn niður í skýinu og talaði við hann, og tók nokkuð af Andanum sem var á honum og setti á sjötíu öldungana. Þegar Andinn hvíldi á þeim, spáðu þeir, en gerðu það ekki aftur.
 
 ## Fjórða Mósebók 11:26
-Hins vegar höfðu tveir menn verið eftir í herbúðunum; annar hét Eldad og hinn Medad. Andinn hvíldi einnig á þeim, og þeir spáðu í herbúðunum.
+Hins vegar höfðu tveir menn verið eftir í herbúðunum; annar hét Eldad og hinn Medad. Andinn hvíldi einnig á þeim. Þeir voru meðal hinna skráðu, en höfðu ekki farið út að tjaldinu, og þeir spáðu í herbúðunum.
 
 ## Fjórða Mósebók 11:27
 Ungur maður flýtti sér til Móse og sagði honum: "Eldad og Medad eru að spá í herbúðunum."

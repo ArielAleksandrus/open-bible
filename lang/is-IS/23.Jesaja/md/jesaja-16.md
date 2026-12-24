@@ -31,7 +31,7 @@ Akurlönd Heshbon visna, vínviðir Sibma líka. Höfðingjar þjóðanna hafa t
 Gleði og fögnuður eru fjarlægð úr aldingarðinum; í víngörðunum er hvorki söngur né fagnaðaróp; enginn treður vín í pressunum, því ég hef þaggað niður í hrópunum.
 
 ## Jesaja 16:11
-Hjarta mitt harmar fyrir Móab eins og hljómur hörpu, innstu verur mínar fyrir Kir Hareseth.
+Hjarta mitt harmar fyrir Móab eins og hljómur hörpu, innstu verur mínar fyrir Kír Heres.
 
 ## Jesaja 16:12
 Þegar Móab birtist á háum stað sínum, þreytir hún sig; þegar hún fer til helgidóms síns til að biðja, er það til einskis.

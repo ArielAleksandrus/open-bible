@@ -2,7 +2,7 @@
 
 ## 3. Mósebók 13:1
 
-Drottinn talaði við Móse og sagði:
+Drottinn talaði við Móse og Aron og sagði:
 
 ## 3. Mósebók 13:2
 

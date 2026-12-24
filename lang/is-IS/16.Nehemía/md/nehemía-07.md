@@ -228,7 +228,7 @@ af ætt Síha, Hasúfa, Tabbaót,
 
 ## Nehemía 7:52
 
-> af ætt Besai, Meúním og musterisþjónn Nephusesím,
+> af ætt Besai, Meúním og Nephusesím,
 
 ## Nehemía 7:53
 
@@ -236,7 +236,7 @@ af ætt Síha, Hasúfa, Tabbaót,
 
 ## Nehemía 7:54
 
-> af ætt Baslút, Mehída og Harsha,
+> af ætt Baslít, Mehída og Harsha,
 
 ## Nehemía 7:55
 
@@ -258,7 +258,7 @@ afkomendur Jaala, Darkon og Giddel,
 
 ## Nehemía 7:59
 
-afkomendur Sefatía, Hatíl, Pókeret-Hassebaím og musterisþjónn Amón.
+afkomendur Sefatía, Hatíl, Pókeret-Hassebaím og Amón.
 
 ## Nehemía 7:60
 

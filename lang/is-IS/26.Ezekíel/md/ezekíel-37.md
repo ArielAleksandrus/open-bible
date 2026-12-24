@@ -50,7 +50,7 @@ Svo ég spáði eins og hann bauð mér, og andi kom í þá; þeir lifnuðu vi�
 
 ## Esekíel 37:13
 
-Þá munuð þið viðurkenna að ég er Drottinn, þegar ég opna grafir ykkar og leiði ykkur upp úr þeim.
+Þá munuð þið, þjóð mín, viðurkenna að ég er Drottinn, þegar ég opna grafir ykkar og leiði ykkur upp úr þeim.
 
 ## Esekíel 37:14
 

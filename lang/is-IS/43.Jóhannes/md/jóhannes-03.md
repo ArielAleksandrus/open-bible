@@ -82,7 +82,7 @@ Hver sem trúir á hann er ekki dæmdur, en hver sem trúir ekki er þegar dæmd
 
 ## Jóhannes 3:20
 
-Þeir sem gera illt forðast ljósið, af ótta við að verk þeirra verði opinberuð.
+Þeir sem gera illt hata ljósið og forðast það, af ótta við að verk þeirra verði opinberuð.
 
 ## Jóhannes 3:21
 

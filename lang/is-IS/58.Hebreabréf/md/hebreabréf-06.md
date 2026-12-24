@@ -13,7 +13,7 @@ Og þetta munum við gera, ef Guð leyfir.
 Því það er ómögulegt fyrir þá sem einu sinni hafa verið upplýstir, sem hafa smakkað himneska gjöfina og hafa orðið hlutdeildarmenn í Heilögum Anda,
 
 ## Hebreabréfið 6:5
-og hafa upplifað ríkidæmi orðs Guðs og krafta komandi aldar,
+og hafa smakkað gæsku orðs Guðs og krafta komandi aldar,
 
 ## Hebreabréfið 6:6
 og síðan hafa fallið frá, að verða endurreistir aftur til iðrunar, þar sem þeir krossfesta Son Guðs aftur og gera hann að háðung.

@@ -2,7 +2,7 @@
 
 ## Amos 3:1
 
-Heyrið þetta orð sem Drottinn hefur talað gegn yður, Ísraelsmenn, gegn allri fjölskyldunni sem Hann leiddi upp úr Egyptalandi:
+Heyrið þetta orð sem Drottinn hefur talað gegn yður, Ísraelsmenn, gegn allri fjölskyldunni sem ég leiddi upp úr Egyptalandi:
 
 ## Amos 3:2
 

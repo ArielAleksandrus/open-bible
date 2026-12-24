@@ -76,7 +76,7 @@ Við höfum heyrt fregnir um þá, og hendur okkar eru veikar. Angist hefur grip
 Forðist að fara út á akrana eða ganga á vegunum, því að óvinurinn hefur sverð, og það er ógn á öllum hliðum.
 
 ## Jeremía 6:26
-Klæðist hærusekk og hyljið ykkur í ösku; harmljóðið með djúpri sorg eins og fyrir einkason, því að skyndilega mun eyðandinn koma yfir okkur.
+Ó dóttir þjóðar minnar, klæðstu hærusekk og hyldu þig í ösku; harmaðu með djúpri sorg eins og fyrir einkason, því að skyndilega mun eyðandinn koma yfir okkur.
 
 ## Jeremía 6:27
 ‘Ég hef gert þig að málmprófunarmanni og þjóð mína að málmgrýti, svo að þú megir skoða og rannsaka vegu þeirra.

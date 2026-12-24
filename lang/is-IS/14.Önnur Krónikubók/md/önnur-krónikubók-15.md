@@ -74,7 +74,7 @@ Og hann safnaði saman öllum Júda og Benjamín, og þeim frá Efraím, Manasse
 
 ## 2 Kroníkubók 15:13
 
-og þeir sem ekki leituðu Drottins Guðs Ísraels mættu alvarlegum afleiðingum, óháð stöðu þeirra eða kyni.
+og þeir sem ekki leituðu Drottins Guðs Ísraels skyldu líflátnir verða, hvort sem þeir voru smáir eða stórir, karlar eða konur.
 
 ---
 

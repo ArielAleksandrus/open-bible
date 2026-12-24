@@ -1,7 +1,7 @@
 # Jeremía Kafli 38
 
 ## Jeremía 38:1
-Sefatía, sonur Mattans, Gedalía, sonur Paschúrs, Jehúkal, sonur Selemía, og Paschúr, sonur Malkía, heyrðu orð þau, er Jeremía talaði til alls lýðsins og sagði:
+Sefatía, sonur Mattans, Gedalía, sonur Paschúrs, Júkal, sonur Selemía, og Paschúr, sonur Malkía, heyrðu orð þau, er Jeremía talaði til alls lýðsins og sagði:
 
 ## Jeremía 38:2
 "Svo segir Drottinn: 'Sá sem dvelur í þessari borg mun deyja fyrir sverði, hungri eða drepsótt, en sá sem gefur sig Kaldeum á vald mun lifa. Hann mun sleppa með lífi og mun lifa.'
@@ -70,7 +70,7 @@ Hins vegar, ef þú velur að gefa þig ekki á vald, hefur Drottinn sýnt mér 
 "Allar konur þínar og börn munu verða leidd út til Kaldea. Þú munt ekki sleppa úr höndum þeirra, heldur verða hertakaður af konungi Babýloníu; og þessi borg mun brenna."
 
 ## Jeremía 38:24
-Þá sagði Sedekía við Jeremía: "Láttu engan vita af þessu samtali, annars gætir þú verið í hættu.
+Þá sagði Sedekía við Jeremía: "Láttu engan vita af þessu samtali, annars munt þú deyja.
 
 ## Jeremía 38:25
 Ef embættismennirnir heyra að ég hafi talað við þig og koma til þín og segja: 'Segðu okkur hvað þú sagðir við konunginn og hvað konungurinn sagði við þig; feldu það ekki fyrir okkur eða við munum drepa þig,'

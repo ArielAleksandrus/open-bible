@@ -7,7 +7,7 @@ Páll, þjónn Guðs og postuli Jesú Krists, fyrir trú Guðs útvöldu og þek
 í von um eilíft líf, sem Guð, sem ekki lýgur, lofaði fyrir löngu síðan,
 
 ## Títusarbréf 1:3
-og hefur nú, á tilsettum tíma, opinberað með boðuninni sem mér var trúað fyrir samkvæmt skipun Guðs, frelsara okkar,
+og hefur nú, á tilsettum tíma, opinberað orð sitt með boðuninni sem mér var trúað fyrir samkvæmt skipun Guðs, frelsara okkar,
 
 ## Títusarbréf 1:4
 Til Títusar, sanna sonar míns í sameiginlegri trú: Náð og friður frá Guði föður og Kristi Jesú, frelsara okkar.

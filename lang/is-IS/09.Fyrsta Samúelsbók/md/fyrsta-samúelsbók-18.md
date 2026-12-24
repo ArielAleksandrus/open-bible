@@ -2,7 +2,7 @@
 
 ## 1. Samúelsbók 18:1
 
-Eftir að hann hafði lokið við að tala við Sál, varð Jónatan djúpt tengdur Davíð, svo að Jónatan var honum hollur; eins og til eigin sálar.
+Eftir að hann hafði lokið við að tala við Sál, varð Jónatan djúpt tengdur Davíð, svo að Jónatan var honum hollur, eins og sinni eigin sál.
 
 ## 1. Samúelsbók 18:2
 
@@ -10,7 +10,7 @@ Sál tók hann þann dag og leyfði honum ekki að snúa aftur til húss föður
 
 ## 1. Samúelsbók 18:3
 
-Þá gerði Jónatan sáttmála við Davíð og hann var honum hollur; eins og til eigin sálar.
+Þá gerði Jónatan sáttmála við Davíð, því að hann var honum hollur, eins og sinni eigin sál.
 
 ## 1. Samúelsbók 18:4
 
@@ -133,4 +133,4 @@ jókst ótti Sáls við Davíð. Þannig varð Sál stöðugur andstæðingur Da
 
 ## 1. Samúelsbók 18:30
 
-Þá fóru foringjar Filista út í bardaga, og það gerðist, eins oft og þeir fóru út, að Davíð var farsælli en allir þjónar Sáls.
+Þá fóru foringjar Filista út í bardaga, og það gerðist, eins oft og þeir fóru út, að Davíð var farsælli en allir þjónar Sáls, svo að nafn hans var mikils metið.

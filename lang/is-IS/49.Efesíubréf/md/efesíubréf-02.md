@@ -2,7 +2,7 @@
 
 ## Efesusbréfið 2:1
 
-Og þið voruð andlega lífvana í afbrotum ykkar og syndum,
+Og þið voruð dauð í afbrotum ykkar og syndum,
 
 ## Efesusbréfið 2:2
 
@@ -18,7 +18,7 @@ En Guð, sem er ríkur í miskunn, vegna mikillar kærleiks síns til okkar,
 
 ## Efesusbréfið 2:5
 
-jafnvel þegar við vorum andlega lífvana í afbrotum okkar, gerði okkur lifandi með Kristi — af náð eruð þið hólpin —
+jafnvel þegar við vorum dauð í afbrotum okkar, gerði okkur lifandi með Kristi — af náð eruð þið hólpin —
 
 ## Efesusbréfið 2:6
 

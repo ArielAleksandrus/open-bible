@@ -162,4 +162,4 @@ Drottinn talaði við Móse,
 
 ## Fjórða Mósebók 15:41
 
-Ég er Drottinn Guð yðar, sem leiddi yður út af Egyptalandi til að vera Guð yðar.”
+Ég er Drottinn Guð yðar, sem leiddi yður út af Egyptalandi til að vera Guð yðar. Ég er Drottinn Guð yðar.”

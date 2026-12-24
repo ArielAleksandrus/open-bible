@@ -106,7 +106,7 @@ Sá sem rænir föður sinn og rekur móður sína burt er skammarlegur og vanvi
 
 ## Orðskviðir 19:27
 
-Ef þú hættir að hlýða leiðsögn, mun þú villast frá orðum þekkingar.
+Ef þú hættir að hlýða leiðsögn, sonur minn, mun þú villast frá orðum þekkingar.
 
 ## Orðskviðir 19:28
 

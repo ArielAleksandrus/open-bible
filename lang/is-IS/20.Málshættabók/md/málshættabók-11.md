@@ -91,4 +91,4 @@ Sá sem veldur fjölskyldu sinni vandræðum mun erfa aðeins vind, og heimsking
 Ávöxtur hinna réttlátu er lífsins tré, og hinir vitru bjarga lífum.
 
 ## Orðskviðir 11:31
-Ef hinir réttlátu fá umbun á jörðinni, hve miklu fremur hinir óguðlegu og syndarinn!
+Ef hinir réttlátu fá endurgjald á jörðinni, hve miklu fremur hinir óguðlegu og syndarinn!

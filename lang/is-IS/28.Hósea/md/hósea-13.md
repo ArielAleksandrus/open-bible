@@ -75,14 +75,14 @@
 
 ## Hósea 13:13
 
-> Hann er eins og sonur sem skortir visku,  
+> Fæðingarhríðir koma yfir hann, en hann er sonur sem skortir visku,  
 > Því að hann tefur þegar tími er til að fæðast.
 
 ## Hósea 13:14
 
 > Skal ég bjarga þeim frá valdi Sheóls?  
 > Skal ég leysa þá frá dauðanum?  
-> Dauði, hvar eru þyrnar þínir?  
+> Dauði, hvar eru plágur þínar?  
 > Sheól, hvar er broddur þinn?  
 > Samúð mun vera falin frá augliti Mínu.
 

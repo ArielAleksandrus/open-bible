@@ -34,7 +34,7 @@ Og nú, sjá, Drottinn hefur haldið mér á lífi, eins og Hann lofaði, þessi
 Ég er enn eins sterkur í dag og ég var á þeim degi sem Móse sendi mig út; styrkur minn nú er eins og hann var þá, til bardaga og til að fara út og koma inn.
 
 ## Jósúa 14:12
-Nú gefðu mér þetta hæðarland sem Drottinn lofaði mér þann dag. Þú heyrðir þá að Anakítar voru þar, með stórum víggirtum borgum, en með hjálp Drottins mun ég reka þá út eins og Hann sagði.“
+Nú gefðu mér þetta hæðarland sem Drottinn lofaði mér þann dag. Þú heyrðir þá að Anakítar voru þar, með stórum víggirtum borgum, en ef til vill mun ég með hjálp Drottins reka þá út eins og Hann sagði.“
 
 ## Jósúa 14:13
 Þá blessaði Jósúa Kaleb son Jefúnne og veitti honum Hebron sem erfð.

@@ -96,7 +96,7 @@ Hann sneri sér að lærisveinum sínum og sagði:
 > Sælir eruð þér sem eruð hungraðir núna,
 > því þér munuð verða saddir.
 > Sælir eruð þér sem grátið núna,
-> því þér munuð finna gleði.
+> því þér munuð hlæja.
 
 ## Lúkas 6:22
 

@@ -86,7 +86,7 @@ mikill í ráðum og voldugur í verkum, sem augu þín eru opin fyrir öllum ve
 
 ## Jeremía 32:22
 
-Þú gafst þeim þetta land sem þú hafðir lofað forfeðrum þeirra, land sem er ríkt og gnægtarfullt.
+Þú gafst þeim þetta land sem þú hafðir lofað forfeðrum þeirra, land sem flýtur í mjólk og hunangi.
 
 ## Jeremía 32:23
 

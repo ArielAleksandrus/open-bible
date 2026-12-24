@@ -14,7 +14,7 @@ Freistarinn kom til hans og sagði: „Ef þú ert sonur Guðs, skipaðu þá þ
 
 ## Matteus 4:4
 
-En Jesús svaraði: „Það er ritað: ‘Maðurinn lifir ekki á brauði einu saman, heldur á hverju orði sem fram gengur af munni Drottins.’“
+En Jesús svaraði: „Það er ritað: ‘Maðurinn lifir ekki á brauði einu saman, heldur á hverju orði sem fram gengur af munni Guðs.’“
 
 ## Matteus 4:5
 

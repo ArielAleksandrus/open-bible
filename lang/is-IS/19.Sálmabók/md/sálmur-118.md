@@ -142,7 +142,7 @@
 
 ## Sálmur 118:26
 
-> Sæll er sá sem kemur í nafni Drottins;  
+> Blessaður sé sá sem kemur í nafni Drottins;  
 > við sendum blessanir okkar frá húsi Drottins.
 
 ## Sálmur 118:27

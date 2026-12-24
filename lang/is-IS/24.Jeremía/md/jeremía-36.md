@@ -31,7 +31,7 @@ Barúk Nería son gerði allt sem Jeremía spámaður bauð honum; hann las úr 
 Þá las Barúk úr bókrollunni orð Jeremía fyrir allt fólkið í húsi Drottins, í herbergi Gemaría Saffanssonar ritara, í efri forgarðinum, við inngang Nýju hliðs Drottins húss.
 
 ## Jeremía 36:11
-Þegar Míkaja Gemaríason, sonur Saffans, heyrði öll orðin úr bókrollunni,
+Þegar Míkaja Gemaríason, sonur Saffans, heyrði öll orð Drottins úr bókrollunni,
 
 ## Jeremía 36:12
 fór hann niður í ritara herbergið í konungshöllinni, þar sem allir embættismenn sátu: Elísama ritari, Delaja Semajason, Elnatan Akborson, Gemaría Saffansson, Sedekía Hananjason, og allir aðrir embættismenn.

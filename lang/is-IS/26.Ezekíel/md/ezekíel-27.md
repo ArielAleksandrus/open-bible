@@ -30,8 +30,8 @@ Segðu við Týrus, sem situr við hlið hafsins, kaupmaður þjóða við marga
 
 > Úr eikum frá Basan
 > gerðu þeir árarnar þínar;
-> þilfarið þitt var lagt með fílabeini úr kassa
-> frá ströndum Kýpur.
+> þilfarið þitt, úr buxusviði
+> frá ströndum Kýpur, var lagt fílabeini.
 
 ## Esekíel 27:7
 

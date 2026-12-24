@@ -899,7 +899,7 @@
 
 ## Sálmur 119:164
 
-> Ég lofa þig allan daginn  
+> Ég lofa þig sjö sinnum á dag  
 > Vegna réttlátra dóma þinna.
 
 ## Sálmur 119:165

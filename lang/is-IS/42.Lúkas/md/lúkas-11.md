@@ -13,7 +13,7 @@ Hann svaraði: „Þegar þið biðjið, segið:
 
 ## Lúkas 11:3
 
-> Gefðu okkur í dag vort daglegt brauð.
+> Gefðu okkur á hverjum degi vort daglegt brauð.
 
 ## Lúkas 11:4
 
@@ -58,7 +58,7 @@ Eða ef hann biður um egg, mun bjóða honum sporðdreka?
 
 ## Lúkas 11:13
 
-Ef þér þá, þótt þér séuð ófullkomnir, vitið hvernig á að gefa börnum yðar góðar gjafir, hversu miklu fremur mun himneskur faðir gefa heilagan anda þeim sem biðja hann!“
+Ef þér þá, þótt þér séuð vondir, vitið hvernig á að gefa börnum yðar góðar gjafir, hversu miklu fremur mun himneskur faðir gefa heilagan anda þeim sem biðja hann!“
 
 ---
 
@@ -88,7 +88,7 @@ Ef ég reki út illa anda með Beelsebúli, með hverjum reka þá fylgjendur y�
 
 ## Lúkas 11:20
 
-En ef ég reka út illa anda með krafti Guðs, þá er Guðs ríki komið yfir yður.
+En ef ég reka út illa anda með fingri Guðs, þá er Guðs ríki komið yfir yður.
 
 ## Lúkas 11:21
 

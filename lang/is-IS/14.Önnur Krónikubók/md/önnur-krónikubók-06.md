@@ -25,7 +25,7 @@ meðan allur söfnuður Ísraels stóð.
 
 Hann lýsti yfir,  
 "Blessaður sé Drottinn, Guð Ísraels,  
-sem talaði við föður minn Davíð,  
+sem talaði með munni sínum við föður minn Davíð,  
 og hefur framkvæmt það með höndum sínum, segjandi,
 
 ---
@@ -124,7 +124,7 @@ sem heldur sáttmála þínum og trúfesti við þjóna þína sem ganga fyrir �
 
 Nú þá, Drottinn, Guð Ísraels, haltu fyrir þjón þinn, föður minn Davíð,  
 það sem þú hefur lofað honum, segjandi,  
-'Þú skalt ekki skorta mann til að sitja á hásæti Ísraels,  
+'Þig skal ekki skorta mann til að sitja frammi fyrir mér á hásæti Ísraels,  
 ef aðeins synir þínir gæta vegar síns,  
 að ganga í lögum mínum eins og þú hefur gengið fyrir mér.'
 

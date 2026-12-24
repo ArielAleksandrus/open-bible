@@ -223,4 +223,4 @@ Svo hafði Absalon flúið og farið til Gesúr, og hann var þar í þrjú ár.
 ## 2. Samúelsbók 13:39
 
 Og hjarta Davíðs konungs þráði að fara til Absalons;  
-og hann var í angist vegna dauða sonar síns Amnons.
+því að hann hafði huggast eftir dauða sonar síns Amnons.

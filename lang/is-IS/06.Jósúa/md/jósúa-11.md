@@ -10,7 +10,7 @@ og til norðurkonunganna í fjalllendinu, í Arabah sunnan við Kinnerót, í l�
 
 ## Jósúa 11:3
 
-til Kanaaníta í austri og vestri, Amoríta, Hetíta, Peresíta og Jebúsíta í fjalllendinu, og til Hivíta fyrir neðan Hermon í landi Mispe.
+til Kanaaníta í austri og vestri, Amoríta, Hetíta, Peresíta og Jebúsíta í fjalllendinu, og til Hivíta fyrir neðan Hermon í landi Mispa.
 
 ## Jósúa 11:4
 

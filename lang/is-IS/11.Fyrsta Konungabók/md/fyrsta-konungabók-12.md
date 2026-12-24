@@ -137,7 +137,7 @@ til að berjast gegn húsi Ísrael til að endurreisa ríkið til Rehabeams sona
 
 ## 1 Konungabók 12:22
 
-En orð Drottins kom til Semaja, manns Guðs, og sagði:
+En orð Guðs kom til Semaja, manns Guðs, og sagði:
 
 ## 1 Konungabók 12:23
 

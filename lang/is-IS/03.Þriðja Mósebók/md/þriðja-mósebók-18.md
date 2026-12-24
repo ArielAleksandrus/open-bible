@@ -30,7 +30,7 @@ Drottinn talaði við Móse og sagði:
 
 ## 3. Mósebók 18:8
 
-Þú skalt ekki hjálpa til við að afklæða konu föður þíns, það er eins og þú gerðir föður þinn nakinn.
+Þú skalt ekki afhjúpa nekt konu föður þíns, það er eins og þú gerðir föður þinn nakinn.
 
 ## 3. Mósebók 18:9
 
@@ -58,11 +58,11 @@ Nekt dóttur konu föður þíns, sem er systir þín, skaltu ekki afhjúpa.
 
 ## 3. Mósebók 18:15
 
-Þú skalt ekki hjálpa til við að afklæða tengdadóttur þína, því að hún er kona sonar þíns.
+Þú skalt ekki afhjúpa nekt tengdadóttur þinnar, því að hún er kona sonar þíns; þú skalt ekki afhjúpa nekt hennar.
 
 ## 3. Mósebók 18:16
 
-Þú skalt ekki hjálpa til við að afklæða konu bróður þíns, því að það myndi vanvirða bróður þinn.
+Þú skalt ekki afhjúpa nekt konu bróður þíns, því að það myndi vanvirða bróður þinn.
 
 ## 3. Mósebók 18:17
 

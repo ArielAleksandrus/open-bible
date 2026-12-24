@@ -170,7 +170,7 @@ Hann spurði þá: „Hversu mörg brauð hafið þið? Farið og finnið út.�
 
 ## Markús 6:40
 
-Svo þeir settust niður í skipulögðum hópum.
+Svo þeir settust niður í hópum, ýmist hundrað eða fimmtíu manns.
 
 ## Markús 6:41
 

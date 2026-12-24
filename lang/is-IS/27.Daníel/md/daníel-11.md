@@ -78,7 +78,7 @@ Eftir þetta mun hann snúa aftur til vígla sinna í sínu eigin landi en mun h
 
 ## Daníel 11:20
 
-Arftaki hans mun senda út embættismann til að innheimta skatta til að viðhalda konunglegri dýrð. Eftir fá ár mun hann hins vegar verða eyðilagður, en ekki í reiði eða í bardaga.
+Arftaki hans mun senda út embættismann til að innheimta skatta til að viðhalda konunglegri dýrð. Innan fárra daga mun hann hins vegar verða eyðilagður, en ekki í reiði eða í bardaga.
 
 ## Daníel 11:21
 
@@ -118,7 +118,7 @@ Konungur Norðursins mun snúa aftur til síns eigin lands með miklum auði, en
 
 ## Daníel 11:30
 
-Skip frá vesturhéruðunum munu andmæla honum, og hann mun missa móðinn. Þá mun hann snúa aftur og úthella reiði sinni gegn hinum helga sáttmála. Hann mun snúa aftur og sýna þeim náð sem hafna hinum helga sáttmála.
+Skip frá Kittím munu rísa gegn honum, og hann mun missa móðinn. Þá mun hann snúa aftur og úthella reiði sinni gegn hinum helga sáttmála. Hann mun snúa aftur og sýna þeim náð sem hafna hinum helga sáttmála.
 
 ## Daníel 11:31
 
@@ -174,7 +174,7 @@ Hann mun ná stjórn á fjársjóðum gulls og silfurs og öllum auðæfum Egypt
 
 ## Daníel 11:44
 
-En fréttir frá austri og norðri munu skelfa hann, í staðinn mun hann leggja af stað í reiði: til að eyða og gereyða mörgum.
+En fréttir frá austri og norðri munu skelfa hann, og hann mun leggja af stað í mikilli reiði til að eyða og gereyða mörgum.
 
 ## Daníel 11:45
 

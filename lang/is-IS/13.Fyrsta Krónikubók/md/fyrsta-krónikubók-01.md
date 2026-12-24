@@ -93,13 +93,13 @@ og Arvadíta, Semaríta, og Hamatíta.
 
 Synir Sems voru:
 
-> Elam, Assúr, Arpak Sad, Lúd, Aram,  
+> Elam, Assúr, Arpaksad, Lúd og Aram.  
 > Synir Arams voru  
 > Ús, Húl, Geter, og Mesek.
 
 ## 1 Kroníkubók 1:18
 
-Arpak Sad var faðir Sela,  
+Arpaksad var faðir Sela,  
 og Sela var faðir Ebers.
 
 ## 1 Kroníkubók 1:19
@@ -132,7 +132,7 @@ Ebal, Abímael, og Saba,
 
 ## 1 Kroníkubók 1:24
 
-> Sem, Arpak Sad, og Sela,
+> Sem, Arpaksad, og Sela,
 
 ## 1 Kroníkubók 1:25
 
@@ -151,7 +151,7 @@ Ebal, Abímael, og Saba,
 ## 1 Kroníkubók 1:28
 
 > Synir Abrahams voru:  
-> nefndir Ísak og Ísmael.
+> Ísak og Ísmael.
 
 ## 1 Kroníkubók 1:29
 

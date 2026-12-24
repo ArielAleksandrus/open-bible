@@ -38,7 +38,7 @@ Svo að segja, í gegnum Abraham hefur jafnvel Leví, sem tekur við tíundum, g
 
 ## Hebreabréfið 7:10
 
-því hann var ekki enn fæddur, ekki enn kominn af forfeðrum sínum þegar Melkísedek mætti honum.
+því hann var enn í líkama forföður síns þegar Melkísedek mætti honum.
 
 ## Hebreabréfið 7:11
 

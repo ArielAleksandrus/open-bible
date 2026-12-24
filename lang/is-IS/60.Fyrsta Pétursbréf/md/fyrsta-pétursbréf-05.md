@@ -57,5 +57,5 @@ Kirkjan í Babýlon, útvalin með ykkur, sendir ykkur kveðjur, og svo gerir so
 
 ## 1 Pétursbréf 5:14
 
-Sendið hlýjar kveðjur hver öðrum með kærleiksmerki.  
+Sendið hlýjar kveðjur hver öðrum með kærleikskossi.  
 Megi friður vera með ykkur öllum sem eruð í Kristi.

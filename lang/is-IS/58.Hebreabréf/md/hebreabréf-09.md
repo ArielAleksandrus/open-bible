@@ -58,7 +58,7 @@ Af þessari ástæðu er Kristur miðlari nýs sáttmála, svo að þeir sem eru
 Þegar Móse hafði boðað öll boðorð laganna til alls fólksins, tók hann blóð kálfa og hafra, með vatni, skarlatsull og ísópi, og stökkvaði á skjalið og allt fólkið.
 
 ## Hebreabréfið 9:20
-Hann lýsti yfir, „Þetta táknar blóð sáttmálans, sem Guð hefur boðið ykkur að halda.“
+Hann lýsti yfir, „Þetta er blóð sáttmálans, sem Guð hefur boðið ykkur að halda.“
 
 ## Hebreabréfið 9:21
 Á sama hátt stökkvaði hann með blóðinu bæði tjaldið og öll áhöldin sem notuð voru í athöfnum þess.

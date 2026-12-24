@@ -58,7 +58,7 @@ Sælir eru þeir sem þvo skikkjur sínar, svo að þeir fái rétt til lífsins
 
 ## Opinberunarbókin 22:15
 
-Fyrir utan eru þeir sem stunda galdra, siðleysi, morð, skurðgoðadýrkun, og allir sem elska og iðka svik.
+Fyrir utan eru hundarnir og þeir sem stunda galdra, siðleysi, morð, skurðgoðadýrkun, og allir sem elska og iðka svik.
 
 ## Opinberunarbókin 22:16
 

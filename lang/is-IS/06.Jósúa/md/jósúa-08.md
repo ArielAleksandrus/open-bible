@@ -132,11 +132,11 @@ eins og Móse, þjónn Drottins, hafði boðið Ísraelsmönnum, eins og það e
 
 ## Jósúa 8:32
 
-Í augsýn Ísraelsmanna skrifaði Jósúa á steinana afrit af lögmáli Móse.
+Í augsýn Ísraelsmanna skrifaði Jósúa á steinana afrit af lögmáli Móse, sem hann hafði skrifað.
 
 ## Jósúa 8:33
 
-Allur Ísrael, með öldungum sínum, embættismönnum og dómurum, stóð báðum megin við sáttmálsörk Drottins, andspænis levítaprestunum sem báru hana. Bæði útlendingarnir sem bjuggu meðal þeirra og innfæddir voru viðstaddir. Helmingur fólksins stóð frammi fyrir Garísímfjalli og helmingur frammi fyrir Ebalfjalli, eins og Móse, þjónn Drottins, hafði boðið þegar hann blessaði Ísraelsmenn.
+Allur Ísrael, með öldungum sínum, embættismönnum og dómurum, stóð báðum megin við sáttmálsörk Drottins, andspænis levítaprestunum sem báru hana. Bæði útlendingarnir sem bjuggu meðal þeirra og innfæddir voru viðstaddir. Helmingur fólksins stóð frammi fyrir Garísímfjalli og helmingur frammi fyrir Ebalfjalli, eins og Móse, þjónn Drottins, hafði boðið, til að blessa Ísraelsmenn.
 
 ## Jósúa 8:34
 

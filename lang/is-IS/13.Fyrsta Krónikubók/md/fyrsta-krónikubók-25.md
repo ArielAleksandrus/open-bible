@@ -54,9 +54,7 @@ Allir þessir voru undir leiðsögn föður síns
 ## 1 Kroníkubók 25:7
 
 Fjöldi þeirra sem voru þjálfaðir í að syngja Drottni,  
-með ættingjum sínum, allir sem voru hæfir, var
-
-> 288.
+með ættingjum sínum, allir sem voru hæfir, var 288.
 
 ---
 

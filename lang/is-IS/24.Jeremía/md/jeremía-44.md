@@ -13,7 +13,7 @@ vegna illra verka þeirra sem vöktu reiði mína með því að brenna fórnir 
 Ég sendi alla þjóna mína, spámennina, til yðar ítrekað, og sagði: ‘Gerið ekki þennan viðurstyggilega verknað sem ég hata.’
 
 ## Jeremía 44:5
-En þér hlustuðuð ekki eða hneigðuð eyru yðar til að snúa frá illsku yðar, til að hætta að brenna fórnir til annarra guða.
+En þeir hlustuðu ekki né hneigðu eyru sín til að snúa frá illsku sinni, til að hætta að brenna fórnir til annarra guða.
 
 ## Jeremía 44:6
 Þess vegna var reiði mín og heift úthellt og brann í borgum Júda og á strætum Jerúsalem, og lét þær í rústum og í eyði eins og þær eru í dag.

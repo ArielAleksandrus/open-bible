@@ -34,11 +34,11 @@ Sex synir fæddust honum í Hebron, þar sem hann ríkti í sjö ár og sex mán
 
 ## 1. Kroníkubók 3:6
 
-> og Íbhar, Elísama og Elífelet, fæddust
+> og Íbhar, Elísama og Elífelet,
 
 ## 1. Kroníkubók 3:7
 
-> Nógah, Nefeg og Jafía, fæddust
+> Nógah, Nefeg og Jafía,
 
 ## 1. Kroníkubók 3:8
 

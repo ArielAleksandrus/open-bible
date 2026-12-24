@@ -70,7 +70,7 @@ Hann tók öldunga borgarinnar og agaði menn Súkót með þyrnum og þistlum e
 
 ## Dómarar 8:17
 
-Hann reif einnig niður turninn í Penúel og fór með menn borgarinnar.
+Hann reif einnig niður turninn í Penúel og drap menn borgarinnar.
 
 ## Dómarar 8:18
 

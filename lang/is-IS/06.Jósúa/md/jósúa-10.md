@@ -156,7 +156,7 @@ Eftir það fór Jósúa og allur Ísrael með honum upp frá Eglon til Hebron o
 
 ## Jósúa 10:37
 
-Þeir tóku það og slógu það með sverði, ásamt konungi þess, þorpum þess, og öllum í því. Hann lét engan eftirlifandi, eins og þeir höfðu gert við Eglon.
+Þeir tóku það og slógu það með sverði, ásamt konungi þess, þorpum þess, og öllum í því. Hann lét engan eftirlifandi, eins og þeir höfðu gert við Eglon; hann gjöreyddi því og öllum í því.
 
 ## Jósúa 10:38
 

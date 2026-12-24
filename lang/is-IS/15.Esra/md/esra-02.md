@@ -249,7 +249,7 @@ afkomendur Sótai, Hassóferet og Perúda,
 
 ## Esra 2:59
 
-Þessir voru þeir sem komu upp frá Tel Melah, Tel Harsha, Kerúb, Addon og Immer, en þeir gátu ekki sannað að fjölskyldur þeirra væru afkomendur Ísraels:
+Þessir voru þeir sem komu upp frá Tel Melah, Tel Harsha, Kerúb, Addan og Immer, en þeir gátu ekki sannað að fjölskyldur þeirra væru afkomendur Ísraels:
 
 ## Esra 2:60
 

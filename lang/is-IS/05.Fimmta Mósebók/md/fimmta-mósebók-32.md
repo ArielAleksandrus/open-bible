@@ -66,7 +66,7 @@ En Jesjúrún varð velmegandi og sjálfsánægður; þú varðst feitur, þykku
 
 ## 5. Mósebók 32:17
 
-Þeir færðu fórnir til anda sem ekki voru guðir, til guða sem þeir höfðu ekki þekkt, til nýrra guða sem nýlega höfðu komið fram, sem forfeður yðar óttuðust ekki.
+Þeir færðu fórnir til illra anda sem ekki voru guðir, til guða sem þeir höfðu ekki þekkt, til nýrra guða sem nýlega höfðu komið fram, sem forfeður yðar óttuðust ekki.
 
 ## 5. Mósebók 32:18
 

@@ -31,7 +31,7 @@ Landið syrgir og veslast upp, Líbanon skammast sín og visnar; Saron er eins o
 "Nú mun ég taka aðgerð," segir Drottinn. "Nú mun ég verða upphafinn; nú mun ég verða hafinn upp.
 
 ## Jesaja 33:11
-Þér getið hálm, þér fæðið strá; andi minn mun eyða yður eins og eldur.
+Þér getið hálm, þér fæðið strá; andi yðar mun eyða yður eins og eldur.
 
 ## Jesaja 33:12
 Þjóðirnar munu brenna í kalk, eins og skornar þyrnir sem kveikt er í.

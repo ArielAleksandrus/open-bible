@@ -57,7 +57,7 @@ Komið nú, þið sem segið: „Í dag eða á morgun munum við fara til þess
 
 ## Jakobsbréf 4:14
 
-En þið vitið ekki hvernig líf ykkar verður á morgun. Þið eruð þoka sem birtist um stund og hverfur síðan.
+En þið vitið ekki hvernig líf ykkar verður á morgun. Hvað er líf ykkar? Þið eruð þoka sem birtist um stund og hverfur síðan.
 
 ## Jakobsbréf 4:15
 

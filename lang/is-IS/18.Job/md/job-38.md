@@ -89,7 +89,7 @@
 
 ## Job 38:17
 
-> Hafa leyndardómar dauðans verið sýndir þér?
+> Hafa hlið dauðans verið sýnd þér?
 > Hefur þú séð hlið skuggadvalarinnar?
 
 ## Job 38:18

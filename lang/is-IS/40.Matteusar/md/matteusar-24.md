@@ -225,4 +225,4 @@ og hann byrjar að berja meðþjóna sína og eta og drekka með drykkjumönnum.
 
 ## Matteus 24:51
 
-Hann mun refsa honum þunglega og úthluta honum hlut með hræsnurum, þar sem verður grátur og gnístran tanna.
+Hann mun höggva hann í sundur og úthluta honum hlut með hræsnurum, þar sem verður grátur og gnístran tanna.

@@ -116,7 +116,7 @@ En Hann hélt áfram: „Þið eruð af jarðneskum heimi; ég er frá ofan. Þi
 
 ## Jóhannes 8:28
 
-Þá sagði Jesús: „Þegar Faðirinn hefur upphafið Mannssoninn, munuð þið vita og skilja að ég er Hann - og að ég geri ekkert af sjálfum mér, heldur tala aðeins það sem Faðirinn hefur kennt mér.
+Þá sagði Jesús: „Þegar þið hafið upphafið Mannssoninn, munuð þið vita og skilja að ég er Hann - og að ég geri ekkert af sjálfum mér, heldur tala aðeins það sem Faðirinn hefur kennt mér.
 
 ## Jóhannes 8:29
 

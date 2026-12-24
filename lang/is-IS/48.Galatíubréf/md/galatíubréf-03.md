@@ -106,7 +106,7 @@ En nú þegar trúin er komin, erum við ekki lengur undir verndara.
 
 ## Galatabréfið 3:27
 
-Því allir þið sem voruð skírðir í Krist hafið tekið á móti Kristi.
+Því allir þið sem voruð skírðir í Krist hafið íklæðst Kristi.
 
 ## Galatabréfið 3:28
 

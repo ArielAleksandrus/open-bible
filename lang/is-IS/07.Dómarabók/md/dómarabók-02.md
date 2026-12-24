@@ -70,7 +70,7 @@ Hvar sem þeir fóru, var hönd Drottins gegn þeim til að koma ógæfu yfir þ
 
 ## Dómarar 2:17
 
-En þeir hlýddu ekki dómurum sínum, heldur frömdu hór með öðrum guðum og tilbáðu þá. Þeir sneru fljótt af leiðinni sem feður þeirra höfðu gengið, sem höfðu hlýtt boðum Drottins.
+En þeir hlýddu ekki dómurum sínum, heldur frömdu hór með öðrum guðum og tilbáðu þá. Þeir sneru fljótt af leiðinni sem feður þeirra höfðu gengið, sem höfðu hlýtt boðum Drottins; þeir gerðu ekki eins og feður þeirra höfðu gert.
 
 ## Dómarar 2:18
 

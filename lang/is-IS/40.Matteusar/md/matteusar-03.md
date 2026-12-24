@@ -10,7 +10,7 @@ og sagði: „Gjörið iðrun, því að himnaríki er í nánd.“
 
 ## Matteus 3:3
 
-Þessi er sá sem Jesaja spámaður talar um: „Rödd hrópanda í óbyggðinni: ,Búið veg Drottins, gjörið beinar brautir hans í eyðimörkinni.’“
+Þessi er sá sem Jesaja spámaður talar um: „Rödd hrópanda í óbyggðinni: ,Búið veg Drottins, gjörið beinar brautir hans.’“
 
 ## Matteus 3:4
 

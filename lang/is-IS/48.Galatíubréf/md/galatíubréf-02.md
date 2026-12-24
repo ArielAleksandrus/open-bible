@@ -42,7 +42,7 @@ Varðandi þá sem mikils voru metnir—hvað sem þeir voru skiptir mig engu m�
 
 ## Galatabréfið 2:11
 
-En þegar Kefas kom til Antíokkíu, talaði ég opinskátt við hann, því hann var greinilega í röngu.
+En þegar Kefas kom til Antíokkíu, andmælti ég honum augliti til auglitis, því hann var greinilega í röngu.
 
 ## Galatabréfið 2:12
 

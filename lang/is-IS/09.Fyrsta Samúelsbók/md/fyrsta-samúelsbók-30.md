@@ -145,7 +145,7 @@ Og hver mun hlusta á ykkur í þessu máli?
 
 ## 1. Samúelsbók 30:25
 
-Frá þeim degi og áfram var það staðfest sem lög og regla fyrir Ísrael.
+Frá þeim degi og áfram var það staðfest sem lög og regla fyrir Ísrael, allt til þessa dags.
 
 ---
 

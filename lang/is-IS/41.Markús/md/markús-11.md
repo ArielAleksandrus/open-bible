@@ -41,7 +41,7 @@ Margir breiddu yfirhafnir sínar á veginn, á meðan aðrir breiddu laufgaðar 
 
 ## Markús 11:10
 
-> „Blessað sé komandi ríki Davíðs!
+> „Blessað sé komandi ríki föður okkar Davíðs!
 > Hósanna í hæstum hæðum!“
 
 ## Markús 11:11
@@ -92,7 +92,7 @@ Um morguninn, þegar þeir fóru framhjá, sáu þeir fíkjutréð visnað frá 
 
 ## Markús 11:21
 
-Pétur minntist þess og sagði við Jesú: „Rabbí, sjáðu! Fíkjutréð sem þú talaðir gegn hefur visnað!“
+Pétur minntist þess og sagði við Jesú: „Rabbí, sjáðu! Fíkjutréð sem þú bölvaðir hefur visnað!“
 
 ## Markús 11:22
 

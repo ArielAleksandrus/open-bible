@@ -34,7 +34,7 @@ En forðastu tilgangslausar sögur sem eru dæmigerðar fyrir gamlar konur, og �
 
 ## 1. Tímóteusarbréf 4:9
 
-Þetta er fullyrðing sem er verðug fullrar viðurkenningar.
+Þetta er áreiðanleg yfirlýsing, verðug fullrar viðurkenningar.
 
 ## 1. Tímóteusarbréf 4:10
 

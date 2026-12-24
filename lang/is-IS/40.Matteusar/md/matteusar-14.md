@@ -140,7 +140,7 @@ Jesús rétti strax út höndina og greip hann. „Þú trúlitli,“ sagði han
 
 ## Matteus 14:33
 
-Þá heiðruðu þeir sem í bátnum voru hann og sögðu: „Sannarlega ert þú sonur Guðs.“
+Þá tilbáðu þeir sem í bátnum voru hann og sögðu: „Sannarlega ert þú sonur Guðs.“
 
 ---
 

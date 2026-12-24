@@ -22,7 +22,7 @@ Svo Jeremía fór til Gedalía, sonar Ahíkams, í Mispa og dvaldi hjá honum me
 Þegar allir höfðingjar hersins á opna landinu og menn þeirra heyrðu að konungur Babýlonar hafði sett Gedalía, son Ahíkams, sem landstjóra yfir landið, og hafði sett hann yfir mennina, konurnar og börnin, þá af fátækustu í landinu sem ekki höfðu verið flutt til Babýlonar,
 
 ## Jeremía 40:8
-komu þeir til Gedalía í Mispa—ásamt Ísmel, syni Netanía, Jóhanan og Jónatan, synir Kareah, Seraja, sonur Tanhúmet, synir Efaí frá Netófa, og Jasaía, sonur Maakats, og menn þeirra.
+komu þeir til Gedalía í Mispa—ásamt Ísmael, syni Netanía, Jóhanan og Jónatan, synir Kareah, Seraja, sonur Tanhúmet, synir Efaí frá Netófa, og Jesanía, sonur Maakatítans, og menn þeirra.
 
 ## Jeremía 40:9
 Gedalía, sonur Ahíkams, sonur Safans, fullvissaði þá og menn þeirra og sagði: „Verið ekki hræddir við að þjóna Babýloníumönnum; setjist að í landinu og þjónið konungi Babýlonar, og það mun ganga ykkur vel.

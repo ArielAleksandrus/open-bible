@@ -34,7 +34,7 @@ Maturinn sem þú etur skal vera vigtaður, tuttugu siklar á dag; þú skalt et
 Vatnið sem þú drekkur skal vera sjötti hluti af hín að mæli; þú skalt drekka það á ákveðnum tímum.
 
 ## Esekíel 4:12
-Þú skalt eta það sem byggkaka, hafandi bakað það í þeirra augsýn yfir óvenjulegu eldsneyti.“
+Þú skalt eta það sem byggkaka, hafandi bakað það í þeirra augsýn yfir þurrkaðri mannamykju.“
 
 ## Esekíel 4:13
 Drottinn sagði, „Á þennan hátt munu synir Ísraels eta brauð sitt saurgað meðal þjóðanna þar sem ég mun dreifa þeim.“

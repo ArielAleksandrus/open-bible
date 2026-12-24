@@ -78,7 +78,7 @@ Vötnin urðu mjög mikil á jörðinni, og öll há fjöll undir öllum himninu
 
 ## Fyrsta Mósebók 7:20
 
-Vötnin risu og sökktu fjöllunum meira en fimmtán álna dýpt.
+Vötnin risu og sökktu fjöllunum á fimmtán álna dýpi.
 
 ## Fyrsta Mósebók 7:21
 

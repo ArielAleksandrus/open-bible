@@ -24,7 +24,7 @@ Vond og hórkarlkynslóð leitar að tákni, en ekkert tákn mun verða gefið n
 
 ## Matteus 16:6
 
-Jesús varaði þá við og sagði, „Verið varkárir og á verði gegn áhrifum farísea og saddúkea.”
+Jesús varaði þá við og sagði, „Verið varkárir og á verði gegn súrdeigi farísea og saddúkea.”
 
 ## Matteus 16:7
 
@@ -78,7 +78,7 @@ Og ég segi þér að þú ert Pétur, og á þessari kletti mun ég byggja kirk
 
 ## Matteus 16:19
 
-Ég mun fela þér vald himnaríkis; það sem þú bindur á jörðu mun vera bundið á himni, og það sem þú leysir á jörðu mun vera leyst á himni.”
+Ég mun fela þér lykla himnaríkis; það sem þú bindur á jörðu mun vera bundið á himni, og það sem þú leysir á jörðu mun vera leyst á himni.”
 
 ## Matteus 16:20
 

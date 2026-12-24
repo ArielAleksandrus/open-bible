@@ -90,7 +90,7 @@ Allt þetta gerðist til að uppfyllt yrði það sem Drottinn hafði talað fyr
 
 ## Matteus 1:23
 
-„Sjá, unga meyjan mun verða þunguð og fæða son, og þeir munu kalla nafn hans Immanúel,“ sem þýðir „Guð með oss.“
+„Sjá, meyjan mun verða þunguð og fæða son, og þeir munu kalla nafn hans Immanúel,“ sem þýðir „Guð með oss.“
 
 ## Matteus 1:24
 

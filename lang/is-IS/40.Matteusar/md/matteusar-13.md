@@ -193,7 +193,7 @@ Mannssonurinn mun senda út engla sína, og þeir munu safna úr ríki hans öll
 
 ## Matteus 13:42
 
-Þeir munu kasta þeim í logandi ofn, þar sem verður sorg og gnístran tanna.
+Þeir munu kasta þeim í logandi ofn, þar sem verður grátur og gnístran tanna.
 
 ## Matteus 13:43
 
@@ -225,7 +225,7 @@ Mannssonurinn mun senda út engla sína, og þeir munu safna úr ríki hans öll
 
 ## Matteus 13:50
 
-og kasta þeim í eldsofninn, þar sem verður sorg og gnístran tanna.
+og kasta þeim í eldsofninn, þar sem verður grátur og gnístran tanna.
 
 ---
 

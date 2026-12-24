@@ -35,7 +35,7 @@ En Levítarnir brugðust ekki skjótt við.
 ## 2 Kroníkubók 24:6
 
 Þá kallaði konungur á Jójada æðsta prestinn og sagði við hann,  
-"Hvers vegna hefur þú ekki krafið Levítana um að koma með inn frá Júda og frá Jerúsalem söfnunina sem Móse, þjónn Drottins, lagði á fyrir vitnisburðartjaldið?"
+"Hvers vegna hefur þú ekki krafið Levítana um að koma með inn frá Júda og frá Jerúsalem söfnunina sem Móse, þjónn Drottins, og söfnuður Ísraels lögðu á fyrir vitnisburðartjaldið?"
 
 ---
 

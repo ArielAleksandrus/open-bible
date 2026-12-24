@@ -50,7 +50,7 @@ ekki af verkum heldur af honum sem kallar, var henni sagt: „Hinn eldri mun þj
 
 ## Rómverjabréfið 9:13
 
-Eins og það er orðað í Ritningunum: „Jakob elskaði ég, en Esaú fékk ekki náð.“
+Eins og það er orðað í Ritningunum: „Jakob elskaði ég, en Esaú hataði ég.“
 
 ## Rómverjabréfið 9:14
 

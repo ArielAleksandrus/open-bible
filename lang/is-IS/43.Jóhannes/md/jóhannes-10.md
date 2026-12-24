@@ -10,7 +10,7 @@ En sá sem fer inn um dyrnar er hirðir sauðanna.
 
 ## Jóhannes 10:3
 
-Dyravörðurinn hleypir honum inn, og sauðirnir koma þegar þeir heyra rödd hans. Hann kallar sína eigin sauði með nafni og þeir fylgja honum.
+Dyravörðurinn hleypir honum inn, og sauðirnir heyra rödd hans. Hann kallar sína eigin sauði með nafni og leiðir þá út.
 
 ## Jóhannes 10:4
 
@@ -32,7 +32,7 @@ Svo Jesús sagði aftur: "Sannlega, sannlega segi ég yður, ég er dyrnar fyrir
 
 ## Jóhannes 10:8
 
-Allir sem komu á undan mér voru eins og þjófar og ræningjar, en sauðirnir hlustuðu ekki á þá.
+Allir sem komu á undan mér voru þjófar og ræningjar, en sauðirnir hlustuðu ekki á þá.
 
 ## Jóhannes 10:9
 
@@ -46,7 +46,7 @@ Allir sem komu á undan mér voru eins og þjófar og ræningjar, en sauðirnir 
 
 ## Jóhannes 10:11
 
-"Ég er góði hirðirinn. Góði hirðirinn er fús til að gefa líf sitt fyrir sauðina.
+"Ég er góði hirðirinn. Góði hirðirinn gefur líf sitt fyrir sauðina.
 
 ## Jóhannes 10:12
 
@@ -62,7 +62,7 @@ Hann flýr því hann er launamaður og hefur enga umhyggju fyrir sauðunum.
 
 ## Jóhannes 10:15
 
-eins og faðirinn þekkir mig og ég þekki föðurinn; og ég er fús til að gefa líf mitt fyrir sauðina.
+eins og faðirinn þekkir mig og ég þekki föðurinn; og ég gef líf mitt fyrir sauðina.
 
 ## Jóhannes 10:16
 
@@ -156,7 +156,7 @@ hvað þá um þann sem faðirinn helgaði og sendi í heiminn? Hvers vegna ása
 
 ## Jóhannes 10:37
 
-Ef ég get ekki gert verk föður míns, trúið mér ekki.
+Ef ég geri ekki verk föður míns, trúið mér ekki.
 
 ## Jóhannes 10:38
 

@@ -36,8 +36,8 @@
 
 ## Sálmur 149:7
 
-> Til að koma fram réttlæti meðal þjóðanna,  
-> Og leiðréttingu meðal lýða,
+> Til að koma fram hefnd á þjóðunum,  
+> Og refsingu á lýðunum,
 
 ## Sálmur 149:8
 

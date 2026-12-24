@@ -114,7 +114,7 @@ Eftir þessa daga varð kona hans Elísabet þunguð, og hún hélt sig í einan
 
 ## Lúkas 1:27
 
-til ungrar konu sem var trúlofuð manni að nafni Jósef, af ætt Davíðs. Nafn ungu konunnar var María.
+til meyjar sem var trúlofuð manni að nafni Jósef, af ætt Davíðs. Nafn meyjarinnar var María.
 
 ## Lúkas 1:28
 

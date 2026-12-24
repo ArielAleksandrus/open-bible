@@ -64,7 +64,7 @@ Benjamítarnir sneru aftur á þeim tíma, og þeir gáfu þeim konurnar frá Ja
 
 ## Dómarar 21:15
 
-Fólkið syrgði Benjamín, því Drottinn hafði leyft tómarúm að verða meðal ættkvísla Ísraels.
+Fólkið syrgði Benjamín, því Drottinn hafði gert skarð meðal ættkvísla Ísraels.
 
 ## Dómarar 21:16
 

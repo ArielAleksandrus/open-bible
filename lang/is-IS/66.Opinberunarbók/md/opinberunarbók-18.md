@@ -72,7 +72,7 @@ varning af gulli, silfri, dýrmætum steinum og perlum; fínu líni, purpura, si
 
 ## Opinberun 18:13
 
-ilmkrydd, ilmvötn og reykelsi; vín, ólífuolíu, fínt mjöl og hveiti; búfé og vagnar, og fólk sem verslað er sem þrælar.
+kanil, krydd, reykelsi, myrru og reykelsiskvoðu; vín, ólífuolíu, fínt mjöl og hveiti; nautgripi, sauðfé, hesta og vagna; og líkami og sálir þræla.
 
 ## Opinberun 18:14
 

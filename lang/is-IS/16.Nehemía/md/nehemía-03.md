@@ -7,7 +7,7 @@ Eljasíb æðsti prestur, ásamt prestum sínum, hóf verkið við Sauðahliði�
 Við hlið þeirra byggðu menn frá Jeríkó næsta hluta, og Zakkúr sonur Imrí byggði við hlið þeirra.
 
 ## Nehemía 3:3
-Synir Hassenaah endurreistu Fiskihliðið, lögðu bjálka þess og settu upp dyr þess, rennur og slagbranda.
+Synir Hassenaah endurreistu Fiskihliðið, lögðu bjálka þess og settu upp dyr þess, lokur og slagbranda.
 
 ## Nehemía 3:4
 Við hlið þeirra tók Meremót sonur Úría, sonur Hakkós, að sér viðgerðir. Við hlið hans gerði Mesúllam sonur Berekía, sonur Mesesabel, viðgerðir, með Sadók syni Baana sem gerði við hlið hans.
@@ -16,7 +16,7 @@ Við hlið þeirra tók Meremót sonur Úría, sonur Hakkós, að sér viðgerð
 Tekoítar gerðu við næsta hluta, þó að aðalsmenn þeirra vildu ekki styðja við verkið undir stjórn þeirra.
 
 ## Nehemía 3:6
-Jójadá sonur Paseah og Mesúllam sonur Besodeía gerðu við Jeshanahliðið, settu upp bjálka þess og settu upp dyr þess, rennur og slagbranda.
+Jójadá sonur Paseah og Mesúllam sonur Besodeía gerðu við Jeshanahliðið, settu upp bjálka þess og settu upp dyr þess, lokur og slagbranda.
 
 ## Nehemía 3:7
 Við hlið þeirra gerðu Melatía frá Gíbeon og Jadón frá Meronót, menn frá Gíbeon og Mispah, viðgerðir fyrir landstjórann yfir héraðinu handan Efratfljóts.
@@ -37,13 +37,13 @@ Malkía sonur Harím og Hassúb sonur Pahat-Móab gerðu við annan hluta, þar 
 Sallúm sonur Hallóhes, embættismaður yfir helmingi héraðsins í Jerúsalem, gerði við næsta hluta með dætrum sínum.
 
 ## Nehemía 3:13
-Hanún og íbúar Zanoah gerðu við Dalhliðið, byggðu það og settu upp dyr þess, rennur og slagbranda, sem og þúsund álna af múrnum að Mykjuhliðinu.
+Hanún og íbúar Zanoah gerðu við Dalhliðið, byggðu það og settu upp dyr þess, lokur og slagbranda, sem og þúsund álna af múrnum að Mykjuhliðinu.
 
 ## Nehemía 3:14
-Malkía sonur Rekab, embættismaður yfir héraðinu í Bet Hakkérem, gerði við Mykjuhliðið, byggði það og setti upp dyr þess, rennur og slagbranda.
+Malkía sonur Rekab, embættismaður yfir héraðinu í Bet Hakkérem, gerði við Mykjuhliðið, byggði það og setti upp dyr þess, lokur og slagbranda.
 
 ## Nehemía 3:15
-Sallún sonur Kol-Hóse, embættismaður yfir héraðinu í Mispah, gerði við Lindarhliðið, þakti það og setti upp dyr þess, rennur og slagbranda. Hann gerði einnig við múrinn við Sílóamlaugina við Konungsgarðinn, allt að tröppunum sem leiða niður frá Davíðsborg.
+Sallún sonur Kol-Hóse, embættismaður yfir héraðinu í Mispah, gerði við Lindarhliðið, þakti það og setti upp dyr þess, lokur og slagbranda. Hann gerði einnig við múrinn við Sílóamlaugina við Konungsgarðinn, allt að tröppunum sem leiða niður frá Davíðsborg.
 
 ## Nehemía 3:16
 Fyrir utan hann gerði Nehemía sonur Asbúk, embættismaður yfir helmingi héraðsins í Bet Súr, viðgerðir á móti gröfum Davíðs, allt að gervilauginni og Húsi hetjanna.
@@ -91,7 +91,7 @@ Við hlið þeirra gerði Sadók sonur Immer viðgerðir á móti húsi sínu, m
 Við hlið hans gerðu Hananja sonur Selemía, og Hanún, sjötti sonur Salaf, við annan hluta. Við hlið þeirra gerði Mesúllam sonur Berekía viðgerðir á móti íbúð sinni.
 
 ## Nehemía 3:31
-Við hlið hans gerði Malkía, einn af gullsmiðunum, viðgerðir allt að húsi musterisþjónanna og kaupmannanna, á móti Skoðunarhliðið, og allt að herberginu fyrir ofan hornið.
+Við hlið hans gerði Malkía, einn af gullsmiðunum, viðgerðir allt að húsi musterisþjónanna og kaupmannanna, á móti Skoðunarhliðinu, og allt að herberginu fyrir ofan hornið.
 
 ## Nehemía 3:32
 Milli herbergisins fyrir ofan hornið og Sauðahliðsins gerðu gullsmiðirnir og kaupmennirnir viðgerðir.

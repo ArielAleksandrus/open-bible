@@ -60,7 +60,7 @@ Frá þessum tímapunkti reyndi Pílatus að leysa hann, en Gyðingarnir hrópu�
 
 ## Jóhannes 19:15
 
-Þeir hrópuðu: „Burt með hann! Krossfestu hann!“ Pílatus spurði: „Á ég að krossfesta konung ykkar?“ Æðstu prestarnir svöruðu: „Við höfum engan konung nema keisarann.“
+Þeir hrópuðu: „Burt með hann! Burt með hann! Krossfestu hann!“ Pílatus spurði: „Á ég að krossfesta konung ykkar?“ Æðstu prestarnir svöruðu: „Við höfum engan konung nema keisarann.“
 
 ---
 

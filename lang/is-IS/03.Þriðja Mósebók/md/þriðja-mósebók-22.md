@@ -58,7 +58,7 @@ Ef einhver etur helga fórn óvart, verður hann að bæta prestinum fyrir fórn
 
 ## 3. Mósebók 22:15
 
-Prestarnir verða að tryggja að helgu fórnirnar sem Ísraelsmenn færa Drottni séu meðhöndlaðar með virðingu
+Prestarnir mega ekki vanhelga helgu fórnirnar sem Ísraelsmenn færa Drottni
 
 ## 3. Mósebók 22:16
 

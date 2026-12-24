@@ -82,7 +82,7 @@ Allir trúaðir senda ykkur kveðjur. Faðmið hver annan með heilögum kossi.
 
 ## Fyrra Korintubréf 16:21
 
-Sjáið þessa kveðju er skrifuð af mér, Páli, með minni eigin hendi.
+Þessi kveðja er skrifuð af mér, Páli, með minni eigin hendi.
 
 ## Fyrra Korintubréf 16:22
 

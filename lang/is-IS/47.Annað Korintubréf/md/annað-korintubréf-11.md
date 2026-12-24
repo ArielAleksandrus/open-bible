@@ -30,7 +30,7 @@ Eða gerði ég rangt með því að lækka mig svo að þið gætuð verið upp
 
 ## 2. Korintubréf 11:8
 
-Ég tók stuðning frá öðrum kirkjum, samþykkti aðstoð þeirra til að þjóna ykkur;
+Ég rændi aðrar kirkjur, samþykkti aðstoð þeirra til að þjóna ykkur;
 
 ## 2. Korintubréf 11:9
 

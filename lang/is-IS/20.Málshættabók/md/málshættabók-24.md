@@ -72,7 +72,7 @@ Gleðstu ekki þegar óvinur þinn fellur og lát hjarta þitt ekki gleðjast þ
 
 ## Orðskviðir 24:18
 
-svo að Drottinn taki ekki eftir og snúi athygli sinni frá þeim.
+svo að Drottinn taki ekki eftir því og hafi vanþóknun á því, og snúi reiði sinni frá þeim.
 
 ## Orðskviðir 24:19
 

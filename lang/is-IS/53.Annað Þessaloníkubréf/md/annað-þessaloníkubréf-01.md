@@ -3,7 +3,7 @@
 ## 2. Þessaloníkubréf 1:1
 
 Frá Páli, Silvanusi og Tímóteusi,  
-til safnaðarins í Þessaloníku, frá Guði föður okkar og Drottni Jesú Kristi:
+til safnaðarins í Þessaloníku, í Guði föður okkar og Drottni Jesú Kristi:
 
 ## 2. Þessaloníkubréf 1:2
 

@@ -63,7 +63,7 @@ og þeir voru festir við húsið með bjálkum úr sedrusviði.
 
 ## 1. Konungabók 6:11
 
-Þá kom Drottinn til Salómons og sagði,
+Þá kom orð Drottins til Salómons og sagði,
 
 ## 1. Konungabók 6:12
 

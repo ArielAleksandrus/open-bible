@@ -49,7 +49,7 @@ Harmljóð, þér skip Tarsis, því að vígi yðar er eyðilagt.
 „Taktu upp hörpu, farðu um borgina, þú gleymda vændiskona; spilaðu vel á hörpuna, syngdu mörg lög, svo að þú megir verða minnst.“
 
 ## Jesaja 23:17
-Í lok sjötíu ára mun Drottinn sinna Týrus. Hún mun snúa aftur til viðskipta sinna og mun stunda verslun við öll konungsríki á yfirborði jarðarinnar.
+Í lok sjötíu ára mun Drottinn sinna Týrus. Hún mun snúa aftur til skækjulauna sinna og mun drýgja hór með öllum konungsríkjum á yfirborði jarðarinnar.
 
 ## Jesaja 23:18
 En tekjur hennar og laun hennar munu vera helguð Drottni; þau verða hvorki geymd né safnað, heldur mun ágóði hennar veita gnægð matar og dýrðleg klæði fyrir þá sem búa í návist Drottins.

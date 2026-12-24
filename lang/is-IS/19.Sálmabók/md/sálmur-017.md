@@ -46,7 +46,7 @@
 
 ## Sálmur 17:8
 
-> Varðveittu mig sem ástkæran;  
+> Varðveittu mig sem sjáaldur auga þíns;  
 > Skýldu mér undir vængjum þínum
 
 ## Sálmur 17:9

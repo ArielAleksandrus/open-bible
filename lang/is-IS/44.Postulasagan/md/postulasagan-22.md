@@ -14,7 +14,7 @@
 
 ## Postulasagan 22:4
 
-Ég ofsótti þessa leið miskunnarlaust, batt bæði karla og konur og setti í fangelsi,
+Ég ofsótti þessa leið allt til dauða, batt bæði karla og konur og setti í fangelsi,
 
 ## Postulasagan 22:5
 

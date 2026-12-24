@@ -15,7 +15,7 @@ eins og ritað er hjá spámanninum Jesaja:
 
 > Rödd eins sem hrópar í eyðimörkinni:
 > ‘Undirbúið veg Drottins;
-> gerið beina braut í eyðimörkinni fyrir Guð okkar’”
+> gerið brautir hans beinar.’”
 
 ## Markús 1:4
 

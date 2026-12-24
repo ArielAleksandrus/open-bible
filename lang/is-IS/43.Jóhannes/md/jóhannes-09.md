@@ -160,7 +160,7 @@ Jesús sagði: „Þú hefur nú séð hann; hann er sá sem talar við þig.“
 
 ## Jóhannes 9:38
 
-Maðurinn svaraði: „Drottinn, ég trúi,“ og hann heiðraði hann.
+Maðurinn svaraði: „Drottinn, ég trúi,“ og hann tilbað hann.
 
 ---
 

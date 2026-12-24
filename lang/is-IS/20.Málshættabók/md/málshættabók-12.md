@@ -61,7 +61,7 @@ Sannorð tala er varanlegt, en sviksamleg orð eru skammvinn.
 Þeir sem hýsa svik í hjörtum sínum leggja á ráð um illt, en þeir sem stuðla að friði upplifa gleði.
 
 ## Orðskviðir 12:21
-Réttlátir mæta engum varanlegum skaða, en hinir óguðlegu eru fullir af vandræðum.
+Réttlátir mæta engum skaða, en hinir óguðlegu eru fullir af vandræðum.
 
 ## Orðskviðir 12:22
 Drottinn hefur andstyggð á lygnum vörum, en hann hefur velþóknun á þeim sem eru áreiðanlegir.
