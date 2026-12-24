@@ -90,7 +90,7 @@ Allt detta hände för att uppfylla det som Herren hade talat genom profeten:
 
 ## Matteus 1:23
 
-"Se, den unga jungfrun ska bli havande och föda en son, och de ska kalla honom Immanuel," vilket betyder "Gud med oss."
+"Se, jungfrun ska bli havande och föda en son, och de ska kalla honom Immanuel," vilket betyder "Gud med oss."
 
 ## Matteus 1:24
 

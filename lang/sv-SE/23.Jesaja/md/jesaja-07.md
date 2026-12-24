@@ -54,7 +54,7 @@ Då sade Jesaja, "Hör nu, du Davids hus! Är det inte nog att ni tröttar ut m�
 
 ## Jesaja 7:14
 
-Därför skall Herren själv ge er ett tecken: Se, den unga jungfrun skall bli havande och föda en son, och hon skall ge honom namnet Immanuel.
+Därför skall Herren själv ge er ett tecken: Se, jungfrun skall bli havande och föda en son, och hon skall ge honom namnet Immanuel.
 
 ## Jesaja 7:15
 

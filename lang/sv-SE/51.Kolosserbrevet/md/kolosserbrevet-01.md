@@ -43,7 +43,7 @@ För han har räddat oss från mörkrets välde och överfört oss till den äls
 i vilken vi har återlösning, syndernas förlåtelse.
 
 ## Kolosserbrevet 1:15
-Sonen återspeglar den osynlige Guden, den förstfödde över hela skapelsen.
+Sonen är den osynlige Gudens avbild, den förstfödde över hela skapelsen.
 
 ## Kolosserbrevet 1:16
 För i honom skapades allt: saker i himlen och på jorden, synliga och osynliga, vare sig troner eller herravälden eller härskare eller myndigheter; allt har skapats genom honom och för honom.
