@@ -160,7 +160,7 @@ Jesus sagte: „Du hast ihn jetzt gesehen; er ist es, der mit dir spricht.“
 
 ## Johannes 9:38
 
-Der Mann antwortete: „Herr, ich glaube,“ und er ehrte ihn.
+Der Mann antwortete: „Herr, ich glaube,“ und er betete ihn an.
 
 ---
 

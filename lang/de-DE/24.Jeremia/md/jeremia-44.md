@@ -7,13 +7,13 @@ Das Wort, das zu Jeremia kam für alle Juden, die im Land Ägypten wohnten, die 
 "So spricht der Herr der Heerscharen, der Gott Israels: Ihr selbst habt das Unheil gesehen, das ich über Jerusalem und alle Städte Judas gebracht habe; sie sind jetzt verwüstet und unbewohnt,
 
 ## Jeremia 44:3
-wegen ihrer bösen Taten, die mich erzürnten, indem sie Opfer darbrachten und anderen Göttern dienten, die weder sie, ihr noch eure Vorfahren kannten.
+wegen ihrer bösen Taten, die mich erzürnten, indem sie Opfer darbrachten und anderen Göttern dienten, die weder sie noch ihr noch eure Vorfahren kannten.
 
 ## Jeremia 44:4
 Ich sandte euch immer wieder alle meine Knechte, die Propheten, und sagte: 'Begeht nicht diese abscheuliche Tat, die ich verabscheue.'
 
 ## Jeremia 44:5
-Aber ihr habt nicht gehört noch eure Ohren geneigt, um von eurer Bosheit umzukehren und das Opfern für andere Götter zu unterlassen.
+Aber sie haben nicht gehört noch ihre Ohren geneigt, um von ihrer Bosheit umzukehren und das Opfern für andere Götter zu unterlassen.
 
 ## Jeremia 44:6
 Darum wurden mein Zorn und mein Grimm ausgegossen und brannten in den Städten Judas und auf den Straßen Jerusalems, sodass sie zu Ruinen und Verwüstung wurden, wie es heute ist.

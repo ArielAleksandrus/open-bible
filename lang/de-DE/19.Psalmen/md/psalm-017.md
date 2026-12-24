@@ -46,7 +46,7 @@
 
 ## Psalm 17:8
 
-> Bewahre mich als den Geschätzten;  
+> Bewahre mich wie Deinen Augapfel;  
 > Beschirme mich unter dem Schutz Deiner Flügel
 
 ## Psalm 17:9

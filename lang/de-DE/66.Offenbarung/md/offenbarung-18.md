@@ -72,7 +72,7 @@ Waren von Gold, Silber, Edelsteinen und Perlen; feines Leinen, Purpur, Seide und
 
 ## Offenbarung 18:13
 
-aromatische Gewürze, Parfüme und Weihrauch; Wein, Olivenöl, feines Mehl und Weizen; Vieh und Wagen und Menschen, die als Sklaven gehandelt werden.
+Zimt, Gewürz, Räucherwerk, Myrrhe und Weihrauch; Wein, Olivenöl, feines Mehl und Weizen; Rinder, Schafe, Pferde und Wagen; und Leiber und Seelen von Sklaven.
 
 ## Offenbarung 18:14
 

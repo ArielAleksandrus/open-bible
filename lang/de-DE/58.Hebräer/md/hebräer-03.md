@@ -79,7 +79,7 @@ Und mit wem war Gott vierzig Jahre lang unzufrieden? War es nicht mit denen, die
 
 ## Hebräer 3:18
 
-Und wem erklärte er, dass sie nicht in seine Ruhe eingehen würden, wenn nicht denen, die ungehorsam waren?
+Und wem schwor er, dass sie nicht in seine Ruhe eingehen würden, wenn nicht denen, die ungehorsam waren?
 
 ## Hebräer 3:19
 

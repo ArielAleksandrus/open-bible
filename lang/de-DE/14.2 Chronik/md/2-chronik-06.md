@@ -25,7 +25,7 @@ während die ganze Versammlung Israels stand.
 
 Er verkündete:  
 „Gepriesen sei der Herr, der Gott Israels,  
-der zu meinem Vater David gesprochen hat  
+der mit Seinem Mund zu meinem Vater David gesprochen hat  
 und es mit Seinen Händen vollbracht hat, indem Er sagte:
 
 ---
@@ -124,7 +124,7 @@ Du hast mit Deinem Mund gesprochen und es mit Deiner Hand erfüllt, wie es heute
 
 Nun denn, Herr, Gott Israels, halte für Deinen Diener, meinen Vater David,  
 das, was Du ihm versprochen hast, indem Du sagtest:  
-‚Es soll Dir nicht an einem Mann fehlen, der auf dem Thron Israels sitzt,  
+‚Es soll Dir nicht an einem Mann fehlen, der vor mir auf dem Thron Israels sitzt,  
 wenn nur Deine Söhne auf ihren Weg achten,  
 um in meinem Gesetz zu wandeln, wie Du vor mir gewandelt bist.‘
 

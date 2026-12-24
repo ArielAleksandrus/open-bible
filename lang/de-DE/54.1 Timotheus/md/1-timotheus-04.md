@@ -2,7 +2,7 @@
 
 ## 1 Timotheus 4:1
 
-Doch der Geist sagt ausdrücklich, dass in späteren Zeiten einige vom Glauben abfallen werden, indem sie irreführenden Geistern und Lehren des Bösen Gehör schenken,
+Doch der Geist sagt ausdrücklich, dass in späteren Zeiten einige vom Glauben abfallen werden, indem sie irreführenden Geistern und Lehren von Dämonen Gehör schenken,
 
 ## 1 Timotheus 4:2
 
@@ -34,7 +34,7 @@ denn körperliches Training hat einen gewissen Wert, aber Frömmigkeit ist in je
 
 ## 1 Timotheus 4:9
 
-Dies ist eine Aussage, die volle Annahme verdient.
+Dies ist eine zuverlässige Aussage, die volle Annahme verdient.
 
 ## 1 Timotheus 4:10
 

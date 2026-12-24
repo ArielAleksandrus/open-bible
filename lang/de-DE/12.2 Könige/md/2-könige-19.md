@@ -129,7 +129,7 @@ Dies ist die Botschaft, die der Herr gegen ihn gesprochen hat:
 
 ## 2 Könige 19:22
 
-> Gegen wen hast du deine Stimme erhoben und deine Augen in Stolz erhoben?  
+> Wen hast du verhöhnt und gelästert? Gegen wen hast du deine Stimme erhoben und deine Augen in Stolz erhoben?  
 > Gegen den Heiligen Israels!
 
 ## 2 Könige 19:23

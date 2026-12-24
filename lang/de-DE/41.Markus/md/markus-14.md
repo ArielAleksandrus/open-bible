@@ -96,7 +96,7 @@ Der Menschensohn geht zwar hin, wie über ihn geschrieben steht. Doch wehe dem M
 
 ## Markus 14:22
 
-Während sie aßen, nahm Jesus Brot, und nachdem er gedankt hatte, brach er es und gab es seinen Jüngern und sagte: „Nehmt es; dies symbolisiert meinen Leib.“
+Während sie aßen, nahm Jesus Brot, und nachdem er gedankt hatte, brach er es und gab es seinen Jüngern und sagte: „Nehmt es; dies ist mein Leib.“
 
 ## Markus 14:23
 
@@ -104,7 +104,7 @@ Dann nahm er einen Kelch, und nachdem er gedankt hatte, reichte er ihn ihnen, un
 
 ## Markus 14:24
 
-„Dies stellt mein Blut des Bundes dar, das für viele vergossen wird“, sagte er zu ihnen.
+„Dies ist mein Blut des Bundes, das für viele vergossen wird“, sagte er zu ihnen.
 
 ## Markus 14:25
 

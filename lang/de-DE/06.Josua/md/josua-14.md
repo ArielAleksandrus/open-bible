@@ -34,7 +34,7 @@ Und nun siehe, der Herr hat mich am Leben erhalten, so wie Er es versprochen hat
 Ich bin heute noch so stark wie an dem Tag, als Mose mich aussandte; meine Kraft ist jetzt so wie damals, für den Kampf und für das Aus- und Einziehen.
 
 ## Josua 14:12
-Gib mir nun dieses Bergland, das der Herr mir an jenem Tag versprochen hat. Du hast damals gehört, dass die Anakiter dort waren, mit großen befestigten Städten, aber mit der Hilfe des Herrn werde ich sie vertreiben, wie Er gesagt hat.“
+Gib mir nun dieses Bergland, das der Herr mir an jenem Tag versprochen hat. Du hast damals gehört, dass die Anakiter dort waren, mit großen befestigten Städten, aber vielleicht werde ich sie mit der Hilfe des Herrn vertreiben, wie Er gesagt hat.“
 
 ## Josua 14:13
 Da segnete Josua Kaleb, den Sohn des Jefunne, und gab ihm Hebron als Erbe.

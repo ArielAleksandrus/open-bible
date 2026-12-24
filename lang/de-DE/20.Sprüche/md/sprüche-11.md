@@ -91,4 +91,4 @@ Wer seiner Familie Unheil bringt, wird nur Wind erben, und der Narr wird dem Wei
 Die Frucht der Gerechten ist ein Baum des Lebens, und die Weisen retten Leben.
 
 ## Sprüche 11:31
-Wenn die Gerechten auf Erden belohnt werden, wie viel mehr die Gottlosen und die Sünder!
+Wenn den Gerechten auf Erden vergolten wird, wie viel mehr den Gottlosen und den Sündern!

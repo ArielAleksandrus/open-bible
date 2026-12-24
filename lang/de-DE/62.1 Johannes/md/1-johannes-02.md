@@ -54,8 +54,6 @@ Wer aber seinen Bruder oder seine Schwester hasst, ist in der Dunkelheit und wan
 > Ich schreibe euch, Väter,  
 > weil ihr Ihn erkannt habt, der von Anfang an ist.  
 > Ich schreibe euch, junge Männer,  
-> weil ihr den Bösen überwunden habt.  
-> Ich habe euch geschrieben, junge Männer,  
 > weil ihr den Bösen überwunden habt.
 
 ## 1 Johannes 2:14

@@ -37,7 +37,7 @@ Mögen auch die Berge weichen und die Hügel wanken, doch meine beständige Lieb
 Ich werde deine Zinnen aus Rubinen machen, deine Tore aus Kristall und alle deine Mauern aus kostbaren Steinen.
 
 ## Jesaja 54:13
-Alle deine Kinder werden vom Herrn geleitet werden, und ihr Friede wird reichlich sein.
+Alle deine Kinder werden vom Herrn gelehrt werden, und ihr Friede wird reichlich sein.
 
 ## Jesaja 54:14
 In Gerechtigkeit wirst du gegründet werden; du wirst fern von Bedrückung sein, und du wirst dich nicht fürchten; Schrecken wird fern sein; er wird dir nicht nahen.

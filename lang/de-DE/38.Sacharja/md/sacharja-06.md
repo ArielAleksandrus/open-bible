@@ -46,7 +46,7 @@ Mache eine Krone aus dem Silber und Gold und setze sie auf das Haupt von Josua, 
 
 ## Sacharja 6:12
 
-Sage zu ihm: ‚So spricht der Herr der Heerscharen: „Siehe, der Mann, dessen Name der Spross ist, denn er wird aus seinem Ort hervorsprossen und den Tempel des Herrn bauen.
+Sage zu ihm: ‚So spricht der Herr der Heerscharen: „Siehe, der Mann, dessen Name der Spross ist, und er wird aus seinem Ort hervorsprossen und den Tempel des Herrn bauen.
 
 ## Sacharja 6:13
 

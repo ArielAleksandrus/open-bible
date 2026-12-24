@@ -112,7 +112,7 @@ Aber ich betrachte mein Leben für mich selbst als nichts wert; mein einziges Zi
 
 ## Apostelgeschichte 20:26
 
-Deshalb erkläre ich euch heute, dass ich frei bin von der Verantwortung für jeden von euch.
+Deshalb erkläre ich euch heute, dass ich unschuldig bin am Blut aller Menschen.
 
 ## Apostelgeschichte 20:27
 

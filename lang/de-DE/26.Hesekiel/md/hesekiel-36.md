@@ -76,7 +76,7 @@ Denn ich werde euch aus den Nationen nehmen, euch aus allen Ländern sammeln und
 Ich werde reines Wasser auf euch sprengen, und ihr werdet rein sein; ich werde euch von all euren Unreinheiten und von all euren Götzen reinigen.
 
 ## Hesekiel 36:26
-Ich werde euch ein erneuertes Herz gewähren und einen frischen Geist in euch legen; ich werde euer unnachgiebiges Herz wegnehmen und euch ein empfängliches Herz geben.
+Ich werde euch ein neues Herz geben und einen neuen Geist in euch legen; ich werde euer steinernes Herz wegnehmen und euch ein Herz aus Fleisch geben.
 
 ## Hesekiel 36:27
 Und ich werde meinen Geist in euch legen und euch dazu bringen, meinen Satzungen zu folgen und darauf zu achten, meine Gesetze zu befolgen.

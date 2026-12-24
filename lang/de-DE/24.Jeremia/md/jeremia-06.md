@@ -76,7 +76,7 @@ Wir haben Berichte über sie gehört, und unsere Hände sind schwach. Angst hat 
 Vermeidet es, auf die Felder zu gehen oder auf den Straßen zu wandeln, denn der Feind hat ein Schwert, und es gibt Schrecken auf allen Seiten.
 
 ## Jeremia 6:26
-Kleidet euch in Sack und Asche; klagt mit tiefer Trauer wie um einen einzigen Sohn, denn plötzlich wird der Zerstörer über uns kommen.
+O Tochter meines Volkes, kleidet euch in Sack und Asche; klagt mit tiefer Trauer wie um einen einzigen Sohn, denn plötzlich wird der Zerstörer über uns kommen.
 
 ## Jeremia 6:27
 ‚Ich habe dich zu einem Prüfer von Metallen gemacht und mein Volk zum Erz, damit du ihre Wege beobachten und prüfen kannst.

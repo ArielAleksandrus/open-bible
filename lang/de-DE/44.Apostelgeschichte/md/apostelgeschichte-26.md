@@ -74,7 +74,7 @@ Ich werde dich vor deinem eigenen Volk und vor den Heiden retten. Ich sende dich
 
 ## Apostelgeschichte 26:18
 
-um ihre Augen zu öffnen und sie von der Dunkelheit zum Licht zu wenden und von der Macht des Satans zu Gott, damit sie Vergebung der Sünden und einen Platz unter denen empfangen, die durch den Glauben an mich geheiligt sind.‘
+um ihre Augen zu öffnen und sie von der Dunkelheit zum Licht zu wenden und von der Macht des Satans zu Gott, damit sie Vergebung der Sünden und ein Erbe unter denen empfangen, die durch den Glauben an mich geheiligt sind.‘
 
 ---
 

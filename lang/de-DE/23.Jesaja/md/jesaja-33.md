@@ -31,7 +31,7 @@ Das Land trauert und welkt, der Libanon schämt sich und verwelkt; Sharon ist wi
 „Jetzt werde ich handeln“, spricht der Herr. „Jetzt werde ich erhaben sein; jetzt werde ich erhöht werden.
 
 ## Jesaja 33:11
-Ihr empfangt Spreu, ihr gebärt Stoppeln; mein Atem wird euch wie Feuer verzehren.
+Ihr empfangt Spreu, ihr gebärt Stoppeln; euer Atem wird euch wie Feuer verzehren.
 
 ## Jesaja 33:12
 Die Völker werden zu Kalk verbrannt, wie abgeschnittene Dornbüsche, die in Brand gesetzt werden.

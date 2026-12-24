@@ -115,7 +115,7 @@ Die Söhne von Merari waren:
 
 Von Gerschom:
 
-> Libni, der zeugte, Jahat, der zeugte, Zimma
+> Libni, der zeugte, Jahat, der zeugte, Zimma, der zeugte,
 
 ## 1 Chronik 6:21
 
@@ -127,11 +127,11 @@ Von Gerschom:
 
 Kehats Linie umfasste:
 
-> Amminadab, der zeugte, Korach, der zeugte, Assir,
+> Amminadab, der zeugte, Korach, der zeugte, Assir, der zeugte,
 
 ## 1 Chronik 6:23
 
-> Elkana, der zeugte, Ebjasaf, der zeugte, Assir,
+> Elkana, der zeugte, Ebjasaf, der zeugte, Assir, der zeugte,
 
 ## 1 Chronik 6:24
 
@@ -231,11 +231,11 @@ Hemans Verwandter Asaf stand zu seiner Rechten,
 
 ## 1 Chronik 6:40
 
-> dessen Vater Michael war, der der Vater von Baaseja war, dessen Vater Malkija war,
+> dessen Vater Michael war, dessen Vater Baaseja war, dessen Vater Malkija war,
 
 ## 1 Chronik 6:41
 
-> dessen Vater Ethni war, der der Vater von Serach war, dessen Vater Adaja war,
+> dessen Vater Ethni war, dessen Vater Serach war, dessen Vater Adaja war,
 
 ## 1 Chronik 6:42
 
@@ -243,7 +243,7 @@ Hemans Verwandter Asaf stand zu seiner Rechten,
 
 ## 1 Chronik 6:43
 
-> dessen Vater Jahat war, der der Vater von Gerschom war, dessen Vater Levi war.
+> dessen Vater Jahat war, dessen Vater Gerschom war, dessen Vater Levi war.
 
 ---
 
@@ -251,19 +251,19 @@ Hemans Verwandter Asaf stand zu seiner Rechten,
 
 Zur Linken waren ihre Verwandten,
 
-> die Söhne von Merari: Etan, dessen Vater Kischi war, der der Vater von Abdi war, dessen Vater Malluch war,
+> die Söhne von Merari: Etan, dessen Vater Kischi war, dessen Vater Abdi war, dessen Vater Malluch war,
 
 ## 1 Chronik 6:45
 
-> dessen Vater Haschabja war, der der Vater von Amazja war, dessen Vater Hilkija war,
+> dessen Vater Haschabja war, dessen Vater Amazja war, dessen Vater Hilkija war,
 
 ## 1 Chronik 6:46
 
-> dessen Vater Amzi war, der der Vater von Bani war, dessen Vater Schemer war,
+> dessen Vater Amzi war, dessen Vater Bani war, dessen Vater Schemer war,
 
 ## 1 Chronik 6:47
 
-> dessen Vater Machli war, der der Vater von Muschi war, dessen Vater Merari war, dessen Vater Levi war.
+> dessen Vater Machli war, dessen Vater Muschi war, dessen Vater Merari war, dessen Vater Levi war.
 
 ---
 

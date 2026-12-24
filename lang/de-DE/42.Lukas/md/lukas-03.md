@@ -18,14 +18,14 @@ Wie es geschrieben steht im Buch der Worte des Propheten Jesaja:
 
 > „Eine Stimme ruft in der Wüste:
 > ‚Bereitet den Weg des Herrn;
-> macht gerade in der Wüste eine Straße für unseren Gott.
+> macht seine Pfade gerade.
 
 ## Lukas 3:5
 
-> Jedes Tal soll erhöht werden,
+> Jedes Tal soll aufgefüllt werden,
 > und jeder Berg und Hügel soll erniedrigt werden.
-> Das Unebene soll eben werden,
-> und das raue Gelände eine Ebene.
+> Das Krumme soll gerade werden,
+> und die rauen Wege eben.
 
 ## Lukas 3:6
 

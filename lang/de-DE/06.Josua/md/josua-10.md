@@ -156,7 +156,7 @@ Danach zog Josua mit ganz Israel von Eglon nach Hebron und griff es an.
 
 ## Josua 10:37
 
-Sie eroberten es und schlugen es mit dem Schwert, zusammen mit seinem König, seinen Dörfern und allen, die darin waren. Er ließ keine Überlebenden, so wie sie es mit Eglon getan hatten.
+Sie eroberten es und schlugen es mit dem Schwert, zusammen mit seinem König, seinen Dörfern und allen, die darin waren. Er ließ keine Überlebenden, so wie sie es mit Eglon getan hatten; er vernichtete es völlig und alle, die darin waren.
 
 ## Josua 10:38
 

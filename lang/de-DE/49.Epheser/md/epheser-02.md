@@ -2,7 +2,7 @@
 
 ## Epheser 2:1
 
-Und ihr wart geistlich leblos in euren Übertretungen und Sünden,
+Und ihr wart tot in euren Übertretungen und Sünden,
 
 ## Epheser 2:2
 
@@ -18,7 +18,7 @@ Doch Gott, der reich an Barmherzigkeit ist, wegen seiner großen Liebe zu uns,
 
 ## Epheser 2:5
 
-hat uns, selbst als wir geistlich leblos in unseren Übertretungen waren, mit Christus lebendig gemacht — aus Gnade seid ihr gerettet —
+hat uns, selbst als wir tot in unseren Übertretungen waren, mit Christus lebendig gemacht — aus Gnade seid ihr gerettet —
 
 ## Epheser 2:6
 

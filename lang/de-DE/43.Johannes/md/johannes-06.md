@@ -148,7 +148,7 @@ Sie sagten zu Ihm: „Herr, gib uns immer dieses Brot.“
 
 ## Johannes 6:35
 
-Jesus erklärte: „Ich bin das Brot des Lebens. Wer zu mir kommt und an Mich glaubt, wird niemals hungern, noch wird er jemals wieder dürsten.
+Jesus erklärte: „Ich bin das Brot des Lebens. Wer zu mir kommt, wird niemals hungern, und wer an Mich glaubt, wird niemals dürsten.
 
 ## Johannes 6:36
 

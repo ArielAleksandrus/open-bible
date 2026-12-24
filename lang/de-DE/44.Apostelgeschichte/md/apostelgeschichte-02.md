@@ -167,7 +167,7 @@ Denn David ist nicht in den Himmel aufgefahren, und doch sagte er,
 ## Apostelgeschichte 2:35
 
 > bis ich deine Feinde
-> unter deine Füße lege.“‘
+> zum Schemel deiner Füße mache.“‘
 
 ## Apostelgeschichte 2:36
 

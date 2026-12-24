@@ -223,4 +223,4 @@ So war Absalom geflohen und nach Geschur gegangen, und er war dort drei Jahre.
 ## 2. Samuel 13:39
 
 Und das Herz von König David sehnte sich danach, zu Absalom hinauszugehen;  
-und er war in Qual über den Tod seines Sohnes Amnon.
+denn er war über den Tod seines Sohnes Amnon getröstet.

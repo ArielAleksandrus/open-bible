@@ -78,7 +78,7 @@ aber er ging nicht hinab zu seinem Haus.
 
 ## 2. Samuel 11:14
 
-Am Morgen gab David einen Brief an Joab, den er mit Uria sandte.
+Am Morgen schrieb David einen Brief an Joab und sandte ihn mit Uria.
 
 ## 2. Samuel 11:15
 

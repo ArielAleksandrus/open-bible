@@ -54,9 +54,7 @@ Alle diese waren unter der Leitung ihres Vaters,
 ## 1 Chronik 25:7
 
 Ihre Zahl, die im Singen für den Herrn ausgebildet waren,  
-mit ihren Verwandten, alle, die geschickt waren, betrug
-
-> 288.
+mit ihren Verwandten, alle, die geschickt waren, betrug 288.
 
 ---
 

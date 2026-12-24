@@ -26,7 +26,7 @@ zum Lobpreis der Herrlichkeit seiner Gnade, die er uns in dem Geliebten geschenk
 
 ## Epheser 1:7
 
-In ihm haben wir die Erlösung durch sein Opfer, die Vergebung der Sünden, gemäß dem Reichtum seiner Gnade,
+In ihm haben wir die Erlösung durch sein Blut, die Vergebung der Sünden, gemäß dem Reichtum seiner Gnade,
 
 ## Epheser 1:8
 

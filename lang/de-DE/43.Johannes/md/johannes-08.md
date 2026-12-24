@@ -116,7 +116,7 @@ Sie verstanden nicht, dass Er zu ihnen vom Vater sprach.
 
 ## Johannes 8:28
 
-Da sagte Jesus: „Wenn der Vater den Menschensohn erhöht hat, dann werdet ihr wissen und verstehen, dass Ich es bin - und dass Ich nichts aus Mir selbst tue, sondern nur das spreche, was der Vater Mich gelehrt hat.
+Da sagte Jesus: „Wenn ihr den Menschensohn erhöht habt, dann werdet ihr wissen und verstehen, dass Ich es bin - und dass Ich nichts aus Mir selbst tue, sondern nur das spreche, was der Vater Mich gelehrt hat.
 
 ## Johannes 8:29
 

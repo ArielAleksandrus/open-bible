@@ -50,7 +50,7 @@ So sind wir nun, Brüder und Schwestern, nicht dem Fleisch verpflichtet, nach de
 
 ## Römer 8:13
 
-denn wenn ihr nach dem Fleisch lebt, werdet ihr sterben müssen; wenn ihr aber durch den Geist die Taten des Fleisches tötet, werdet ihr leben.
+denn wenn ihr nach dem Fleisch lebt, werdet ihr sterben müssen; wenn ihr aber durch den Geist die Taten des Leibes tötet, werdet ihr leben.
 
 ## Römer 8:14
 

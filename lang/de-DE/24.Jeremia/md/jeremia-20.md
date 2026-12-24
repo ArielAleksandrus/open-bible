@@ -44,7 +44,7 @@ Ich höre viele flüstern: „Schrecken von allen Seiten! Verklagt ihn! Lasst un
 
 ## Jeremia 20:11
 
-Aber der Herr ist mit mir wie ein mächtiger Krieger; deshalb werden meine Verfolger straucheln und nicht siegen. Sie werden große Schande erleiden, ihre Schmach wird nie vergessen werden.
+Aber der Herr ist mit mir wie ein mächtiger Krieger; deshalb werden meine Verfolger straucheln und nicht siegen. Sie werden große Schande erleiden, denn sie haben keinen Erfolg gehabt; ihre Schmach wird nie vergessen werden.
 
 ## Jeremia 20:12
 
@@ -56,7 +56,7 @@ Singt dem Herrn, lobt den Herrn! Denn er rettet das Leben der Bedürftigen aus d
 
 ## Jeremia 20:14
 
-Möge der Tag meiner Geburt vergessen sein! Möge der Tag, an dem meine Mutter mich gebar, nicht gefeiert werden!
+Verflucht sei der Tag meiner Geburt! Möge der Tag, an dem meine Mutter mich gebar, nicht gefeiert werden!
 
 ## Jeremia 20:15
 

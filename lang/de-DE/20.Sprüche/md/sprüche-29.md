@@ -54,7 +54,7 @@ Der Arme und der Tyrann haben dies gemeinsam: der Herr erleuchtet die Augen von 
 
 ## Sprüche 29:14
 
-Wenn ein König die Armen gerecht richtet, wird seine Herrschaft fest etabliert sein.
+Wenn ein König die Armen gerecht richtet, wird seine Herrschaft für immer fest etabliert sein.
 
 ---
 

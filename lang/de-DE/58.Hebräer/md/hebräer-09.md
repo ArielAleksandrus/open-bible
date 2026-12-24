@@ -58,7 +58,7 @@ Deshalb wurde auch der erste Bund nicht ohne Blut eingeweiht.
 Als Mose jedes Gebot des Gesetzes dem ganzen Volk verkündet hatte, nahm er das Blut von Kälbern und Böcken, mit Wasser, scharlachroter Wolle und Ysop, und besprengte die Schriftrolle und das ganze Volk.
 
 ## Hebräer 9:20
-Er erklärte: „Dies stellt das Blut des Bundes dar, den Gott euch zu halten geboten hat.“
+Er erklärte: „Dies ist das Blut des Bundes, den Gott euch zu halten geboten hat.“
 
 ## Hebräer 9:21
 In gleicher Weise besprengte er mit dem Blut sowohl das Zelt als auch alle Gefäße, die in seinen Zeremonien verwendet wurden.

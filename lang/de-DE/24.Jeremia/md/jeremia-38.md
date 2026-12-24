@@ -70,7 +70,7 @@ Wenn du dich jedoch entscheidest, dich nicht zu ergeben, hat der Herr mir Folgen
 "Alle deine Frauen und Kinder werden zu den Chaldäern hinausgeführt. Du selbst wirst ihren Händen nicht entkommen, sondern vom König von Babel gefangen genommen werden; und diese Stadt wird niedergebrannt."
 
 ## Jeremia 38:24
-Dann sagte Zedekia zu Jeremia: "Lass niemanden von diesem Gespräch wissen, sonst könntest du in Gefahr geraten.
+Dann sagte Zedekia zu Jeremia: "Lass niemanden von diesem Gespräch wissen, sonst wirst du sterben.
 
 ## Jeremia 38:25
 Wenn die Beamten hören, dass ich mit dir gesprochen habe und zu dir kommen und sagen: 'Erzähle uns, was du zum König gesagt hast und was der König zu dir gesagt hat; verheimliche es uns nicht, sonst töten wir dich,'

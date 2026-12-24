@@ -2,7 +2,7 @@
 
 ## 3. Mose 13:1
 
-Der Herr sprach zu Mose:
+Der Herr sprach zu Mose und Aaron:
 
 ## 3. Mose 13:2
 

@@ -58,7 +58,7 @@ Oder wenn er um ein Ei bittet, wird ihm einen Skorpion anbieten?
 
 ## Lukas 11:13
 
-Wenn also ihr, die ihr fehlerhaft seid, wisst, wie ihr euren Kindern gute Gaben geben könnt, wie viel mehr wird euer himmlischer Vater den Heiligen Geist denen geben, die ihn bitten!“
+Wenn also ihr, die ihr böse seid, wisst, wie ihr euren Kindern gute Gaben geben könnt, wie viel mehr wird euer himmlischer Vater den Heiligen Geist denen geben, die ihn bitten!“
 
 ---
 
@@ -88,7 +88,7 @@ Wenn ich die Dämonen durch Beelzebul austreibe, durch wen treiben eure Anhänge
 
 ## Lukas 11:20
 
-Wenn ich aber die Dämonen durch die Macht Gottes austreibe, dann ist das Reich Gottes über euch gekommen.
+Wenn ich aber die Dämonen durch den Finger Gottes austreibe, dann ist das Reich Gottes über euch gekommen.
 
 ## Lukas 11:21
 

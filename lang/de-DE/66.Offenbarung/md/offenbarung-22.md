@@ -58,7 +58,7 @@ Selig sind, die ihre Kleider waschen, damit sie ein Anrecht am Baum des Lebens h
 
 ## Offenbarung 22:15
 
-Draußen sind die, die Zauberei, Unzucht, Mord, Götzendienst betreiben und alle, die die Lüge lieben und tun.
+Draußen sind die Hunde und die, die Zauberei, Unzucht, Mord, Götzendienst betreiben und alle, die die Lüge lieben und tun.
 
 ## Offenbarung 22:16
 

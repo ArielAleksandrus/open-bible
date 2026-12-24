@@ -54,7 +54,7 @@ Jedoch waren die Felder und Dörfer um die Stadt Kaleb, dem Sohn Jephunnes, als 
 
 ## Josua 21:13
 
-So gaben sie die Stadt Hebron den Nachkommen Aarons. (eine Zufluchtsstadt für jemanden, der unabsichtlich jemanden getötet hatte), sie gaben den Nachkommen Aarons auch die Städte Libna,
+So gaben sie die Stadt Hebron den Nachkommen Aarons (eine Zufluchtsstadt für jemanden, der unabsichtlich jemanden getötet hatte); sie gaben den Nachkommen Aarons auch die Städte Libna,
 
 ## Josua 21:14
 

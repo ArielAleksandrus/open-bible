@@ -225,4 +225,4 @@ wird der Herr jenes Dieners an einem Tag kommen, an dem er es nicht erwartet, un
 
 ## Matthäus 24:51
 
-Er wird ihn hart bestrafen und ihm seinen Platz bei den Heuchlern zuweisen, wo es Weinen und Zähneknirschen geben wird.
+Er wird ihn in Stücke hauen und ihm seinen Platz bei den Heuchlern zuweisen, wo es Weinen und Zähneknirschen geben wird.

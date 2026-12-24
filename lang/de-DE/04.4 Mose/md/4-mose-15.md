@@ -162,4 +162,4 @@ Dann werdet ihr euch daran erinnern, alle meine Gebote zu befolgen und eurem Got
 
 ## Numeri 15:41
 
-Ich bin der Herr, euer Gott, der euch aus Ägypten befreit hat, um euer Gott zu sein.“
+Ich bin der Herr, euer Gott, der euch aus Ägypten befreit hat, um euer Gott zu sein. Ich bin der Herr, euer Gott.“

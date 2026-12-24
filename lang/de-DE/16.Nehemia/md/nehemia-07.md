@@ -228,7 +228,7 @@ die Linie von Ziha, Hasupha, Tabbaot,
 
 ## Nehemia 7:52
 
-> die Linie von Besai, Meunim und der Tempeldiener Nephusim,
+> die Linie von Besai, Meunim und Nephusim,
 
 ## Nehemia 7:53
 
@@ -258,7 +258,7 @@ die Nachkommen von Jaala, Darkon und Giddel,
 
 ## Nehemia 7:59
 
-die Nachkommen von Schefatja, Hattil, Pochereth-Hazzebaim und der Tempeldiener Amon.
+die Nachkommen von Schefatja, Hattil, Pochereth-Hazzebaim und Amon.
 
 ## Nehemia 7:60
 

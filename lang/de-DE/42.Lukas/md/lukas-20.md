@@ -64,7 +64,7 @@ So warfen sie ihn aus dem Weinberg hinaus und töteten ihn. Was wird dann der Be
 
 ## Lukas 20:16
 
-Er wird kommen und mit diesen Pächtern abrechnen und den Weinberg anderen geben.“ Als das Volk dies hörte, sagte es: „Das sei ferne!“
+Er wird kommen und diese Pächter töten und den Weinberg anderen geben.“ Als das Volk dies hörte, sagte es: „Das sei ferne!“
 
 ## Lukas 20:17
 

@@ -78,7 +78,7 @@ Ein erfülltes Verlangen ist süß für die Seele, aber Narren verabscheuen es, 
 
 ## Sprüche 13:20
 
-Wer mit Weisen umgeht, wird weise, denn ein Gefährte der Narren erleidet Schaden.
+Wer mit Weisen umgeht, wird weise, aber ein Gefährte der Narren erleidet Schaden.
 
 ## Sprüche 13:21
 

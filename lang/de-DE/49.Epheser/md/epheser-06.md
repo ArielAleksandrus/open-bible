@@ -34,7 +34,7 @@ Schließlich, seid stark im Herrn und in der Macht seiner Stärke.
 Zieht die volle Waffenrüstung Gottes an, damit ihr fest gegen die listigen Anschläge des Teufels stehen könnt.
 
 ## Epheser 6:12
-Denn unser Kampf richtet sich nicht gegen bloße menschliche Gegner, sondern gegen die Herrscher, gegen die Mächte, gegen die Gewalten dieser finsteren Welt und gegen die geistlichen Mächte des Bösen in den himmlischen Regionen.
+Denn unser Kampf richtet sich nicht gegen Fleisch und Blut, sondern gegen die Herrscher, gegen die Mächte, gegen die Gewalten dieser finsteren Welt und gegen die geistlichen Mächte des Bösen in den himmlischen Regionen.
 
 ## Epheser 6:13
 Deshalb ergreift die volle Waffenrüstung Gottes, damit ihr am bösen Tag widerstehen und, nachdem ihr alles getan habt, standhaft bleiben könnt.

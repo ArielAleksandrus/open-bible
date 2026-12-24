@@ -28,7 +28,7 @@ Flieht, kehrt um, wohnt in der Tiefe, ihr Bewohner von Dedan, denn ich bringe Un
 Wenn Winzer zu dir kämen, würden sie nicht eine Nachlese übrig lassen? Wenn Diebe bei Nacht kämen, würden sie nicht nur so viel stehlen, wie sie wollten?
 
 ## Jeremia 49:10
-Aber ich werde Esau entblößen; ich werde seine Verstecke aufdecken, sodass er sich nicht verbergen kann. Seine Nachkommen und seine Brüder sind vernichtet, und er ist nicht mehr.
+Aber ich werde Esau entblößen; ich werde seine Verstecke aufdecken, sodass er sich nicht verbergen kann. Seine Nachkommen, seine Brüder und seine Nachbarn sind vernichtet, und er ist nicht mehr.
 
 ## Jeremia 49:11
 Lass deine Waisen; ich werde sie am Leben erhalten. Auch deine Witwen können auf mich vertrauen.“

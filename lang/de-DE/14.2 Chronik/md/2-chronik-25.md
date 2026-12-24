@@ -112,7 +112,7 @@ Da entbrannte der Zorn des Herrn gegen Amazja, und er sandte einen Propheten zu 
 ## 2 Chronik 25:16
 
 Während er zu ihm sprach, sagte der König:  
-„Wer hat dich zum königlichen Ratgeber ernannt? Hör auf zu sprechen! Oder du wirst niedergeschlagen!“  
+„Wer hat dich zum königlichen Ratgeber ernannt? Hör auf zu sprechen! Warum solltest du erschlagen werden?“  
 Da hörte der Prophet auf und sagte:  
 „Ich weiß, dass Gott beschlossen hat, dich zu vernichten, weil du dies getan hast und nicht auf meinen Rat gehört hast.“
 

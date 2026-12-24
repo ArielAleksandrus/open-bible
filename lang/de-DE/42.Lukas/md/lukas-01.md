@@ -114,7 +114,7 @@ Im sechsten Monat wurde der Engel Gabriel von Gott in eine Stadt in Galiläa nam
 
 ## Lukas 1:27
 
-zu einer jungen Frau, die einem Mann namens Joseph verlobt war, aus dem Haus David. Der Name der jungen Frau war Maria.
+zu einer Jungfrau, die einem Mann namens Joseph verlobt war, aus dem Haus David. Der Name der Jungfrau war Maria.
 
 ## Lukas 1:28
 
@@ -293,7 +293,7 @@ Und Zacharias, sein Vater, wurde mit dem Heiligen Geist erfüllt und weissagte:
 
 ## Lukas 1:69
 
-> Er hat uns einen mächtigen Retter erweckt
+> Er hat uns ein Horn des Heils aufgerichtet
 > im Haus seines Knechtes David,
 
 ## Lukas 1:70

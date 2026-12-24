@@ -84,7 +84,7 @@ Aber einige von ihnen, Männer aus Zypern und Kyrene, gingen nach Antiochia und 
 
 ## Apostelgeschichte 11:21
 
-Die Führung des Herrn war mit ihnen, und eine große Anzahl von Menschen glaubte und wandte sich dem Herrn zu.
+Die Hand des Herrn war mit ihnen, und eine große Anzahl von Menschen glaubte und wandte sich dem Herrn zu.
 
 ## Apostelgeschichte 11:22
 

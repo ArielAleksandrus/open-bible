@@ -34,7 +34,7 @@ Die Nahrung, die du isst, soll abgewogen werden, zwanzig Schekel am Tag; du soll
 Das Wasser, das du trinkst, soll ein Sechstel eines Hin nach Maß sein; du sollst es zu festgesetzten Zeiten trinken.
 
 ## Hesekiel 4:12
-Du sollst es als Gerstenkuchen essen, gebacken vor ihren Augen über einem ungewöhnlichen Brennstoff.“
+Du sollst es als Gerstenkuchen essen, gebacken vor ihren Augen über getrocknetem Menschendung.“
 
 ## Hesekiel 4:13
 Der Herr sprach: „Auf diese Weise werden die Söhne Israels ihr Brot unrein unter den Nationen essen, wohin ich sie zerstreuen werde.“

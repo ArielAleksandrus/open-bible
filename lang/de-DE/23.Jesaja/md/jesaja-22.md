@@ -50,7 +50,7 @@ An jenem Tag rief der Herr, der Gott der Heerscharen, euch zum Weinen, Klagen, R
 
 ## Jesaja 22:13
 
-Aber stattdessen gibt es Freude und Jubel, Schlachten von Rindern und Töten von Schafen, Essen von Fleisch und Trinken von Wein: „Lasst uns essen und trinken, denn morgen könnten wir sterben.“
+Aber stattdessen gibt es Freude und Jubel, Schlachten von Rindern und Töten von Schafen, Essen von Fleisch und Trinken von Wein: „Lasst uns essen und trinken, denn morgen sterben wir.“
 
 ## Jesaja 22:14
 

@@ -43,7 +43,7 @@ Lasst euch nicht von vielfältigen und fremden Lehren verführen; es ist gut, da
 
 ## Hebräer 13:10
 
-Wir haben einen heiligen Ort, von dem diejenigen, die dem Zelt dienen, nicht essen dürfen.
+Wir haben einen Altar, von dem diejenigen, die dem Zelt dienen, nicht essen dürfen.
 
 ## Hebräer 13:11
 
@@ -71,7 +71,7 @@ Vergesst nicht, Gutes zu tun und mit anderen zu teilen, denn solche Opfer gefall
 
 ## Hebräer 13:17
 
-Habt Vertrauen zu euren Führern und ordnet euch ihrer Autorität unter, denn sie wachen über eure Seelen als solche, die Rechenschaft geben müssen. Lasst sie dies mit Freude tun und nicht mit Seufzen, denn das wäre für euch nicht von Vorteil.
+Gehorcht euren Führern und ordnet euch ihrer Autorität unter, denn sie wachen über eure Seelen als solche, die Rechenschaft geben müssen. Lasst sie dies mit Freude tun und nicht mit Seufzen, denn das wäre für euch nicht von Vorteil.
 
 ## Hebräer 13:18
 

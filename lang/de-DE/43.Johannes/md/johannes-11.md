@@ -108,7 +108,7 @@ Jesus sagte zu ihr: „Ich bin die Auferstehung und das Leben. Wer an mich glaub
 
 ## Johannes 11:26
 
-und wer lebt und an mich glaubt, wird niemals wirklich sterben. Glaubst du das?“
+und wer lebt und an mich glaubt, wird niemals sterben. Glaubst du das?“
 
 ## Johannes 11:27
 
@@ -218,7 +218,7 @@ Ihr versteht nicht, dass es besser für euch ist, dass ein Mann für das Volk st
 
 ## Johannes 11:51
 
-Dies sagte er nicht von sich aus, sondern als Hohepriester hatte er in jenem Jahr bereits prophezeit, dass Jesus für die jüdische Nation sterben würde,
+Dies sagte er nicht von sich aus, sondern als Hohepriester in jenem Jahr prophezeite er, dass Jesus für die jüdische Nation sterben würde,
 
 ## Johannes 11:52
 

@@ -86,4 +86,4 @@ Sie zerstörten alle Städte um Gerar, denn der Schrecken des Herrn war über si
 
 ## 2 Chronik 14:15
 
-Sie erschlugen auch die Besitzer von Vieh tödlich, und sie führten große Mengen an Schafen und Kamelen weg. Dann kehrten sie nach Jerusalem zurück.
+Sie zerschlugen auch die Zelte der Besitzer von Vieh, und sie führten große Mengen an Schafen und Kamelen weg. Dann kehrten sie nach Jerusalem zurück.

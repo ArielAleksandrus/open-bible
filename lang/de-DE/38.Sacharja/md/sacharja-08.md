@@ -40,7 +40,7 @@ Doch jetzt werde ich den Überrest dieses Volkes anders behandeln als in der Ver
 So wie ihr ein Fluch unter den Nationen gewesen seid, Haus Juda und Haus Israel, so werde ich euch retten, und ihr werdet ein Segen sein. Fürchtet euch nicht, sondern seid stark.“
 
 ## Sacharja 8:14
-So spricht der Herr der Heerscharen: „So wie ich beschlossen hatte, Unheil über euch zu bringen, als eure Vorfahren mich erzürnten“, spricht der Herr der Heerscharen,
+So spricht der Herr der Heerscharen: „So wie ich beschlossen hatte, Unheil über euch zu bringen, als eure Vorfahren mich erzürnten, und es nicht bereute“, spricht der Herr der Heerscharen,
 
 ## Sacharja 8:15
 „so habe ich beschlossen, wieder Gutes zu tun an Jerusalem und am Haus Juda. Fürchtet euch nicht.

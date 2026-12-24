@@ -50,7 +50,7 @@ Gepriesen sei der Herr, dein Gott, der Gefallen an dir hatte, dich auf seinen Th
 
 ## 2 Chronik 9:9
 
-Dann gab sie dem König hundertzwanzig Talente Gold und eine sehr große Menge Gewürze und Edelsteine. Nie wieder kamen solche Gewürze herein, wie die, die die Königin von Saba dem König Salomo gab.
+Dann gab sie dem König hundertzwanzig Talente Gold und eine sehr große Menge Gewürze und Edelsteine. Nie zuvor hatte es solche Gewürze gegeben wie die, die die Königin von Saba dem König Salomo gab.
 
 ---
 

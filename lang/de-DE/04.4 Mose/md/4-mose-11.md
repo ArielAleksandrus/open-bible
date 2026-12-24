@@ -76,7 +76,7 @@ Da ging Mose hinaus und sagte dem Volk, was der Herr gesagt hatte. Er versammelt
 Dann kam der Herr in der Wolke herab und sprach zu ihm, und nahm etwas von dem Geist, der auf ihm war, und legte es auf die siebzig Ältesten. Als der Geist auf ihnen ruhte, weissagten sie, aber taten es nicht wieder.
 
 ## Numeri 11:26
-Jedoch waren zwei Männer im Lager geblieben; der eine hieß Eldad und der andere Medad. Der Geist ruhte auch auf ihnen, und sie weissagten im Lager.
+Jedoch waren zwei Männer im Lager geblieben; der eine hieß Eldad und der andere Medad. Der Geist ruhte auch auf ihnen. Sie waren unter den Aufgeschriebenen, waren aber nicht zum Zelt hinausgegangen, und sie weissagten im Lager.
 
 ## Numeri 11:27
 Ein junger Mann eilte zu Mose und informierte ihn: „Eldad und Medad weissagen im Lager.“

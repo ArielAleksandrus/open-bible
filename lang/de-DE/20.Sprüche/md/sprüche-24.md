@@ -72,7 +72,7 @@ Freue dich nicht, wenn dein Feind fällt, und lass dein Herz nicht frohlocken, w
 
 ## Sprüche 24:18
 
-damit der Herr es nicht sieht und seine Aufmerksamkeit von ihm abwendet.
+damit der Herr es nicht sieht und missbilligt und seinen Zorn von ihm abwendet.
 
 ## Sprüche 24:19
 

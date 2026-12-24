@@ -1,7 +1,7 @@
 # Kolosser Kapitel 1
 
 ## Kolosser 1:1
-Paulus, ein Bote von Christus Jesus durch Gottes Willen, zusammen mit Timotheus, unserem Bruder,
+Paulus, ein Apostel von Christus Jesus durch Gottes Willen, zusammen mit Timotheus, unserem Bruder,
 
 ## Kolosser 1:2
 an die heiligen und treuen Brüder und Schwestern in Christus in Kolossä: Gnade und Frieden sei mit euch von Gott, unserem Vater.
@@ -40,16 +40,16 @@ dem Vater dankend, der euch befähigt hat, Anteil am Erbe der Heiligen im Reich 
 Denn er hat uns aus der Herrschaft der Finsternis gerettet und uns in das Reich des Sohnes versetzt, den er liebt,
 
 ## Kolosser 1:14
-in dem wir Erlösung und Vergebung haben.
+in dem wir die Erlösung haben, die Vergebung der Sünden.
 
 ## Kolosser 1:15
-Der Sohn spiegelt den unsichtbaren Gott wider, der Erstgeborene über die ganze Schöpfung.
+Der Sohn ist das Bild des unsichtbaren Gottes, der Erstgeborene über die ganze Schöpfung.
 
 ## Kolosser 1:16
 Denn in ihm wurde alles geschaffen: Dinge im Himmel und auf Erden, Sichtbares und Unsichtbares, seien es Throne oder Herrschaften oder Mächte oder Gewalten; alles ist durch ihn und für ihn geschaffen.
 
 ## Kolosser 1:17
-Er existierte vor allem, und durch ihn wird alles zusammengehalten.
+Er ist vor allem, und durch ihn wird alles zusammengehalten.
 
 ## Kolosser 1:18
 Und er ist das Haupt des Leibes, der Gemeinde; er ist der Anfang und der Erstgeborene aus den Toten, damit er in allem die Oberhand hat.

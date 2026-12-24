@@ -2,7 +2,7 @@
 
 ## Amos 3:1
 
-Hört dieses Wort, das der Herr gegen euch gesprochen hat, o Volk Israel, gegen die ganze Familie, die Er aus dem Land Ägypten heraufgeführt hat:
+Hört dieses Wort, das der Herr gegen euch gesprochen hat, o Volk Israel, gegen die ganze Familie, die ich aus dem Land Ägypten heraufgeführt habe:
 
 ## Amos 3:2
 

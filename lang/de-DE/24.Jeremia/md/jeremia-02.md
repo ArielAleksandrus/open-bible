@@ -58,7 +58,7 @@ Warum gehst du jetzt nach Ägypten, um die Wasser des Nils zu trinken? Und warum
 Deine Bosheit wird dich zurechtweisen, und dein Abfall wird dich tadeln. Bedenke und erkenne, wie böse und bitter es für dich ist, den Herrn, deinen Gott, zu verlassen und keine Ehrfurcht vor mir zu haben“, spricht der Herr, der Gott der Heerscharen.
 
 ## Jeremia 2:20
-„Vor langer Zeit hast du dein Joch zerbrochen und deine Fesseln zerrissen; du sagtest: ‚Ich will dir nicht dienen!‘ Wahrlich, auf jedem hohen Hügel und unter jedem grünen Baum legtest du dich nieder wie eine Untreue.
+„Vor langer Zeit hast du dein Joch zerbrochen und deine Fesseln zerrissen; du sagtest: ‚Ich will dir nicht dienen!‘ Wahrlich, auf jedem hohen Hügel und unter jedem grünen Baum legtest du dich nieder wie eine Prostituierte.
 
 ## Jeremia 2:21
 Ich hatte dich gepflanzt wie einen edlen Weinstock, einen völlig treuen Samen. Wie konntest du dich dann gegen mich wenden und zu einem verdorbenen, wilden Weinstock werden?

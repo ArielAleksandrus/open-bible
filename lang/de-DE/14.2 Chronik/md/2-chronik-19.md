@@ -9,7 +9,7 @@ Joschafat, der König von Juda, kam sicher wieder in sein Haus in Jerusalem zur�
 ## 2 Chronik 19:2
 
 Und Jehu, der Sohn Hananis, der Seher, ging hinaus, um ihn zu treffen, und sagte zu König Joschafat:  
-„Solltest du den Gottlosen helfen und die lieben, die den Herrn hassen, und so Zorn auf dich vom Herrn bringen?
+„Solltest du den Gottlosen helfen und die lieben, die den Herrn hassen? Deshalb ist Zorn vom Herrn über dich gekommen.
 
 ---
 

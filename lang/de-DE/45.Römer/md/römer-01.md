@@ -2,7 +2,7 @@
 
 ## Römer 1:1
 
-Paulus, ein ergebener Nachfolger von Christus Jesus, berufen als Apostel, bestimmt für das Evangelium Gottes—
+Paulus, ein Knecht von Christus Jesus, berufen als Apostel, bestimmt für das Evangelium Gottes—
 
 ## Römer 1:2
 

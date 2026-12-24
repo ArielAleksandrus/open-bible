@@ -30,7 +30,7 @@ Mose legte die Stäbe vor den Herrn im Zelt des Zeugnisses.
 
 ## Numeri 17:8
 
-Am folgenden Tag betrat Mose das Zelt und sah, dass Aarons Stab, der den Stamm Levi repräsentierte, gesprossen, geblüht und Mandeln hervorgebracht hatte.
+Am folgenden Tag betrat Mose das Zelt und sah, dass Aarons Stab, der den Stamm Levi repräsentierte, gesprossen, Knospen getrieben, geblüht und Mandeln hervorgebracht hatte.
 
 ## Numeri 17:9
 

@@ -10,7 +10,7 @@ Wenn der Schuldige eine Prügelstrafe verdient, soll der Richter ihn hinlegen la
 Der Richter darf nicht mehr als vierzig Hiebe auferlegen, damit dein Mit-Israelit in deinen Augen nicht verächtlich wird, indem er übermäßig geschlagen wird.
 
 ## 5. Mose 25:4
-Verhindere nicht, dass ein Ochse frisst, während er das Korn drischt.
+Du sollst dem Ochsen nicht das Maul verbinden, während er das Korn drischt.
 
 ## 5. Mose 25:5
 Wenn Brüder zusammenleben und einer von ihnen stirbt ohne einen Sohn, darf die Witwe nicht außerhalb der Familie heiraten. Der Bruder ihres verstorbenen Mannes soll sie heiraten und die Schwagerpflicht ihr gegenüber erfüllen.
@@ -34,7 +34,7 @@ Seine Familie soll in Israel als Das Haus des Entsandalten bekannt sein.
 Wenn zwei Männer kämpfen und die Frau des einen eingreift, um ihren Mann vor seinem Angreifer zu retten, und sie greift nach seinen Schamteilen,
 
 ## 5. Mose 25:12
-sollst du angemessene Maßnahmen ergreifen. Zeige keine Nachsicht.
+sollst du ihr die Hand abhauen. Zeige keine Nachsicht.
 
 ## 5. Mose 25:13
 Habe keine unterschiedlichen Gewichte in deiner Tasche—ein schweres, ein leichtes.

@@ -54,7 +54,7 @@ Da sagte Jesaja: „Höre nun, Haus David! Ist es euch nicht genug, die Geduld d
 
 ## Jesaja 7:14
 
-Darum wird der Herr selbst euch ein Zeichen geben: Siehe, die junge Jungfrau wird empfangen und einen Sohn gebären und wird seinen Namen Immanuel nennen.
+Darum wird der Herr selbst euch ein Zeichen geben: Siehe, die Jungfrau wird empfangen und einen Sohn gebären und wird seinen Namen Immanuel nennen.
 
 ## Jesaja 7:15
 

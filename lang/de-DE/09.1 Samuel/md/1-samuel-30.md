@@ -145,7 +145,7 @@ sie sollen gleichermaßen teilen.“
 
 ## 1. Samuel 30:25
 
-Von diesem Tag an wurde es als Satzung und Verordnung für Israel festgelegt.
+Von diesem Tag an wurde es als Satzung und Verordnung für Israel festgelegt, bis zum heutigen Tag.
 
 ---
 

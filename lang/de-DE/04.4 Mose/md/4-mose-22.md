@@ -25,7 +25,7 @@ Die Ältesten von Moab und Midian machten sich auf den Weg und nahmen das Entgel
 Bileam sagte zu ihnen: „Bleibt hier über Nacht, und ich werde euch die Antwort bringen, die der Herr mir gibt.“ So blieben die moabitischen Führer bei ihm.
 
 ## Numeri 22:9
-Der Herr näherte sich Bileam und fragte: „Wer sind diese Männer bei dir?“
+Gott näherte sich Bileam und fragte: „Wer sind diese Männer bei dir?“
 
 ## Numeri 22:10
 Bileam antwortete Gott: „Balak, der Sohn Zippors, der König von Moab, hat mir diese Botschaft gesandt:
@@ -97,7 +97,7 @@ Da ließ der Herr Bileam klar sehen, und er erkannte den Engel des Herrn auf dem
 Der Engel des Herrn fragte ihn: „Warum hast du deinen Esel diese drei Mal geschlagen? Ich bin gekommen, um dir zu widerstehen, weil dein Weg ein unbesonnener vor mir ist.
 
 ## Numeri 22:33
-Der Esel hat mich gesehen und ist diese drei Mal von mir abgewichen. Wenn er nicht abgewichen wäre, hätte ich jetzt dein Leben genommen, aber ich hätte es verschont.“
+Der Esel hat mich gesehen und ist diese drei Mal von mir abgewichen. Wenn er nicht abgewichen wäre, hätte ich jetzt dein Leben genommen, aber ich hätte den Esel verschont.“
 
 ## Numeri 22:34
 Bileam sagte zum Engel des Herrn: „Ich habe gesündigt. Ich habe nicht erkannt, dass du auf dem Weg standest, um mir zu widerstehen. Wenn du unzufrieden bist, werde ich zurückgehen.“

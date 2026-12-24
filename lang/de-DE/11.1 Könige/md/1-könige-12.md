@@ -137,7 +137,7 @@ um gegen das Haus Israel zu kämpfen, um das Königreich zu Rehabeam, dem Sohn S
 
 ## 1 Könige 12:22
 
-Doch das Wort des Herrn kam zu Schemaja, dem Mann Gottes, und sagte:
+Doch das Wort Gottes kam zu Schemaja, dem Mann Gottes, und sagte:
 
 ## 1 Könige 12:23
 

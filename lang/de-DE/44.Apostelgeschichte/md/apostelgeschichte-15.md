@@ -67,9 +67,9 @@ Die Botschaft der Propheten stimmt damit überein, wie geschrieben steht:
 ## Apostelgeschichte 15:16
 
 > ‚Danach werde ich zurückkehren
-> und das gefallene Haus Davids wieder aufbauen.
-> Ich werde seine Ruinen wieder aufbauen,
-> und ich werde es wieder aufrichten,
+> und die gefallene Hütte Davids wieder aufbauen.
+> Ich werde ihre Ruinen wieder aufbauen,
+> und ich werde sie wieder aufrichten,
 
 ## Apostelgeschichte 15:17
 

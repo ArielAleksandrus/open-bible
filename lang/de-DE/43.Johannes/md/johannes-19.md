@@ -60,7 +60,7 @@ Es war der Rüsttag des Passahfestes, etwa die sechste Stunde. Er sagte zu den J
 
 ## Johannes 19:15
 
-Sie schrien: „Weg mit ihm! Kreuzige ihn!“ Pilatus fragte: „Soll ich euren König kreuzigen?“ Die obersten Priester antworteten: „Wir haben keinen König außer dem Cäsar.“
+Sie schrien: „Weg mit ihm! Weg mit ihm! Kreuzige ihn!“ Pilatus fragte: „Soll ich euren König kreuzigen?“ Die obersten Priester antworteten: „Wir haben keinen König außer dem Cäsar.“
 
 ---
 

@@ -63,7 +63,7 @@ und sie waren mit Zedernbalken an das Haus angebunden.
 
 ## 1 Könige 6:11
 
-Dann kam der Herr zu Salomo und sprach:
+Dann kam das Wort des Herrn zu Salomo und sprach:
 
 ## 1 Könige 6:12
 

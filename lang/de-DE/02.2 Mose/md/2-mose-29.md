@@ -67,7 +67,7 @@ Nimm etwas von dem Blut vom Altar und etwas von dem Salböl und sprenge es auf A
 „Nimm von diesem Widder das Fett, den Fettschwanz, das Fett, das die Eingeweide bedeckt, den langen Lappen der Leber, die beiden Nieren mit dem Fett daran und den rechten Oberschenkel. (Dies ist der Widder der Einsetzung.)
 
 ## 2. Mose 29:23
-Nimm aus dem Korb des ungesäuerten Brotes einen Laib, einen Kuchen aus Brot, der mit Öl vermischt ist, und eine Waffel.
+Nimm aus dem Korb des ungesäuerten Brotes, der vor dem Herrn steht, einen Laib, einen Kuchen aus Brot, der mit Öl vermischt ist, und eine Waffel.
 
 ## 2. Mose 29:24
 Lege all dies in die Hände von Aaron und seinen Söhnen und schwinge es als ein Schwingopfer vor dem Herrn.

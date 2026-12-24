@@ -68,7 +68,7 @@ Aus Iddos, Secharja; aus Ginnethons, Meschullam;
 
 ## Nehemia 12:17
 
-Aus Abijas, Sichri; aus Moadjas, Piltai, aus dem Land Minjamin;
+Aus Abijas, Sichri; aus Minjamins und Moadjas, Piltai;
 
 ## Nehemia 12:18
 
