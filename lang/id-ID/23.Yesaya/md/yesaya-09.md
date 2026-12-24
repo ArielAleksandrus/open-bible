@@ -6,7 +6,7 @@ Namun, tidak akan ada lagi kesuraman bagi mereka yang berada dalam kesesakan. Pa
 
 ## Yesaya 9:2
 
-Orang-orang yang berjalan dalam kegelapan telah melihat terang yang besar; atas mereka yang tinggal di tanah yang sangat gelap, terang telah bersinar.
+Orang-orang yang berjalan dalam kegelapan telah melihat terang yang besar; atas mereka yang tinggal di tanah bayang-bayang maut, terang telah bersinar.
 
 ## Yesaya 9:3
 

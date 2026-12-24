@@ -53,7 +53,7 @@ Maka Tuhan berfirman kepada Manasye dan rakyatnya, tetapi mereka tidak mengindah
 
 ## 2 Tawarikh 33:11
 
-Akibatnya, Tuhan mengizinkan para panglima tentara raja Asyur datang melawan mereka,  
+Akibatnya, Tuhan mendatangkan para panglima tentara raja Asyur melawan mereka,  
 dan mereka menangkap Manasye dengan kait, mengikatnya dengan rantai tembaga, dan membawanya ke Babel.
 
 ## 2 Tawarikh 33:12

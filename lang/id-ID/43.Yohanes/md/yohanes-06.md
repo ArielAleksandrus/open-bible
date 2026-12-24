@@ -148,7 +148,7 @@ Mereka berkata kepada-Nya, "Tuhan, berikanlah kami roti ini selalu."
 
 ## Yohanes 6:35
 
-Yesus menyatakan, "Akulah roti hidup. Barang siapa datang kepada-Ku dan percaya kepada-Ku, tidak akan pernah lapar, dan mereka tidak akan haus lagi.
+Yesus menyatakan, "Akulah roti hidup. Barang siapa datang kepada-Ku tidak akan pernah lapar, dan barang siapa percaya kepada-Ku tidak akan pernah haus.
 
 ## Yohanes 6:36
 

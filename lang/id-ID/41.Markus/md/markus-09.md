@@ -211,7 +211,7 @@ di mana
 
 ## Markus 9:49
 
-Karena setiap orang akan dimurnikan dengan api.
+Karena setiap orang akan digarami dengan api.
 
 ## Markus 9:50
 

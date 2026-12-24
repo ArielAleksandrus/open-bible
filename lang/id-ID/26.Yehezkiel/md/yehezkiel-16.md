@@ -6,7 +6,7 @@ Sebuah pesan dari Tuhan datang kepadaku:
 
 ## Yehezkiel 16:2
 
-"Hai manusia, beritahukan kepada Yerusalem tentang perbuatannya yang keji.
+"Hai anak manusia, beritahukan kepada Yerusalem tentang perbuatannya yang keji.
 
 ## Yehezkiel 16:3
 

@@ -28,7 +28,7 @@ Di dalam benteng Susan, orang Yahudi membunuh dan menghancurkan lima ratus orang
 
 ## Ester 9:7
 
-Parsyandata, Dalfon, Aspata,
+Mereka membunuh Parsyandata, Dalfon, Aspata,
 
 ## Ester 9:8
 

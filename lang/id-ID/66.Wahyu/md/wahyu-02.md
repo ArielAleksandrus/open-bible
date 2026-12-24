@@ -90,7 +90,7 @@ Lihatlah, Aku akan melemparkannya ke atas ranjang penderitaan, dan mereka yang b
 
 ## Wahyu 2:23
 
-Aku akan menjatuhkan hukuman atas anak-anaknya. Maka semua jemaat akan tahu bahwa Akulah Dia yang menyelidiki hati dan pikiran, dan Aku akan membalas masing-masing dari kamu menurut perbuatanmu.
+Aku akan memukul mati anak-anaknya. Maka semua jemaat akan tahu bahwa Akulah Dia yang menyelidiki hati dan pikiran, dan Aku akan membalas masing-masing dari kamu menurut perbuatanmu.
 
 ## Wahyu 2:24
 

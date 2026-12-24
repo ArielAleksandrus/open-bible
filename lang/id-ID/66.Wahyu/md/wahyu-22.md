@@ -58,7 +58,7 @@ Berbahagialah mereka yang mencuci jubah mereka, sehingga mereka berhak atas poho
 
 ## Wahyu 22:15
 
-Di luar adalah mereka yang melakukan sihir, percabulan, pembunuhan, penyembahan berhala, dan semua yang mencintai dan mempraktikkan kebohongan.
+Di luar adalah anjing-anjing dan mereka yang melakukan sihir, percabulan, pembunuhan, penyembahan berhala, dan semua yang mencintai dan mempraktikkan kebohongan.
 
 ## Wahyu 22:16
 

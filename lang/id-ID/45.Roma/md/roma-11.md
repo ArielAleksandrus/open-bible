@@ -138,7 +138,7 @@ demikian juga mereka sekarang telah menjadi tidak taat supaya mereka juga sekara
 
 ## Roma 11:32
 
-Karena Tuhan telah mengizinkan setiap orang untuk tidak taat supaya Dia dapat memberikan belas kasihan kepada mereka semua.
+Karena Tuhan telah mengurung semua orang dalam ketidaktaatan supaya Dia dapat memberikan belas kasihan kepada mereka semua.
 
 ## Roma 11:33
 

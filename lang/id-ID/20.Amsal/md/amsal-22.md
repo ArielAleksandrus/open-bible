@@ -92,7 +92,7 @@ Jangan mengeksploitasi orang miskin karena mereka miskin, atau menghancurkan ora
 
 ## Amsal 22:23
 
-karena Tuhan akan membela perkara mereka dan akan menegakkan keadilan.
+karena Tuhan akan membela perkara mereka dan akan merampas mereka yang merampas orang-orang itu.
 
 ---
 

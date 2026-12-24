@@ -54,7 +54,7 @@ Kemudian Yesaya berkata, “Dengarlah sekarang, hai keluarga Daud! Apakah tidak 
 
 ## Yesaya 7:14
 
-Oleh karena itu, Tuhan sendiri akan memberikan tanda kepadamu: Lihatlah, seorang perawan muda akan mengandung dan melahirkan seorang anak laki-laki, dan akan menamakan dia Imanuel.
+Oleh karena itu, Tuhan sendiri akan memberikan tanda kepadamu: Lihatlah, seorang perawan akan mengandung dan melahirkan seorang anak laki-laki, dan akan menamakan dia Imanuel.
 
 ## Yesaya 7:15
 

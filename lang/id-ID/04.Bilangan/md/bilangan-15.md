@@ -162,4 +162,4 @@ Kemudian kamu akan mengingat untuk menaati semua perintah-Ku dan akan didedikasi
 
 ## Bilangan 15:41
 
-Akulah TUHAN, Tuhanmu, yang membebaskanmu dari Mesir untuk menjadi Tuhanmu."
+Akulah TUHAN, Tuhanmu, yang membebaskanmu dari Mesir untuk menjadi Tuhanmu. Akulah TUHAN, Tuhanmu."

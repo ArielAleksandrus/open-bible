@@ -15,7 +15,7 @@ Salomo tetap berpegang pada mereka dalam cinta.
 ## 1 Raja-Raja 11:3
 
 Ia mempunyai tujuh ratus istri dari keturunan raja, dan tiga ratus gundik,  
-dan istrinya mempengaruhi hatinya.
+dan istrinya menyesatkan hatinya.
 
 ## 1 Raja-Raja 11:4
 
@@ -31,7 +31,7 @@ dan Milkom, berhala orang Amon.
 
 ## 1 Raja-Raja 11:6
 
-Salomo bertindak dengan cara yang tidak menyenangkan Tuhan,  
+Salomo melakukan apa yang jahat di mata Tuhan,  
 dan tidak sepenuhnya mengikuti Tuhan,  
 seperti yang dilakukan ayahnya Daud.
 

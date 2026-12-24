@@ -50,7 +50,7 @@ Oleh karena itu bernubuatlah dan katakan kepada mereka: 'Inilah yang dikatakan T
 
 ## Yehezkiel 37:13
 
-Kemudian kamu akan mengenali bahwa Akulah Tuhan, ketika Aku membuka kubur-kuburmu dan membawamu keluar dari sana.
+Kemudian kamu, umat-Ku, akan mengenali bahwa Akulah Tuhan, ketika Aku membuka kubur-kuburmu dan membawamu keluar dari sana.
 
 ## Yehezkiel 37:14
 

@@ -37,7 +37,7 @@ dan suaminya mendengarnya dan tetap diam, maka semua nazarnya akan berlaku.
 Tetapi jika suaminya membatalkannya ketika ia mendengarnya, maka itu tidak mengikat. Tuhan akan membebaskannya.
 
 ## Bilangan 30:13
-Suaminya dapat mengesahkan atau membatalkan setiap nazar atau sumpah yang dibuatnya.
+Suaminya dapat mengesahkan atau membatalkan setiap nazar atau sumpah yang dibuatnya untuk menyangkal diri.
 
 ## Bilangan 30:14
 Jika ia tetap diam hari demi hari, ia mengesahkan semua nazar dan janjinya. Ia telah mengesahkannya, karena ia tidak berkata apa-apa kepada perempuan itu pada hari ia mendengarnya.

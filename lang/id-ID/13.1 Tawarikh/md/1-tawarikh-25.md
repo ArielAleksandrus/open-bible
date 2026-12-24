@@ -54,9 +54,7 @@ Semua ini berada di bawah bimbingan ayah mereka
 ## 1 Tawarikh 25:7
 
 Jumlah mereka yang terlatih dalam bernyanyi kepada Tuhan,  
-dengan saudara-saudara mereka, semua yang terampil, adalah
-
-> 288.
+dengan saudara-saudara mereka, semua yang terampil, adalah 288.
 
 ---
 

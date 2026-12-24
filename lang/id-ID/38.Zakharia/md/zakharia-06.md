@@ -46,7 +46,7 @@ Buatlah sebuah mahkota dari perak dan emas, dan letakkan di atas kepala Yosua an
 
 ## Zakharia 6:12
 
-Katakan kepadanya, ‘Inilah yang dikatakan oleh Tuhan semesta alam: “Lihatlah, orang yang namanya adalah Tunas, karena dia akan bertunas dari tempatnya dan membangun bait Tuhan.
+Katakan kepadanya, ‘Inilah yang dikatakan oleh Tuhan semesta alam: “Lihatlah, orang yang namanya adalah Tunas, dan dia akan bertunas dari tempatnya dan membangun bait Tuhan.
 
 ## Zakharia 6:13
 

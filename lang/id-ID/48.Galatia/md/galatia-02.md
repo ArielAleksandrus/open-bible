@@ -42,7 +42,7 @@ Mereka hanya meminta kami untuk mengingat orang miskin, yang sangat ingin aku la
 
 ## Galatia 2:11
 
-Namun, ketika Kefas datang ke Antiokhia, aku berbicara kepadanya secara terbuka, karena dia jelas salah.
+Namun, ketika Kefas datang ke Antiokhia, aku menentangnya berhadapan muka, karena dia jelas salah.
 
 ## Galatia 2:12
 

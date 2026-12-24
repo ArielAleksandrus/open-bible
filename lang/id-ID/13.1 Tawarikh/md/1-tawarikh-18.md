@@ -68,7 +68,7 @@ Daud mengambil banyak sekali perunggu,
 
 ## 1 Tawarikh 18:9
 
-Setelah mendengar kemenangan Daud atas seluruh tentara Hadadezer raja Zoba,
+Ketika Tou raja Hamat mendengar kemenangan Daud atas seluruh tentara Hadadezer raja Zoba,
 
 ---
 

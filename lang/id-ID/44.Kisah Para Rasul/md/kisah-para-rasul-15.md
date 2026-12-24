@@ -67,7 +67,7 @@ Pesan para nabi sejalan dengan ini, seperti yang tertulis:
 ## Kisah Para Rasul 15:16
 
 > ‘Setelah ini, Aku akan kembali
-> dan memulihkan rumah Daud yang telah jatuh.
+> dan memulihkan pondok Daud yang telah jatuh.
 > Aku akan membangun kembali reruntuhannya,
 > dan Aku akan mendirikannya kembali,
 

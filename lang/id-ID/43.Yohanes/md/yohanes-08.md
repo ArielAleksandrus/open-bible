@@ -116,7 +116,7 @@ Mereka tidak mengerti bahwa Dia berbicara kepada mereka tentang Bapa-Nya.
 
 ## Yohanes 8:28
 
-Maka Yesus berkata, “Ketika Bapa telah meninggikan Anak Manusia, maka kamu akan tahu dan mengerti bahwa Akulah Dia - dan bahwa Aku tidak melakukan apa pun atas kehendak-Ku sendiri, tetapi berbicara hanya apa yang diajarkan Bapa kepada-Ku.
+Maka Yesus berkata, “Ketika kamu telah meninggikan Anak Manusia, maka kamu akan tahu dan mengerti bahwa Akulah Dia - dan bahwa Aku tidak melakukan apa pun atas kehendak-Ku sendiri, tetapi berbicara hanya apa yang diajarkan Bapa kepada-Ku.
 
 ## Yohanes 8:29
 
@@ -210,7 +210,7 @@ Orang-orang Yahudi menjawab Dia, “Bukankah kami benar mengatakan bahwa Engkau 
 
 ## Yohanes 8:50
 
-Tetapi Aku tidak mencari kemuliaan-Ku sendiri; karena ada satu yang mencarinya, dan Dia adalah hakimnya.
+Tetapi Aku tidak mencari kemuliaan-Ku sendiri; ada satu yang mencarinya, dan Dia adalah hakimnya.
 
 ## Yohanes 8:51
 

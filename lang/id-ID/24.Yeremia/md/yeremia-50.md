@@ -146,7 +146,7 @@ Pedang melawan imam-imam orakelnya! Mereka akan menjadi bodoh. Pedang melawan pa
 
 ## Yeremia 50:37
 
-Pedang melawan kuda-kudanya dan kereta-keretanya dan semua orang asing dalam barisannya! Mereka akan menjadi lemah. Pedang melawan harta bendanya! Mereka akan dijarah.
+Pedang melawan kuda-kudanya dan kereta-keretanya dan semua orang asing dalam barisannya! Mereka akan menjadi seperti perempuan. Pedang melawan harta bendanya! Mereka akan dijarah.
 
 ## Yeremia 50:38
 

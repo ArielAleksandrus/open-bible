@@ -34,7 +34,7 @@ karena latihan jasmani ada manfaatnya, tetapi kesalehan berguna dalam segala hal
 
 ## 1 Timotius 4:9
 
-Ini adalah pernyataan yang layak diterima sepenuhnya.
+Ini adalah pernyataan yang dapat dipercaya, layak diterima sepenuhnya.
 
 ## 1 Timotius 4:10
 

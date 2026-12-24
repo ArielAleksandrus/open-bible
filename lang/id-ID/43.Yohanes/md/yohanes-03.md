@@ -82,7 +82,7 @@ Inilah penghakiman itu: Terang telah datang ke dalam dunia, tetapi manusia lebih
 
 ## Yohanes 3:20
 
-Mereka yang melakukan kejahatan menghindari terang, karena takut perbuatan mereka akan terungkap.
+Mereka yang melakukan kejahatan membenci terang dan menghindarinya, karena takut perbuatan mereka akan terungkap.
 
 ## Yohanes 3:21
 

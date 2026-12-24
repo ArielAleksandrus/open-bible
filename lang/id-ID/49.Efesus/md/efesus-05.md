@@ -66,7 +66,7 @@ Karena itu, berhati-hatilah bagaimana kamu hidup—bertindak dengan bijaksana,
 
 ## Efesus 5:16
 
-memanfaatkan setiap kesempatan, karena masa ini penuh tantangan.
+memanfaatkan setiap kesempatan, karena masa ini jahat.
 
 ## Efesus 5:17
 
@@ -94,7 +94,7 @@ Istri-istri, tunduklah kepada suamimu sendiri, seperti kepada Tuhan.
 
 ## Efesus 5:23
 
-Karena suami adalah pemimpin istri seperti Kristus adalah pemimpin gereja, tubuh-Nya, yang adalah Juruselamat-Nya.
+Karena suami adalah kepala istri seperti Kristus adalah kepala gereja, yaitu tubuh-Nya, dan Dialah Juruselamatnya.
 
 ## Efesus 5:24
 

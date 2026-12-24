@@ -50,7 +50,7 @@ Karena itu, saudara-saudara, kita memiliki kewajiban, tetapi bukan kepada daging
 
 ## Roma 8:13
 
-karena jika kamu hidup menurut daging, kamu akan menghadapi maut; tetapi jika oleh Roh kamu mematikan perbuatan-perbuatan daging, kamu akan hidup.
+karena jika kamu hidup menurut daging, kamu akan menghadapi maut; tetapi jika oleh Roh kamu mematikan perbuatan-perbuatan tubuh, kamu akan hidup.
 
 ## Roma 8:14
 
@@ -134,7 +134,7 @@ Siapa yang akan membawa tuduhan terhadap mereka yang telah dipilih oleh Tuhan? T
 
 ## Roma 8:34
 
-Siapa yang akan menghukum? Tidak ada. Kristus Yesus yang telah mati—dan lebih dari itu, yang telah dibangkitkan—berada di sebelah kanan Tuhan dan juga berdoa syafaat untuk kita.
+Siapa yang akan menghukum? Kristus Yesus yang telah mati—dan lebih dari itu, yang telah dibangkitkan—berada di sebelah kanan Tuhan dan juga berdoa syafaat untuk kita.
 
 ## Roma 8:35
 

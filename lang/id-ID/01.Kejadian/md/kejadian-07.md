@@ -78,7 +78,7 @@ Air itu sangat meliputi bumi, dan semua gunung tinggi di bawah seluruh langit te
 
 ## Kejadian 7:20
 
-Air itu naik dan menutupi gunung-gunung dengan kedalaman lebih dari lima belas hasta.
+Air itu naik dan menutupi gunung-gunung dengan kedalaman lima belas hasta.
 
 ## Kejadian 7:21
 

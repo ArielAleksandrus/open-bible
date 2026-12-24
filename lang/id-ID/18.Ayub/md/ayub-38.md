@@ -89,7 +89,7 @@ Kemudian Tuhan berbicara kepada Ayub dari angin badai dan berkata:
 
 ## Ayub 38:17
 
-> Pernahkah rahasia kematian ditunjukkan kepadamu?
+> Pernahkah pintu-pintu gerbang kematian ditunjukkan kepadamu?
 > Pernahkah engkau melihat pintu-pintu gerbang alam bayangan?
 
 ## Ayub 38:18

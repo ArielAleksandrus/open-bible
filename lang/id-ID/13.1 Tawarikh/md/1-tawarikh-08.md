@@ -139,7 +139,7 @@ Hananya, dan Elam, dan Antotia,
 
 ## 1 Tawarikh 8:25
 
-Ifdeya, dan Pnuel -anak-anak Sasak.
+Ifdeya, dan Pnuel adalah anak-anak Sasak.
 
 ---
 

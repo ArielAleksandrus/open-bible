@@ -899,7 +899,7 @@
 
 ## Mazmur 119:164
 
-> Aku memuji Engkau sepanjang hari  
+> Aku memuji Engkau tujuh kali sehari  
 > Karena hukum-hukum-Mu yang benar.
 
 ## Mazmur 119:165

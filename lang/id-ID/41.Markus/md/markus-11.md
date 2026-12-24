@@ -41,7 +41,7 @@ Orang-orang yang berjalan di depan dan yang mengikuti berseru,
 
 ## Markus 11:10
 
-> “Diberkatilah kedatangan kerajaan Daud!
+> “Diberkatilah kedatangan kerajaan bapa kita Daud!
 > Hosana di tempat yang mahatinggi!”
 
 ## Markus 11:11

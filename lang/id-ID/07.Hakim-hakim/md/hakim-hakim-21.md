@@ -64,7 +64,7 @@ Orang Benyamin kembali pada waktu itu, dan mereka memberikan kepada mereka wanit
 
 ## Hakim-Hakim 21:15
 
-Orang-orang berduka untuk Benyamin, karena Tuhan telah mengizinkan kekosongan terjadi di antara suku-suku Israel.
+Orang-orang berduka untuk Benyamin, karena Tuhan telah membuat kekosongan di antara suku-suku Israel.
 
 ## Hakim-Hakim 21:16
 

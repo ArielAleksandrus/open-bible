@@ -264,7 +264,7 @@ Di daerah padang gurun: Bet-araba, Midin, dan Sekaka,
 
 ## Yosua 15:62
 
-Nibsan, Kota Garam, dan En-gedi —enam kota, kota beserta desa-desa mereka.
+Nibsan, Kota Garam, dan En-gedi—enam kota beserta desa-desa mereka.
 
 ## Yosua 15:63
 

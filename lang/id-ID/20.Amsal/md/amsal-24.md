@@ -72,7 +72,7 @@ Jangan bersukacita ketika musuhmu jatuh, dan jangan biarkan hatimu senang ketika
 
 ## Amsal 24:18
 
-supaya Tuhan tidak memperhatikan dan mengalihkan perhatiannya dari mereka.
+supaya Tuhan tidak melihatnya dan menganggapnya jahat, lalu mengalihkan murka-Nya dari mereka.
 
 ## Amsal 24:19
 

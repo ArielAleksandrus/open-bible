@@ -10,7 +10,7 @@ Pada waktu itu, Yohanes Pembaptis tampil di padang gurun Yudea dan memberitakan,
 
 ## Matius 3:3
 
-Dialah yang dimaksudkan oleh nabi Yesaya ketika ia berkata, “Ada suara orang yang berseru di padang gurun, ‘Persiapkanlah jalan untuk Tuhan, luruskanlah jalan di padang belantara bagi Tuhan kita.’”
+Dialah yang dimaksudkan oleh nabi Yesaya ketika ia berkata, “Ada suara orang yang berseru di padang gurun, ‘Persiapkanlah jalan untuk Tuhan, luruskanlah jalan-jalan bagi Dia.’”
 
 ## Matius 3:4
 

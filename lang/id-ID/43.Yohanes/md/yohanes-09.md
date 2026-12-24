@@ -160,7 +160,7 @@ Yesus berkata, “Kamu telah melihat-Nya; sesungguhnya, Dia adalah yang sedang b
 
 ## Yohanes 9:38
 
-Orang itu menjawab, “Tuhan, aku percaya,” dan dia menghormati-Nya.
+Orang itu menjawab, “Tuhan, aku percaya,” dan dia menyembah-Nya.
 
 ---
 

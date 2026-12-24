@@ -10,7 +10,7 @@ Para imam kepala dan ahli-ahli Taurat mencari cara untuk membunuh Yesus, karena 
 
 ## Lukas 22:3
 
-Kemudian Iblis mempengaruhi Yudas, yang disebut Iskariot, salah satu dari Dua Belas murid.
+Kemudian Iblis masuk ke dalam Yudas, yang disebut Iskariot, salah satu dari Dua Belas murid.
 
 ## Lukas 22:4
 

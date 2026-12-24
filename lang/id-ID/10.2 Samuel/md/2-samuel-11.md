@@ -78,7 +78,7 @@ tetapi ia tidak pergi ke rumahnya.
 
 ## 2 Samuel 11:14
 
-Pada pagi hari, Daud memberikan surat kepada Yoab yang dikirimkannya dengan Uria.
+Pada pagi hari, Daud menulis surat kepada Yoab dan mengirimkannya melalui Uria.
 
 ## 2 Samuel 11:15
 

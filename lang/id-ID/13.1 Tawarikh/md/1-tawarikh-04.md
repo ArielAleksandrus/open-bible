@@ -277,7 +277,7 @@ dan semua pemukiman mereka yang ada di sekitar kota-kota ini sampai Baal.
 
 ## 1 Tawarikh 4:34
 
-Mesobab, Yamlekh, dan Yosa, ayah dari Amazia,
+Mesobab, Yamlekh, dan Yosa anak Amazia,
 
 ## 1 Tawarikh 4:35
 
@@ -289,7 +289,7 @@ dan Elioenai, Yaakoba, Yeshohaya, Asaya, Adiel, Yesimiel, dan Benaya,
 
 ## 1 Tawarikh 4:37
 
-dan Ziza, adalah anak dari Sifi, yang adalah dari Alon, yang adalah dari Yedaya, yang adalah dari Simri, yang adalah dari Semaya—
+dan Ziza anak Sifi, anak Alon, anak Yedaya, anak Simri, anak Semaya—
 
 ---
 

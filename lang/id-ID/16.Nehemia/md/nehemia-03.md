@@ -31,7 +31,7 @@ Refaya anak Hur, pejabat setengah distrik Yerusalem, memperbaiki bagian berikutn
 Di sebelah ini, Yedaya anak Harumaf melakukan perbaikan di depan rumahnya, dengan Hatshus anak Hasabneya bekerja di sebelahnya.
 
 ## Nehemia 3:11
-Malkia anak Harim dan Hasub anak Pahat-Moab memperbaiki bagian lain, termasuk Menara Ovens.
+Malkia anak Harim dan Hasub anak Pahat-Moab memperbaiki bagian lain, termasuk Menara Tungku.
 
 ## Nehemia 3:12
 Salum anak Halohesh, pejabat setengah distrik Yerusalem, memperbaiki bagian berikutnya bersama putri-putrinya.

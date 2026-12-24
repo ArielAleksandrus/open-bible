@@ -28,7 +28,7 @@ Kambing jantan itu menjadi sangat besar, tetapi ketika ia berada di puncak kekua
 Dari salah satu dari mereka muncul sebuah tanduk kecil, yang tumbuh sangat besar ke arah selatan, timur, dan Tanah Permai.
 
 ## Daniel 8:10
-Ia tumbuh sampai ke bala tentara langit, dan ia melemparkan beberapa bintang ke bumi dan menginjak-injaknya.
+Ia tumbuh sampai ke bala tentara langit, dan ia melemparkan sebagian dari bala tentara itu dan beberapa bintang ke bumi dan menginjak-injaknya.
 
 ## Daniel 8:11
 Ia meninggikan dirinya untuk menjadi sebesar panglima tentara Tuhan; ia menghapuskan korban harian dari Tuhan, dan tempat kudus-Nya dirobohkan.

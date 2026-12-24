@@ -166,8 +166,8 @@ Karena Daud tidak naik ke surga, namun dia berkata,
 
 ## Kisah Para Rasul 2:35
 
-> sampai Aku menempatkan musuh-musuhmu
-> di bawah kakimu.”’
+> sampai Aku membuat musuh-musuhmu
+> menjadi tumpuan kakimu.”’
 
 ## Kisah Para Rasul 2:36
 

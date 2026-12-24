@@ -106,7 +106,7 @@ Siapa yang merampok ayahnya dan mengusir ibunya adalah anak yang memalukan dan h
 
 ## Amsal 19:27
 
-Jika kamu berhenti mendengarkan instruksi, kamu akan menyimpang dari kata-kata pengetahuan.
+Jika kamu berhenti mendengarkan instruksi, anakku, kamu akan menyimpang dari kata-kata pengetahuan.
 
 ## Amsal 19:28
 

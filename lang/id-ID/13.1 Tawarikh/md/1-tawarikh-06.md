@@ -115,7 +115,7 @@ Anak-anak Merari adalah:
 
 Dari Gerson:
 
-> Libni yang memperanakkan, Yahat yang memperanakkan, Zima
+> Libni yang memperanakkan, Yahat yang memperanakkan, Zima yang memperanakkan,
 
 ## 1 Tawarikh 6:21
 
@@ -127,11 +127,11 @@ Dari Gerson:
 
 Garis keturunan Kehat terdiri dari:
 
-> Aminadab yang memperanakkan, Korah yang memperanakkan, Asir,
+> Aminadab yang memperanakkan, Korah yang memperanakkan, Asir yang memperanakkan,
 
 ## 1 Tawarikh 6:23
 
-> Elkana yang memperanakkan, Ebiasaf yang memperanakkan, Asir,
+> Elkana yang memperanakkan, Ebiasaf yang memperanakkan, Asir yang memperanakkan,
 
 ## 1 Tawarikh 6:24
 

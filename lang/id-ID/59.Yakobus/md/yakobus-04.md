@@ -57,7 +57,7 @@ Sekarang, kamu yang berkata, “Hari ini atau besok kami akan pergi ke kota ini 
 
 ## Yakobus 4:14
 
-Namun kamu tidak tahu bagaimana hidupmu besok. Kamu adalah uap yang muncul sebentar lalu lenyap.
+Namun kamu tidak tahu bagaimana hidupmu besok. Apakah hidupmu itu? Kamu adalah uap yang muncul sebentar lalu lenyap.
 
 ## Yakobus 4:15
 

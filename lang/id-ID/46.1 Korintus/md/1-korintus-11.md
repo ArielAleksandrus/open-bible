@@ -10,7 +10,7 @@ Saya memuji kamu karena mengingat saya dalam segala hal dan berpegang teguh pada
 
 ## 1 Korintus 11:3
 
-Saya ingin kamu mengerti bahwa Kristus adalah pemimpin setiap laki-laki, laki-laki adalah pemimpin seorang wanita, dan Tuhan adalah pemimpin Kristus.
+Saya ingin kamu mengerti bahwa Kristus adalah kepala setiap laki-laki, laki-laki adalah kepala seorang wanita, dan Tuhan adalah kepala Kristus.
 
 ## 1 Korintus 11:4
 

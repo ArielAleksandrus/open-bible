@@ -86,7 +86,7 @@ Engkau membebaskan umat-Mu Israel dari Mesir dengan tanda-tanda dan keajaiban ya
 
 ## Yeremia 32:22
 
-Engkau memberikan kepada mereka tanah ini yang telah Engkau janjikan kepada nenek moyang mereka, tanah yang kaya dan berlimpah.
+Engkau memberikan kepada mereka tanah ini yang telah Engkau janjikan kepada nenek moyang mereka, tanah yang berlimpah susu dan madu.
 
 ## Yeremia 32:23
 

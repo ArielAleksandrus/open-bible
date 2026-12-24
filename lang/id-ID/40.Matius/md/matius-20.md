@@ -116,7 +116,7 @@ dan barangsiapa ingin menjadi yang pertama harus menjadi hambamu—
 
 ## Matius 20:28
 
-karena Anak Manusia datang bukan untuk dilayani, tetapi untuk melayani, dan untuk memberikan nyawanya sebagai tebusan bagi banyak orang.”
+sama seperti Anak Manusia datang bukan untuk dilayani, tetapi untuk melayani, dan untuk memberikan nyawanya sebagai tebusan bagi banyak orang.”
 
 ---
 

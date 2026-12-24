@@ -9,7 +9,7 @@ Yosafat, raja Yehuda, tiba dengan selamat kembali ke rumahnya di Yerusalem.
 ## 2 Tawarikh 19:2
 
 Dan Yehu anak Hanani pelihat itu keluar menemui dia dan berkata kepada Raja Yosafat,  
-"Patutkah engkau menolong orang fasik dan mengasihi orang-orang yang membenci Tuhan, sehingga mendatangkan murka atas dirimu dari Tuhan?
+"Patutkah engkau menolong orang fasik dan mengasihi orang-orang yang membenci Tuhan? Karena hal ini, murka dari Tuhan telah menimpa engkau.
 
 ---
 

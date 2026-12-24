@@ -66,7 +66,7 @@ Musa kemudian berbicara kepada Tuhan,
 
 ## Bilangan 27:17
 
-seseorang yang akan memimpin mereka keluar dan membawa mereka masuk, sehingga umat Tuhan tidak akan seperti domba tanpa gembala.”
+seseorang yang akan keluar dan masuk di depan mereka, dan yang akan memimpin mereka keluar dan membawa mereka masuk, sehingga umat Tuhan tidak akan seperti domba tanpa gembala.”
 
 ## Bilangan 27:18
 

@@ -18,7 +18,7 @@ dan bahwa Dia dikuburkan, dan pada hari ketiga Dia dibangkitkan, sebagaimana din
 
 ## 1 Korintus 15:5
 
-Karena Dia menampakkan diri kepada Kefas, dan kemudian kepada Dua Belas murid.
+dan bahwa Dia menampakkan diri kepada Kefas, dan kemudian kepada Dua Belas murid.
 
 ## 1 Korintus 15:6
 

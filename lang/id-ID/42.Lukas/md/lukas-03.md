@@ -18,14 +18,14 @@ Seperti ada tertulis dalam kitab perkataan nabi Yesaya:
 
 > "Suara orang yang berseru di padang gurun:
 > 'Persiapkanlah jalan untuk Tuhan;
-> luruskanlah di padang belantara jalan raya bagi Tuhan kita.
+> luruskanlah jalan-jalan bagi Dia.
 
 ## Lukas 3:5
 
-> Setiap lembah akan ditinggikan,
+> Setiap lembah akan ditimbun,
 > dan setiap gunung dan bukit akan diratakan.
-> tanah yang berlekuk-lekuk akan menjadi rata,
-> dan tanah yang bergelombang menjadi dataran.
+> Jalan yang berliku-liku akan diluruskan,
+> dan jalan yang kasar akan menjadi rata.
 
 ## Lukas 3:6
 

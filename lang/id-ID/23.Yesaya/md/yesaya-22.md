@@ -50,7 +50,7 @@ Pada hari itu, Tuhan, Tuhan semesta alam, memanggilmu untuk menangis, meratap, m
 
 ## Yesaya 22:13
 
-Tetapi sebaliknya, ada sukacita dan pesta pora, menyembelih ternak dan membunuh domba, makan daging dan minum anggur: “Mari kita makan dan minum, karena besok kita mungkin mati.”
+Tetapi sebaliknya, ada sukacita dan pesta pora, menyembelih ternak dan membunuh domba, makan daging dan minum anggur: “Mari kita makan dan minum, karena besok kita mati.”
 
 ## Yesaya 22:14
 

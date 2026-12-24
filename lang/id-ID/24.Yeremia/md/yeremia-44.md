@@ -18,7 +18,7 @@ Aku telah mengirim semua hamba-Ku, para nabi, kepadamu berulang kali, mengatakan
 
 ## Yeremia 44:5
 
-Tetapi kamu tidak mendengarkan atau memperhatikan untuk berbalik dari kejahatanmu, untuk berhenti membakar korban kepada Tuhan lain.
+Tetapi mereka tidak mendengarkan atau memperhatikan untuk berbalik dari kejahatan mereka, untuk berhenti membakar korban kepada Tuhan lain.
 
 ## Yeremia 44:6
 

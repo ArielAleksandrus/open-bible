@@ -112,7 +112,7 @@ Namun, aku menganggap hidupku tidak berharga bagiku; satu-satunya tujuan adalah 
 
 ## Kisah Para Rasul 20:26
 
-Oleh karena itu, aku menyatakan kepadamu hari ini bahwa aku bebas dari tanggung jawab atas siapa pun dari kamu.
+Oleh karena itu, aku menyatakan kepadamu hari ini bahwa aku tidak bersalah atas darah semua orang.
 
 ## Kisah Para Rasul 20:27
 

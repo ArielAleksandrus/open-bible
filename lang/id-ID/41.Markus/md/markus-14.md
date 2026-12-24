@@ -96,7 +96,7 @@ Anak Manusia akan pergi seperti yang tertulis tentang Dia. Tetapi celakalah oran
 
 ## Markus 14:22
 
-Saat mereka makan, Yesus mengambil roti, dan setelah mengucap syukur, dia memecahkannya dan memberikannya kepada murid-muridnya, berkata, “Ambillah; ini melambangkan tubuh-Ku.”
+Saat mereka makan, Yesus mengambil roti, dan setelah mengucap syukur, dia memecahkannya dan memberikannya kepada murid-muridnya, berkata, “Ambillah; ini adalah tubuh-Ku.”
 
 ## Markus 14:23
 
@@ -104,7 +104,7 @@ Lalu dia mengambil sebuah cawan, dan setelah mengucap syukur, dia memberikannya 
 
 ## Markus 14:24
 
-“Ini melambangkan darah-Ku dari perjanjian, yang ditumpahkan bagi banyak orang,” katanya kepada mereka.
+“Ini adalah darah-Ku dari perjanjian, yang ditumpahkan bagi banyak orang,” katanya kepada mereka.
 
 ## Markus 14:25
 
@@ -205,7 +205,7 @@ Orang-orang itu menangkap Yesus dan membawanya ke dalam tahanan.
 
 ## Markus 14:47
 
-Lalu salah satu dari mereka yang berdiri di dekatnya mencabut pedangnya dan memukul hamba imam besar, melukai telinganya.
+Lalu salah satu dari mereka yang berdiri di dekatnya mencabut pedangnya dan memukul hamba imam besar, memotong telinganya.
 
 ## Markus 14:48
 
@@ -227,7 +227,7 @@ Seorang pemuda, hanya mengenakan kain linen, mengikuti Yesus. Ketika mereka mena
 
 ## Markus 14:52
 
-dia melarikan diri tanpa pakaiannya, meninggalkannya.
+dia melarikan diri dengan telanjang, meninggalkan pakaiannya.
 
 ---
 

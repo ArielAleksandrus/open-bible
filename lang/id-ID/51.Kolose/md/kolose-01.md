@@ -2,7 +2,7 @@
 
 ## Kolose 1:1
 
-Paulus, seorang utusan Kristus Yesus melalui kehendak Tuhan, bersama dengan Timotius saudara kita,
+Paulus, seorang rasul Kristus Yesus melalui kehendak Tuhan, bersama dengan Timotius saudara kita,
 
 ## Kolose 1:2
 
@@ -54,11 +54,11 @@ Karena Dia telah menyelamatkan kita dari kekuasaan kegelapan dan memindahkan kit
 
 ## Kolose 1:14
 
-di dalam Dia kita memiliki penebusan dan pengampunan.
+di dalam Dia kita memiliki penebusan, yaitu pengampunan dosa.
 
 ## Kolose 1:15
 
-Anak mencerminkan Tuhan yang tidak kelihatan, yang sulung dari segala ciptaan.
+Anak adalah gambar Tuhan yang tidak kelihatan, yang sulung dari segala ciptaan.
 
 ## Kolose 1:16
 

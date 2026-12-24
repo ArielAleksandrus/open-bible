@@ -31,7 +31,7 @@ Tanah berduka dan merana, Lebanon malu dan layu; Sharon seperti padang gurun, da
 “Sekarang Aku akan bertindak,” kata Tuhan. “Sekarang Aku akan ditinggikan; sekarang Aku akan diangkat.
 
 ## Yesaya 33:11
-Engkau mengandung sekam, engkau melahirkan jerami; napas-Ku akan menghabiskan engkau seperti api.
+Engkau mengandung sekam, engkau melahirkan jerami; napasmu akan menghabiskan engkau seperti api.
 
 ## Yesaya 33:12
 Bangsa-bangsa akan dibakar menjadi kapur, seperti semak duri yang dipotong dan dibakar.

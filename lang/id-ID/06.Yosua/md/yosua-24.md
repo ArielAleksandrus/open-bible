@@ -82,7 +82,7 @@ Tuhan mengusir dari hadapan kita semua bangsa, termasuk orang Amori, yang tingga
 
 ## Yosua 24:19
 
-Yosua berkata kepada bangsa itu, “Kamu mungkin merasa sulit untuk melayani Tuhan. Dia adalah Tuhan yang kudus; Dia adalah Tuhan yang cemburu. Dia tidak akan mengabaikan pemberontakan dan dosa-dosamu.
+Yosua berkata kepada bangsa itu, “Kamu tidak sanggup melayani Tuhan. Dia adalah Tuhan yang kudus; Dia adalah Tuhan yang cemburu. Dia tidak akan mengabaikan pemberontakan dan dosa-dosamu.
 
 ## Yosua 24:20
 

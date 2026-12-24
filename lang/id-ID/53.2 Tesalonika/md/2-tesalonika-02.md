@@ -42,7 +42,7 @@ dan dengan segala tipu daya kejahatan bagi mereka yang binasa, karena mereka tid
 
 ## 2 Tesalonika 2:11
 
-Karena itu, Tuhan akan membiarkan mereka dipengaruhi oleh delusi yang kuat, sehingga mereka akan percaya pada apa yang salah,
+Karena itu, Tuhan akan mengirimkan kepada mereka delusi yang kuat, sehingga mereka akan percaya pada apa yang salah,
 
 ## 2 Tesalonika 2:12
 

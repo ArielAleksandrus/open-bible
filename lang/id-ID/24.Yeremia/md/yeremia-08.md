@@ -80,7 +80,7 @@ Dengarlah teriakan umat-Ku dari negeri yang jauh: "Apakah Tuhan tidak ada di Sio
 
 ## Yeremia 8:20
 
-"Musim panen telah berlalu, musim panas belum berakhir, namun kita belum diselamatkan."
+"Musim panen telah berlalu, musim panas telah berakhir, namun kita belum diselamatkan."
 
 ## Yeremia 8:21
 

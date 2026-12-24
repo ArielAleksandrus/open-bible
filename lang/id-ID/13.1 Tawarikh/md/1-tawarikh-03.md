@@ -34,11 +34,11 @@ Inilah anak-anaknya yang lahir di Yerusalem:
 
 ## 1 Tawarikh 3:6
 
-> dan Yibhar, Elisama, dan Elifelet, lahir
+> dan Yibhar, Elisama, dan Elifelet,
 
 ## 1 Tawarikh 3:7
 
-> Nogah, Nefeg, dan Yafia, lahir
+> Nogah, Nefeg, dan Yafia,
 
 ## 1 Tawarikh 3:8
 

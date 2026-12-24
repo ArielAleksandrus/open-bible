@@ -43,7 +43,7 @@ Janganlah disesatkan oleh ajaran-ajaran yang beragam dan aneh; adalah baik bagi 
 
 ## Ibrani 13:10
 
-Kita memiliki tempat suci dari mana mereka yang melayani kemah tidak diizinkan untuk mengambil bagian.
+Kita memiliki mezbah dari mana mereka yang melayani kemah tidak diizinkan untuk mengambil bagian.
 
 ## Ibrani 13:11
 
@@ -71,7 +71,7 @@ Ingatlah untuk berbuat baik dan berbagi dengan orang lain, karena pengorbanan se
 
 ## Ibrani 13:17
 
-Percayalah kepada pemimpin-pemimpinmu dan tunduklah kepada otoritas mereka, karena mereka mengawasi jiwamu sebagai orang-orang yang harus memberikan pertanggungjawaban. Biarkan mereka melakukan ini dengan sukacita dan bukan dengan keluhan, karena itu tidak akan menguntungkan bagimu.
+Taatilah pemimpin-pemimpinmu dan tunduklah kepada otoritas mereka, karena mereka mengawasi jiwamu sebagai orang-orang yang harus memberikan pertanggungjawaban. Biarkan mereka melakukan ini dengan sukacita dan bukan dengan keluhan, karena itu tidak akan menguntungkan bagimu.
 
 ## Ibrani 13:18
 

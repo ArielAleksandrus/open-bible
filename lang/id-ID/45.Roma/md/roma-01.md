@@ -2,7 +2,7 @@
 
 ## Roma 1:1
 
-Paulus, seorang pengikut setia Kristus Yesus, ditunjuk sebagai rasul, ditetapkan untuk Injil Tuhan—
+Paulus, seorang hamba Kristus Yesus, ditunjuk sebagai rasul, ditetapkan untuk Injil Tuhan—
 
 ## Roma 1:2
 

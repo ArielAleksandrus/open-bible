@@ -31,7 +31,7 @@ Pada bulan kesembilan tahun kelima pemerintahan Yoyakim anak Yosia, raja Yehuda,
 Kemudian Barukh membacakan dari gulungan kitab firman Yeremia kepada semua orang di rumah Tuhan, di kamar Gemarya anak Safan, juru tulis, di pelataran atas, di pintu masuk Gerbang Baru rumah Tuhan.
 
 ## Yeremia 36:11
-Ketika Mikha anak Gemarya, anak Safan, mendengar semua firman dari gulungan kitab itu,
+Ketika Mikha anak Gemarya, anak Safan, mendengar semua firman Tuhan dari gulungan kitab itu,
 
 ## Yeremia 36:12
 ia pergi ke kamar juru tulis di istana kerajaan, di mana semua pejabat sedang duduk: Elisama juru tulis, Delaya anak Semaya, Elnatan anak Akhbor, Gemarya anak Safan, Zedekia anak Hananya, dan semua pejabat lainnya.

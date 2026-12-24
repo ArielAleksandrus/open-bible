@@ -2,7 +2,7 @@
 
 ## Kisah Para Rasul 25:1
 
-Beberapa hari setelah tiba di provinsi itu, Festus pergi ke Yerusalem dari Kaisarea.
+Tiga hari setelah tiba di provinsi itu, Festus pergi ke Yerusalem dari Kaisarea.
 
 ## Kisah Para Rasul 25:2
 

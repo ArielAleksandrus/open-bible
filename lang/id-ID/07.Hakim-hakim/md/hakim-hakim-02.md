@@ -70,7 +70,7 @@ Kemudian Tuhan mengangkat hakim-hakim yang menyelamatkan mereka dari orang-orang
 
 ## Hakim-Hakim 2:17
 
-Namun mereka tidak mendengarkan hakim-hakim mereka, tetapi berzinah dengan dewa-dewa lain dan menyembah mereka. Mereka dengan cepat menyimpang dari jalan yang ditempuh nenek moyang mereka, yang telah mematuhi perintah Tuhan.
+Namun mereka tidak mendengarkan hakim-hakim mereka, tetapi berzinah dengan dewa-dewa lain dan menyembah mereka. Mereka dengan cepat menyimpang dari jalan yang ditempuh nenek moyang mereka, yang telah mematuhi perintah Tuhan; mereka tidak melakukan seperti yang dilakukan nenek moyang mereka.
 
 ## Hakim-Hakim 2:18
 

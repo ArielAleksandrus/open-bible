@@ -108,7 +108,7 @@ Yesus berkata kepadanya, "Akulah kebangkitan dan hidup. Siapa pun yang percaya k
 
 ## Yohanes 11:26
 
-dan siapa pun yang hidup dengan iman kepada-Ku tidak akan benar-benar mati. Apakah kamu percaya ini?"
+dan siapa pun yang hidup dan percaya kepada-Ku tidak akan pernah mati. Apakah kamu percaya ini?"
 
 ## Yohanes 11:27
 
@@ -218,7 +218,7 @@ Kamu tidak mengerti bahwa lebih baik bagimu bahwa satu orang mati untuk bangsa d
 
 ## Yohanes 11:51
 
-Ia tidak mengatakan ini atas inisiatifnya sendiri, sebenarnya, sebagai imam besar ia telah bernubuat tahun itu bahwa Yesus akan mati untuk bangsa Yahudi,
+Ia tidak mengatakan ini atas inisiatifnya sendiri, sebenarnya, sebagai imam besar pada tahun itu ia bernubuat bahwa Yesus akan mati untuk bangsa Yahudi,
 
 ## Yohanes 11:52
 

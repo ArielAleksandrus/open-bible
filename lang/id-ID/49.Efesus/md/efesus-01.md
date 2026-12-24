@@ -26,7 +26,7 @@ supaya terpujilah kasih karunia-Nya yang mulia, yang dikaruniakan-Nya kepada kit
 
 ## Efesus 1:7
 
-Di dalam Dia kita memiliki penebusan oleh pengorbanan-Nya, pengampunan dosa, sesuai dengan kekayaan kasih karunia-Nya
+Di dalam Dia kita memiliki penebusan oleh darah-Nya, pengampunan dosa, sesuai dengan kekayaan kasih karunia-Nya
 
 ## Efesus 1:8
 

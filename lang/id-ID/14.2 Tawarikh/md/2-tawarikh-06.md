@@ -25,7 +25,7 @@ sementara seluruh jemaah Israel berdiri.
 
 Dia memproklamirkan,  
 "Terpujilah Tuhan, Tuhan Israel,  
-yang berbicara kepada ayahku Daud,  
+yang berbicara dengan mulut-Nya kepada ayahku Daud,  
 dan telah menyelesaikannya dengan tangan-Nya, dengan mengatakan,
 
 ---
@@ -124,7 +124,7 @@ Engkau telah berbicara dengan mulut-Mu dan telah memenuhinya dengan tangan-Mu, s
 
 Sekarang, Tuhan, Tuhan Israel, peganglah untuk hamba-Mu, ayahku Daud,  
 apa yang telah Engkau janjikan kepadanya, dengan mengatakan,  
-'Engkau tidak akan kekurangan seorang laki-laki untuk duduk di atas takhta Israel,  
+'Engkau tidak akan kekurangan seorang laki-laki untuk duduk di hadapan-Ku di atas takhta Israel,  
 jika hanya anak-anakmu menjaga jalan mereka,  
 untuk berjalan dalam Hukum-Ku seperti engkau telah berjalan di hadapan-Ku.'
 

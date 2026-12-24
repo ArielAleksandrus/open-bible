@@ -49,7 +49,7 @@ Pada waktu itu Tirus akan dilupakan selama tujuh puluh tahun, seperti hari-hari 
 “Ambillah kecapi, kelilingilah kota, hai pelacur yang terlupakan; mainkan kecapi dengan baik, nyanyikan banyak lagu, agar kamu diingat.”
 
 ## Yesaya 23:17
-Pada akhir tujuh puluh tahun, Tuhan akan memperhatikan Tirus. Dia akan kembali ke perdagangannya dan akan terlibat dalam perdagangan dengan semua kerajaan di muka bumi.
+Pada akhir tujuh puluh tahun, Tuhan akan memperhatikan Tirus. Dia akan kembali kepada upahnya dan akan melacurkan diri dengan semua kerajaan di muka bumi.
 
 ## Yesaya 23:18
 Namun penghasilannya dan upahnya akan dipersembahkan untuk Tuhan; mereka tidak akan disimpan atau ditimbun, tetapi keuntungannya akan menyediakan makanan yang berlimpah dan pakaian yang indah bagi mereka yang tinggal di hadapan Tuhan.

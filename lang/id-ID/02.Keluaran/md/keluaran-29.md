@@ -90,7 +90,7 @@ Ambillah sebagian dari darah di mezbah dan sebagian dari minyak urapan dan perci
 
 ## Keluaran 29:23
 
-Dari keranjang roti tidak beragi, ambillah satu roti, satu kue roti yang dicampur dengan minyak, dan satu roti tipis.
+Dari keranjang roti tidak beragi yang ada di hadapan Tuhan, ambillah satu roti, satu kue roti yang dicampur dengan minyak, dan satu roti tipis.
 
 ## Keluaran 29:24
 

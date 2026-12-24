@@ -94,7 +94,7 @@ Namun, jika engkau memilih untuk tidak menyerah, Tuhan telah menunjukkan ini kep
 
 ## Yeremia 38:24
 
-Kemudian Zedekia berkata kepada Yeremia, "Jangan biarkan siapa pun tahu tentang percakapan ini, atau engkau mungkin dalam bahaya.
+Kemudian Zedekia berkata kepada Yeremia, "Jangan biarkan siapa pun tahu tentang percakapan ini, atau engkau akan mati.
 
 ## Yeremia 38:25
 

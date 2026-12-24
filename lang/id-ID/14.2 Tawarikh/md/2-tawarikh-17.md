@@ -2,7 +2,7 @@
 
 ## 2 Tawarikh 17:1
 
-Yosafat, anaknya, menjadi raja menggantikan dia, dan ia membuktikan dirinya kuat atas Israel.
+Yosafat, anaknya, menjadi raja menggantikan dia, dan ia memperkuat dirinya terhadap Israel.
 
 ---
 

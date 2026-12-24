@@ -2,7 +2,7 @@
 
 ## Yesaya 53:1
 
-Siapakah yang telah menerima laporan kami? Siapakah yang telah menyaksikan tangan kuat Tuhan?
+Siapakah yang telah percaya kepada laporan kami? Siapakah yang telah menyaksikan tangan kuat Tuhan?
 
 ## Yesaya 53:2
 
@@ -26,7 +26,7 @@ Kita semua sesat seperti domba, masing-masing kita mengambil jalannya sendiri; d
 
 ## Yesaya 53:7
 
-Ia dianiaya dan ditindas, namun Ia tetap diam; Ia dibawa seperti domba ke pembantaian, dan seperti domba di hadapan orang-orang yang menggunting bulunya diam, demikianlah Ia tetap diam.
+Ia dianiaya dan ditindas, namun Ia tidak membuka mulut-Nya; Ia dibawa seperti domba ke pembantaian, dan seperti domba di hadapan orang-orang yang menggunting bulunya diam, demikianlah Ia tidak membuka mulut-Nya.
 
 ## Yesaya 53:8
 

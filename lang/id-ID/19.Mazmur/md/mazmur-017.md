@@ -46,7 +46,7 @@
 
 ## Mazmur 17:8
 
-> Jagalah aku sebagai yang berharga;  
+> Jagalah aku sebagai biji mata-Mu;  
 > Lindungilah aku di bawah naungan sayap-Mu
 
 ## Mazmur 17:9

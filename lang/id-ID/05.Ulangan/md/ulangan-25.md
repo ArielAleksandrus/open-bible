@@ -14,7 +14,7 @@ Hakim tidak boleh memberikan lebih dari empat puluh pukulan, agar sesama orang I
 
 ## Ulangan 25:4
 
-Jangan mencegah seekor lembu dari makan saat ia bekerja untuk mengirik gandum.
+Jangan memberangus seekor lembu saat ia bekerja untuk mengirik gandum.
 
 ## Ulangan 25:5
 
@@ -46,7 +46,7 @@ Jika dua pria berkelahi dan istri salah satu dari mereka campur tangan untuk men
 
 ## Ulangan 25:12
 
-kamu harus mengambil tindakan yang sesuai. Jangan tunjukkan kelonggaran.
+kamu harus memotong tangannya. Jangan tunjukkan kelonggaran.
 
 ## Ulangan 25:13
 
