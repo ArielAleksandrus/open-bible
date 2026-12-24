@@ -225,7 +225,7 @@ et vous ne craindrez pas d'autres dieux.
 ## 2 Rois 17:38
 
 Et l'alliance que j'ai faite avec vous,  
-vous vous en souviendrez,  
+vous ne l'oublierez pas,  
 et vous ne craindrez pas d'autres dieux.
 
 ## 2 Rois 17:39

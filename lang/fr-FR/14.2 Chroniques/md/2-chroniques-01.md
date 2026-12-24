@@ -70,7 +70,7 @@ Salomon dit à Dieu,
 
 ## 2 Chroniques 1:9
 
-> Et maintenant, Seigneur Dieu, Ta promesse à mon père David est accomplie,  
+> Et maintenant, Seigneur Dieu, que Ta promesse à mon père David s'accomplisse,  
 > car Tu m'as fait roi sur un peuple aussi nombreux que la poussière de la terre.
 
 ---

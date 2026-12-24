@@ -58,7 +58,7 @@ Heureux ceux qui lavent leurs robes, afin qu'ils aient droit à l'arbre de vie e
 
 ## Apocalypse 22:15
 
-Dehors sont ceux qui se livrent à la sorcellerie, à l'immoralité, au meurtre, à l'idolâtrie, et tous ceux qui aiment et pratiquent la tromperie.
+Dehors sont les chiens et ceux qui se livrent à la sorcellerie, à l'immoralité, au meurtre, à l'idolâtrie, et tous ceux qui aiment et pratiquent la tromperie.
 
 ## Apocalypse 22:16
 

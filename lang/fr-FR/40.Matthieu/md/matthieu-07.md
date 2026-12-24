@@ -44,7 +44,7 @@ Ou s'il demande un poisson, lui donnera un serpent ?
 
 ## Matthieu 7:11
 
-Si donc, vous qui êtes imparfaits, savez donner de bonnes choses à vos enfants, combien plus votre Père qui est dans les cieux donnera-t-il de bonnes choses à ceux qui les lui demandent !
+Si donc, vous qui êtes mauvais, savez donner de bonnes choses à vos enfants, combien plus votre Père qui est dans les cieux donnera-t-il de bonnes choses à ceux qui les lui demandent !
 
 ---
 

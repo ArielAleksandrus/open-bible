@@ -42,7 +42,7 @@ Ils nous demandèrent seulement de nous souvenir des pauvres, ce que j'étais ju
 
 ## Galates 2:11
 
-Cependant, lorsque Céphas vint à Antioche, je lui parlai ouvertement, car il était clairement dans l'erreur.
+Cependant, lorsque Céphas vint à Antioche, je lui résistai en face, car il était clairement dans l'erreur.
 
 ## Galates 2:12
 

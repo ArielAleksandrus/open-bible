@@ -80,7 +80,7 @@ Ma douleur est au-delà de la guérison, mon cœur est faible en moi.
 
 ## Jérémie 8:20
 
-“La saison de la moisson est passée, l'été n'est pas terminé, et pourtant nous n'avons pas été sauvés.”
+“La saison de la moisson est passée, l'été est terminé, et pourtant nous n'avons pas été sauvés.”
 
 ## Jérémie 8:21
 

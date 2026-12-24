@@ -63,7 +63,7 @@ et elles étaient attachées à la maison avec des poutres de cèdre.
 
 ## 1 Rois 6:11
 
-Alors le Seigneur vint à Salomon, disant,
+Alors la parole du Seigneur vint à Salomon, disant,
 
 ## 1 Rois 6:12
 

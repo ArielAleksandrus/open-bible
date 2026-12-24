@@ -109,7 +109,7 @@ Pourtant, leur Rédempteur est fort ; le Seigneur des Armées est son nom. Il d�
 Une épée contre ses prêtres oracles ! Ils deviendront fous. Une épée contre ses guerriers ! Ils seront remplis de terreur.
 
 ## Jérémie 50:37
-Une épée contre ses chevaux et ses chars et tous les étrangers dans ses rangs ! Ils deviendront faibles. Une épée contre ses trésors ! Ils seront pillés.
+Une épée contre ses chevaux et ses chars et tous les étrangers dans ses rangs ! Ils deviendront comme des femmes. Une épée contre ses trésors ! Ils seront pillés.
 
 ## Jérémie 50:38
 Une sécheresse sur ses eaux ! Elles s'assécheront. Car c'est un pays d'idoles, et ils deviennent fous de terreur.

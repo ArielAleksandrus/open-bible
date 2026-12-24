@@ -46,7 +46,7 @@ Que celui qui a des oreilles entende ce que l'Esprit dit aux églises.
 Je connais tes œuvres, tu n'es ni froid ni bouillant. J'aimerais que tu sois ou froid ou bouillant !
 
 ## Apocalypse 3:16
-Ainsi, puisque tu es tiède—ni bouillant ni froid—je suis sur le point de te rejeter.
+Ainsi, puisque tu es tiède—ni bouillant ni froid—je suis sur le point de te vomir de ma bouche.
 
 ## Apocalypse 3:17
 Tu dis : ‘Je suis riche ; j'ai acquis des richesses et je n'ai besoin de rien.’ Mais tu ne réalises pas que tu es misérable, pitoyable, pauvre, aveugle et nu.

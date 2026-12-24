@@ -42,7 +42,7 @@ Mais qu'êtes-vous allés voir ? Un prophète ? Oui, je vous le dis, et plus qu'
 
 ## Matthieu 11:10
 
-C'est celui dont il est écrit : Voici, j'envoie mon messager devant toi, qui préparera ton chemin devant toi.’
+C'est celui dont il est écrit : ‘Voici, j'envoie mon messager devant toi, qui préparera ton chemin devant toi.’
 
 ## Matthieu 11:11
 

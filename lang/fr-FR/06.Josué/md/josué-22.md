@@ -90,7 +90,7 @@ Alors les Rubénites, Gadites, et la demi-tribu de Manassé répondirent aux che
 
 ## Josué 22:22
 
-« Le Puissant, Dieu, le Seigneur ! Il sait, et qu'Israël le sache. Si cela a été en rébellion ou en désobéissance au Seigneur, ne nous épargnez pas aujourd'hui.
+« Le Puissant, Dieu, le Seigneur ! Le Puissant, Dieu, le Seigneur ! Il sait, et qu'Israël le sache. Si cela a été en rébellion ou en désobéissance au Seigneur, ne nous épargnez pas aujourd'hui.
 
 ## Josué 22:23
 

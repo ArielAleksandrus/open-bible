@@ -60,7 +60,7 @@ C'était le jour de la Préparation de la Pâque, environ la sixième heure. Il 
 
 ## Jean 19:15
 
-Ils crièrent : « Ôte-le ! Crucifie-le ! » Pilate demanda : « Dois-je crucifier votre roi ? » Les principaux sacrificateurs répondirent : « Nous n'avons de roi que César. »
+Ils crièrent : « Ôte-le ! Ôte-le ! Crucifie-le ! » Pilate demanda : « Dois-je crucifier votre roi ? » Les principaux sacrificateurs répondirent : « Nous n'avons de roi que César. »
 
 ---
 

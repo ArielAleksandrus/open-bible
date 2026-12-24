@@ -28,7 +28,7 @@ Le bouc devint extrêmement grand, mais au sommet de sa puissance, la grande cor
 De l'une d'elles sortit une petite corne, qui devint extrêmement grande vers le sud, l'est, et le Beau Pays.
 
 ## Daniel 8:10
-Elle s'éleva jusqu'à l'armée des cieux, et elle jeta à terre une partie des étoiles et les piétina.
+Elle s'éleva jusqu'à l'armée des cieux, et elle jeta à terre une partie de l'armée et une partie des étoiles et les piétina.
 
 ## Daniel 8:11
 Elle s'exalta jusqu'à être aussi grande que le commandant de l'armée du Seigneur; elle ôta le sacrifice quotidien du Seigneur, et son sanctuaire fut renversé.

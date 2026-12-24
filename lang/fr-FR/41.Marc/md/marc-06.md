@@ -170,7 +170,7 @@ Alors il leur ordonna de faire asseoir tout le monde par groupes sur l'herbe ver
 
 ## Marc 6:40
 
-Ils s'assirent donc en groupes organisés.
+Ils s'assirent donc par groupes de cent et de cinquante.
 
 ## Marc 6:41
 

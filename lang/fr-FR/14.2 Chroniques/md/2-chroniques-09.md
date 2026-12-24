@@ -50,7 +50,7 @@ Béni soit l'Éternel, ton Dieu, qui s'est complu en toi pour te placer sur son 
 
 ## 2 Chroniques 9:9
 
-Elle donna ensuite au roi cent vingt talents d'or, une très grande quantité d'épices et des pierres précieuses. Il ne vint plus jamais d'épices semblables à celles que la reine de Saba donna au roi Salomon.
+Elle donna ensuite au roi cent vingt talents d'or, une très grande quantité d'épices et des pierres précieuses. Il n'y avait jamais eu d'épices semblables à celles que la reine de Saba donna au roi Salomon.
 
 ---
 

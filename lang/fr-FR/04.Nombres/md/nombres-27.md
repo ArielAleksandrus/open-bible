@@ -66,7 +66,7 @@ Moïse parla alors au Seigneur,
 
 ## Nombres 27:17
 
-quelqu'un qui les conduira dehors et les ramènera, afin que le peuple du Seigneur ne soit pas comme des brebis sans berger. »
+quelqu'un qui sortira et entrera devant eux, et qui les conduira dehors et les ramènera, afin que le peuple du Seigneur ne soit pas comme des brebis sans berger. »
 
 ## Nombres 27:18
 

@@ -30,7 +30,7 @@ Vous ne découvrirez pas la nudité de votre père, qui est la nudité de votre 
 
 ## Lévitique 18:8
 
-Vous ne déshabillerez pas la femme de votre père, c'est comme si vous rendiez votre père nu.
+Vous ne découvrirez pas la nudité de la femme de votre père, c'est comme si vous rendiez votre père nu.
 
 ## Lévitique 18:9
 
@@ -58,11 +58,11 @@ Vous ne découvrirez pas la nudité de la femme du frère de votre père ; elle 
 
 ## Lévitique 18:15
 
-Vous ne déshabillerez pas votre belle-fille, car elle est la femme de votre fils.
+Vous ne découvrirez pas la nudité de votre belle-fille, car elle est la femme de votre fils ; vous ne découvrirez pas sa nudité.
 
 ## Lévitique 18:16
 
-Vous ne déshabillerez pas la femme de votre frère, car cela déshonorerait votre frère.
+Vous ne découvrirez pas la nudité de la femme de votre frère, car cela déshonorerait votre frère.
 
 ## Lévitique 18:17
 

@@ -10,7 +10,7 @@ Saül le prit ce jour-là et ne lui permit pas de retourner à la maison de son 
 
 ## 1 Samuel 18:3
 
-Puis Jonathan fit une alliance avec David et il lui était dévoué ; comme à son propre âme.
+Puis Jonathan fit une alliance avec David, car il lui était dévoué comme à son propre âme.
 
 ## 1 Samuel 18:4
 
@@ -133,4 +133,4 @@ La crainte de Saül envers David augmenta. Ainsi, Saül resta continuellement l'
 
 ## 1 Samuel 18:30
 
-Alors les chefs des Philistins sortirent pour combattre, et il arriva, chaque fois qu'ils sortaient, que David réussissait mieux que tous les serviteurs de Saül.
+Alors les chefs des Philistins sortirent pour combattre, et il arriva, chaque fois qu'ils sortaient, que David réussissait mieux que tous les serviteurs de Saül, de sorte que son nom devint très estimé.

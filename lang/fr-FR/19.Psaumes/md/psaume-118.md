@@ -142,7 +142,7 @@
 
 ## Psaume 118:26
 
-> Heureux celui qui arrive au nom du Seigneur ;  
+> Béni soit celui qui vient au nom du Seigneur ;  
 > Nous vous bénissons depuis la maison du Seigneur.
 
 ## Psaume 118:27

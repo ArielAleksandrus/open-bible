@@ -35,7 +35,7 @@ Mais les Lévites ne se hâtèrent pas.
 ## 2 Chroniques 24:6
 
 Alors le roi appela Jehojada, le principal sacrificateur, et lui dit :  
-« Pourquoi n'as-tu pas exigé des Lévites qu'ils apportent de Juda et de Jérusalem la collecte prescrite par Moïse, serviteur de l'Éternel, pour la tente du témoignage ? »
+« Pourquoi n'as-tu pas exigé des Lévites qu'ils apportent de Juda et de Jérusalem la collecte prescrite par Moïse, serviteur de l'Éternel, et par l'assemblée d'Israël, pour la tente du témoignage ? »
 
 ---
 

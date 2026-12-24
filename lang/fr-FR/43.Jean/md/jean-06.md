@@ -148,7 +148,7 @@ Ils lui dirent : « Seigneur, donne-nous toujours ce pain-là. »
 
 ## Jean 6:35
 
-Jésus déclara : « Je suis le pain de vie. Celui qui vient à moi et croit en moi n'aura jamais faim, et il n'aura jamais soif.
+Jésus déclara : « Je suis le pain de vie. Celui qui vient à moi n'aura jamais faim, et celui qui croit en moi n'aura jamais soif.
 
 ## Jean 6:36
 

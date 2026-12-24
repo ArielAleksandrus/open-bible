@@ -36,8 +36,8 @@
 
 ## Psaume 149:7
 
-> Pour rendre justice aux nations,  
-> Et correction aux peuples,
+> Pour exercer la vengeance sur les nations,  
+> Et le châtiment sur les peuples,
 
 ## Psaume 149:8
 

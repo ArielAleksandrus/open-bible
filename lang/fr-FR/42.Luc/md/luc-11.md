@@ -13,7 +13,7 @@ Il répondit : « Quand vous priez, dites :
 
 ## Luc 11:3
 
-> Donne-nous aujourd'hui notre pain quotidien.
+> Donne-nous chaque jour notre pain quotidien.
 
 ## Luc 11:4
 
@@ -58,7 +58,7 @@ Ou s'il demande un œuf, lui offrira un scorpion ?
 
 ## Luc 11:13
 
-Si donc vous, qui êtes imparfaits, savez donner de bonnes choses à vos enfants, combien plus votre Père céleste donnera-t-Il le Saint-Esprit à ceux qui le Lui demandent ! »
+Si donc vous, qui êtes mauvais, savez donner de bonnes choses à vos enfants, combien plus votre Père céleste donnera-t-Il le Saint-Esprit à ceux qui le Lui demandent ! »
 
 ---
 
@@ -88,7 +88,7 @@ Si Je chasse les démons par Béelzébul, par qui vos disciples les chassent-ils
 
 ## Luc 11:20
 
-Mais si Je chasse les démons par la puissance de Dieu, alors le royaume de Dieu est venu sur vous.
+Mais si Je chasse les démons par le doigt de Dieu, alors le royaume de Dieu est venu sur vous.
 
 ## Luc 11:21
 

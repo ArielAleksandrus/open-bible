@@ -38,7 +38,7 @@ Pour ainsi dire, par Abraham même Lévi, qui reçoit les dîmes, a payé les d�
 
 ## Hébreux 7:10
 
-car il n'était pas encore né, pas encore produit de ses ancêtres lorsque Melchisédek l'a rencontré.
+car il était encore dans le corps de son ancêtre lorsque Melchisédek l'a rencontré.
 
 ## Hébreux 7:11
 

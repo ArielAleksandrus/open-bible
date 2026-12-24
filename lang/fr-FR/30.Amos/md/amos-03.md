@@ -2,7 +2,7 @@
 
 ## Amos 3:1
 
-Écoutez cette parole que le Seigneur a prononcée contre vous, ô peuple d'Israël, contre toute la famille qu'il a fait monter du pays d'Égypte :
+Écoutez cette parole que le Seigneur a prononcée contre vous, ô peuple d'Israël, contre toute la famille que j'ai fait monter du pays d'Égypte :
 
 ## Amos 3:2
 

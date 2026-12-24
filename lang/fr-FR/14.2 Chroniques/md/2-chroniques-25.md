@@ -112,7 +112,7 @@ Alors la colère du Seigneur s'enflamma contre Amatsia, et Il lui envoya un prop
 ## 2 Chroniques 25:16
 
 Comme il lui parlait, le roi dit,  
-“Qui t'a nommé conseiller royal? Arrête de parler! Ou tu seras frappé!”  
+“Qui t'a nommé conseiller royal? Arrête de parler! Pourquoi voudrais-tu être frappé?”  
 Alors le prophète s'arrêta et dit,  
 “Je sais que Dieu a prévu de te détruire, parce que tu as fait cela et n'as pas écouté mon conseil.”
 

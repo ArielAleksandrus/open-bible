@@ -34,7 +34,7 @@ Vous ne devez pas consommer leur viande ni toucher leurs carcasses ; ils sont co
 
 ## Lévitique 11:9
 
-« ‘Parmi toutes les créatures vivant dans l'eau, vous pouvez manger celles qui ont des nageoires et des écailles.
+« ‘Parmi toutes les créatures vivant dans l'eau, que ce soit dans les mers ou dans les rivières, vous pouvez manger celles qui ont des nageoires et des écailles.
 
 ## Lévitique 11:10
 

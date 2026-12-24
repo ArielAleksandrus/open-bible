@@ -34,7 +34,7 @@ La nourriture que tu mangeras sera pesée, vingt sicles par jour ; tu la mangera
 L’eau que tu boiras sera un sixième de hin par mesure ; tu la boiras à des heures fixes.
 
 ## Ézéchiel 4:12
-Tu la mangeras comme une galette d’orge, l’ayant cuite à leurs yeux sur un combustible inhabituel. »
+Tu la mangeras comme une galette d’orge, l’ayant cuite à leurs yeux sur des excréments humains séchés. »
 
 ## Ézéchiel 4:13
 Le Seigneur dit : « De cette manière, les fils d’Israël mangeront leur pain souillé parmi les nations où je les disperserai. »

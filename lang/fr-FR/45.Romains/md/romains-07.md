@@ -70,7 +70,7 @@ Car au plus profond de moi, je prends plaisir à la loi de Dieu ;
 mais je vois une autre loi à l'œuvre en moi, menant guerre contre la loi de mon esprit et me rendant prisonnier de la loi du péché à l'œuvre dans mon corps.
 
 ## Romains 7:24
-Quel homme troublé je suis ! Qui me délivrera de ce corps soumis à la mort ?
+Quel homme misérable je suis ! Qui me délivrera de ce corps soumis à la mort ?
 
 ## Romains 7:25
-Grâces soient rendues à Dieu, qui me délivre par Jésus-Christ notre Seigneur ! Ainsi donc, moi-même, par mon esprit, je suis esclave de la loi de Dieu, mais par ma chair, esclave de la loi du péché.
+Grâces soient rendues à Dieu, par Jésus-Christ notre Seigneur ! Ainsi donc, moi-même, par mon esprit, je suis esclave de la loi de Dieu, mais par ma chair, esclave de la loi du péché.

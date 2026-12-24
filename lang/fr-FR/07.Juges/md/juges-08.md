@@ -70,7 +70,7 @@ Il prit les anciens de la ville et disciplina les hommes de Succoth avec les ép
 
 ## Juges 8:17
 
-Il abattit aussi la tour de Penouel et traita les hommes de la ville.
+Il abattit aussi la tour de Penouel et tua les hommes de la ville.
 
 ## Juges 8:18
 

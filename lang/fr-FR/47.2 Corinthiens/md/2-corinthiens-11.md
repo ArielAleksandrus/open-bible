@@ -30,7 +30,7 @@ Ou ai-je commis une faute en m'abaissant pour que vous soyez élevés, parce que
 
 ## 2 Corinthiens 11:8
 
-J'ai reçu le soutien d'autres églises, acceptant leur aide pour vous servir;
+J'ai dépouillé d'autres églises, acceptant leur aide pour vous servir;
 
 ## 2 Corinthiens 11:9
 

@@ -2,7 +2,7 @@
 
 ## 2 Chroniques 17:1
 
-Josaphat, son d'Asa, devint roi à sa place, et il se montra fort contre Israël.
+Josaphat, son d'Asa, devint roi à sa place, et il se fortifia contre Israël.
 
 ---
 

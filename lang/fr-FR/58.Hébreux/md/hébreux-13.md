@@ -43,7 +43,7 @@ Ne vous laissez pas égarer par des enseignements divers et étranges; il est b�
 
 ## Hébreux 13:10
 
-Nous avons un lieu sacré dont ceux qui servent le tabernacle ne sont pas autorisés à participer.
+Nous avons un autel dont ceux qui servent le tabernacle ne sont pas autorisés à participer.
 
 ## Hébreux 13:11
 
@@ -71,7 +71,7 @@ N'oubliez pas de faire le bien et de partager avec les autres, car de tels sacri
 
 ## Hébreux 13:17
 
-Ayez confiance en vos dirigeants et soumettez-vous à leur autorité, car ils veillent sur vos âmes comme ceux qui doivent rendre compte. Qu'ils le fassent avec joie et non en gémissant, car cela ne vous serait d'aucun avantage.
+Obéissez à vos dirigeants et soumettez-vous à leur autorité, car ils veillent sur vos âmes comme ceux qui doivent rendre compte. Qu'ils le fassent avec joie et non en gémissant, car cela ne vous serait d'aucun avantage.
 
 ## Hébreux 13:18
 

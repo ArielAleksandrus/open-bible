@@ -31,7 +31,7 @@ Mais tout le bétail et le butin des villes, nous les prîmes pour nous.
 Nous prîmes toutes les villes du plateau, tout Galaad, et tout Basan jusqu'à Salka et Edréi, villes du royaume d'Og en Basan.
 
 ## Deutéronome 3:11
-(Og, roi de Basan, était le dernier des Rephaïm. Son lit était en fer et mesurait plus de neuf coudées de long et quatre coudées de large. Il est encore à Rabba des Ammonites.)
+(Og, roi de Basan, était le dernier des Rephaïm. Son lit était en fer et mesurait neuf coudées de long et quatre coudées de large. Il est encore à Rabba des Ammonites.)
 
 ## Deutéronome 3:12
 Du pays que nous prîmes à ce moment-là, je donnai aux Rubénites et aux Gadites le territoire au nord d'Aroër, près de la vallée de l'Arnon, y compris la moitié de la région montagneuse de Galaad, avec ses villes.

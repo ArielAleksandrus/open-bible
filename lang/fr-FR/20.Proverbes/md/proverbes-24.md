@@ -72,7 +72,7 @@ Ne te réjouis pas quand ton ennemi tombe, et que ton cœur ne se réjouisse pas
 
 ## Proverbes 24:18
 
-de peur que le Seigneur ne le remarque et ne détourne son attention de lui.
+de peur que le Seigneur ne le remarque, ne le désapprouve et ne détourne de lui sa colère.
 
 ## Proverbes 24:19
 

@@ -24,7 +24,7 @@ Comme les disciples passaient de l'autre côté de la mer, ils réalisèrent qu'
 
 ## Matthieu 16:6
 
-Jésus les avertit : “Prenez garde et soyez en alerte contre l'influence des pharisiens et des sadducéens.”
+Jésus les avertit : “Prenez garde et soyez en alerte contre le levain des pharisiens et des sadducéens.”
 
 ## Matthieu 16:7
 
@@ -78,7 +78,7 @@ Et je te dis que tu es Pierre, et sur cette pierre je bâtirai mon Église, et l
 
 ## Matthieu 16:19
 
-Je te confierai l'autorité du royaume des cieux; ce que tu lieras sur la terre sera lié dans les cieux, et ce que tu délieras sur la terre sera délié dans les cieux.”
+Je te confierai les clés du royaume des cieux; ce que tu lieras sur la terre sera lié dans les cieux, et ce que tu délieras sur la terre sera délié dans les cieux.”
 
 ## Matthieu 16:20
 

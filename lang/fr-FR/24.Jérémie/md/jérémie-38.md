@@ -70,7 +70,7 @@ Cependant, si tu choisis de ne pas te rendre, l'Éternel m'a montré ceci :
 “Toutes tes femmes et tes enfants seront amenés aux Chaldéens. Toi-même tu n'échapperas pas à leurs mains, mais tu seras capturé par le roi de Babylone ; et cette ville sera brûlée.”
 
 ## Jérémie 38:24
-Alors Sédécias dit à Jérémie : “Ne laisse personne savoir de cette conversation, sinon tu pourrais être en danger.
+Alors Sédécias dit à Jérémie : “Ne laisse personne savoir de cette conversation, sinon tu mourras.
 
 ## Jérémie 38:25
 Si les chefs apprennent que j'ai parlé avec toi et viennent te dire : ‘Dis-nous ce que tu as dit au roi et ce que le roi t'a dit ; ne nous cache rien ou nous te tuerons,’

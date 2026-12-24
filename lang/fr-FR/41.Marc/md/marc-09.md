@@ -211,7 +211,7 @@ où
 
 ## Marc 9:49
 
-Car tout le monde sera raffiné par le feu.
+Car tout le monde sera salé par le feu.
 
 ## Marc 9:50
 

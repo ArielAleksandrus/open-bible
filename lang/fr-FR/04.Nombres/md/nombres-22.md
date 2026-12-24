@@ -25,7 +25,7 @@ Les anciens de Moab et de Madian partirent, emportant avec eux le prix de la div
 Balaam leur dit : « Passez la nuit ici, et je vous rapporterai la réponse que le Seigneur me donnera. » Alors les chefs moabites restèrent avec lui.
 
 ## Nombres 22:9
-Le Seigneur s'approcha de Balaam et lui demanda : « Qui sont ces hommes avec toi ? »
+Dieu s'approcha de Balaam et lui demanda : « Qui sont ces hommes avec toi ? »
 
 ## Nombres 22:10
 Balaam répondit à Dieu : « Balak, fils de Tsippor, roi de Moab, m'a envoyé ce message :
@@ -97,7 +97,7 @@ Alors le Seigneur permit à Balaam de voir clairement, et il perçut l'ange du S
 L'ange du Seigneur lui demanda : « Pourquoi as-tu frappé ton âne ces trois fois ? Je suis venu ici pour m'opposer à toi parce que ton chemin est imprudent devant moi.
 
 ## Nombres 22:33
-L'âne m'a vu et s'est détourné de moi ces trois fois. Si elle ne s'était pas détournée, je t'aurais certainement ôté la vie à présent, mais je l'aurais épargnée. »
+L'âne m'a vu et s'est détourné de moi ces trois fois. S'il ne s'était pas détourné, je t'aurais certainement ôté la vie à présent, mais j'aurais épargné l'âne. »
 
 ## Nombres 22:34
 Balaam dit à l'ange du Seigneur : « J'ai péché. Je n'ai pas réalisé que tu te tenais sur la route pour t'opposer à moi. Si tu es mécontent, je retournerai. »

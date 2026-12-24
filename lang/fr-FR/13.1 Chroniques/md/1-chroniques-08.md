@@ -139,7 +139,7 @@ Hanania, et Élam, et Anthothija,
 
 ## 1 Chroniques 8:25
 
-Jiphdeja, et Penuel -fils de Shashak.
+Jiphdeja, et Penuel étaient les fils de Shashak.
 
 ---
 

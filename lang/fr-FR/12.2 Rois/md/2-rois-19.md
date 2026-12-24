@@ -129,7 +129,7 @@ Voici le message que le Seigneur a prononcé contre lui :
 
 ## 2 Rois 19:22
 
-> Contre qui as-tu élevé la voix et levé les yeux avec orgueil ?  
+> Qui as-tu insulté et blasphémé ? Contre qui as-tu élevé la voix et levé les yeux avec orgueil ?  
 > Contre le Saint d'Israël !
 
 ## 2 Rois 19:23

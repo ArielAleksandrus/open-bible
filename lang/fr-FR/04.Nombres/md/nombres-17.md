@@ -30,7 +30,7 @@ Moïse plaça les bâtons devant le Seigneur dans la tente du témoignage.
 
 ## Nombres 17:8
 
-Le lendemain, Moïse entra dans la tente et vit que le bâton d'Aaron, représentant la tribu de Lévi, avait bourgeonné, fleuri et produit des amandes.
+Le lendemain, Moïse entra dans la tente et vit que le bâton d'Aaron, représentant la tribu de Lévi, avait germé, bourgeonné, fleuri et produit des amandes.
 
 ## Nombres 17:9
 

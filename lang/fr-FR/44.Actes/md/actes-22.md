@@ -14,7 +14,7 @@ Lorsqu'ils l'entendirent leur parler dans le dialecte hébreu, ils devinrent enc
 
 ## Actes 22:4
 
-J'ai poursuivi cette Voie sans relâche, liant et mettant en prison hommes et femmes,
+J'ai persécuté cette Voie jusqu'à la mort, liant et mettant en prison hommes et femmes,
 
 ## Actes 22:5
 

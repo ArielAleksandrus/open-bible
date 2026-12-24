@@ -75,14 +75,14 @@
 
 ## Osée 13:13
 
-> Il est comme un fils dépourvu de sagesse,  
+> Les douleurs de l'enfantement viennent sur lui, mais il est un fils dépourvu de sagesse,  
 > Car il tarde quand vient le moment de naître.
 
 ## Osée 13:14
 
 > Les sauverai-je du pouvoir du Shéol ?  
 > Les rachèterai-je de la mort ?  
-> Mort, où sont tes épines ?  
+> Mort, où sont tes fléaux ?  
 > Shéol, où est ton aiguillon ?  
 > La compassion sera cachée à Mes yeux.
 

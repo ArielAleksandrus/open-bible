@@ -66,7 +66,7 @@ Le semeur sème la parole.
 
 ## Marc 4:15
 
-Certains sont comme la semence le long du chemin où la parole est semée. Dès qu'ils l'entendent, l'adversaire vient et enlève la parole qui a été semée en eux.
+Certains sont comme la semence le long du chemin où la parole est semée. Dès qu'ils l'entendent, Satan vient et enlève la parole qui a été semée en eux.
 
 ## Marc 4:16
 

@@ -94,7 +94,7 @@ distribuant fidèlement des portions à leurs frères par divisions, qu'ils soie
 
 ## 2 Chroniques 31:16
 
-sans égard à leur inscription généalogique, aux mâles de trente ans et plus—  
+sans égard à leur inscription généalogique, aux mâles de trois ans et plus—  
 chacun qui entrait dans la maison du Seigneur pour ses obligations quotidiennes—  
 pour leur travail dans leurs devoirs selon leurs divisions ;
 

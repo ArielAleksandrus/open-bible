@@ -76,7 +76,7 @@ Nous avons entendu des rapports à leur sujet, et nos mains sont faibles. L'ango
 Évitez de sortir dans les champs ou de marcher sur les routes, car l'ennemi a une épée, et il y a de la terreur de tous côtés.
 
 ## Jérémie 6:26
-Revêtez-vous de sacs et couvrez-vous de cendres ; pleurez avec un profond deuil comme pour un fils unique, car soudainement le destructeur viendra sur nous.
+Ô fille de mon peuple, revêts-toi d'un sac et couvre-toi de cendres ; pleure avec un profond deuil comme pour un fils unique, car soudainement le destructeur viendra sur nous.
 
 ## Jérémie 6:27
 ‘Je t'ai fait un testeur de métaux et mon peuple le minerai, afin que tu puisses observer et examiner leurs voies.

@@ -62,7 +62,7 @@ Je prendrai personnellement soin de mes brebis et les ferai se coucher, dit le S
 
 ## Ézéchiel 34:16
 
-Je chercherai les perdus et ramènerai les égarés. Je banderai les blessés et fortifierai les faibles, mais je traiterai les gras et les forts. Je conduirai le troupeau avec équité.
+Je chercherai les perdus et ramènerai les égarés. Je banderai les blessés et fortifierai les faibles, mais je détruirai les gras et les forts. Je conduirai le troupeau avec équité.
 
 ## Ézéchiel 34:17
 

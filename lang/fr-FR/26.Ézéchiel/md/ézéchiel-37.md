@@ -50,7 +50,7 @@ C'est pourquoi prophétise et dis-leur: ‘Voici ce que dit le Seigneur Souverai
 
 ## Ézéchiel 37:13
 
-Alors vous reconnaîtrez que je suis le Seigneur, quand j'ouvrirai vos tombes et vous en ferai sortir.
+Alors vous, mon peuple, vous reconnaîtrez que je suis le Seigneur, quand j'ouvrirai vos tombes et vous en ferai sortir.
 
 ## Ézéchiel 37:14
 

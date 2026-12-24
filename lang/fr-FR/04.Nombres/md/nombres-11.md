@@ -76,7 +76,7 @@ Moïse sortit et dit au peuple les paroles du Seigneur. Il rassembla soixante-di
 Le Seigneur descendit dans la nuée et lui parla ; il prit de l'Esprit qui était sur lui et le mit sur les soixante-dix anciens. Quand l'Esprit reposa sur eux, ils prophétisèrent, mais ne continuèrent pas.
 
 ## Nombres 11:26
-Cependant, deux hommes étaient restés dans le camp ; l'un s'appelait Eldad et l'autre Medad. L'Esprit reposa aussi sur eux, et ils prophétisèrent dans le camp.
+Cependant, deux hommes étaient restés dans le camp ; l'un s'appelait Eldad et l'autre Medad. L'Esprit reposa aussi sur eux. Ils étaient parmi les inscrits, mais ils n'étaient pas sortis vers la tente, et ils prophétisèrent dans le camp.
 
 ## Nombres 11:27
 Un jeune homme courut avertir Moïse et dit : « Eldad et Medad prophétisent dans le camp. »

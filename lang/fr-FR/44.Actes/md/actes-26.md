@@ -74,7 +74,7 @@ Je te délivrerai de ton propre peuple et des Gentils. Je t'envoie vers eux
 
 ## Actes 26:18
 
-pour ouvrir leurs yeux et les tourner des ténèbres à la lumière, et du pouvoir de Satan à Dieu, afin qu'ils reçoivent le pardon des péchés et une place parmi ceux qui sont sanctifiés par la foi en moi.’
+pour ouvrir leurs yeux et les tourner des ténèbres à la lumière, et du pouvoir de Satan à Dieu, afin qu'ils reçoivent le pardon des péchés et un héritage parmi ceux qui sont sanctifiés par la foi en moi.’
 
 ---
 

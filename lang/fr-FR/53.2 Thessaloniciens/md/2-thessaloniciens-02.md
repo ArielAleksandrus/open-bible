@@ -42,7 +42,7 @@ et avec toute la tromperie de l'iniquité pour ceux qui périssent, parce qu'ils
 
 ## 2 Thessaloniciens 2:11
 
-À cause de cela, Dieu leur permettra d'être influencés par une forte illusion, afin qu'ils croient ce qui est faux,
+À cause de cela, Dieu leur enverra une forte illusion, afin qu'ils croient ce qui est faux,
 
 ## 2 Thessaloniciens 2:12
 

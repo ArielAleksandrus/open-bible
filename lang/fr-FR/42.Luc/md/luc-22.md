@@ -10,7 +10,7 @@ Les principaux sacrificateurs et les scribes cherchaient un moyen de faire mouri
 
 ## Luc 22:3
 
-Alors Satan influença Judas, appelé Iscariot, qui était l'un des Douze.
+Alors Satan entra en Judas, appelé Iscariot, qui était l'un des Douze.
 
 ## Luc 22:4
 

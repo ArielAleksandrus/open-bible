@@ -18,14 +18,14 @@ Comme il est écrit dans le livre des paroles du prophète Ésaïe :
 
 > “Une voix crie dans le désert :
 > ‘Préparez le chemin du Seigneur ;
-> rendez droits dans le désert une route pour notre Dieu.
+> rendez droits ses sentiers.
 
 ## Luc 3:5
 
 > Toute vallée sera comblée,
 > et toute montagne et colline seront abaissées.
-> le terrain accidenté deviendra plat,
-> et les chemins rocailleux une plaine.
+> Les chemins tortueux deviendront droits,
+> et les chemins rocailleux seront aplanis.
 
 ## Luc 3:6
 

@@ -134,7 +134,7 @@ Le Seigneur s'adressa aussi à Moïse et à Aaron, en disant :
 
 ## Lévitique 14:34
 
-« Lorsque vous entrerez dans le pays de Canaan, que je vous donne en possession, et que je permettrai qu'une moisissure se répande dans une maison de ce pays,
+« Lorsque vous entrerez dans le pays de Canaan, que je vous donne en possession, et que je mettrai une moisissure qui se répand dans une maison de ce pays,
 
 ## Lévitique 14:35
 

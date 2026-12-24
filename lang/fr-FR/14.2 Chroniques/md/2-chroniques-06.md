@@ -25,7 +25,7 @@ tandis que toute l'assemblée d'Israël se tenait debout.
 
 Il proclama,  
 “Béni soit le Seigneur, le Dieu d'Israël,  
-qui a parlé à mon père David,  
+qui a parlé de Sa bouche à mon père David,  
 et l'a accompli de Ses mains, disant,
 
 ---
@@ -124,7 +124,7 @@ Tu as parlé de Ta bouche et l'as accompli de Ta main, comme c'est le cas aujour
 
 Maintenant donc, Seigneur, Dieu d'Israël, garde pour Ton serviteur, mon père David,  
 ce que Tu lui as promis, disant,  
-‘Tu ne manqueras jamais d'un homme pour siéger sur le trône d'Israël,  
+‘Tu ne manqueras jamais d'un homme pour siéger devant Moi sur le trône d'Israël,  
 si seulement tes fils prennent soin de leur voie,  
 pour marcher dans Ma Loi comme tu as marché devant Moi.’
 

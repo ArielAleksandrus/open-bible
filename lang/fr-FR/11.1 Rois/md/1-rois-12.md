@@ -137,7 +137,7 @@ pour combattre contre la maison d'Israël afin de rétablir le royaume à Roboam
 
 ## 1 Rois 12:22
 
-Cependant, le message du Seigneur parvint à Schemaia, l'homme de Dieu, disant,
+Cependant, le message de Dieu parvint à Schemaia, l'homme de Dieu, disant,
 
 ## 1 Rois 12:23
 

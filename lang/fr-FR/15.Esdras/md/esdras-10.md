@@ -130,7 +130,7 @@ De la lignée de Harim : Éliézer, Isshijah, Malkija, Shemaiah, Shimeon,
 
 ## Esdras 10:32
 
-Y compris Benjamin, Malluch, et Shemariah.
+Benjamin, Malluch, et Shemariah.
 
 ## Esdras 10:33
 

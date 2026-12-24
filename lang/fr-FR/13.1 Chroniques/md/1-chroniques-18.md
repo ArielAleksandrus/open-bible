@@ -68,7 +68,7 @@ David prit beaucoup de bronze,
 
 ## 1 Chroniques 18:9
 
-En entendant parler de la victoire de David sur toute l'armée de Hadadézer, roi de Tsoba,
+Lorsque Tou, roi de Hamath, entendit parler de la victoire de David sur toute l'armée de Hadadézer, roi de Tsoba,
 
 ---
 

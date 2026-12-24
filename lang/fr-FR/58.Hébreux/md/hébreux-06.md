@@ -13,7 +13,7 @@ Et c'est ce que nous ferons, si Dieu le permet.
 Car il est impossible que ceux qui ont été une fois éclairés, qui ont goûté le don céleste et ont eu part au Saint-Esprit,
 
 ## Hébreux 6:5
-et ont expérimenté la richesse de la parole de Dieu et les puissances du siècle à venir,
+et ont goûté la bonté de la parole de Dieu et les puissances du siècle à venir,
 
 ## Hébreux 6:6
 et qui sont ensuite tombés, soient renouvelés encore une fois pour la repentance, puisqu'ils crucifient de nouveau pour eux-mêmes le Fils de Dieu et l'exposent à l'opprobre.

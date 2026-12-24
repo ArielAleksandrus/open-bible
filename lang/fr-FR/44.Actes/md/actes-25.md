@@ -2,7 +2,7 @@
 
 ## Actes 25:1
 
-Quelques jours après son arrivée dans la province, Festus se rendit de Césarée à Jérusalem.
+Trois jours après son arrivée dans la province, Festus se rendit de Césarée à Jérusalem.
 
 ## Actes 25:2
 

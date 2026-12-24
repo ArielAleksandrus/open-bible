@@ -98,7 +98,7 @@ Et après avoir rendu grâce, il le rompit et dit : « Ceci est mon corps, qui e
 
 ## 1 Corinthiens 11:25
 
-De même, après le repas, il prit la coupe, disant : « Cette coupe représente la nouvelle alliance en mon sang ; faites ceci, chaque fois que vous en boirez, en mémoire de moi. »
+De même, après le repas, il prit la coupe, disant : « Cette coupe est la nouvelle alliance en mon sang ; faites ceci, chaque fois que vous en boirez, en mémoire de moi. »
 
 ## 1 Corinthiens 11:26
 

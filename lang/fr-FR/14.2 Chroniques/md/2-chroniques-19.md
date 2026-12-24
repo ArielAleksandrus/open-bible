@@ -9,7 +9,7 @@ Josaphat, le roi de Juda, arriva sain et sauf chez lui à Jérusalem.
 ## 2 Chroniques 19:2
 
 Et Jéhu, fils de Hanani le voyant, sortit à sa rencontre et dit au roi Josaphat :  
-« Devrais-tu aider les méchants et aimer ceux qui haïssent le Seigneur, et ainsi attirer sur toi la colère du Seigneur ?
+« Devrais-tu aider les méchants et aimer ceux qui haïssent le Seigneur ? À cause de cela, la colère du Seigneur est venue sur toi.
 
 ---
 

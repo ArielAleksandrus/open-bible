@@ -115,7 +115,7 @@ Les fils de Merari étaient :
 
 De Guershom :
 
-> Libni qui engendra, Jachath qui engendra, Zimma
+> Libni qui engendra, Jachath qui engendra, Zimma qui engendra,
 
 ## 1 Chroniques 6:21
 
@@ -127,11 +127,11 @@ De Guershom :
 
 La lignée de Kehath comprenait :
 
-> Amminadab qui engendra, Koré qui engendra, Assir,
+> Amminadab qui engendra, Koré qui engendra, Assir qui engendra,
 
 ## 1 Chroniques 6:23
 
-> Elkana qui engendra, Ebiasaph qui engendra, Assir,
+> Elkana qui engendra, Ebiasaph qui engendra, Assir qui engendra,
 
 ## 1 Chroniques 6:24
 
@@ -231,11 +231,11 @@ Le parent d'Héman, Asaph, se tenait à sa droite,
 
 ## 1 Chroniques 6:40
 
-> dont le père était Mikaël, qui était le père de Baaséja, dont le père était Malkija,
+> dont le père était Mikaël, dont le père était Baaséja, dont le père était Malkija,
 
 ## 1 Chroniques 6:41
 
-> dont le père était Ethni, qui était le père de Zérah, dont le père était Adaïa,
+> dont le père était Ethni, dont le père était Zérah, dont le père était Adaïa,
 
 ## 1 Chroniques 6:42
 
@@ -243,7 +243,7 @@ Le parent d'Héman, Asaph, se tenait à sa droite,
 
 ## 1 Chroniques 6:43
 
-> dont le père était Jachath, qui était le père de Guershom, dont le père était Lévi.
+> dont le père était Jachath, dont le père était Guershom, dont le père était Lévi.
 
 ---
 
@@ -251,19 +251,19 @@ Le parent d'Héman, Asaph, se tenait à sa droite,
 
 À la main gauche se trouvaient leurs parents,
 
-> les fils de Merari : Éthan dont le père était Kishi, qui était le père d'Abdi, dont le père était Malluch,
+> les fils de Merari : Éthan dont le père était Kishi, dont le père était Abdi, dont le père était Malluch,
 
 ## 1 Chroniques 6:45
 
-> dont le père était Hashabia, qui était le père d'Amasaï, dont le père était Hilkija,
+> dont le père était Hashabia, dont le père était Amatsia, dont le père était Hilkija,
 
 ## 1 Chroniques 6:46
 
-> dont le père était Amtsi, qui était le père de Bani, dont le père était Shémer,
+> dont le père était Amtsi, dont le père était Bani, dont le père était Shémer,
 
 ## 1 Chroniques 6:47
 
-> dont le père était Machli, qui était le père de Mushi, dont le père était Merari, dont le père était Lévi.
+> dont le père était Machli, dont le père était Mushi, dont le père était Merari, dont le père était Lévi.
 
 ---
 

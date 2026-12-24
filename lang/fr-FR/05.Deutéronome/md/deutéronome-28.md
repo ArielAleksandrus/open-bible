@@ -142,7 +142,7 @@ Elles seront un signe et une merveille pour toi et tes descendants pour toujours
 Parce que tu n'as pas servi le Seigneur ton Dieu avec joie et allégresse au temps de la prospérité,
 
 ## Deutéronome 28:48
-donc dans la faim et la soif, dans la nudité et la pauvreté extrême, tu serviras les ennemis que le Seigneur enverra contre toi. Il mettra un lourd joug sur ton cou jusqu'à ce qu'Il t'ait détruit.
+donc dans la faim et la soif, dans la nudité et la pauvreté extrême, tu serviras les ennemis que le Seigneur enverra contre toi. Il mettra un joug de fer sur ton cou jusqu'à ce qu'Il t'ait détruit.
 
 ## Deutéronome 28:49
 Le Seigneur amènera contre toi une nation d'un lieu lointain, des extrémités de la terre, comme un aigle fondant, une nation dont tu ne comprendras pas la langue,

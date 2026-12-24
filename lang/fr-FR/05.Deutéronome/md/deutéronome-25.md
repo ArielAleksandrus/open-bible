@@ -10,7 +10,7 @@ Si la personne coupable mérite une correction, le juge la fera coucher et la fe
 Le juge ne doit pas imposer plus de quarante coups, afin que votre compatriote israélite ne devienne pas méprisable à vos yeux en étant battu excessivement.
 
 ## Deutéronome 25:4
-Ne pas empêcher un bœuf de manger pendant qu'il travaille à fouler le grain.
+Ne muselez pas un bœuf pendant qu'il travaille à fouler le grain.
 
 ## Deutéronome 25:5
 Si des frères vivent ensemble et que l'un d'eux meurt sans avoir de fils, la veuve ne doit pas se marier en dehors de la famille. Le frère de son défunt mari l'épousera et accomplira le devoir de beau-frère envers elle.
@@ -34,7 +34,7 @@ Sa famille sera connue en Israël comme La Maison du Déchaussé.
 Si deux hommes se battent et que la femme de l'un intervient pour sauver son mari de son agresseur, et qu'elle tend la main et le saisit par ses parties intimes,
 
 ## Deutéronome 25:12
-vous prendrez les mesures appropriées. Ne montrez aucune indulgence.
+vous lui couperez la main. Ne montrez aucune indulgence.
 
 ## Deutéronome 25:13
 Ne gardez pas dans votre sac des poids différents—un lourd, un léger.

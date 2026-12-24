@@ -61,7 +61,7 @@ Le vengeur du sang doit exécuter le meurtrier ; lorsque le vengeur rencontre le
 Si quelqu'un pousse un autre par haine, ou lui lance quelque chose avec une intention malveillante, entraînant la mort,
 
 ## Nombres 35:21
-ou si quelqu'un frappe un autre avec hostilité, causant la mort, le coupable est un meurtrier et doit être mis à mort. Le vengeur du sang exécutera le meurtrier lorsqu'ils se rencontreront.
+ou si quelqu'un frappe un autre de sa main avec hostilité, causant la mort, le coupable est un meurtrier et doit être mis à mort. Le vengeur du sang exécutera le meurtrier lorsqu'ils se rencontreront.
 
 ## Nombres 35:22
 « ‘Cependant, si quelqu'un pousse un autre soudainement sans hostilité, ou lui lance un objet sans intention malveillante,

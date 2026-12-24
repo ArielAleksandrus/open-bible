@@ -26,7 +26,7 @@ afin que du lever du soleil à son coucher, les gens sachent qu'il n'y a personn
 
 ## Ésaïe 45:7
 
-Je crée la lumière et je forme les ténèbres, je fais prospérer et permets les défis; moi, le Seigneur, je fais toutes ces choses.
+Je crée la lumière et je forme les ténèbres, je fais prospérer et je crée le malheur; moi, le Seigneur, je fais toutes ces choses.
 
 ## Ésaïe 45:8
 

@@ -67,9 +67,9 @@ Le message des prophètes s'aligne avec cela, comme il est écrit :
 ## Actes 15:16
 
 > ‘Après cela, je reviendrai
-> et je restaurerai la maison déchue de David.
+> et je restaurerai l'abri déchu de David.
 > Je reconstruirai ses ruines,
-> et je la relèverai,
+> et je le relèverai,
 
 ## Actes 15:17
 

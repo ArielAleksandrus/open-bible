@@ -31,7 +31,7 @@ La terre est en deuil et languissante, le Liban est honteux et se flétrit; Shar
 “Maintenant j'agirai,” dit le Seigneur. “Maintenant je serai exalté; maintenant je serai élevé.
 
 ## Ésaïe 33:11
-Vous concevez de la paille, vous enfantez du chaume; mon souffle vous consumera comme un feu.
+Vous concevez de la paille, vous enfantez du chaume; votre souffle vous consumera comme un feu.
 
 ## Ésaïe 33:12
 Les peuples seront brûlés à la chaux, comme des buissons épineux coupés et enflammés.

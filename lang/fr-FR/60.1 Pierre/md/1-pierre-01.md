@@ -7,7 +7,7 @@ De la part de Pierre, apôtre de Jésus-Christ,
 
 ## 1 Pierre 1:2
 
-selon la prescience de Dieu le Père, par l'œuvre sanctifiante de l'Esprit, pour obéir à Jésus-Christ et être purifiés par son sang :  
+selon la prescience de Dieu le Père, par l'œuvre sanctifiante de l'Esprit, pour obéir à Jésus-Christ et être aspergés de son sang :  
 Que la grâce et la paix vous soient abondamment données.
 
 ## 1 Pierre 1:3

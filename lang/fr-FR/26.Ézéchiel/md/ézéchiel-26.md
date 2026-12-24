@@ -26,7 +26,7 @@ et ses habitations sur le continent seront tuées par l'épée. Alors ils sauron
 
 ## Ézéchiel 26:7
 
-Car ainsi parle le Seigneur Souverain : Voici, je vais amener contre Tyr Nebucadnetsar roi de Babylone, roi des rois, avec des chevaux, des chars, des cavaliers, et une grande armée.
+Car ainsi parle le Seigneur Souverain : Voici, je vais amener contre Tyr, depuis le nord, Nebucadnetsar roi de Babylone, roi des rois, avec des chevaux, des chars, des cavaliers, et une grande armée.
 
 ## Ézéchiel 26:8
 

@@ -26,8 +26,8 @@ Alors Job répondit, disant,
 
 ## Job 19:6
 
-> alors comprenez que je me sens lésé par Dieu
-> et entouré par Son filet.
+> alors comprenez que Dieu m'a fait du tort
+> et m'a entouré de Son filet.
 
 ---
 

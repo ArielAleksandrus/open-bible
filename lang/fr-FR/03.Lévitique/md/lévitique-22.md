@@ -58,7 +58,7 @@ Si quelqu'un mange une offrande sacrée par inadvertance, il doit faire restitut
 
 ## Lévitique 22:15
 
-Les prêtres doivent s'assurer que les offrandes sacrées présentées par les Israélites au Seigneur sont traitées avec respect
+Les prêtres ne doivent pas profaner les offrandes sacrées présentées par les Israélites au Seigneur
 
 ## Lévitique 22:16
 

@@ -10,7 +10,7 @@ Mais celui qui entre par la porte est le berger des brebis.
 
 ## Jean 10:3
 
-Le portier lui permet d'entrer, et les brebis viennent alors qu'elles entendent sa voix. Il appelle ses propres brebis par leur nom et elles le suivent.
+Le portier lui permet d'entrer, et les brebis écoutent sa voix. Il appelle ses propres brebis par leur nom et les conduit dehors.
 
 ## Jean 10:4
 
@@ -32,7 +32,7 @@ Alors Jésus dit encore, “En vérité, en vérité, je vous le dis, je suis la
 
 ## Jean 10:8
 
-Tous ceux qui sont venus avant moi étaient comme des voleurs et des brigands, mais les brebis ne les ont pas écoutés.
+Tous ceux qui sont venus avant moi étaient des voleurs et des brigands, mais les brebis ne les ont pas écoutés.
 
 ## Jean 10:9
 
@@ -46,7 +46,7 @@ Le voleur ne vient que pour voler, tuer et détruire; je suis venu pour qu'ils a
 
 ## Jean 10:11
 
-“Je suis le bon berger. Le bon berger est prêt à donner sa vie pour les brebis.
+“Je suis le bon berger. Le bon berger donne sa vie pour les brebis.
 
 ## Jean 10:12
 
@@ -62,7 +62,7 @@ Il s'enfuit parce qu'il est mercenaire et qu'il ne se soucie pas des brebis.
 
 ## Jean 10:15
 
-tout comme le Père me connaît et que je connais le Père; et je suis prêt à donner ma vie pour les brebis.
+tout comme le Père me connaît et que je connais le Père; et je donne ma vie pour les brebis.
 
 ## Jean 10:16
 

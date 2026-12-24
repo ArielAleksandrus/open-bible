@@ -156,7 +156,7 @@ Ensuite, Josué et tout Israël avec lui montèrent d'Églon à Hébron et l'att
 
 ## Josué 10:37
 
-Ils la prirent et la frappèrent avec l'épée, ainsi que son roi, ses villages, et tous ceux qui s'y trouvaient. Il ne laissa aucun survivant, tout comme ils avaient fait à Églon.
+Ils la prirent et la frappèrent avec l'épée, ainsi que son roi, ses villages, et tous ceux qui s'y trouvaient. Il ne laissa aucun survivant, tout comme ils avaient fait à Églon ; il la détruisit entièrement, avec tous ceux qui s'y trouvaient.
 
 ## Josué 10:38
 

@@ -2,7 +2,7 @@
 
 ## Apocalypse 21:1
 
-J'ai observé un ciel renouvelé et une terre renouvelée, car le premier ciel et la première terre avaient disparu, et il n'y avait plus de mer.
+J'ai observé un nouveau ciel et une nouvelle terre, car le premier ciel et la première terre avaient disparu, et il n'y avait plus de mer.
 
 ## Apocalypse 21:2
 

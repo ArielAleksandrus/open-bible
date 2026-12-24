@@ -13,7 +13,7 @@ Le message qui vint à Jérémie pour tous les Juifs résidant dans le pays d'É
 J'ai envoyé tous mes serviteurs les prophètes vers vous à plusieurs reprises, disant : ‘Ne commettez pas cet acte abominable que je déteste.’
 
 ## Jérémie 44:5
-Mais vous n'avez pas écouté ni incliné vos oreilles pour vous détourner de votre méchanceté, pour cesser de brûler des sacrifices à d'autres dieux.
+Mais ils n'ont pas écouté ni incliné leurs oreilles pour se détourner de leur méchanceté, pour cesser de brûler des sacrifices à d'autres dieux.
 
 ## Jérémie 44:6
 C'est pourquoi ma colère et ma fureur ont été déversées et ont brûlé dans les villes de Juda et dans les rues de Jérusalem, les laissant en ruines et en désolation comme elles le sont aujourd'hui.

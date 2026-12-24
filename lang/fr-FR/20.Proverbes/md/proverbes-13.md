@@ -78,7 +78,7 @@ Un désir accompli est doux pour l'âme, mais les insensés détestent se détou
 
 ## Proverbes 13:20
 
-Fréquentez les sages et devenez sage, car un compagnon des insensés subit du tort.
+Fréquentez les sages et devenez sage, mais un compagnon des insensés subit du tort.
 
 ## Proverbes 13:21
 

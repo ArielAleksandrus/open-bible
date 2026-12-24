@@ -86,7 +86,7 @@ Vous ne pouvez pas partager la coupe du Seigneur et la coupe des démons ; vous 
 
 ## 1 Corinthiens 10:22
 
-Ou provoquerons-nous la patience du Seigneur ? Assurément, nous ne sommes pas plus forts que lui.
+Ou provoquerons-nous la jalousie du Seigneur ? Sommes-nous plus forts que lui ?
 
 ## 1 Corinthiens 10:23
 

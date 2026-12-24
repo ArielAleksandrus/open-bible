@@ -74,7 +74,7 @@ Leurs corps furent ramenés à Sichem et déposés dans le tombeau qu'Abraham av
 
 ## Actes 7:18
 
-Jusqu'à ce qu'un nouveau roi se lève sur l'Égypte, qui ne connaissait pas Joseph.
+Alors un nouveau roi se leva sur l'Égypte, qui ne connaissait pas Joseph.
 
 ## Actes 7:19
 

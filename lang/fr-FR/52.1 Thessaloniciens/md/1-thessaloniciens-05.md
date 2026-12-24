@@ -102,7 +102,7 @@ Chers amis, priez pour nous.
 
 ## 1 Thessaloniciens 5:26
 
-Saluez chaleureusement tous les frères et sœurs.
+Saluez tous les frères et sœurs par un saint baiser.
 
 ## 1 Thessaloniciens 5:27
 

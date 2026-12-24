@@ -56,8 +56,8 @@ Voici ce que dit le Seigneur Dieu au sujet d'Édom—
 ## Abdias 1:8
 
 > Ce jour-là,” déclare le Seigneur,  
-> “Je retirerai les sages d'Édom,  
-> Et l'intelligence de la montagne d'Ésaü.
+> “Ne retirerai-je pas les sages d'Édom,  
+> Et l'intelligence de la montagne d'Ésaü ?
 
 ## Abdias 1:9
 

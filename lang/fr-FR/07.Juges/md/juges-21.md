@@ -64,7 +64,7 @@ Les Benjamites revinrent à ce moment-là, et on leur donna les femmes de Jabès
 
 ## Juges 21:15
 
-Le peuple pleura Benjamin, car le Seigneur avait permis qu'un vide se produise parmi les tribus d'Israël.
+Le peuple pleura Benjamin, car le Seigneur avait fait un vide parmi les tribus d'Israël.
 
 ## Juges 21:16
 

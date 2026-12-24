@@ -86,7 +86,7 @@ Tu as délivré Ton peuple Israël d'Égypte avec des signes miraculeux et des p
 
 ## Jérémie 32:22
 
-Tu leur as donné ce pays que Tu avais promis à leurs ancêtres, un pays riche et abondant.
+Tu leur as donné ce pays que Tu avais promis à leurs ancêtres, un pays où coulent le lait et le miel.
 
 ## Jérémie 32:23
 

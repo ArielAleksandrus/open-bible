@@ -132,11 +132,11 @@ comme Moïse, le serviteur du Seigneur, l'avait commandé aux Israélites, comme
 
 ## Josué 8:32
 
-En présence des Israélites, Josué grava sur des pierres une copie de la loi de Moïse.
+En présence des Israélites, Josué grava sur des pierres une copie de la loi de Moïse, que celui-ci avait écrite.
 
 ## Josué 8:33
 
-Tout Israël, avec leurs anciens, officiers et juges, se tenait de part et d'autre de l'arche de l'alliance du Seigneur, face aux prêtres lévitiques qui la portaient. Tant les étrangers vivant parmi eux que les natifs étaient présents. La moitié du peuple se tenait devant le mont Garizim et l'autre moitié devant le mont Ébal, comme Moïse, le serviteur du Seigneur, l'avait commandé lorsqu'il bénit le peuple d'Israël.
+Tout Israël, avec leurs anciens, officiers et juges, se tenait de part et d'autre de l'arche de l'alliance du Seigneur, face aux prêtres lévitiques qui la portaient. Tant les étrangers vivant parmi eux que les natifs étaient présents. La moitié du peuple se tenait devant le mont Garizim et l'autre moitié devant le mont Ébal, comme Moïse, le serviteur du Seigneur, l'avait commandé, pour bénir le peuple d'Israël.
 
 ## Josué 8:34
 

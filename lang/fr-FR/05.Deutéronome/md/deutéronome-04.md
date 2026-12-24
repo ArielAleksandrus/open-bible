@@ -86,7 +86,7 @@ Le Seigneur s’est mis en colère contre moi à cause de vous, et il a juré qu
 
 ## Deutéronome 4:22
 
-Je resterai dans ce pays ; je ne traverserai pas le Jourdain ; mais vous êtes sur le point de traverser et de prendre possession de ce bon pays.
+Je dois mourir dans ce pays ; je ne traverserai pas le Jourdain ; mais vous êtes sur le point de traverser et de prendre possession de ce bon pays.
 
 ## Deutéronome 4:23
 

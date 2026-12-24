@@ -148,7 +148,7 @@ Le Seigneur répondit à son peuple :
 
 ## Joël 2:21
 
-> Ne crains pas, terre de Juda ;
+> Ne crains pas, ô terre ;
 > sois heureuse et réjouis-toi,
 > car le Seigneur a fait de grandes choses !
 
