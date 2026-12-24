@@ -76,7 +76,7 @@ Poiché vi prenderò da tra le nazioni, vi radunerò da tutte le terre e vi ripo
 Vi aspergerò con acqua pura, e sarete puri; vi purificherò da tutte le vostre impurità e da tutti i vostri idoli.
 
 ## Ezechiele 36:26
-Vi concederò un cuore rinnovato e infonderò uno spirito nuovo dentro di voi; toglierò il vostro cuore ostinato e vi darò un cuore docile.
+Vi darò un cuore nuovo e metterò uno spirito nuovo dentro di voi; toglierò il vostro cuore di pietra e vi darò un cuore di carne.
 
 ## Ezechiele 36:27
 E metterò il Mio Spirito dentro di voi e vi farò seguire i Miei decreti e stare attenti a osservare le Mie leggi.

@@ -43,7 +43,7 @@ Poiché ci ha liberati dal dominio delle tenebre e ci ha trasferiti nel regno de
 nel quale abbiamo la redenzione, il perdono dei peccati.
 
 ## Colossesi 1:15
-Il Figlio riflette il Dio invisibile, il primogenito di tutta la creazione.
+Il Figlio è l'immagine del Dio invisibile, il primogenito di tutta la creazione.
 
 ## Colossesi 1:16
 Poiché in lui sono state create tutte le cose: quelle nei cieli e sulla terra, visibili e invisibili, siano troni o dominazioni o governanti o autorità; tutte le cose sono state create per mezzo di lui e per lui.

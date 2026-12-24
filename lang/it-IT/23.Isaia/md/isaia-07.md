@@ -54,7 +54,7 @@ Allora Isaia disse, “Ascoltate ora, o casa di Davide! Non basta mettere alla p
 
 ## Isaia 7:14
 
-Pertanto il Signore stesso vi darà un segno: Ecco, la giovane vergine concepirà e partorirà un figlio, e lo chiamerà Emmanuele.
+Pertanto il Signore stesso vi darà un segno: Ecco, la vergine concepirà e partorirà un figlio, e lo chiamerà Emmanuele.
 
 ## Isaia 7:15
 
