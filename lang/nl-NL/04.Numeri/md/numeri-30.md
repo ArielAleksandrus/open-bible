@@ -13,7 +13,7 @@ Als een jonge vrouw, die nog in het huis van haar vader woont, een gelofte aan d
 en haar vader hoort haar gelofte maar zegt niets tegen haar, dan blijven al haar geloften en beloften van kracht.
 
 ## Numeri 30:5
-Maar als haar vader haar verbiedt op de dag dat hij ervan hoort, zullen geen van haar geloften of beloften van kracht zijn. De Heer zal haar vrijstellen omdat haar vader haar heeft overruled.
+Maar als haar vader haar verbiedt op de dag dat hij ervan hoort, zullen geen van haar geloften of beloften van kracht zijn. De Heer zal haar vrijstellen omdat haar vader het haar heeft verboden.
 
 ## Numeri 30:6
 Als zij trouwt nadat zij een gelofte of onbezonnen belofte heeft gedaan,
