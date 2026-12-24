@@ -93,10 +93,10 @@ Er wandte sich seinen Jüngern zu und sagte:
 
 ## Lukas 6:21
 
-> Glücklich seid ihr, die ihr jetzt hungert,
+> Selig seid ihr, die ihr jetzt hungert,
 > denn ihr werdet satt werden.
-> Glücklich seid ihr, die ihr jetzt weint,
-> denn ihr werdet Freude finden.
+> Selig seid ihr, die ihr jetzt weint,
+> denn ihr werdet lachen.
 
 ## Lukas 6:22
 

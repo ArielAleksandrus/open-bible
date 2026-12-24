@@ -170,7 +170,7 @@ Dann wies er sie an, die Leute in Gruppen auf dem grünen Gras sitzen zu lassen.
 
 ## Markus 6:40
 
-Also setzten sie sich in geordneten Gruppen.
+Also setzten sie sich in Gruppen zu hundert und zu fünfzig.
 
 ## Markus 6:41
 

@@ -35,7 +35,7 @@ Aber die Leviten handelten nicht schnell.
 ## 2 Chronik 24:6
 
 Da rief der König Jojada, den Oberpriester, und sagte zu ihm:  
-„Warum hast du die Leviten nicht aufgefordert, aus Juda und aus Jerusalem die Sammlung zu bringen, die Mose, der Diener des Herrn, für das Zelt des Zeugnisses vorgeschrieben hat?“
+„Warum hast du die Leviten nicht aufgefordert, aus Juda und aus Jerusalem die Sammlung zu bringen, die Mose, der Diener des Herrn, und die Versammlung Israels für das Zelt des Zeugnisses vorgeschrieben haben?“
 
 ---
 

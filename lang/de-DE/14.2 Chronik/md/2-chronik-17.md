@@ -2,7 +2,7 @@
 
 ## 2 Chronik 17:1
 
-Sein Sohn Joschafat wurde König an seiner Stelle, und er erwies sich als stark über Israel.
+Sein Sohn Joschafat wurde König an seiner Stelle, und er stärkte sich gegen Israel.
 
 ---
 

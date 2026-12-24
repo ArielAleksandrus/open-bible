@@ -31,7 +31,7 @@ Zu jener Zeit nahmen wir das Land von den beiden Königen der Amoriter jenseits 
 Wir nahmen alle Städte der Hochebene, ganz Gilead und ganz Baschan bis nach Salcha und Edrei, Städte des Königreichs Ogs in Baschan.
 
 ## 5. Mose 3:11
-(Og, der König von Baschan, war der letzte der Rephaim. Sein Bett war aus Eisen und mehr als neun Ellen lang und vier Ellen breit. Es ist noch in Rabba der Ammoniter.)
+(Og, der König von Baschan, war der letzte der Rephaim. Sein Bett war aus Eisen und neun Ellen lang und vier Ellen breit. Es ist noch in Rabba der Ammoniter.)
 
 ## 5. Mose 3:12
 Von dem Land, das wir damals eroberten, gab ich den Rubenitern und den Gaditern das Gebiet nördlich von Aroer am Tal des Arnon, einschließlich der Hälfte des Berglandes von Gilead, samt seinen Städten.

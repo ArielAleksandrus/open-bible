@@ -13,7 +13,7 @@ Wenn eine junge Frau, die noch im Haus ihres Vaters lebt, dem Herrn ein Gelübde
 und ihr Vater hört ihr Gelübde, aber sagt nichts zu ihr, dann werden alle ihre Gelübde und Versprechen bestehen.
 
 ## 4. Mose 30:5
-Wenn aber ihr Vater sie an dem Tag, an dem er davon hört, verbietet, werden keines ihrer Gelübde oder Versprechen bestehen. Der Herr wird sie freigeben, weil ihr Vater sie überstimmt hat.
+Wenn aber ihr Vater es ihr an dem Tag, an dem er davon hört, verbietet, wird keines ihrer Gelübde oder Versprechen bestehen. Der Herr wird sie freigeben, weil ihr Vater sie überstimmt hat.
 
 ## 4. Mose 30:6
 Wenn sie heiratet, nachdem sie ein Gelübde oder unbedachtes Versprechen gemacht hat,
@@ -22,7 +22,7 @@ Wenn sie heiratet, nachdem sie ein Gelübde oder unbedachtes Versprechen gemacht
 und ihr Mann hört davon, aber sagt nichts zu ihr, dann bestehen ihre Gelübde.
 
 ## 4. Mose 30:8
-Wenn aber ihr Mann sie an dem Tag, an dem er davon hört, aufhebt, wird das, was sie versprochen hat, nicht bestehen, und der Herr wird sie freigeben.
+Wenn aber ihr Mann ihre Gelübde an dem Tag, an dem er davon hört, aufhebt, wird das, was sie versprochen hat, nicht bestehen, und der Herr wird sie freigeben.
 
 ## 4. Mose 30:9
 Jedes Gelübde, das eine Witwe oder geschiedene Frau ablegt, ist für sie bindend.
@@ -37,10 +37,10 @@ und ihr Mann es hört und schweigt, dann sind alle ihre Gelübde gültig.
 Wenn aber ihr Mann sie aufhebt, wenn er davon hört, dann sind sie nicht bindend. Der Herr wird sie freigeben.
 
 ## 4. Mose 30:13
-Ihr Mann kann jedes Gelübde oder jeden Eid, den sie ablegt, bestätigen oder aufheben.
+Ihr Mann kann jedes Gelübde oder jeden Eid, den sie ablegt, um sich zu demütigen, bestätigen oder aufheben.
 
 ## 4. Mose 30:14
-Wenn er Tag für Tag schweigt, bestätigt er alle ihre Gelübde und Versprechen.
+Wenn er Tag für Tag schweigt, bestätigt er alle ihre Gelübde und Versprechen. Er hat sie bestätigt, weil er an dem Tag, an dem er davon hörte, nichts zu ihr sagte.
 
 ## 4. Mose 30:15
 Wenn er sie aber später aufhebt, trägt er die Verantwortung für ihre Schuld.

@@ -36,8 +36,8 @@
 
 ## Psalm 149:7
 
-> Um den Nationen Gerechtigkeit zu bringen,  
-> Und den Völkern Zurechtweisung,
+> Um Rache an den Nationen zu üben,  
+> Und Strafe an den Völkern,
 
 ## Psalm 149:8
 

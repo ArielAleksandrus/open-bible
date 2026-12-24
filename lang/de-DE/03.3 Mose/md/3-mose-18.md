@@ -30,7 +30,7 @@ Du sollst die Blöße deines Vaters nicht aufdecken, was die Blöße deiner Mutt
 
 ## Levitikus 18:8
 
-Du sollst nicht helfen, die Frau deines Vaters auszuziehen, es ist, als ob du deinen Vater nackt machst.
+Du sollst die Blöße der Frau deines Vaters nicht aufdecken; es ist, als ob du deinen Vater nackt machst.
 
 ## Levitikus 18:9
 
@@ -58,11 +58,11 @@ Du sollst die Blöße der Frau des Bruders deines Vaters nicht aufdecken; sie is
 
 ## Levitikus 18:15
 
-Du sollst nicht helfen, deine Schwiegertochter auszuziehen, da sie die Frau deines Sohnes ist.
+Du sollst die Blöße deiner Schwiegertochter nicht aufdecken, da sie die Frau deines Sohnes ist; du sollst ihre Blöße nicht aufdecken.
 
 ## Levitikus 18:16
 
-Du sollst nicht helfen, die Frau deines Bruders auszuziehen, da es deinen Bruder entehrt.
+Du sollst die Blöße der Frau deines Bruders nicht aufdecken, da es deinen Bruder entehrt.
 
 ## Levitikus 18:17
 

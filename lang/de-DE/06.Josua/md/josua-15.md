@@ -264,7 +264,7 @@ In der Wüstenregion: Beth-Araba, Middin und Sekaka,
 
 ## Josua 15:62
 
-Nibschan, die Stadt des Salzes und En-Gedi — sechs Städte, Städte zusammen mit ihren Dörfern.
+Nibschan, die Stadt des Salzes und En-Gedi — sechs Städte zusammen mit ihren Dörfern.
 
 ## Josua 15:63
 

@@ -132,11 +132,11 @@ wie Mose, der Diener des Herrn, den Israeliten geboten hatte, wie es im Buch des
 
 ## Josua 8:32
 
-Vor den Augen der Israeliten schrieb Josua auf Steine eine Abschrift des Gesetzes Moses.
+Vor den Augen der Israeliten schrieb Josua auf Steine eine Abschrift des Gesetzes Moses, das er geschrieben hatte.
 
 ## Josua 8:33
 
-Ganz Israel, mit ihren Ältesten, Beamten und Richtern, stand auf beiden Seiten der Lade des Bundes des Herrn, den levitischen Priestern gegenüber, die sie trugen. Sowohl die unter ihnen lebenden Fremden als auch die Einheimischen waren anwesend. Die Hälfte des Volkes stand vor dem Berg Gerizim und die andere Hälfte vor dem Berg Ebal, wie Mose, der Diener des Herrn, es geboten hatte, als er das Volk Israel segnete.
+Ganz Israel, mit ihren Ältesten, Beamten und Richtern, stand auf beiden Seiten der Lade des Bundes des Herrn, den levitischen Priestern gegenüber, die sie trugen. Sowohl die unter ihnen lebenden Fremden als auch die Einheimischen waren anwesend. Die Hälfte des Volkes stand vor dem Berg Gerizim und die andere Hälfte vor dem Berg Ebal, wie Mose, der Diener des Herrn, es geboten hatte, um das Volk Israel zu segnen.
 
 ## Josua 8:34
 

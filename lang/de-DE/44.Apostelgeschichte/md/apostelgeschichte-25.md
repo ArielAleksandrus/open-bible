@@ -2,7 +2,7 @@
 
 ## Apostelgeschichte 25:1
 
-Einige Tage nach seiner Ankunft in der Provinz reiste Festus von Cäsarea nach Jerusalem.
+Drei Tage nach seiner Ankunft in der Provinz reiste Festus von Cäsarea nach Jerusalem.
 
 ## Apostelgeschichte 25:2
 

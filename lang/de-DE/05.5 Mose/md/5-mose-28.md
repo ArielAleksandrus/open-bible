@@ -142,7 +142,7 @@ Sie werden ein Zeichen und ein Wunder für dich und deine Nachkommen für alle Z
 Weil du dem Herrn, deinem Gott, nicht mit Freude und Fröhlichkeit in der Zeit des Wohlstands gedient hast,
 
 ## 5. Mose 28:48
-wirst du deshalb in Hunger und Durst, in Nacktheit und äußerster Armut den Feinden dienen, die der Herr gegen dich sendet. Er wird ein schweres Joch auf deinen Nacken legen, bis er dich vernichtet hat.
+wirst du deshalb in Hunger und Durst, in Nacktheit und äußerster Armut den Feinden dienen, die der Herr gegen dich sendet. Er wird ein eisernes Joch auf deinen Nacken legen, bis er dich vernichtet hat.
 
 ## 5. Mose 28:49
 Der Herr wird ein Volk aus der Ferne gegen dich bringen, vom Ende der Erde, wie ein Adler, der herabstürzt, ein Volk, dessen Sprache du nicht verstehst,

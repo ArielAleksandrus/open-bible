@@ -43,7 +43,7 @@ Er nahm ein Mitglied der königlichen Familie und schloss einen Bund mit ihm, in
 damit das Königreich gedemütigt werde, sich nicht selbst erhöhe, sondern den Bund halte, um zu überleben.
 
 ## Hesekiel 17:15
-Aber er rebellierte gegen ihn, indem er seine Gesandten nach Ägypten schickte, um Pferde und ein großes Heer zu holen. Wird er Erfolg haben? Kann er den Bund brechen und entkommen?
+Aber er rebellierte gegen ihn, indem er seine Gesandten nach Ägypten schickte, um Pferde und ein großes Heer zu holen. Wird er Erfolg haben? Wird der entkommen, der solche Dinge tut? Kann er den Bund brechen und entkommen?
 
 ## Hesekiel 17:16
 So wahr ich lebe, spricht der Herrscher Herr, er soll in Babylon sterben, im Land des Königs, der ihn auf den Thron setzte, dessen Eid er verachtete und dessen Bund er brach.

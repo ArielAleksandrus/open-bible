@@ -214,10 +214,10 @@ Und der König sang ein Klagelied für Abner und sagte:
 
 ## 2. Samuel 3:35
 
-Dann kamen alle Leute, um David in seiner Not Nahrung zu bringen,  
+Dann kamen alle Leute, um David in seiner Not Nahrung zu bringen, während es noch Tag war,  
 aber David schwor und sagte:  
 „Möge Gott so mit mir tun und noch mehr,  
-wenn ich Brot oder etwas anderes taste, bevor die Sonne untergeht.“
+wenn ich Brot oder etwas anderes koste, bevor die Sonne untergeht.“
 
 ---
 

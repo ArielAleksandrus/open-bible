@@ -15,7 +15,7 @@ wie geschrieben steht im Propheten Jesaja:
 
 > Eine Stimme eines Rufenden in der Wüste:
 > ‚Bereitet den Weg des Herrn;
-> macht gerade in der Wüste eine Straße für unseren Gott‘“
+> macht seine Pfade gerade.‘“
 
 ## Markus 1:4
 

@@ -10,7 +10,7 @@ und verkündete: „Kehrt um, denn das Himmelreich ist nahe.“
 
 ## Matthäus 3:3
 
-Das ist der, von dem der Prophet Jesaja gesprochen hat: „Eine Stimme ruft in der Wüste: ‚Bereitet den Weg des Herrn, macht gerade in der Wüste eine Straße für unseren Gott.‘“
+Das ist der, von dem der Prophet Jesaja gesprochen hat: „Eine Stimme ruft in der Wüste: ‚Bereitet den Weg des Herrn, macht seine Pfade gerade.‘“
 
 ## Matthäus 3:4
 

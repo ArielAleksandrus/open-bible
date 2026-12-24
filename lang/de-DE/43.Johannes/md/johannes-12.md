@@ -110,7 +110,7 @@ Wahrlich, wahrlich, ich sage euch: Wenn das Weizenkorn nicht in die Erde fällt 
 
 ## Johannes 12:25
 
-Wer sein Leben liebt, wird es verlieren, während wer sein Leben in dieser Welt gering achtet, es zum ewigen Leben bewahren wird.
+Wer sein Leben liebt, wird es verlieren, während wer sein Leben in dieser Welt hasst, es zum ewigen Leben bewahren wird.
 
 ## Johannes 12:26
 

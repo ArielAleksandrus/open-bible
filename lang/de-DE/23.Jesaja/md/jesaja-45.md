@@ -26,7 +26,7 @@ damit man vom Aufgang der Sonne bis zu ihrem Untergang erkennt, dass es außer m
 
 ## Jesaja 45:7
 
-Ich erschaffe das Licht und forme die Dunkelheit, ich bringe Wohlstand und lasse Herausforderungen zu; ich, der Herr, tue all diese Dinge.
+Ich erschaffe das Licht und forme die Dunkelheit, ich bringe Wohlstand und erschaffe Unheil; ich, der Herr, tue all diese Dinge.
 
 ## Jesaja 45:8
 

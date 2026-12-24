@@ -92,7 +92,7 @@ Nutze den Armen nicht aus, weil er arm ist, noch zerdrücke die Bedürftigen im 
 
 ## Sprüche 22:23
 
-denn der Herr wird ihre Sache übernehmen und Gerechtigkeit schaffen.
+denn der Herr wird ihre Sache übernehmen und die berauben, die sie berauben.
 
 ---
 

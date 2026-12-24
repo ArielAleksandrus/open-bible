@@ -25,7 +25,7 @@ Wenn jemand dabei ertappt wird, wie er einen Mit-Israeliten entführt und ihn al
 Seid sehr vorsichtig bei Fällen von verunreinigenden Hautkrankheiten, genau das zu tun, was die levitischen Priester euch anweisen. Folgt sorgfältig dem, was ich ihnen geboten habe.
 
 ## 5. Mose 24:9
-Erinnert euch daran, was der Herr, euer Gott, mit Mirjam auf eurer Reise aus Ägypten geschehen ließ.
+Erinnert euch daran, was der Herr, euer Gott, mit Mirjam auf eurer Reise aus Ägypten getan hat.
 
 ## 5. Mose 24:10
 Wenn ihr eurem Nachbarn irgendeine Art von Darlehen gewährt, betretet nicht sein Haus, um das Pfand einzusammeln.

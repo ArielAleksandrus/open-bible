@@ -30,8 +30,8 @@ Sage zu Tyrus, die am Tor zum Meer sitzt, Händlerin der Völker zu vielen Küst
 
 > Aus Eichen von Baschan
 > machten sie deine Ruder;
-> dein Deck war eingelegt mit Elfenbein aus Buchsbaum
-> von den Küsten Zyperns.
+> dein Deck aus Buchsbaum von den Küsten Zyperns
+> war mit Elfenbein eingelegt.
 
 ## Hesekiel 27:7
 

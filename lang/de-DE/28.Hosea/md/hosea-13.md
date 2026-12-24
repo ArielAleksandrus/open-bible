@@ -75,7 +75,7 @@
 
 ## Hosea 13:13
 
-> Er ist wie ein Sohn, dem Weisheit fehlt,  
+> Geburtswehen kommen über ihn, aber er ist ein Sohn, dem Weisheit fehlt,  
 > Denn er zögert, wenn es Zeit ist, geboren zu werden.
 
 ## Hosea 13:14

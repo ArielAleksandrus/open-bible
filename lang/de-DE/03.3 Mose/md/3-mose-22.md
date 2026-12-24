@@ -58,7 +58,7 @@ Wenn jemand unabsichtlich von einer heiligen Opfergabe isst, muss er dem Prieste
 
 ## 3. Mose 22:15
 
-Die Priester müssen sicherstellen, dass die von den Israeliten dem Herrn dargebrachten heiligen Opfergaben mit Respekt behandelt werden,
+Die Priester dürfen die von den Israeliten dem Herrn dargebrachten heiligen Opfergaben nicht entweihen,
 
 ## 3. Mose 22:16
 

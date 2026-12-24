@@ -134,7 +134,7 @@ Der Herr sprach auch zu Mose und Aaron:
 
 ## 3. Mose 14:34
 
-„Wenn ihr in das Land Kanaan kommt, das ich euch als Besitz gebe, und ich in einem Haus in diesem Land einen sich ausbreitenden Schimmel zulasse,
+„Wenn ihr in das Land Kanaan kommt, das ich euch als Besitz gebe, und ich in einem Haus in diesem Land einen sich ausbreitenden Schimmel entstehen lasse,
 
 ## 3. Mose 14:35
 

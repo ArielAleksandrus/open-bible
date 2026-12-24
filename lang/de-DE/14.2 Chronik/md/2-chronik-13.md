@@ -29,7 +29,7 @@ Abija stellte sich auf den Berg Zemarajim, der im Bergland von Ephraim liegt, un
 
 ## 2 Chronik 13:5
 
-Wisst ihr nicht, dass der Herr, der Gott Israels, David und seinen Nachkommen für immer das Königtum über Israel durch einen verbindlichen Bund gewährt hat?
+Wisst ihr nicht, dass der Herr, der Gott Israels, David und seinen Nachkommen für immer das Königtum über Israel durch einen Salzbund gewährt hat?
 
 ---
 

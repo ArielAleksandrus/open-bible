@@ -66,7 +66,7 @@ Mose sprach dann zum Herrn:
 
 ## Numeri 27:17
 
-einen, der sie hinausführt und hereinbringt, damit das Volk des Herrn nicht wie Schafe ohne Hirten sei.“
+einen, der vor ihnen auszieht und einzieht und der sie hinausführt und hereinbringt, damit das Volk des Herrn nicht wie Schafe ohne Hirten sei.“
 
 ## Numeri 27:18
 

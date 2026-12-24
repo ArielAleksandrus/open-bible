@@ -159,7 +159,7 @@ David, vom Heiligen Geist inspiriert, sagte:
 
 ## Markus 12:37
 
-Wenn David selbst ihn ‚Herr‘ nennt. Wie kann er dann sein Sohn sein?“ Die große Menge hörte ihm gerne zu.
+David selbst nennt ihn ‚Herr‘. Wie kann er dann sein Sohn sein?“ Die große Menge hörte ihm gerne zu.
 
 ## Markus 12:38
 

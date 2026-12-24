@@ -82,7 +82,7 @@ Der Herr hat alle Völker vor uns vertrieben, auch die Amoriter, die im Land woh
 
 ## Josua 24:19
 
-Josua sagte zum Volk: „Es könnte euch schwerfallen, dem Herrn zu dienen. Er ist ein heiliger Gott; er ist ein eifersüchtiger Gott. Er wird eure Rebellion und eure Sünden nicht übersehen.
+Josua sagte zum Volk: „Ihr könnt dem Herrn nicht dienen. Er ist ein heiliger Gott; er ist ein eifersüchtiger Gott. Er wird eure Rebellion und eure Sünden nicht übersehen.
 
 ## Josua 24:20
 

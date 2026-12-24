@@ -14,7 +14,7 @@ Tobija, der Ammoniter, der neben ihm stand, sagte: „Was sie da bauen – selbs
 
 ## Nehemia 4:4
 
-Höre uns, o unser Gott, denn wir werden verachtet. Wende ihre Beleidigungen auf ihre eigenen Köpfe zurück und mache sie zu Plünderern in einem Land der Gefangenschaft.
+Höre uns, o unser Gott, denn wir werden verachtet. Wende ihre Beleidigungen auf ihre eigenen Köpfe zurück und lass sie zur Beute werden in einem Land der Gefangenschaft.
 
 ## Nehemia 4:5
 

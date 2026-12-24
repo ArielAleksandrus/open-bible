@@ -106,4 +106,4 @@ jetzt aber offenbart und durch die prophetischen Schriften auf Befehl des ewigen
 
 ## Römer 16:27
 
-Dem einen wahren Gott, weise und würdig der Ehre für immer durch Jesus Christus. Amen.
+Dem allein weisen Gott sei Ehre für immer durch Jesus Christus. Amen.

@@ -14,7 +14,7 @@ Als sie hörten, dass er in der hebräischen Sprache zu ihnen sprach, wurden sie
 
 ## Apostelgeschichte 22:4
 
-Ich verfolgte diesen Weg unerbittlich, indem ich Männer und Frauen fesselte und ins Gefängnis brachte,
+Ich verfolgte diesen Weg bis auf den Tod, indem ich Männer und Frauen fesselte und ins Gefängnis brachte,
 
 ## Apostelgeschichte 22:5
 

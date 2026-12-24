@@ -50,7 +50,7 @@ nicht aus Werken, sondern durch den Berufenden, wurde ihr gesagt: „Der Ältere
 
 ## Römer 9:13
 
-Wie es in der Schrift heißt: „Jakob habe ich geliebt, aber Esau habe ich nicht begünstigt.“
+Wie es in der Schrift heißt: „Jakob habe ich geliebt, aber Esau habe ich gehasst.“
 
 ## Römer 9:14
 

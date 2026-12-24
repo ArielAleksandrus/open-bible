@@ -26,7 +26,7 @@ und ihre Siedlungen auf dem Festland werden durch das Schwert getötet. Dann wer
 
 ## Hesekiel 26:7
 
-Denn so spricht der Herr, der Souveräne: Siehe, ich werde Nebukadnezar, den König von Babylon, den König der Könige, mit Pferden, Streitwagen, Reitern und einem großen Heer gegen Tyrus bringen.
+Denn so spricht der Herr, der Souveräne: Siehe, ich werde von Norden her Nebukadnezar, den König von Babylon, den König der Könige, mit Pferden, Streitwagen, Reitern und einem großen Heer gegen Tyrus bringen.
 
 ## Hesekiel 26:8
 

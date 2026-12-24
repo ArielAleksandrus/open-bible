@@ -7,7 +7,7 @@ Paulus, ein Knecht Gottes und ein Apostel Jesu Christi, für den Glauben der Aus
 in der Hoffnung auf das ewige Leben, das Gott, der nicht lügt, vor langen Zeiten verheißen hat,
 
 ## Titus 1:3
-und jetzt zu seiner Zeit offenbart hat durch die Verkündigung, die mir anvertraut wurde nach dem Befehl Gottes, unseres Retters,
+und jetzt zu seiner Zeit sein Wort offenbart hat durch die Verkündigung, die mir anvertraut wurde nach dem Befehl Gottes, unseres Retters,
 
 ## Titus 1:4
 an Titus, meinen echten Sohn im gemeinsamen Glauben: Gnade und Friede von Gott, dem Vater, und Christus Jesus, unserem Retter.

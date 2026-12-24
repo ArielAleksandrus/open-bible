@@ -277,7 +277,7 @@ und alle ihre Siedlungen, die um diese Städte herum bis nach Baal reichten.
 
 ## 1 Chronik 4:34
 
-Mesobab, Jamlech und Joscha, zeugten Amazja,
+Mesobab, Jamlech, Joscha, der Sohn von Amazja,
 
 ## 1 Chronik 4:35
 
@@ -289,7 +289,7 @@ und Eljoenai, Jaakoba, Jeschohaja, Asaja, Adiel, Jesimiel und Benaja,
 
 ## 1 Chronik 4:37
 
-und Sisa, war der Sohn von Schifi, der von Allon war, der von Jedaja war, der von Schimri war, der von Schemaja war—
+und Sisa, der Sohn von Schifi, dem Sohn von Allon, dem Sohn von Jedaja, dem Sohn von Schimri, dem Sohn von Schemaja—
 
 ---
 

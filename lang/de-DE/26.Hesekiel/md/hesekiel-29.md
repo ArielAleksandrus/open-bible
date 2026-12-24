@@ -94,4 +94,4 @@ Ich habe ihm Ägypten als Belohnung für seine Anstrengungen gegeben, weil er un
 
 ## Hesekiel 29:21
 
-„An jenem Tag werde ich Stärke für das Haus Israel aufkommen lassen, und ich werde dich befähigen, unter ihnen zu sprechen. Dann werden sie wissen, dass ich der Herr bin.“
+„An jenem Tag werde ich dem Haus Israel ein Horn sprießen lassen, und ich werde deinen Mund unter ihnen öffnen. Dann werden sie wissen, dass ich der Herr bin.“

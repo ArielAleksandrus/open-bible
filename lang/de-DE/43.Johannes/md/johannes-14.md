@@ -62,7 +62,7 @@ Wenn ihr mich um irgendetwas in meinem Namen bittet, werde ich es erfüllen.
 
 ## Johannes 14:15
 
-„Denn wenn ihr mich liebt, werdet ihr meine Gebote halten.
+„Wenn ihr mich liebt, werdet ihr meine Gebote halten.
 
 ## Johannes 14:16
 
@@ -74,7 +74,7 @@ den Geist der Wahrheit. Die Welt kann ihn nicht akzeptieren, weil sie ihn weder 
 
 ## Johannes 14:18
 
-Ich werde euch nicht allein ohne Versorgung lassen; ich werde zu euch kommen.
+Ich werde euch nicht als Waisen zurücklassen; ich werde zu euch kommen.
 
 ## Johannes 14:19
 

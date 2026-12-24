@@ -7,7 +7,7 @@ an die, die als Fremde leben, zerstreut in Pontus, Galatien, Kappadokien, Asien 
 
 ## 1 Petrus 1:2
 
-gemäß der Vorkenntnis Gottes, des Vaters, durch das heiligende Werk des Geistes, um Jesus Christus zu gehorchen und durch sein Blut gereinigt zu werden:  
+gemäß der Vorkenntnis Gottes, des Vaters, durch das heiligende Werk des Geistes, um Jesus Christus zu gehorchen und mit seinem Blut besprengt zu werden:  
 Gnade und Friede sei euch reichlich zuteil.
 
 ## 1 Petrus 1:3

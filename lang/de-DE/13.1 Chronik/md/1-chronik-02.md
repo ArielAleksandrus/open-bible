@@ -112,9 +112,8 @@ Isai zeugte Eliab, seinen Erstgeborenen,
 Ihre Schwestern waren:
 
 > Zeruja und Abigajil.  
-> Zeruja hatte drei Söhne:
-
-> Abschai, Joab und Asahel.
+> Zeruja hatte drei Söhne:  
+> Abischai, Joab und Asahel.
 
 ---
 

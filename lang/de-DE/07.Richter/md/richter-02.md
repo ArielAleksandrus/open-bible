@@ -70,7 +70,7 @@ Dann setzte der Herr Richter ein, die sie aus den Händen derer retteten, die si
 
 ## Richter 2:17
 
-Doch sie hörten nicht auf ihre Richter, sondern liefen anderen Göttern nach und verehrten sie. Sie wichen schnell von dem Weg ab, den ihre Vorfahren gegangen waren, die den Geboten des Herrn gehorcht hatten.
+Doch sie hörten nicht auf ihre Richter, sondern liefen anderen Göttern nach und verehrten sie. Sie wichen schnell von dem Weg ab, den ihre Vorfahren gegangen waren, die den Geboten des Herrn gehorcht hatten; sie taten nicht, was ihre Vorfahren getan hatten.
 
 ## Richter 2:18
 

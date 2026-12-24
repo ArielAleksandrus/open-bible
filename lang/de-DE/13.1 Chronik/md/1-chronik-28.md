@@ -160,7 +160,7 @@ und das Muster von allem, was er sich vorgestellt hatte,
 ## 1 Chronik 28:19
 
 > „Alle diese Details“, sagte David,  
-> „hat der Herr mich durch seine Führung verstehen lassen,  
+> „hat der Herr mich schriftlich durch seine Hand verstehen lassen,  
 > alle Feinheiten dieses Entwurfs.“
 
 ---

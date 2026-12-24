@@ -57,7 +57,7 @@ Wohlan nun, die ihr sagt: „Heute oder morgen werden wir in diese oder jene Sta
 
 ## Jakobus 4:14
 
-Doch ihr wisst nicht, wie euer Leben morgen sein wird. Ihr seid ein Dunst, der für kurze Zeit erscheint und dann verschwindet.
+Doch ihr wisst nicht, wie euer Leben morgen sein wird. Was ist euer Leben? Ihr seid ein Dunst, der für kurze Zeit erscheint und dann verschwindet.
 
 ## Jakobus 4:15
 

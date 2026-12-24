@@ -93,7 +93,7 @@ und den Arwaditern, den Zemaritern und den Hamatitern.
 
 Die Söhne von Sem waren:
 
-> Elam, Assur, Arpachschad, Lud, Aram,  
+> Elam, Assur, Arpachschad, Lud und Aram.  
 > Die Söhne von Aram waren  
 > Uz, Hul, Gether und Meschech.
 
@@ -151,7 +151,7 @@ Dies waren alle Söhne von Joktan.
 ## 1 Chronik 1:28
 
 > Abrahams Söhne waren:  
-> genannt Isaak und Ismael.
+> Isaak und Ismael.
 
 ## 1 Chronik 1:29
 

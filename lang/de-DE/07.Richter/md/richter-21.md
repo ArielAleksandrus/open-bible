@@ -64,7 +64,7 @@ Die Benjaminiten kehrten zu jener Zeit zurück, und sie gaben ihnen die Frauen v
 
 ## Richter 21:15
 
-Das Volk trauerte um Benjamin, da der Herr eine Lücke unter den Stämmen Israels zugelassen hatte.
+Das Volk trauerte um Benjamin, da der Herr eine Lücke in die Stämme Israels gerissen hatte.
 
 ## Richter 21:16
 

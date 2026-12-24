@@ -109,7 +109,7 @@ Doch ihr Erlöser ist stark; der Herr der Heerscharen ist sein Name. Er wird ene
 Ein Schwert gegen ihre Orakelpriester! Sie werden zu Narren. Ein Schwert gegen ihre Krieger! Sie werden von Schrecken erfüllt sein.
 
 ## Jeremia 50:37
-Ein Schwert gegen ihre Pferde und Streitwagen und alle Fremden in ihren Reihen! Sie werden schwach werden. Ein Schwert gegen ihre Schätze! Sie werden geplündert.
+Ein Schwert gegen ihre Pferde und Streitwagen und alle Fremden in ihren Reihen! Sie werden wie Frauen werden. Ein Schwert gegen ihre Schätze! Sie werden geplündert.
 
 ## Jeremia 50:38
 Eine Dürre über ihre Wasser! Sie werden austrocknen. Denn es ist ein Land der Götzen, und sie geraten in Panik.

@@ -38,9 +38,9 @@
 
 ## Micha 7:6
 
-> Um einen Sohn gegen seinen Vater zu stellen,  
-> eine Tochter gegen ihre Mutter,  
-> und Schwiegertochter gegen ihre Schwiegermutter;  
+> Denn ein Sohn verachtet seinen Vater,  
+> eine Tochter erhebt sich gegen ihre Mutter,  
+> und eine Schwiegertochter gegen ihre Schwiegermutter;  
 > Die Feinde eines Menschen sind die Leute seines eigenen Hauses.
 
 ## Micha 7:7

@@ -73,4 +73,4 @@ aber ich sehe ein anderes Gesetz in mir am Werk, das gegen das Gesetz meines Gei
 Was für ein gequälter Mensch bin ich! Wer wird mich aus diesem Leib befreien, der dem Tod verfallen ist?
 
 ## Römer 7:25
-Dank sei Gott, der mich durch Jesus Christus, unseren Herrn, befreit! So bin ich also selbst in meinem Geist ein Sklave von Gottes Gesetz, aber in meinem Fleisch ein Sklave des Gesetzes der Sünde.
+Dank sei Gott durch Jesus Christus, unseren Herrn! So bin ich also selbst in meinem Geist ein Sklave von Gottes Gesetz, aber in meinem Fleisch ein Sklave des Gesetzes der Sünde.

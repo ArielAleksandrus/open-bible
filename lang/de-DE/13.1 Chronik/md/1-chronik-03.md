@@ -34,11 +34,11 @@ Dies waren seine Söhne, die in Jerusalem geboren wurden:
 
 ## 1 Chronik 3:6
 
-> und Jibhar, Elischama und Elifelet, wurden geboren
+> und Jibhar, Elischama und Elifelet,
 
 ## 1 Chronik 3:7
 
-> Nogah, Nepheg und Japhia, wurden geboren
+> Nogah, Nepheg und Japhia,
 
 ## 1 Chronik 3:8
 

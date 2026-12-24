@@ -28,7 +28,7 @@ In der Festung von Susa töteten und vernichteten die Juden fünfhundert Männer
 
 ## Esther 9:7
 
-Parschandatha, Dalphon, Aspatha,
+Sie töteten Parschandatha, Dalphon, Aspatha,
 
 ## Esther 9:8
 

@@ -148,7 +148,7 @@ Der Herr antwortete seinem Volk:
 
 ## Joel 2:21
 
-> Fürchte dich nicht, Land Juda;
+> Fürchte dich nicht, o Land;
 > sei froh und freue dich,
 > denn der Herr hat große Dinge getan!
 

@@ -50,7 +50,7 @@ Darum weissage und sage zu ihnen: ‚So spricht der Herr, mein Gott: Mein Volk, 
 
 ## Hesekiel 37:13
 
-Dann werdet ihr erkennen, dass ich der Herr bin, wenn ich eure Gräber öffne und euch aus ihnen heraufbringe.
+Dann werdet ihr, mein Volk, erkennen, dass ich der Herr bin, wenn ich eure Gräber öffne und euch aus ihnen heraufbringe.
 
 ## Hesekiel 37:14
 

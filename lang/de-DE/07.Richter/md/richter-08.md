@@ -70,7 +70,7 @@ Er nahm die Ältesten der Stadt und züchtigte die Männer von Sukkoth mit den D
 
 ## Richter 8:17
 
-Er brachte auch den Turm von Pnuel zum Einsturz und behandelte die Männer der Stadt.
+Er brachte auch den Turm von Pnuel zum Einsturz und tötete die Männer der Stadt.
 
 ## Richter 8:18
 

@@ -80,7 +80,7 @@ Hört den Schrei meines Volkes aus einem fernen Land: "Ist der Herr nicht in Zio
 
 ## Jeremia 8:20
 
-"Die Erntezeit ist vorüber, der Sommer ist nicht vorbei, und doch sind wir nicht gerettet worden."
+"Die Erntezeit ist vorüber, der Sommer ist zu Ende, und doch sind wir nicht gerettet worden."
 
 ## Jeremia 8:21
 

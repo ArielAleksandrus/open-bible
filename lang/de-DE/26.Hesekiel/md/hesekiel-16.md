@@ -6,7 +6,7 @@ Ein Wort des Herrn kam zu mir:
 
 ## Hesekiel 16:2
 
-„Mensch, informiere Jerusalem über ihre abscheulichen Taten.
+„Menschensohn, informiere Jerusalem über ihre abscheulichen Taten.
 
 ## Hesekiel 16:3
 

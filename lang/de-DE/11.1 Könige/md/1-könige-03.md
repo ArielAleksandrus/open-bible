@@ -106,7 +106,7 @@ und hielt ein Fest für alle seine Knechte.
 
 ## 1 Könige 3:16
 
-Danach kamen zwei Frauen, die für ihren Handel bekannt waren, zum König und standen vor ihm.
+Danach kamen zwei Frauen, die Prostituierte waren, zum König und standen vor ihm.
 
 ## 1 Könige 3:17
 

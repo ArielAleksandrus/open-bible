@@ -78,7 +78,7 @@ Die Wasser nahmen stark zu auf der Erde, und alle hohen Berge unter dem ganzen H
 
 ## 1. Mose 7:20
 
-Die Wasser stiegen und bedeckten die Berge bis zu einer Tiefe von mehr als fünfzehn Ellen.
+Die Wasser stiegen und bedeckten die Berge bis zu einer Tiefe von fünfzehn Ellen.
 
 ## 1. Mose 7:21
 

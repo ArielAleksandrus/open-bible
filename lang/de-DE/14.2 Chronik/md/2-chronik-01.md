@@ -70,7 +70,7 @@ Salomo sprach zu Gott,
 
 ## 2 Chronik 1:9
 
-> Und nun, Herr Gott, ist Deine Verheißung an meinen Vater David erfüllt,  
+> Und nun, Herr Gott, lass Deine Verheißung an meinen Vater David erfüllt werden,  
 > denn Du hast mich zum König gemacht über ein Volk, so zahlreich wie der Staub der Erde.
 
 ---

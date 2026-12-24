@@ -10,7 +10,7 @@ Saul nahm ihn an jenem Tag und erlaubte ihm nicht, in das Haus seines Vaters zur
 
 ## 1. Samuel 18:3
 
-Dann schloss Jonathan einen Bund mit David, und er war ihm ergeben; als wäre es seine eigene Seele.
+Dann schloss Jonathan einen Bund mit David, weil er ihm ergeben war, als wäre es seine eigene Seele.
 
 ## 1. Samuel 18:4
 
@@ -133,4 +133,4 @@ nahm Sauls Furcht vor David zu. So blieb Saul Davids Gegner fortwährend.
 
 ## 1. Samuel 18:30
 
-Dann zogen die Anführer der Philister in den Kampf, und es geschah, so oft sie auszogen, dass David erfolgreicher war als alle Diener Sauls.
+Dann zogen die Anführer der Philister in den Kampf, und es geschah, so oft sie auszogen, dass David erfolgreicher war als alle Diener Sauls, sodass sein Name hoch geachtet war.

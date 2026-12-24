@@ -139,7 +139,7 @@ Hananja, und Elam, und Anthothija,
 
 ## 1 Chronik 8:25
 
-Jiphdeja, und Penuel -Söhne von Schaschak.
+Jiphdeja, und Penuel waren die Söhne von Schaschak.
 
 ---
 

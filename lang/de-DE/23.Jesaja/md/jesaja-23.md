@@ -49,7 +49,7 @@ In jener Zeit wird Tyrus siebzig Jahre lang vergessen sein, wie die Tage eines K
 „Nimm eine Harfe, geh um die Stadt, du vergessene Hure; spiele die Harfe gut, singe viele Lieder, damit du in Erinnerung bleibst.“
 
 ## Jesaja 23:17
-Am Ende von siebzig Jahren wird der Herr sich Tyrus zuwenden. Sie wird zu ihrem Handel zurückkehren und mit allen Königreichen auf der ganzen Erde Handel treiben.
+Am Ende von siebzig Jahren wird der Herr sich Tyrus zuwenden. Sie wird zu ihrem Hurenlohn zurückkehren und mit allen Königreichen auf der ganzen Erde Hurerei treiben.
 
 ## Jesaja 23:18
 Doch ihr Einkommen und ihre Löhne werden für den Herrn bestimmt sein; sie werden nicht gespeichert oder gehortet, sondern ihr Gewinn wird reichlich Nahrung und prächtige Kleidung für diejenigen bereitstellen, die in der Gegenwart des Herrn wohnen.

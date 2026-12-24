@@ -14,7 +14,7 @@ Der Versucher trat an ihn heran und sagte: „Wenn du der Sohn Gottes bist, befi
 
 ## Matthäus 4:4
 
-Aber Jesus antwortete: „Es steht geschrieben: ‚Der Mensch lebt nicht vom Brot allein, sondern von jedem Wort, das aus dem Mund des Herrn kommt.‘“
+Aber Jesus antwortete: „Es steht geschrieben: ‚Der Mensch lebt nicht vom Brot allein, sondern von jedem Wort, das aus dem Mund Gottes kommt.‘“
 
 ## Matthäus 4:5
 

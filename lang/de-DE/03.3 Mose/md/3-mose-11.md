@@ -34,7 +34,7 @@ Ihr dürft ihr Fleisch nicht essen oder ihre Kadaver berühren; sie gelten als u
 
 ## 3. Mose 11:9
 
-‚Von allen Lebewesen, die im Wasser leben, dürft ihr alle essen, die Flossen und Schuppen haben.
+‚Von allen Lebewesen, die im Wasser leben, ob in den Meeren oder in den Bächen, dürft ihr alle essen, die Flossen und Schuppen haben.
 
 ## 3. Mose 11:10
 

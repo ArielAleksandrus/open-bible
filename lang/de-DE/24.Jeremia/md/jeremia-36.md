@@ -31,7 +31,7 @@ Im neunten Monat des fünften Jahres Jojakims, des Sohnes Josias, des Königs vo
 Dann las Baruch aus der Schriftrolle die Worte Jeremias dem ganzen Volk im Haus des Herrn vor, in der Kammer Gemarjas, des Sohnes Schaphans, des Schreibers, im oberen Hof, am Eingang des Neuen Tores des Hauses des Herrn.
 
 ## Jeremia 36:11
-Als Michaja, der Sohn Gemarjas, des Sohnes Schaphans, alle Worte aus der Schriftrolle hörte,
+Als Michaja, der Sohn Gemarjas, des Sohnes Schaphans, alle Worte des Herrn aus der Schriftrolle hörte,
 
 ## Jeremia 36:12
 ging er hinab in die Kammer des Schreibers im königlichen Palast, wo alle Beamten saßen: Elischama, der Schreiber, Delaja, der Sohn Schemajas, Elnathan, der Sohn Achbors, Gemarja, der Sohn Schaphans, Zedekia, der Sohn Hananjas, und alle anderen Beamten.

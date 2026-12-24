@@ -10,7 +10,7 @@ Die obersten Priester und die Schriftgelehrten suchten nach einer Möglichkeit, 
 
 ## Lukas 22:3
 
-Da beeinflusste Satan Judas, genannt Iskariot, der einer der Zwölf war.
+Da fuhr der Satan in Judas, genannt Iskariot, der einer der Zwölf war.
 
 ## Lukas 22:4
 

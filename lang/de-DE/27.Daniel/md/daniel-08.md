@@ -28,7 +28,7 @@ Der Ziegenbock wurde überaus groß, aber als er auf dem Höhepunkt seiner Macht
 Aus einem von ihnen kam ein kleines Horn hervor, das überaus groß wurde nach Süden, Osten und zum Herrlichen Land.
 
 ## Daniel 8:10
-Es wuchs bis zum Heer des Himmels, und es warf einige der Sterne zur Erde und zertrat sie.
+Es wuchs bis zum Heer des Himmels, und es warf einige vom Heer und einige der Sterne zur Erde und zertrat sie.
 
 ## Daniel 8:11
 Es erhob sich, so groß zu sein wie der Befehlshaber des Heeres des Herrn; es nahm das tägliche Opfer vom Herrn weg, und sein Heiligtum wurde gestürzt.

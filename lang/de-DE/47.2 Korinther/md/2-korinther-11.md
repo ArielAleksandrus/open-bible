@@ -30,7 +30,7 @@ Oder habe ich Unrecht getan, indem ich mich erniedrigte, damit ihr erhöht würd
 
 ## 2 Korinther 11:8
 
-Ich nahm Unterstützung von anderen Gemeinden, nahm ihre Hilfe an, um euch zu dienen;
+Ich beraubte andere Gemeinden, nahm ihre Hilfe an, um euch zu dienen;
 
 ## 2 Korinther 11:9
 

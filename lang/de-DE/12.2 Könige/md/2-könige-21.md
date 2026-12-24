@@ -146,7 +146,7 @@ und töteten den König in seinem eigenen Haus.
 
 ## 2 Könige 21:24
 
-Dann behandelte das Volk des Landes diejenigen, die gegen König Amon konspiriert hatten,  
+Dann tötete das Volk des Landes alle, die gegen König Amon konspiriert hatten,  
 und sie setzten seinen Sohn Josia als König an seiner Stelle ein.
 
 ---

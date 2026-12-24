@@ -26,8 +26,8 @@ Da antwortete Hiob und sprach:
 
 ## Hiob 19:6
 
-> dann versteht, dass ich mich von Gott unrecht behandelt fühle
-> und von seinem Netz umgeben bin.
+> dann versteht, dass Gott mir Unrecht getan hat
+> und mich mit seinem Netz umgeben hat.
 
 ---
 

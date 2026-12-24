@@ -118,7 +118,7 @@ Dann sagte er zu Thomas: „Leg deinen Finger hierher; sieh meine Hände. Streck
 
 ## Johannes 20:28
 
-Thomas rief ihm zu: „Du bist mein Herr und mein Gott!“
+Thomas rief ihm zu: „Mein Herr und mein Gott!“
 
 ## Johannes 20:29
 

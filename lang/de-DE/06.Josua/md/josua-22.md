@@ -90,7 +90,7 @@ Dann antworteten die Rubeniter, Gaditer und der halbe Stamm Manasse den Häupter
 
 ## Josua 22:22
 
-„Der Mächtige, Gott, der Herr! Er weiß es, und Israel soll es wissen. Wenn dies in Rebellion oder Ungehorsam gegen den Herrn geschehen ist, verschont uns nicht an diesem Tag.
+„Der Mächtige, Gott, der Herr! Der Mächtige, Gott, der Herr! Er weiß es, und Israel soll es wissen. Wenn dies in Rebellion oder Ungehorsam gegen den Herrn geschehen ist, verschont uns nicht an diesem Tag.
 
 ## Josua 22:23
 

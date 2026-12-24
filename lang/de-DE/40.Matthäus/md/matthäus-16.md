@@ -24,7 +24,7 @@ Als die Jünger auf die andere Seite des Sees fuhren, merkten sie, dass sie verg
 
 ## Matthäus 16:6
 
-Jesus warnte sie: „Seid vorsichtig und bleibt wachsam gegenüber dem Einfluss der Pharisäer und Sadduzäer.“
+Jesus warnte sie: „Seid vorsichtig und bleibt wachsam gegenüber dem Sauerteig der Pharisäer und Sadduzäer.“
 
 ## Matthäus 16:7
 

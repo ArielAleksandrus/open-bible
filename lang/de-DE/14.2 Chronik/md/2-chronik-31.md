@@ -94,7 +94,7 @@ die treu die Anteile an ihre Brüder nach Abteilungen verteilten, ob groß oder 
 
 ## 2 Chronik 31:16
 
-ohne Rücksicht auf ihre genealogische Einschreibung, an die Männer ab dreißig Jahren und aufwärts—  
+ohne Rücksicht auf ihre genealogische Einschreibung, an die Männer ab drei Jahren und aufwärts—  
 jeder, der in das Haus des Herrn eintrat für seine täglichen Verpflichtungen—  
 für ihre Arbeit in ihren Pflichten nach ihren Abteilungen;
 

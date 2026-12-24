@@ -61,7 +61,7 @@ Der Bluträcher soll den Mörder hinrichten; wenn der Rächer den Mörder trifft
 Wenn jemand einen anderen aus Hass stößt oder etwas mit böswilliger Absicht auf ihn wirft, was zum Tod führt,
 
 ## Numeri 35:21
-oder wenn jemand einen anderen aus Feindseligkeit schlägt und dadurch den Tod verursacht, ist der Täter ein Mörder und muss getötet werden. Der Bluträcher soll den Mörder hinrichten, wenn sie sich treffen.
+oder wenn jemand einen anderen aus Feindseligkeit mit der Hand schlägt und dadurch den Tod verursacht, ist der Täter ein Mörder und muss getötet werden. Der Bluträcher soll den Mörder hinrichten, wenn sie sich treffen.
 
 ## Numeri 35:22
 „‚Wenn jedoch jemand einen anderen plötzlich ohne Feindseligkeit stößt oder irgendeinen Gegenstand ohne böswillige Absicht auf ihn wirft,

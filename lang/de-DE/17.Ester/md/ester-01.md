@@ -2,7 +2,7 @@
 
 ## Esther 1:1
 
-In den Tagen des Ahasveros, des Ahasveros, der über 127 Provinzen von Indien bis Kusch regierte,
+In den Tagen des Ahasveros, jenes Ahasveros, der über 127 Provinzen von Indien bis Kusch regierte,
 
 ## Esther 1:2
 

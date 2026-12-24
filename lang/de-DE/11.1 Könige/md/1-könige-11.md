@@ -15,7 +15,7 @@ Salomo hing ihnen in Liebe an.
 ## 1 Könige 11:3
 
 Er hatte siebenhundert Frauen königlicher Herkunft und dreihundert Nebenfrauen,  
-und seine Frauen beeinflussten sein Herz.
+und seine Frauen wandten sein Herz ab.
 
 ## 1 Könige 11:4
 
@@ -31,7 +31,7 @@ und Milkom, dem Götzen der Ammoniter.
 
 ## 1 Könige 11:6
 
-Salomo handelte in einer Weise, die dem Herrn missfiel,  
+Salomo tat, was böse war in den Augen des Herrn,  
 und folgte dem Herrn nicht vollständig,  
 wie es sein Vater David getan hatte.
 

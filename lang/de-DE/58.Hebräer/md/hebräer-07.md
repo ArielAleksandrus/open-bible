@@ -38,7 +38,7 @@ Sozusagen hat durch Abraham sogar Levi, der den Zehnten empfängt, den Zehnten g
 
 ## Hebräer 7:10
 
-denn er war noch nicht geboren, noch nicht von seinen Vorfahren hervorgebracht, als Melchisedek ihm begegnete.
+denn er war noch im Leib seines Vorfahren, als Melchisedek ihm begegnete.
 
 ## Hebräer 7:11
 

@@ -181,7 +181,7 @@ Obwohl er als natürlicher Körper gepflanzt wird, wird er als geistlicher Körp
 
 ## 1 Korinther 15:45
 
-Wie geschrieben steht: „Der erste Mensch, Adam, wurde lebendig.“ und der letzte Adam wurde ein lebendig machender Geist.
+Wie geschrieben steht: „Der erste Mensch, Adam, wurde eine lebendige Seele“; der letzte Adam wurde ein lebendig machender Geist.
 
 ## 1 Korinther 15:46
 

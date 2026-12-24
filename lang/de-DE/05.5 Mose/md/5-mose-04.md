@@ -86,7 +86,7 @@ Der Herr war zornig auf mich wegen euch, und er schwor, dass ich den Jordan nich
 
 ## 5. Mose 4:22
 
-Ich werde in diesem Land bleiben; ich werde den Jordan nicht überqueren; aber ihr seid im Begriff, hinüberzugehen und dieses gute Land in Besitz zu nehmen.
+Ich muss in diesem Land sterben; ich werde den Jordan nicht überqueren; aber ihr seid im Begriff, hinüberzugehen und dieses gute Land in Besitz zu nehmen.
 
 ## 5. Mose 4:23
 

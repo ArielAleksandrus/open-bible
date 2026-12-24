@@ -66,7 +66,7 @@ Der Sämann sät das Wort.
 
 ## Markus 4:15
 
-Einige sind wie der Samen am Weg, wo das Wort gesät wird. Sobald sie es hören, kommt der Widersacher und nimmt das Wort weg, das in sie gesät wurde.
+Einige sind wie der Samen am Weg, wo das Wort gesät wird. Sobald sie es hören, kommt der Satan und nimmt das Wort weg, das in sie gesät wurde.
 
 ## Markus 4:16
 

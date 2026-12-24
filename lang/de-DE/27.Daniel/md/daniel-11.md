@@ -78,7 +78,7 @@ Danach wird er sich zu den Festungen seines eigenen Landes zurückwenden, aber e
 
 ## Daniel 11:20
 
-Sein Nachfolger wird einen Beamten aussenden, um Steuern zu erheben, um den königlichen Glanz zu erhalten. In wenigen Jahren jedoch wird er zerstört werden, doch nicht im Zorn oder im Kampf.
+Sein Nachfolger wird einen Beamten aussenden, um Steuern zu erheben, um den königlichen Glanz zu erhalten. In wenigen Tagen jedoch wird er zerstört werden, doch nicht im Zorn oder im Kampf.
 
 ## Daniel 11:21
 
@@ -118,7 +118,7 @@ Zur bestimmten Zeit wird er wieder in den Süden einfallen, aber diesmal wird da
 
 ## Daniel 11:30
 
-Schiffe aus den westlichen Regionen werden ihm entgegentreten, und er wird den Mut verlieren. Dann wird er umkehren und seinen Zorn gegen den heiligen Bund auslassen. Er wird zurückkehren und denen Gunst erweisen, die den heiligen Bund verlassen.
+Schiffe aus Kittim werden ihm entgegentreten, und er wird den Mut verlieren. Dann wird er umkehren und seinen Zorn gegen den heiligen Bund auslassen. Er wird zurückkehren und denen Gunst erweisen, die den heiligen Bund verlassen.
 
 ## Daniel 11:31
 
@@ -174,7 +174,7 @@ Er wird die Kontrolle über die Schätze von Gold und Silber und alle Reichtüme
 
 ## Daniel 11:44
 
-Aber Berichte aus dem Osten und dem Norden werden ihn beunruhigen, stattdessen wird er in Wut aufbrechen: um viele zu zerstören und zu vernichten.
+Aber Berichte aus dem Osten und dem Norden werden ihn beunruhigen, und er wird in Wut aufbrechen, um viele zu zerstören und zu vernichten.
 
 ## Daniel 11:45
 
