@@ -61,7 +61,7 @@ Totuudenmukainen puhe on kestävää, mutta petolliset sanat ovat lyhytikäisiä
 Ne, jotka pitävät petosta sydämessään, suunnittelevat pahaa, mutta ne, jotka edistävät rauhaa, kokevat iloa.
 
 ## Sananlaskut 12:21
-Vanhurskaat eivät kohtaa pysyvää vahinkoa, mutta jumalattomat ovat täynnä vaikeuksia.
+Vanhurskaat eivät kohtaa vahinkoa, mutta jumalattomat ovat täynnä vaikeuksia.
 
 ## Sananlaskut 12:22
 Herra inhoaa valehtelevia huulia, mutta hän iloitsee niistä, jotka ovat luotettavia.

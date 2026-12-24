@@ -84,7 +84,7 @@
 
 ## Psalmi 37:14
 
-> Jumalattomat valmistavat aseensa  
+> Jumalattomat vetävät miekkansa ja jännittävät jousensa  
 > Kaataakseen köyhät ja tarvitsevat,  
 > Vahingoittaakseen niitä, jotka vaeltavat oikeamielisesti.
 

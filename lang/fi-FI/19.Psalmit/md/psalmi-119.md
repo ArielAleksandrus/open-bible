@@ -899,7 +899,7 @@
 
 ## Psalmi 119:164
 
-> Kiitän sinua koko päivän  
+> Kiitän sinua seitsemän kertaa päivässä  
 > Sinun vanhurskaiden tuomioidesi vuoksi.
 
 ## Psalmi 119:165

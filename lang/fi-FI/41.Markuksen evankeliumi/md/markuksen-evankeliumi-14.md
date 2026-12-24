@@ -205,7 +205,7 @@ Miehet tarttuivat Jeesukseen ja ottivat hänet kiinni.
 
 ## Markus 14:47
 
-Silloin yksi niistä, jotka seisoivat lähellä, veti miekkansa ja löi ylipapin palvelijaa, haavoittaen hänen korvaansa.
+Silloin yksi niistä, jotka seisoivat lähellä, veti miekkansa ja löi ylipapin palvelijaa, leikaten irti hänen korvansa.
 
 ## Markus 14:48
 
@@ -227,7 +227,7 @@ Nuori mies, jolla oli yllään vain pellavavaate, seurasi Jeesusta. Kun he tartt
 
 ## Markus 14:52
 
-hän pakeni ilman vaatetta, jättäen sen jälkeensä.
+hän pakeni alasti, jättäen vaatteensa jälkeensä.
 
 ---
 

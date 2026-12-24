@@ -148,7 +148,7 @@ He sanoivat Hänelle: "Herra, anna meille aina tätä leipää."
 
 ## Johanneksen 6:35
 
-Jeesus julisti: "Minä olen elämän leipä. Joka tulee minun luokseni ja uskoo minuun, ei koskaan nälkä, eikä hän enää koskaan janoa.
+Jeesus julisti: "Minä olen elämän leipä. Joka tulee minun luokseni, ei koskaan näe nälkää, ja joka uskoo minuun, ei koskaan janoa.
 
 ## Johanneksen 6:36
 
@@ -186,7 +186,7 @@ Jeesus vastasi: "Lakatkaa nurisemasta keskenänne.
 
 ## Johanneksen 6:44
 
-Kukaan ei voi tulla minun luokseni, ellei Isä, joka on minut lähettänyt, ensin kutsu heitä, ja niin minä herätän heidät viimeisenä päivänä.
+Kukaan ei voi tulla minun luokseni, ellei Isä, joka on minut lähettänyt, vedä heitä, ja minä herätän heidät viimeisenä päivänä.
 
 ## Johanneksen 6:45
 

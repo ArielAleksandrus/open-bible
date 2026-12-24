@@ -2,7 +2,7 @@
 
 ## Apostolien teot 25:1
 
-Muutama päivä sen jälkeen, kun Festus oli saapunut maakuntaan, hän matkusti Jerusalemista Kesareaan.
+Kolme päivää sen jälkeen, kun Festus oli saapunut maakuntaan, hän matkusti Kesareasta Jerusalemiin.
 
 ## Apostolien teot 25:2
 

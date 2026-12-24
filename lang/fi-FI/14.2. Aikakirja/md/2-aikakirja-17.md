@@ -2,7 +2,7 @@
 
 ## 2. Aikakirja 17:1
 
-Jehosafat, hänen poikansa, tuli kuninkaaksi hänen sijaansa, ja hän osoittautui vahvaksi Israelin yli.
+Jehosafat, hänen poikansa, tuli kuninkaaksi hänen sijaansa, ja hän vahvisti asemaansa Israelia vastaan.
 
 ---
 

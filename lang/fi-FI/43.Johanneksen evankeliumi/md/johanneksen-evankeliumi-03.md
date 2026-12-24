@@ -82,7 +82,7 @@ Tämä on tuomio: Valo on tullut maailmaan, mutta ihmiset rakastivat pimeyttä e
 
 ## Johannes 3:20
 
-Ne, jotka tekevät pahaa, välttävät valoa, peläten, että heidän tekonsa paljastuvat.
+Ne, jotka tekevät pahaa, vihaavat valoa ja välttävät sitä, peläten, että heidän tekonsa paljastuvat.
 
 ## Johannes 3:21
 

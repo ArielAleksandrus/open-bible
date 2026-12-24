@@ -67,7 +67,7 @@ Ota vähän alttarin verta ja voiteluöljyä ja pirskota se Aaronin ja hänen va
 "Ota tästä oinaasta rasva, rasvahäntä, sisälmyksiä peittävä rasva, maksan pitkäliuska, molemmat munuaiset niiden rasvoineen ja oikea reisi. (Tämä on vihkimysoinas.)
 
 ## 2. Mooseksen kirja 29:23
-Ota happamattomasta leivästä yksi leipä, yksi öljyllä sekoitettu leipäkakku ja yksi ohukainen.
+Ota happamattomien leipien korista, joka on Herran edessä, yksi leipä, yksi öljyllä sekoitettu leipäkakku ja yksi ohukainen.
 
 ## 2. Mooseksen kirja 29:24
 Pane kaikki nämä Aaronin ja hänen poikiensa käsiin ja heiluta niitä heilutusuhrina Herran edessä.

@@ -78,7 +78,7 @@ Vedet nousivat suuresti maan päällä, ja kaikki korkeat vuoret koko taivaan al
 
 ## 1. Moos. 7:20
 
-Vedet nousivat ja peittivät vuoret yli viidentoista kyynärän syvyyteen.
+Vedet nousivat ja peittivät vuoret viidentoista kyynärän syvyyteen.
 
 ## 1. Moos. 7:21
 

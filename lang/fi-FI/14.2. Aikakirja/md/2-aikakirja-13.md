@@ -29,7 +29,7 @@ Abia asettui seisomaan Semarajimin vuorelle, joka sijaitsee Efraimin vuoristossa
 
 ## 2. Aikakirja 13:5
 
-Eikö teillä ole tietoa, että Israelin Herra Jumala antoi Israelin kuninkuuden Daavidille ja hänen jälkeläisilleen ikuisesti sitovan liiton kautta?
+Eikö teillä ole tietoa, että Israelin Herra Jumala antoi Israelin kuninkuuden Daavidille ja hänen jälkeläisilleen ikuisesti suolaliiton kautta?
 
 ---
 

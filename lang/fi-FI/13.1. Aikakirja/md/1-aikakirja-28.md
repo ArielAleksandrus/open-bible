@@ -160,7 +160,7 @@ ja kaiken sen suunnitelman, mitä hän oli mielessään nähnyt,
 ## 1. Aikakirja 28:19
 
 > "Kaikki nämä yksityiskohdat," sanoi Daavid,  
-> "Herra sai minut ymmärtämään ohjauksensa kautta,  
+> "Herra sai minut ymmärtämään kätensä kirjoituksen kautta,  
 > kaikki tämän suunnitelman yksityiskohdat."
 
 ---

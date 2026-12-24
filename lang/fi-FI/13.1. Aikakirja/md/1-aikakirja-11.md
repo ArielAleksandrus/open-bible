@@ -173,7 +173,7 @@ Ja hän sanoi:
 
 ## 1. Aikakirja 11:20
 
-Mitä tulee Abshaihin, Joabin veljeen, hän oli kolmenkymmenen päällikkö.
+Mitä tulee Abisaihin, Joabin veljeen, hän oli kolmenkymmenen päällikkö.
 
 > Hän heilutti keihäänsä kolmesataa vastaan ja tappoi heidät,  
 > ja hänellä oli nimi yhtä hyvin kuin kolmella.

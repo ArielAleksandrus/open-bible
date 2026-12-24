@@ -26,7 +26,7 @@ Katsoin siihen ja näin maan nelijalkaisia eläimiä, villipetoja, matelijoita j
 
 ## Apostolien teot 11:7
 
-Sitten kuulin äänen, joka käski minua: 'Nouse, Pietari; valmista ja syö.'
+Sitten kuulin äänen, joka käski minua: 'Nouse, Pietari; teurasta ja syö.'
 
 ## Apostolien teot 11:8
 
@@ -84,7 +84,7 @@ Mutta jotkut heistä, Kyprokselta ja Kyrenestä kotoisin olevat miehet, menivät
 
 ## Apostolien teot 11:21
 
-Herran johdatus oli heidän kanssaan, ja suuri joukko ihmisiä uskoi ja kääntyi Herran puoleen.
+Herran käsi oli heidän kanssaan, ja suuri joukko ihmisiä uskoi ja kääntyi Herran puoleen.
 
 ## Apostolien teot 11:22
 

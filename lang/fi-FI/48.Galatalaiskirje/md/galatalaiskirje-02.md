@@ -42,7 +42,7 @@ He pyysivät vain, että muistaisimme köyhiä, mikä oli juuri se, mitä olin i
 
 ## Galatalaiskirje 2:11
 
-Kuitenkin, kun Keefas tuli Antiokiaan, puhuin hänelle avoimesti, sillä hän oli selvästi väärässä.
+Kuitenkin, kun Keefas tuli Antiokiaan, vastustin häntä vasten kasvoja, sillä hän oli selvästi väärässä.
 
 ## Galatalaiskirje 2:12
 

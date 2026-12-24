@@ -58,7 +58,7 @@ Tämän vuoksi edes ensimmäistä liittoa ei vihitty ilman verta.
 Kun Mooses oli julistanut lain jokaisen käskyn kaikelle kansalle, hän otti vasikoiden ja vuohien veren, veden, helakanpunaisen villan ja iisopin kanssa ja vihmoi kirjan ja koko kansan.
 
 ## Heprealaiskirje 9:20
-Hän julisti: "Tämä edustaa liiton verta, jonka Jumala on käskenyt teidän pitää."
+Hän julisti: "Tämä on liiton veri, jonka Jumala on käskenyt teidän pitää."
 
 ## Heprealaiskirje 9:21
 Samalla tavalla hän vihmoi verellä sekä majan että kaikki sen seremonioissa käytetyt astiat.

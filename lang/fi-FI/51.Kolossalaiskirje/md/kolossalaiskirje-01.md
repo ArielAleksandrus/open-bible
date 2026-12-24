@@ -1,7 +1,7 @@
 # Kolossalaiskirje Luku 1
 
 ## Kolossalaiskirje 1:1
-Paavali, Kristuksen Jeesuksen lähettiläs Jumalan tahdosta, ja Timoteus, veljemme,
+Paavali, Kristuksen Jeesuksen apostoli Jumalan tahdosta, ja Timoteus, veljemme,
 
 ## Kolossalaiskirje 1:2
 Kolossan pyhille ja uskollisille veljille ja sisarille Kristuksessa: Armo ja rauha teille Jumalalta, meidän Isältämme.
@@ -43,7 +43,7 @@ Sillä hän on pelastanut meidät pimeyden vallasta ja siirtänyt meidät rakkaa
 jossa meillä on lunastus ja syntien anteeksianto.
 
 ## Kolossalaiskirje 1:15
-Poika heijastaa näkymätöntä Jumalaa, esikoinen kaikesta luomakunnasta.
+Poika on näkymättömän Jumalan kuva, esikoinen kaikesta luomakunnasta.
 
 ## Kolossalaiskirje 1:16
 Sillä hänessä on luotu kaikki: taivaassa ja maan päällä, näkyvät ja näkymättömät, olivatpa ne valtaistuimia tai herrauksia tai hallitsijoita tai valtoja; kaikki on luotu hänen kauttaan ja häntä varten.

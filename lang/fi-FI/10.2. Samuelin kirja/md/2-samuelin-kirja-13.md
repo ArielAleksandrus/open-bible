@@ -223,4 +223,4 @@ Niin Absalom oli paennut ja mennyt Gesuriin, ja hän oli siellä kolme vuotta.
 ## 2. Samuel 13:39
 
 Ja kuningas Daavidin sydän kaipasi mennä Absalomin luo;  
-ja hän oli tuskissaan poikansa Amnonin kuoleman vuoksi.
+sillä hän oli saanut lohdutuksen poikansa Amnonin kuoleman jälkeen.

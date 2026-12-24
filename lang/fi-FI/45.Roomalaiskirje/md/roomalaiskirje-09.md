@@ -50,7 +50,7 @@ ei tekojen perusteella vaan Hänen, joka kutsuu, sanottiin hänelle: "Vanhempi o
 
 ## Roomalaiskirje 9:13
 
-Kuten on kirjoitettu: "Jaakobia minä rakastin, mutta Eesauta en suosinut."
+Kuten on kirjoitettu: "Jaakobia minä rakastin, mutta Eesauta minä vihasin."
 
 ## Roomalaiskirje 9:14
 

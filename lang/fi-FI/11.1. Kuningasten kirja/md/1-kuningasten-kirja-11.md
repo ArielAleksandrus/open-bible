@@ -15,7 +15,7 @@ Salomo kiintyi heihin rakkaudessa.
 ## 1. Kuningasten kirja 11:3
 
 Hänellä oli seitsemänsataa kuninkaallista vaimoa ja kolmesataa sivuvaimoa,  
-ja hänen vaimonsa vaikuttivat hänen sydämeensä.
+ja hänen vaimonsa käänsivät hänen sydämensä pois.
 
 ## 1. Kuningasten kirja 11:4
 

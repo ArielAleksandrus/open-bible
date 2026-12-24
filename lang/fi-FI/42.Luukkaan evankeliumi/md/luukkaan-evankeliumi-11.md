@@ -13,7 +13,7 @@ Hän vastasi: "Kun rukoilette, sanokaa:
 
 ## Luukas 11:3
 
-> Anna meille tänään jokapäiväinen leipämme.
+> Anna meille joka päivä jokapäiväinen leipämme.
 
 ## Luukas 11:4
 
@@ -88,7 +88,7 @@ Jos ajan ulos demoneja Beelsebulin avulla, kenen avulla teidän seuraajanne ajav
 
 ## Luukas 11:20
 
-Mutta jos ajan ulos demoneja Jumalan voimalla, silloin Jumalan valtakunta on tullut teidän luoksenne.
+Mutta jos ajan ulos demoneja Jumalan sormella, silloin Jumalan valtakunta on tullut teidän luoksenne.
 
 ## Luukas 11:21
 

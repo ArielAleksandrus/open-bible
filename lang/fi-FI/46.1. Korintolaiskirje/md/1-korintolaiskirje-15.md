@@ -18,7 +18,7 @@ ja että Hänet haudattiin, ja kolmantena päivänä Hän nousi ylös, kuten kir
 
 ## 1. Korinttilaiskirje 15:5
 
-sillä Hän ilmestyi Keefaalle ja sitten kahdelletoista.
+ja että Hän ilmestyi Keefaalle ja sitten kahdelletoista.
 
 ## 1. Korinttilaiskirje 15:6
 
@@ -181,7 +181,7 @@ Vaikka se kylvetään luonnollisena ruumiina, se herätetään hengellisenä ruu
 
 ## 1. Korinttilaiskirje 15:45
 
-Kuten on kirjoitettu: "Ensimmäinen ihminen, Aadam, tuli eläväksi." ja viimeinen Aadam tuli eläväksi tekeväksi hengeksi.
+Kuten on kirjoitettu: "Ensimmäinen ihminen, Aadam, tuli eläväksi sieluksi"; viimeinen Aadam tuli eläväksi tekeväksi hengeksi.
 
 ## 1. Korinttilaiskirje 15:46
 

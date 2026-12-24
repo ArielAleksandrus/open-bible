@@ -2,7 +2,7 @@
 
 ## 4. Mooseksen kirja 27:1
 
-Heferin pojan Selofhadin tyttäret, jotka olivat Gileadin poika, Makirin poika, Manassen poika, Joosefin pojan Manassen suvuista, astuivat esiin. Tytärten nimet olivat Mahla, Nooa, Hogla, Milka ja Tirsa.
+Selofhadin tyttäret astuivat esiin. Selofhad oli Heferin poika, tämä Gileadin, tämä Makirin ja tämä Manassen poika, Joosefin pojan Manassen suvuista. Tytärten nimet olivat Mahla, Nooa, Hogla, Milka ja Tirsa.
 
 ## 4. Mooseksen kirja 27:2
 
@@ -66,7 +66,7 @@ Mooses puhui sitten Herralle,
 
 ## 4. Mooseksen kirja 27:17
 
-joka vie heidät ulos ja tuo heidät sisään, ettei Herran kansa olisi kuin lammaslauma ilman paimenta."
+joka lähtee ja tulee heidän edellään ja joka vie heidät ulos ja tuo heidät sisään, ettei Herran kansa olisi kuin lammaslauma ilman paimenta."
 
 ## 4. Mooseksen kirja 27:18
 

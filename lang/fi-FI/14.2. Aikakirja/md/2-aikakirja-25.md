@@ -112,7 +112,7 @@ Silloin Herran viha syttyi Amasjaa vastaan, ja Hän lähetti hänelle profeetan,
 ## 2. Aikakirja 25:16
 
 Kun hän puhui hänelle, kuningas sanoi:  
-"Kuka on asettanut sinut kuninkaan neuvonantajaksi? Lopeta puhuminen! Tai sinut lyödään maahan!"  
+"Kuka on asettanut sinut kuninkaan neuvonantajaksi? Lopeta puhuminen! Miksi sinut pitäisi lyödä maahan?"  
 Sitten profeetta lopetti ja sanoi:  
 "Tiedän, että Jumala on suunnitellut tuhota sinut, koska olet tehnyt tämän etkä ole kuunnellut minun neuvoani."
 

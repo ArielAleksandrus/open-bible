@@ -30,7 +30,7 @@ Vai teinkö väärin alentamalla itseni, jotta teidät voitaisiin korottaa, kosk
 
 ## 2. Korinttilaiskirje 11:8
 
-Otin tukea muilta seurakunnilta, hyväksyen heidän apunsa palvellakseni teitä;
+Ryöstin muita seurakuntia, hyväksyen heidän apunsa palvellakseni teitä;
 
 ## 2. Korinttilaiskirje 11:9
 

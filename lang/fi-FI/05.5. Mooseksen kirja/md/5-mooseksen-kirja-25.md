@@ -10,7 +10,7 @@ Jos syyllinen ansaitsee ruoskimisen, tuomarin tulee määrätä hänet makaamaan
 Tuomari ei saa määrätä yli neljääkymmentä lyöntiä, jotta kanssaisraelilaisesi ei tulisi halveksittavaksi silmissäsi liiallisen ruoskimisen vuoksi.
 
 ## 5. Mooseksen kirja 25:4
-Älä estä härkää syömästä, kun se puidaan viljaa.
+Älä sido härän suuta, kun se pui viljaa.
 
 ## 5. Mooseksen kirja 25:5
 Jos veljekset asuvat yhdessä ja yksi heistä kuolee ilman poikaa, leski ei saa mennä naimisiin perheen ulkopuolelle. Hänen kuolleen miehensä veli tulee ottaa hänet vaimokseen ja täyttää lankomiehen velvollisuus häntä kohtaan.
@@ -34,7 +34,7 @@ Hänen perhettään kutsutaan Israelissa Nimellä "Sandaaliton Talo".
 Jos kaksi miestä taistelee ja toisen vaimo puuttuu asiaan pelastaakseen miehensä hyökkääjältä, ja hän ojentaa kätensä ja tarttuu tämän sukupuolielimiin,
 
 ## 5. Mooseksen kirja 25:12
-sinun tulee ryhtyä asianmukaisiin toimiin. Älä osoita armoa.
+sinun tulee hakata poikki hänen kätensä. Älä osoita armoa.
 
 ## 5. Mooseksen kirja 25:13
 Älä pidä laukussasi erilaisia painoja—yhtä raskasta, toista kevyttä.

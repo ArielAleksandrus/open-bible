@@ -34,7 +34,7 @@ sillä ruumiillinen harjoitus on hyödyllistä jonkin verran, mutta jumalisuus o
 
 ## 1. Timoteus 4:9
 
-Tämä on lausuma, joka on täysin hyväksymisen arvoinen.
+Tämä on luotettava lausuma, joka on täysin hyväksymisen arvoinen.
 
 ## 1. Timoteus 4:10
 

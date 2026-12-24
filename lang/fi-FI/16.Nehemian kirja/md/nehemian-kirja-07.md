@@ -227,7 +227,7 @@ Zihan, Hasufan, Tabbaotin suku,
 
 ## Nehemia 7:52
 
-> Besain, Meunimin ja temppelipalvelija Nefusesimin suku,
+> Besain, Meunimin ja Nefusesimin suku,
 
 ## Nehemia 7:53
 
@@ -257,7 +257,7 @@ Jaalan, Darkonin ja Giddelin jälkeläiset,
 
 ## Nehemia 7:59
 
-Sefatjan, Hattilin, Poheret-Hassebaimin ja temppelipalvelija Amonin jälkeläiset.
+Sefatjan, Hattilin, Pokeret-Hassebaimin ja Amonin jälkeläiset.
 
 ## Nehemia 7:60
 

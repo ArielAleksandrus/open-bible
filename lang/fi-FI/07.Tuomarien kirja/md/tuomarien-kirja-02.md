@@ -70,7 +70,7 @@ Silloin Herra asetti tuomareita, jotka pelastivat heidät niiden käsistä, jotk
 
 ## Tuomarit 2:17
 
-Mutta he eivät kuunnelleet tuomareitaan, vaan prostituoituivat muiden jumalien luo ja palvoivat niitä. He poikkesivat nopeasti siltä tieltä, jota heidän esi-isänsä olivat kulkeneet, jotka olivat totelleet Herran käskyjä.
+Mutta he eivät kuunnelleet tuomareitaan, vaan prostituoituivat muiden jumalien luo ja palvoivat niitä. He poikkesivat nopeasti siltä tieltä, jota heidän esi-isänsä olivat kulkeneet, jotka olivat totelleet Herran käskyjä; he eivät tehneet niin kuin heidän esi-isänsä.
 
 ## Tuomarit 2:18
 

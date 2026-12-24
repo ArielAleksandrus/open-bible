@@ -162,4 +162,4 @@ Sitten muistatte noudattaa kaikkia käskyjäni ja olette omistautuneet Jumalalle
 
 ## Numeri 15:41
 
-Minä olen Herra, teidän Jumalanne, joka vapautti teidät Egyptistä ollakseen teidän Jumalanne."
+Minä olen Herra, teidän Jumalanne, joka vapautti teidät Egyptistä ollakseen teidän Jumalanne. Minä olen Herra, teidän Jumalanne."

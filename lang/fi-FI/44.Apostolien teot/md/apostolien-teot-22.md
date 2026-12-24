@@ -14,7 +14,7 @@ Kun he kuulivat hänen puhuvan heille heprean kielellä, he hiljenivät entisest
 
 ## Apostolien teot 22:4
 
-Vainosin tätä Tietä säälimättömästi, vangiten ja laittaen sekä miehiä että naisia vankiloihin,
+Vainosin tätä Tietä kuolemaan asti, vangiten ja laittaen sekä miehiä että naisia vankiloihin,
 
 ## Apostolien teot 22:5
 

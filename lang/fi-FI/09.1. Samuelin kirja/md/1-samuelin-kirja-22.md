@@ -37,7 +37,7 @@ ja kaikki hänen palvelijansa seisoivat hänen ympärillään.
 
 Saul sanoi palvelijoilleen, jotka seisoivat hänen ympärillään:  
 "Kuulkaa nyt, benjaminilaiset! Antaako Iisain poika teille kaikille peltoja ja viinitarhoja?  
-Tekee hän teistä kaikista tuhannen ja sadan päälliköitä?
+Tekeekö hän teistä kaikista tuhannen ja sadan päälliköitä?
 
 ## 1. Samuel 22:8
 

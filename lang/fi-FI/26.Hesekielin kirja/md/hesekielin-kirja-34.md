@@ -62,7 +62,7 @@ Minä kaitsen itse minun lampaitani ja annan heidän maata, sanoo Herra, Herra.
 
 ## Hesekiel 34:16
 
-Minä etsin kadonneet ja tuon takaisin eksyneet. Minä sidon haavoittuneet ja vahvistan heikot, mutta käsittelen lihavia ja vahvoja. Minä kaitsen laumaa oikeudenmukaisesti.
+Minä etsin kadonneet ja tuon takaisin eksyneet. Minä sidon haavoittuneet ja vahvistan heikot, mutta tuhoan lihavat ja vahvat. Minä kaitsen laumaa oikeudenmukaisesti.
 
 ## Hesekiel 34:17
 

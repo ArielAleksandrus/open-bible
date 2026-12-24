@@ -129,7 +129,7 @@ Tämä on sanoma, jonka Herra on puhunut häntä vastaan:
 
 ## 2. Kuningasten kirja 19:22
 
-> Ketä vastaan olet nostanut äänesi ja kohottanut ylpeät silmäsi?  
+> Ketä olet häpäissyt ja herjannut? Ketä vastaan olet nostanut äänesi ja kohottanut ylpeät silmäsi?  
 > Israelin Pyhää vastaan!
 
 ## 2. Kuningasten kirja 19:23

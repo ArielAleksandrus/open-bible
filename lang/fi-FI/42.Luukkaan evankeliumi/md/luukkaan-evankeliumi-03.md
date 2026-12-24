@@ -18,14 +18,14 @@ Niin kuin on kirjoitettu profeetta Jesajan sanojen kirjassa:
 
 > "Ääni huutaa erämaassa:
 > 'Valmistakaa Herralle tie;
-> tehkää aavikolle suora valtatie meidän Jumalallemme.
+> tehkää hänelle polut suoriksi.
 
 ## Luukas 3:5
 
 > Jokainen laakso täytettäköön,
-> ja jokainen vuori ja kukkula alennettakoon.
-> epätasainen maa tasoittukoon,
-> ja karu maasto tasangoksi.
+> ja jokainen vuori ja kukkula alennettakoon;
+> mutkaiset tiet suoristukoot,
+> ja epätasaiset tiet tasoittukoot.
 
 ## Luukas 3:6
 

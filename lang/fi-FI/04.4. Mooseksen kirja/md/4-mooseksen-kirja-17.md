@@ -30,7 +30,7 @@ Mooses asetti sauvat Herran eteen todistuksen majaan.
 
 ## 4. Mooseksen kirja 17:8
 
-Seuraavana päivänä Mooses meni majaan ja näki, että Aaronin sauva, joka edusti Leevin sukua, oli versonut, kukkinut ja tuottanut manteleita.
+Seuraavana päivänä Mooses meni majaan ja näki, että Aaronin sauva, joka edusti Leevin sukua, oli versonut, tehnyt nuppuja, kukkinut ja tuottanut manteleita.
 
 ## 4. Mooseksen kirja 17:9
 

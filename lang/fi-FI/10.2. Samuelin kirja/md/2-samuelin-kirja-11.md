@@ -78,7 +78,7 @@ mutta ei mennyt alas kotiinsa.
 
 ## 2. Samuel 11:14
 
-Aamulla Daavid antoi kirjeen Joabille, joka lähetti sen Uurian mukana.
+Aamulla Daavid kirjoitti kirjeen Joabille ja lähetti sen Uurian mukana.
 
 ## 2. Samuel 11:15
 

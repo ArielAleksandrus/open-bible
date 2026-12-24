@@ -14,7 +14,7 @@ Kiusaus lähestyi häntä ja sanoi: "Jos olet Jumalan Poika, käske näiden kivi
 
 ## Matteus 4:4
 
-Mutta Jeesus vastasi: "On kirjoitettu: 'Ei ihminen elä ainoastaan leivästä, vaan jokaisesta sanasta, joka lähtee Herran suusta.'"
+Mutta Jeesus vastasi: "On kirjoitettu: 'Ei ihminen elä ainoastaan leivästä, vaan jokaisesta sanasta, joka lähtee Jumalan suusta.'"
 
 ## Matteus 4:5
 

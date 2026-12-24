@@ -81,7 +81,7 @@ Kuten vanha sananlasku sanoo,
 ## 1. Samuel 24:14
 
 Kenen perässä Israelin kuningas on tullut?  
-Ketä sinä jahtaat? Pelkkää koiraa, yksittäistä kirppua?
+Ketä sinä jahtaat? Kuollutta koiraa, yksittäistä kirppua?
 
 ## 1. Samuel 24:15
 

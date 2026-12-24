@@ -58,7 +58,7 @@ Jos joku syö pyhän uhrin vahingossa, hänen on korvattava papille uhri ja lis�
 
 ## 3. Mooseksen kirja 22:15
 
-Pappien on varmistettava, että israelilaisten Herralle esittämät pyhät uhrit käsitellään kunnioittavasti
+Papit eivät saa häpäistä israelilaisten Herralle esittämiä pyhiä uhreja
 
 ## 3. Mooseksen kirja 22:16
 

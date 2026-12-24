@@ -106,7 +106,7 @@ Joka ryöstää isäänsä ja ajaa äitinsä pois, on häpeällinen ja kunniaton
 
 ## Sananlaskut 19:27
 
-Jos lakkaat kuuntelemasta ohjeita, eksyt tiedon sanoista.
+Jos lakkaat kuuntelemasta ohjeita, poikani, eksyt tiedon sanoista.
 
 ## Sananlaskut 19:28
 

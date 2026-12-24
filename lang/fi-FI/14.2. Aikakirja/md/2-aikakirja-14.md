@@ -8,7 +8,7 @@ Abia kuoli ja hänet haudattiin Daavidin kaupunkiin; hänen poikansa Asa tuli ku
 
 ## 2. Aikakirja 14:2
 
-Asa teki sitä, mikä oli hyvää ja oikeaa Herran Jumalan edessä,
+Asa teki sitä, mikä oli hyvää ja oikeaa Herran, Jumalansa, edessä,
 
 ---
 
@@ -86,4 +86,4 @@ He tuhosivat kaikki Gerarin ympärillä olevat kaupungit, sillä Herran kauhu ol
 
 ## 2. Aikakirja 14:15
 
-He löivät myös kuoliaaksi ne, joilla oli karjaa, ja veivät mukanaan suuren määrän lampaita ja kameleita. Sitten he palasivat Jerusalemiin.
+He hävittivät myös karjanomistajien teltat ja veivät mukanaan suuren määrän lampaita ja kameleita. Sitten he palasivat Jerusalemiin.

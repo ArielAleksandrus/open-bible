@@ -86,7 +86,7 @@ Sinä vapautit kansasi Israelin Egyptistä ihmeellisillä merkeillä ja ihmeill�
 
 ## Jeremia 32:22
 
-Sinä annoit heille tämän maan, jonka olit luvannut heidän esi-isilleen, maan, joka on rikas ja runsas.
+Sinä annoit heille tämän maan, jonka olit luvannut heidän esi-isilleen, maan, joka vuotaa maitoa ja hunajaa.
 
 ## Jeremia 32:23
 

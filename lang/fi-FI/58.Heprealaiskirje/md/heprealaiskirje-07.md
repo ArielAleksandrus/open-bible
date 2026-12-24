@@ -38,7 +38,7 @@ Niin sanotusti, Abrahamin kautta jopa Leevi, joka saa kymmenykset, on maksanut k
 
 ## Heprealaiskirje 7:10
 
-sillä hän ei ollut vielä syntynyt, ei vielä tuotettu esi-isistään, kun Melkisedek kohtasi hänet.
+sillä hän oli vielä esi-isänsä ruumiissa, kun Melkisedek kohtasi hänet.
 
 ## Heprealaiskirje 7:11
 

@@ -89,7 +89,7 @@ Silloin Herra puhui Jobille myrskytuulesta ja sanoi:
 
 ## Job 38:17
 
-> Ovatko kuoleman salaisuudet paljastettu sinulle?
+> Onko kuoleman portit näytetty sinulle?
 > Oletko nähnyt varjoisan valtakunnan portit?
 
 ## Job 38:18

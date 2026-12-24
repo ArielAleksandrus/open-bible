@@ -134,7 +134,7 @@ Herra puhui myös Moosekselle ja Aaronille sanoen:
 
 ## 3. Mooseksen kirja 14:34
 
-"Kun tulette Kanaanin maahan, jonka minä annan teille omistukseksi, ja minä sallin leviävän homeen talossa siinä maassa,
+"Kun tulette Kanaanin maahan, jonka minä annan teille omistukseksi, ja minä panen leviävän homeen taloon siinä maassa,
 
 ## 3. Mooseksen kirja 14:35
 

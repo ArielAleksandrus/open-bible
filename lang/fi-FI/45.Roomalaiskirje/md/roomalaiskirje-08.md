@@ -50,7 +50,7 @@ Niinpä, veljet ja sisaret, meillä on velvollisuus, mutta ei lihaa kohtaan, ett
 
 ## Roomalaiskirje 8:13
 
-sillä jos elätte lihan mukaan, te kuolette; mutta jos Hengellä kuoletatte lihan teot, te saatte elää.
+sillä jos elätte lihan mukaan, te kuolette; mutta jos Hengellä kuoletatte ruumiin teot, te saatte elää.
 
 ## Roomalaiskirje 8:14
 
@@ -134,7 +134,7 @@ Kuka voi syyttää Jumalan valittuja? Jumala on se, joka vanhurskauttaa.
 
 ## Roomalaiskirje 8:34
 
-Kuka sitten voi tuomita? Ei kukaan. Kristus Jeesus, joka kuoli—ja enemmänkin, joka herätettiin eloon—on Jumalan oikealla puolella ja myös rukoilee puolestamme.
+Kuka sitten voi tuomita? Kristus Jeesus, joka kuoli—ja enemmänkin, joka herätettiin eloon—on Jumalan oikealla puolella ja myös rukoilee puolestamme.
 
 ## Roomalaiskirje 8:35
 

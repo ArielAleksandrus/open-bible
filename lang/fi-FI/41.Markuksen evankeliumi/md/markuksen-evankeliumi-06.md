@@ -170,7 +170,7 @@ Sitten hän käski heitä asettamaan kaikki ihmiset istumaan ryhmiin vihreälle 
 
 ## Markus 6:40
 
-Niin he istuivat järjestäytyneissä ryhmissä.
+Niin he istuutuivat sadan ja viidenkymmenen hengen ryhmiin.
 
 ## Markus 6:41
 

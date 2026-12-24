@@ -96,7 +96,7 @@ Kääntyen opetuslastensa puoleen hän sanoi:
 > Autuaita olette te, jotka nyt olette nälkäisiä,
 > sillä teidät ravitaan.
 > Autuaita olette te, jotka nyt itkette,
-> sillä te saatte iloita.
+> sillä te saatte nauraa.
 
 ## Luukas 6:22
 

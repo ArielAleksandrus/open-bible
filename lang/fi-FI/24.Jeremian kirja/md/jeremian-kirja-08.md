@@ -80,7 +80,7 @@ Kuulkaa kansani huuto kaukaisesta maasta: "Eikö Herra ole Siionissa? Eikö hän
 
 ## Jeremia 8:20
 
-"Sadonkorjuu on ohi, kesä ei ole päättynyt, ja silti emme ole pelastuneet."
+"Sadonkorjuu on ohi, kesä on päättynyt, ja silti emme ole pelastuneet."
 
 ## Jeremia 8:21
 

@@ -76,7 +76,7 @@ Sillä minä otan teidät kansojen seasta, kokoan teidät kaikista maista ja tuo
 Minä vihmon teidän päällenne puhdasta vettä, ja te tulette puhtaiksi; minä puhdistan teidät kaikista saastaisuuksistanne ja kaikista epäjumalistanne.
 
 ## Hesekiel 36:26
-Minä annan teille uuden sydämen ja annan teille uuden hengen; minä otan pois teidän kivisydämenne ja annan teille herkän sydämen.
+Minä annan teille uuden sydämen ja annan teille uuden hengen; minä otan pois teidän kivisydämenne ja annan teille lihasydämen.
 
 ## Hesekiel 36:27
 Ja minä annan teille oman Henkeni ja teen niin, että te seuraatte minun säädöksiäni ja noudatatte tarkoin minun lakejani.

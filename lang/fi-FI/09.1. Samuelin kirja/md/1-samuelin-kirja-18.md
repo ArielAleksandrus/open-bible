@@ -10,7 +10,7 @@ Saul otti hänet sinä päivänä eikä sallinut hänen palata isänsä taloon.
 
 ## 1. Samuel 18:3
 
-Sitten Jonathan teki liiton Daavidin kanssa ja hän oli omistautunut hänelle; ikään kuin omalle sielulleen.
+Sitten Jonathan teki liiton Daavidin kanssa, koska hän oli omistautunut hänelle; ikään kuin omalle sielulleen.
 
 ## 1. Samuel 18:4
 
@@ -133,4 +133,4 @@ Saulin pelko Daavidia kohtaan kasvoi. Näin Saul pysyi Daavidin vastustajana jat
 
 ## 1. Samuel 18:30
 
-Sitten filistealaisten päälliköt lähtivät taisteluun, ja niin tapahtui, että aina kun he lähtivät, Daavid oli menestyneempi kuin kaikki Saulin palvelijat.
+Sitten filistealaisten päälliköt lähtivät taisteluun, ja niin tapahtui, että aina kun he lähtivät, Daavid oli menestyneempi kuin kaikki Saulin palvelijat, niin että hänen nimeään arvostettiin suuresti.

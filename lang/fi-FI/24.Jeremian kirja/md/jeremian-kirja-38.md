@@ -70,7 +70,7 @@ Kuitenkin, jos päätät olla antautumatta, Herra on näyttänyt minulle tämän
 "Kaikki vaimosi ja lapsesi tuodaan kaldealaisten eteen. Et itse pääse pakoon heidän käsistään, vaan sinut vangitaan Babylonian kuninkaan toimesta; ja tämä kaupunki poltetaan."
 
 ## Jeremia 38:24
-Sitten Sidkia sanoi Jeremialle: "Älä anna kenenkään tietää tästä keskustelusta, tai saatat olla vaarassa.
+Sitten Sidkia sanoi Jeremialle: "Älä anna kenenkään tietää tästä keskustelusta, tai sinä kuolet.
 
 ## Jeremia 38:25
 Jos päämiehet kuulevat, että olen puhunut kanssasi, ja tulevat luoksesi ja sanovat: 'Kerro meille, mitä sanoit kuninkaalle ja mitä kuningas sanoi sinulle; älä salaa sitä meiltä tai tapamme sinut,'

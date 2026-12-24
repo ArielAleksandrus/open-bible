@@ -24,7 +24,7 @@ Kun opetuslapset menivät meren toiselle puolelle, he huomasivat unohtaneensa ot
 
 ## Matteus 16:6
 
-Jeesus varoitti heitä, "Olkaa varuillanne ja pysykää valppaina fariseusten ja saddukeusten vaikutusta vastaan."
+Jeesus varoitti heitä, "Olkaa varuillanne ja pysykää valppaina fariseusten ja saddukeusten hapatusta vastaan."
 
 ## Matteus 16:7
 

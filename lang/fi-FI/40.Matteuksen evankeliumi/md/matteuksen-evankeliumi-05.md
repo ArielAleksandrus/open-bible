@@ -25,7 +25,7 @@ ja Hän alkoi opettaa heitä sanoen:
 
 ## Matteus 5:6
 
-> Autuaita ovat ne, jotka janoavat vanhurskautta,
+> Autuaita ovat ne, joilla on vanhurskauden nälkä ja jano,
 > sillä heidät ravitaan.
 
 ## Matteus 5:7

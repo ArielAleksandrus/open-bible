@@ -10,7 +10,7 @@ ja julisti: "Tehkää parannus, sillä taivasten valtakunta on lähellä."
 
 ## Matteus 3:3
 
-Hän on se, josta profeetta Jesaja puhui: "Ääni huutaa erämaassa: 'Valmistakaa Herralle tie, tehkää aavikolle polku suoraksi Jumalallemme.'"
+Hän on se, josta profeetta Jesaja puhui: "Ääni huutaa erämaassa: 'Valmistakaa Herralle tie, tehkää hänelle polut suoriksi.'"
 
 ## Matteus 3:4
 

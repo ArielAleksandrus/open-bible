@@ -102,7 +102,7 @@ Rakkaat ystävät, rukoilkaa puolestamme.
 
 ## 1. Tessalonikalaiskirje 5:26
 
-Tervehtikää kaikkia veljiä ja sisaria lämpimästi.
+Tervehtikää kaikkia veljiä ja sisaria pyhällä suudelmalla.
 
 ## 1. Tessalonikalaiskirje 5:27
 

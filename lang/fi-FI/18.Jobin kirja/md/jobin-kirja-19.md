@@ -26,8 +26,8 @@ Sitten Job vastasi sanoen,
 
 ## Job 19:6
 
-> niin ymmärtäkää, että tunnen itseni väärin kohdelluksi Jumalan taholta
-> ja olevani Hänen verkossaan.
+> niin ymmärtäkää, että Jumala on tehnyt minulle vääryyttä
+> ja kietonut minut verkkoonsa.
 
 ---
 

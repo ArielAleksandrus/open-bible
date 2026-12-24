@@ -2,7 +2,7 @@
 
 ## Efesolaiskirje 2:1
 
-Ja te olitte hengellisesti kuolleita rikkomuksissanne ja synneissänne,
+Ja te olitte kuolleita rikkomuksissanne ja synneissänne,
 
 ## Efesolaiskirje 2:2
 
@@ -18,7 +18,7 @@ Mutta Jumala, joka on rikas laupeudesta, suuren rakkautensa tähden, jolla hän 
 
 ## Efesolaiskirje 2:5
 
-vaikka olimme hengellisesti kuolleita rikkomuksissamme, teki meidät eläviksi Kristuksen kanssa — armosta te olette pelastetut —
+vaikka olimme kuolleita rikkomuksissamme, teki meidät eläviksi Kristuksen kanssa — armosta te olette pelastetut —
 
 ## Efesolaiskirje 2:6
 

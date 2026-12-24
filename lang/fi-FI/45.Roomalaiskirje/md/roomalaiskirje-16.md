@@ -78,7 +78,7 @@ Teidän kuuliaisuutenne on tunnettu kaikille, ja iloitsen teistä; mutta haluan 
 
 ## Roomalaiskirje 16:20
 
-Rauhan Jumala on pian saattava Saatanan teidän jalkojenne alle. Herramme Jeesuksen armo olkoon teidän kanssanne.
+Rauhan Jumala on pian murskaava Saatanan teidän jalkojenne alle. Herramme Jeesuksen armo olkoon teidän kanssanne.
 
 ## Roomalaiskirje 16:21
 

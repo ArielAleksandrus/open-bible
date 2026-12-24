@@ -112,7 +112,7 @@ Kuitenkin pidän elämääni arvottomana itselleni; ainoa tavoitteeni on suoritt
 
 ## Apostolien teot 20:26
 
-Siksi julistan teille tänään, että olen vapaa vastuusta teistä kaikista.
+Siksi julistan teille tänään, että olen viaton kaikkien vereen.
 
 ## Apostolien teot 20:27
 

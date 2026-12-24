@@ -15,7 +15,7 @@ niin kuin on kirjoitettu profeetta Jesajassa:
 
 > Ääni huutaa erämaassa:
 > 'Valmistakaa Herralle tie;
-> tehkää aavikolle valtatie meidän Jumalallemme'"
+> tehkää hänelle polut suoriksi.'"
 
 ## Markus 1:4
 

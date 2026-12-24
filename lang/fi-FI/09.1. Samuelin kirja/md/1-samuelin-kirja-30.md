@@ -145,7 +145,7 @@ he jakavat tasan."
 
 ## 1. Samuel 30:25
 
-Siitä päivästä lähtien se asetettiin säädökseksi ja määräykseksi Israelille.
+Siitä päivästä lähtien se asetettiin säädökseksi ja määräykseksi Israelille tähän päivään asti.
 
 ---
 

@@ -160,7 +160,7 @@ Jeesus sanoi: "Sinä olet nyt nähnyt Hänet; Hän on se, joka puhuu kanssasi."
 
 ## Joh 9:38
 
-Mies vastasi: "Herra, minä uskon," ja hän kunnioitti Häntä.
+Mies vastasi: "Herra, minä uskon," ja hän kumarsi Häntä.
 
 ---
 

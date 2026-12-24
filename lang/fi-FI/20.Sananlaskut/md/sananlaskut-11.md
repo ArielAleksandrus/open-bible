@@ -91,4 +91,4 @@ Joka tuo harmia perheelleen, perii vain tuulta, ja tyhmä palvelee viisaita.
 Vanhurskaiden hedelmä on elämän puu, ja viisaat pelastavat elämiä.
 
 ## Sananlaskut 11:31
-Jos vanhurskaat palkitaan maan päällä, kuinka paljon enemmän jumalattomat ja syntiset!
+Jos vanhurskaat saavat ansionsa mukaan maan päällä, kuinka paljon enemmän jumalattomat ja syntiset!

@@ -35,7 +35,7 @@ Mutta leeviläiset eivät toimineet nopeasti.
 ## 2. Aikakirja 24:6
 
 Niin kuningas kutsui ylipappi Joojadaan ja sanoi hänelle:  
-"Miksi et ole vaatinut leeviläisiä tuomaan Juudasta ja Jerusalemista sitä kokoelmaa, jonka Herran palvelija Mooses määräsi todistuksen teltalle?"
+"Miksi et ole vaatinut leeviläisiä tuomaan Juudasta ja Jerusalemista sitä kokoelmaa, jonka Herran palvelija Mooses ja Israelin seurakunta määräsivät todistuksen teltalle?"
 
 ---
 

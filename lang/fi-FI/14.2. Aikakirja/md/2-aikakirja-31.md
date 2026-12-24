@@ -94,7 +94,7 @@ jakaen uskollisesti osia veljilleen osastoittain, olipa kyseessä suuri tai pien
 
 ## 2. Aikakirja 31:16
 
-ilman sukuluetteloon merkitsemistä, kolmekymmentä vuotta täyttäneille miehille ja sitä vanhemmille—  
+ilman sukuluetteloon merkitsemistä, kolme vuotta täyttäneille ja sitä vanhemmille miespuolisille—  
 kaikille, jotka tulivat Herran huoneeseen päivittäisiin velvollisuuksiinsa—  
 heidän työnsä mukaan osastoittain;
 

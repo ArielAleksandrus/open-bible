@@ -67,7 +67,7 @@ Olen antanut hänelle aikaa kääntyä pois haureudestaan, mutta hän ei tahdo t
 Katso, minä syöksen hänet vuoteeseen ja ne, jotka tekevät aviorikoksen hänen kanssaan, joutuvat suureen ahdistukseen, elleivät tee parannusta hänen teoistaan.
 
 ## Ilmestyskirja 2:23
-Minä tuomitsen hänen lapsensa. Silloin kaikki seurakunnat tietävät, että minä olen se, joka tutkii sydämet ja ajatukset, ja minä annan teille kullekin tekojenne mukaan.
+Minä surmaan hänen lapsensa. Silloin kaikki seurakunnat tietävät, että minä olen se, joka tutkii sydämet ja ajatukset, ja minä annan teille kullekin tekojenne mukaan.
 
 ## Ilmestyskirja 2:24
 Mutta teille muille Tyatirassa, teille, jotka ette pidä kiinni hänen opetuksestaan ettekä ole oppineet, mitä jotkut kutsuvat Saatanan syvyyksiksi, en pane teille muuta taakkaa,

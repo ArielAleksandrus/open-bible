@@ -26,7 +26,7 @@ ja sen asutukset mantereella surmataan miekalla. Silloin he tietävät, että mi
 
 ## Hesekiel 26:7
 
-Sillä näin sanoo Herra, Herra: Katso, minä tuon Tyrosta vastaan Nebukadnessarin, Babylonian kuninkaan, kuninkaiden kuninkaan, hevosineen, vaunuineen, ratsuväkineen ja suuren armeijansa kanssa.
+Sillä näin sanoo Herra, Herra: Katso, minä tuon pohjoisesta Tyrosta vastaan Nebukadnessarin, Babylonian kuninkaan, kuninkaiden kuninkaan, hevosineen, vaunuineen, ratsuväkineen ja suuren armeijansa kanssa.
 
 ## Hesekiel 26:8
 

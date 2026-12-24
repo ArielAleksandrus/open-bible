@@ -73,4 +73,4 @@ mutta näen toisen lain toimivan jäsenissäni, sotien mieleni lakia vastaan ja 
 Mikä vaivattu ihminen olenkaan! Kuka pelastaa minut tästä kuoleman ruumiista?
 
 ## Roomalaiskirje 7:25
-Kiitos Jumalalle, joka vapauttaa minut Jeesuksen Kristuksen, meidän Herramme, kautta! Niinpä minä itse palvelen mielessäni Jumalan lakia, mutta lihassani synnin lakia.
+Kiitos Jumalalle Jeesuksen Kristuksen, meidän Herramme, kautta! Niinpä minä itse palvelen mielessäni Jumalan lakia, mutta lihassani synnin lakia.

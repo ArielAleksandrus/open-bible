@@ -58,7 +58,7 @@ Autuaita ne, jotka pesevät vaatteensa, että heillä olisi oikeus elämän puuh
 
 ## Ilmestyskirja 22:15
 
-Ulkopuolella ovat ne, jotka harjoittavat noituutta, haureutta, murhaa, epäjumalanpalvelusta ja kaikki, jotka rakastavat ja harjoittavat valhetta.
+Ulkopuolella ovat koirat ja ne, jotka harjoittavat noituutta, haureutta, murhaa, epäjumalanpalvelusta ja kaikki, jotka rakastavat ja harjoittavat valhetta.
 
 ## Ilmestyskirja 22:16
 

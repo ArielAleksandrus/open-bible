@@ -225,4 +225,4 @@ niin sen palvelijan herra tulee päivänä, jona hän ei odota, ja hetkenä, jot
 
 ## Matteus 24:51
 
-ja hän rankaisee häntä ankarasti ja määrää hänelle osan ulkokullattujen joukossa, siellä on oleva itku ja hammasten kiristys.
+ja hän hakkaa hänet kappaleiksi ja määrää hänelle osan ulkokullattujen joukossa, siellä on oleva itku ja hammasten kiristys.

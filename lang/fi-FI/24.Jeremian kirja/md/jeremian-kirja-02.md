@@ -58,7 +58,7 @@ Miksi nyt menet Egyptiin juomaan Niilin vettä? Ja miksi menet Assyriaan juomaan
 Sinun pahuutesi kurittaa sinua, ja luopumuksesi nuhtelee sinua. Mieti ja ymmärrä, kuinka paha ja katkera on hylätä Herra, Jumalasi, eikä tuntea minua pelkoa," julistaa Herra, armeijoiden Jumala.
 
 ## Jeremia 2:20
-"Kauan sitten sinä katkaisit ikeesi ja revit siteesi; sanoit, 'En palvele sinua!' Totisesti, jokaisella korkealla kukkulalla ja jokaisen laajalle levittäytyvän puun alla makaat uskottomana.
+"Kauan sitten sinä katkaisit ikeesi ja revit siteesi; sanoit, 'En palvele sinua!' Totisesti, jokaisella korkealla kukkulalla ja jokaisen laajalle levittäytyvän puun alla makasit porttona.
 
 ## Jeremia 2:21
 Minä olin istuttanut sinut valituksi viinipuuksi, täysin uskolliseksi siemeneksi. Kuinka sitten käännyit minua vastaan turmeltuneeksi, villiksi viinipuuksi?

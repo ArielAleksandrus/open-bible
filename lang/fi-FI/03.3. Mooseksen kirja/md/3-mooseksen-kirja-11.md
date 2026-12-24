@@ -34,7 +34,7 @@ Ette saa syödä niiden lihaa tai koskea niiden raatoihin; ne ovat teille saasta
 
 ## 3. Mooseksen kirja 11:9
 
-"'Kaikista vedessä elävistä olennoista saatte syödä mitä tahansa, jolla on evät ja suomut.
+"'Kaikista vedessä elävistä olennoista, olivatpa ne merissä tai joissa, saatte syödä mitä tahansa, jolla on evät ja suomut.
 
 ## 3. Mooseksen kirja 11:10
 

@@ -50,7 +50,7 @@ Siunattu olkoon Herra, sinun Jumalasi, joka iloitsi sinusta, asettaakseen sinut 
 
 ## 2. Aikakirja 9:9
 
-Sitten hän antoi kuninkaalle sata kaksikymmentä talenttia kultaa, ja hyvin suuren määrän mausteita ja jalokiviä. Koskaan ei tullut sellaisia mausteita kuin ne, jotka Saban kuningatar antoi kuningas Salomolle.
+Sitten hän antoi kuninkaalle sata kaksikymmentä talenttia kultaa, ja hyvin suuren määrän mausteita ja jalokiviä. Koskaan ennen ei ollut ollut sellaisia mausteita kuin ne, jotka Saban kuningatar antoi kuningas Salomolle.
 
 ---
 

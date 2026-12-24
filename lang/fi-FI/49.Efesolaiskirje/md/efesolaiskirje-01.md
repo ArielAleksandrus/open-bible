@@ -26,7 +26,7 @@ hänen armonsa kirkkauden ylistykseksi, jonka hän on lahjoittanut meille rakast
 
 ## Efesolaiskirje 1:7
 
-Hänessä meillä on lunastus hänen uhrinsa kautta, syntien anteeksianto, hänen armonsa rikkauksien mukaisesti,
+Hänessä meillä on lunastus hänen verensä kautta, syntien anteeksianto, hänen armonsa rikkauksien mukaisesti,
 
 ## Efesolaiskirje 1:8
 

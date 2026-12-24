@@ -43,7 +43,7 @@ Hän otti kuninkaallisesta perheestä jäsenen ja teki liiton hänen kanssaan, p
 jotta valtakunta nöyrtyisi, ei korottaisi itseään, vaan pitäisi liiton säilyäkseen.
 
 ## Hesekiel 17:15
-Mutta hän kapinoi häntä vastaan lähettämällä sanansaattajansa Egyptiin hakemaan hevosia ja suurta armeijaa. Onnistuuko hän? Voiko hän rikkoa liiton ja paeta?
+Mutta hän kapinoi häntä vastaan lähettämällä sanansaattajansa Egyptiin hakemaan hevosia ja suurta armeijaa. Onnistuuko hän? Pääseekö pakoon se, joka tekee tällaista? Voiko hän rikkoa liiton ja paeta?
 
 ## Hesekiel 17:16
 Niin totta kuin minä elän, sanoo Herra, Herra, hän kuolee Baabelissa, siinä maassa, jonka kuningas asetti hänet valtaistuimelle, jonka valan hän halveksi ja jonka liiton hän rikkoi.
