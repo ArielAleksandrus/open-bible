@@ -54,7 +54,7 @@ De fattige og tyrannen har dette til felles: Herren lyser opp øynene til begge.
 
 ## Ordspråkene 29:14
 
-Når en konge dømmer de fattige med rettferdighet, vil hans regjeringstid bli fast etablert.
+Når en konge dømmer de fattige med rettferdighet, vil hans regjeringstid bli fast etablert for alltid.
 
 ---
 

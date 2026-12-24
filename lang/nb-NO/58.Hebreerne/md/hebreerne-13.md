@@ -43,7 +43,7 @@ La dere ikke lede bort av mangfoldige og fremmede lærdommer; det er gunstig for
 
 ## Hebreerne 13:10
 
-Vi har et hellig sted som de som tjener ved tabernaklet ikke har lov til å ta del i.
+Vi har et alter som de som tjener ved tabernaklet ikke har lov til å ta del i.
 
 ## Hebreerne 13:11
 
@@ -71,7 +71,7 @@ Husk å gjøre godt og å dele med andre, for slike ofre er til glede for Gud.
 
 ## Hebreerne 13:17
 
-Ha tillit til deres ledere og underordne dere deres autoritet, for de våker over deres sjeler som de som må avlegge regnskap. La dem gjøre dette med glede og ikke med sukk, for det ville ikke være til nytte for dere.
+Adlyd deres ledere og underordne dere deres autoritet, for de våker over deres sjeler som de som må avlegge regnskap. La dem gjøre dette med glede og ikke med sukk, for det ville ikke være til nytte for dere.
 
 ## Hebreerne 13:18
 

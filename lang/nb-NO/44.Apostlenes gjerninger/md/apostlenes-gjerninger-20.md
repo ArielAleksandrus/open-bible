@@ -112,7 +112,7 @@ Men jeg anser ikke mitt liv for å være verdt noe for meg; mitt eneste mål er 
 
 ## Apostlenes gjerninger 20:26
 
-Derfor erklærer jeg for dere i dag at jeg er fri fra ansvaret for noen av dere.
+Derfor erklærer jeg for dere i dag at jeg er uskyldig i alle menneskers blod.
 
 ## Apostlenes gjerninger 20:27
 

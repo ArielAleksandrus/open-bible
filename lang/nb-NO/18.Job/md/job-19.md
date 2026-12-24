@@ -26,8 +26,8 @@ Da svarte Job og sa:
 
 ## Job 19:6
 
-> så forstå at jeg føler meg urettferdig behandlet av Gud
-> og omringet av Hans nett.
+> så forstå at Gud har gjort urett mot meg
+> og omringet meg med Sitt nett.
 
 ---
 

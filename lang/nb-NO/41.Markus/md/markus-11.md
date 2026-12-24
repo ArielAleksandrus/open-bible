@@ -41,7 +41,7 @@ De som gikk foran og de som fulgte etter ropte:
 
 ## Markus 11:10
 
-> «Velsignet er det kommende riket til David!
+> «Velsignet er det kommende riket til vår far David!
 > Hosanna i det høyeste!»
 
 ## Markus 11:11

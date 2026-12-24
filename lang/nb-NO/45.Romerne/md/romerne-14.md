@@ -66,7 +66,7 @@ Hvis din bror eller søster er bekymret på grunn av det du spiser, handler du i
 
 ## Romerne 14:16
 
-Sørg for at dine gode handlinger ikke blir kalt ut av andre som feil.
+Sørg for at dine gode handlinger ikke blir omtalt av andre som onde.
 
 ## Romerne 14:17
 

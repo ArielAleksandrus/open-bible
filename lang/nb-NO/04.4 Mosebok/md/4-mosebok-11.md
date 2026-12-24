@@ -76,7 +76,7 @@ Så gikk Moses ut og fortalte folket hva Herren hadde sagt. Han samlet sytti av 
 Da kom Herren ned i skyen og talte til ham, og tok noe av Ånden som var over ham og la den på de sytti eldste. Da Ånden hvilte over dem, profeterte de, men gjorde det ikke igjen.
 
 ## Fjerde Mosebok 11:26
-Imidlertid hadde to menn blitt igjen i leiren; den ene het Eldad og den andre Medad. Ånden hvilte også over dem, og de profeterte i leiren.
+Imidlertid hadde to menn blitt igjen i leiren; den ene het Eldad og den andre Medad. Ånden hvilte også over dem. De var blant de oppskrevne, men de hadde ikke gått ut til teltet, og de profeterte i leiren.
 
 ## Fjerde Mosebok 11:27
 En ung mann skyndte seg til Moses og informerte ham: “Eldad og Medad profeterer i leiren.”

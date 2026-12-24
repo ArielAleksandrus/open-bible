@@ -110,7 +110,7 @@ Sannelig, sannelig sier jeg dere, hvis ikke et hvetekorn faller i jorden og dør
 
 ## Johannes 12:25
 
-Den som elsker sitt liv, vil miste det, mens den som forakter sitt liv i denne verden, vil bevare det til evig liv.
+Den som elsker sitt liv, vil miste det, mens den som hater sitt liv i denne verden, vil bevare det til evig liv.
 
 ## Johannes 12:26
 

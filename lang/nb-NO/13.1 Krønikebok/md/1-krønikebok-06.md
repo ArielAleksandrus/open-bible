@@ -115,7 +115,7 @@ Sønnene til Merari var:
 
 Av Gershom:
 
-> Libni som fikk sønnen, Jahat som fikk sønnen, Simma
+> Libni som fikk sønnen, Jahat som fikk sønnen, Simma som fikk sønnen,
 
 ## 1 Krønikebok 6:21
 
@@ -127,11 +127,11 @@ Av Gershom:
 
 Kehats slektslinje omfattet:
 
-> Amminadab som fikk sønnen, Korah som fikk sønnen, Assir,
+> Amminadab som fikk sønnen, Korah som fikk sønnen, Assir som fikk sønnen,
 
 ## 1 Krønikebok 6:23
 
-> Elkana som fikk sønnen, Ebjasaf som fikk sønnen, Assir,
+> Elkana som fikk sønnen, Ebjasaf som fikk sønnen, Assir som fikk sønnen,
 
 ## 1 Krønikebok 6:24
 
@@ -231,11 +231,11 @@ Hemans slektning Asaf sto ved hans høyre hånd,
 
 ## 1 Krønikebok 6:40
 
-> hvis far var Mikael, som var far til Baaseja, hvis far var Malkia,
+> hvis far var Mikael, hvis far var Baaseja, hvis far var Malkia,
 
 ## 1 Krønikebok 6:41
 
-> hvis far var Etni, som var far til Serah, hvis far var Adaja,
+> hvis far var Etni, hvis far var Serah, hvis far var Adaja,
 
 ## 1 Krønikebok 6:42
 
@@ -243,7 +243,7 @@ Hemans slektning Asaf sto ved hans høyre hånd,
 
 ## 1 Krønikebok 6:43
 
-> hvis far var Jahat, som var far til Gershom, hvis far var Levi.
+> hvis far var Jahat, hvis far var Gershom, hvis far var Levi.
 
 ---
 
@@ -251,19 +251,19 @@ Hemans slektning Asaf sto ved hans høyre hånd,
 
 På venstre hånd var deres slektninger,
 
-> sønnene til Merari: Etan hvis far var Kishi, som var far til Abdi, hvis far var Malluk,
+> sønnene til Merari: Etan hvis far var Kishi, hvis far var Abdi, hvis far var Malluk,
 
 ## 1 Krønikebok 6:45
 
-> hvis far var Hasjabja, som var far til Amasja, hvis far var Hilkia,
+> hvis far var Hasjabja, hvis far var Amasja, hvis far var Hilkia,
 
 ## 1 Krønikebok 6:46
 
-> hvis far var Amzi, som var far til Bani, hvis far var Sjemer,
+> hvis far var Amzi, hvis far var Bani, hvis far var Sjemer,
 
 ## 1 Krønikebok 6:47
 
-> hvis far var Mahli, som var far til Musji, hvis far var Merari, hvis far var Levi.
+> hvis far var Mahli, hvis far var Musji, hvis far var Merari, hvis far var Levi.
 
 ---
 

@@ -90,7 +90,7 @@ Da svarte rubenittene, gadittene og halve Manasses stamme til lederne for Israel
 
 ## Josva 22:22
 
-"Den Mektige, Gud, Herren! Han vet, og la Israel vite. Hvis dette har vært i opprør eller ulydighet mot Herren, spar oss ikke i dag.
+"Den Mektige, Gud, Herren! Den Mektige, Gud, Herren! Han vet, og la Israel vite. Hvis dette har vært i opprør eller ulydighet mot Herren, spar oss ikke i dag.
 
 ## Josva 22:23
 

@@ -82,7 +82,7 @@ Dette er dommen: Lyset er kommet til verden, men menneskene elsket mørket mer e
 
 ## Johannes 3:20
 
-De som gjør ondt, unngår lyset, i frykt for at deres gjerninger skal bli avslørt.
+De som gjør ondt, hater lyset og unngår det, i frykt for at deres gjerninger skal bli avslørt.
 
 ## Johannes 3:21
 

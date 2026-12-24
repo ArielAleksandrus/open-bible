@@ -225,4 +225,4 @@ da skal den tjenerens herre komme en dag han ikke venter, og i en time han ikke 
 
 ## Matteus 24:51
 
-og han skal hogge ham ned og gi ham del med hyklerne, der det skal være gråt og tenners gnissel.
+og han skal hogge ham i stykker og gi ham del med hyklerne, der det skal være gråt og tenners gnissel.

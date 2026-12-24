@@ -86,7 +86,7 @@ Herren ble vred på meg på grunn av dere, og Han sverget at jeg ikke skulle kry
 
 ## Femte Mosebok 4:22
 
-Jeg skal bli i dette landet; jeg skal ikke krysse Jordan; men dere er i ferd med å krysse over og ta i eie det gode landet.
+Jeg må dø i dette landet; jeg skal ikke krysse Jordan; men dere er i ferd med å krysse over og ta i eie det gode landet.
 
 ## Femte Mosebok 4:23
 

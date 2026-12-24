@@ -82,7 +82,7 @@ men hvis dere nekter og gjør opprør, skal dere falle for sverdet." For Herren 
 
 ## Jesaja 1:21
 
-Hvordan har den trofaste byen blitt utro! Hun som var full av rettferdighet! Rettferd bodde en gang i henne, men nå mordere.
+Hvordan har den trofaste byen blitt en skjøge! Hun som var full av rettferdighet! Rettferd bodde en gang i henne, men nå mordere.
 
 ## Jesaja 1:22
 

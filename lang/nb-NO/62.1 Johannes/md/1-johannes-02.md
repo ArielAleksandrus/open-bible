@@ -54,8 +54,6 @@ Men den som hater sin bror eller søster, er i mørket og vandrer i mørket, og 
 > Jeg skriver til dere, fedre,  
 > fordi dere kjenner Ham som er fra begynnelsen.  
 > Jeg skriver til dere, unge menn,  
-> fordi dere har overvunnet den onde.  
-> Jeg har skrevet til dere, unge menn,  
 > fordi dere har overvunnet den onde.
 
 ## 1 Johannes 2:14

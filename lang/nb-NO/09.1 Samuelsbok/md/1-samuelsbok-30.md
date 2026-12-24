@@ -145,7 +145,7 @@ de skal dele likt."
 
 ## 1 Samuel 30:25
 
-Fra den dagen av ble det fastsatt som en lov og en forordning for Israel.
+Fra den dagen av ble det fastsatt som en lov og en forordning for Israel til denne dag.
 
 ---
 

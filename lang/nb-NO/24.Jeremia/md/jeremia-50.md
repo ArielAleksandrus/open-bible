@@ -109,7 +109,7 @@ Likevel er deres gjenløser sterk; hærskarenes Herre er hans navn. Han vil med 
 Et sverd mot hennes orakelprester! De vil bli dårer. Et sverd mot hennes krigere! De vil bli fylt med frykt.
 
 ## Jeremias 50:37
-Et sverd mot hennes hester og vogner og alle utlendingene i hennes rekker! De vil bli svake. Et sverd mot hennes skatter! De vil bli plyndret.
+Et sverd mot hennes hester og vogner og alle utlendingene i hennes rekker! De vil bli som kvinner. Et sverd mot hennes skatter! De vil bli plyndret.
 
 ## Jeremias 50:38
 En tørke over hennes vann! De vil tørke opp. For det er et land av avguder, og de blir gale av frykt.

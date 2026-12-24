@@ -24,7 +24,7 @@ Da disiplene dro over til den andre siden av sjøen, innså de at de hadde glemt
 
 ## Matteus 16:6
 
-Jesus advarte dem, “Vær forsiktige og hold dere på vakt mot fariseernes og saddukeernes innflytelse.”
+Jesus advarte dem, “Vær forsiktige og hold dere på vakt mot fariseernes og saddukeernes surdeig.”
 
 ## Matteus 16:7
 

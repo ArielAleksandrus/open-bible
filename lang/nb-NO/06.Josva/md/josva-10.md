@@ -156,7 +156,7 @@ Deretter dro Josva og hele Israel med ham opp fra Eglon til Hebron og angrep det
 
 ## Josva 10:37
 
-De inntok det og slo det med sverdet, sammen med dets konge, dets landsbyer, og alle i det. Han etterlot ingen overlevende, slik de hadde gjort med Eglon.
+De inntok det og slo det med sverdet, sammen med dets konge, dets landsbyer, og alle i det. Han etterlot ingen overlevende, slik de hadde gjort med Eglon; han ødela det fullstendig, og alle i det.
 
 ## Josva 10:38
 

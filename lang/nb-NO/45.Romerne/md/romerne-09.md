@@ -50,7 +50,7 @@ ikke ved gjerninger, men ved Ham som kaller, ble det sagt til henne: «Den eldst
 
 ## Romerne 9:13
 
-Som det er uttrykt i Skriftene: «Jakob elsket jeg, men Esau hadde jeg ikke velbehag i.»
+Som det er uttrykt i Skriftene: «Jakob elsket jeg, men Esau hatet jeg.»
 
 ## Romerne 9:14
 

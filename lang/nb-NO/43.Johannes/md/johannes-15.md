@@ -92,7 +92,7 @@ De vil gjøre alle disse tingene mot dere på grunn av mitt navn, fordi de ikke 
 
 ## Johannes 15:22
 
-Hvis jeg ikke hadde kommet og talt til dem, ville de ikke ha kjent til sin synd; men nå har de ingen unnskyldning for sin synd.
+Hvis jeg ikke hadde kommet og talt til dem, ville de ikke ha hatt synd; men nå har de ingen unnskyldning for sin synd.
 
 ## Johannes 15:23
 
@@ -100,7 +100,7 @@ Den som hater meg, hater også min Far.
 
 ## Johannes 15:24
 
-Hvis jeg ikke hadde gjort de gjerninger som ingen annen har gjort blant dem, ville de ikke ha kjent til sin synd; men nå har de sett og hatet både meg og min Far.
+Hvis jeg ikke hadde gjort de gjerninger som ingen annen har gjort blant dem, ville de ikke ha hatt synd; men nå har de sett og hatet både meg og min Far.
 
 ## Johannes 15:25
 

@@ -50,7 +50,7 @@ Den dagen kalte Herren, hærskarenes Gud, dere til gråt, klage, barbere hodet o
 
 ## Jesaja 22:13
 
-Men i stedet er det glede og fest, slakting av storfe og slakting av sauer, spising av kjøtt og drikking av vin: “La oss spise og drikke, for i morgen kan vi dø.”
+Men i stedet er det glede og fest, slakting av storfe og slakting av sauer, spising av kjøtt og drikking av vin: “La oss spise og drikke, for i morgen skal vi dø.”
 
 ## Jesaja 22:14
 

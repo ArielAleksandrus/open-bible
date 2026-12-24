@@ -61,7 +61,7 @@ Sannferdig tale er varig, men svikefulle ord er kortvarige.
 De som har svik i hjertet, planlegger ondt, men de som fremmer fred, opplever glede.
 
 ## Ordspråkene 12:21
-De rettferdige møter ingen varig skade, men de ugudelige er fulle av trøbbel.
+De rettferdige møter ingen skade, men de ugudelige er fulle av trøbbel.
 
 ## Ordspråkene 12:22
 Herren avskyr løgnaktige lepper, men Han gleder seg over dem som er pålitelige.

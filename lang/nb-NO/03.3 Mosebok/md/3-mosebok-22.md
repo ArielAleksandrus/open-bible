@@ -58,7 +58,7 @@ Hvis noen spiser en hellig offergave utilsiktet, må de gi erstatning til preste
 
 ## 3 Mosebok 22:15
 
-Prestene må sørge for at de hellige offergavene som israelittene presenterer for Herren blir behandlet med respekt
+Prestene må ikke vanhellige de hellige offergavene som israelittene presenterer for Herren
 
 ## 3 Mosebok 22:16
 

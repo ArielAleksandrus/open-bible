@@ -50,7 +50,7 @@ Derfor profeter og si til dem: ‘Dette er hva den Suverene Herre sier: Mitt fol
 
 ## Esekiel 37:13
 
-Da skal dere erkjenne at jeg er Herren, når jeg åpner gravene deres og fører dere opp fra dem.
+Da skal dere, mitt folk, erkjenne at jeg er Herren, når jeg åpner gravene deres og fører dere opp fra dem.
 
 ## Esekiel 37:14
 

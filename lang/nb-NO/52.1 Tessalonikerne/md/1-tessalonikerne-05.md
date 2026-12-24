@@ -102,7 +102,7 @@ Kjære venner, be for oss.
 
 ## 1 Tessalonikerne 5:26
 
-Gi en varm hilsen til alle brødrene og søstrene.
+Hils alle brødrene og søstrene med et hellig kyss.
 
 ## 1 Tessalonikerne 5:27
 

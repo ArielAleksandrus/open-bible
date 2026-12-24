@@ -114,7 +114,7 @@ I den sjette måneden sendte Gud engelen Gabriel til en by i Galilea som heter N
 
 ## Lukas 1:27
 
-til en ung kvinne som var forlovet med en mann ved navn Josef, av Davids hus. Den unge kvinnens navn var Maria.
+til en jomfru som var forlovet med en mann ved navn Josef, av Davids hus. Jomfruens navn var Maria.
 
 ## Lukas 1:28
 
@@ -172,7 +172,7 @@ hvor hun gikk inn i Sakarjas hus og hilste på Elisabet.
 
 ## Lukas 1:41
 
-Da Elisabet hørte Marias hilsen, rørte barnet seg i hennes liv, og Elisabet ble fylt med Den Hellige Ånd.
+Da Elisabet hørte Marias hilsen, sprang barnet i hennes liv, og Elisabet ble fylt med Den Hellige Ånd.
 
 ## Lukas 1:42
 
@@ -303,7 +303,7 @@ Sakarja, hans far, ble fylt med Den Hellige Ånd og begynte å profetere:
 ## Lukas 1:71
 
 > for å frelse oss fra våre fiender
-> fra alle som hater oss—
+> og fra hånden til alle som hater oss—
 
 ## Lukas 1:72
 

@@ -72,7 +72,7 @@ Gled deg ikke når din fiende faller, og la ikke ditt hjerte være glad når de 
 
 ## Ordspråkene 24:18
 
-for at Herren ikke skal legge merke til det og vende sin oppmerksomhet bort fra dem.
+for at Herren ikke skal legge merke til det, mislike det og vende sin vrede bort fra dem.
 
 ## Ordspråkene 24:19
 

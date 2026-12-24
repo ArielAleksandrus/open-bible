@@ -118,7 +118,7 @@ Så sa han til Thomas: «Legg fingeren din her; se hendene mine. Rekk ut hånden
 
 ## Johannes 20:28
 
-Thomas ropte til ham: «Du er min Herre og min Gud!»
+Thomas ropte til ham: «Min Herre og min Gud!»
 
 ## Johannes 20:29
 

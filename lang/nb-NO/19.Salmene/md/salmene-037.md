@@ -84,7 +84,7 @@
 
 ## Salme 37:14
 
-> De ugudelige spenner buen  
+> De ugudelige trekker sverdet og spenner buen  
 > For å felle de fattige og trengende,  
 > For å drepe dem som vandrer rettskaffent.
 

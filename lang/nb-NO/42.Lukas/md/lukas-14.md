@@ -96,7 +96,7 @@ Tjeneren kom tilbake og rapporterte dette til sin herre. Husets eier ble sint og
 
 ## Lukas 14:23
 
-Da instruerte herren sin tjener: 'Gå ut til veiene og landeveiene og oppfordre dem til å komme inn, så huset mitt blir fullt.
+Da instruerte herren sin tjener: 'Gå ut til veiene og landeveiene og nød dem til å komme inn, så huset mitt blir fullt.
 
 ## Lukas 14:24
 

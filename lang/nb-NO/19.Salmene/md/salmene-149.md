@@ -36,8 +36,8 @@
 
 ## Salme 149:7
 
-> For å bringe rettferdighet til nasjonene,  
-> Og korreksjon til folkene,
+> For å fullbyrde hevn over nasjonene,  
+> Og straff over folkene,
 
 ## Salme 149:8
 

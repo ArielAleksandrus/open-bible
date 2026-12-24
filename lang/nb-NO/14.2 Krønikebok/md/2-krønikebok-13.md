@@ -29,7 +29,7 @@ Abia tok sin posisjon på fjellet Semaraim, som ligger i Efraims fjellområde, o
 
 ## 2 Krønikebok 13:5
 
-Er dere ikke klar over at Herren, Israels Gud, ga kongedømmet over Israel til David og hans etterkommere for alltid gjennom en bindende pakt?
+Er dere ikke klar over at Herren, Israels Gud, ga kongedømmet over Israel til David og hans etterkommere for alltid gjennom en saltpakt?
 
 ---
 

@@ -54,7 +54,7 @@ Da sa Jesaja: "Hør nå, Davids hus! Er det ikke nok å prøve menneskers tålmo
 
 ## Jesaja 7:14
 
-Derfor vil Herren selv gi dere et tegn: Se, den unge jomfruen skal bli med barn og føde en sønn, og hun skal gi ham navnet Immanuel.
+Derfor vil Herren selv gi dere et tegn: Se, jomfruen skal bli med barn og føde en sønn, og hun skal gi ham navnet Immanuel.
 
 ## Jesaja 7:15
 

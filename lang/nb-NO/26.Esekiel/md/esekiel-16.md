@@ -6,7 +6,7 @@ Et budskap fra Herren kom til meg:
 
 ## Esekiel 16:2
 
-"Menneske, informer Jerusalem om hennes avskyelige handlinger.
+"Menneskesønn, informer Jerusalem om hennes avskyelige handlinger.
 
 ## Esekiel 16:3
 

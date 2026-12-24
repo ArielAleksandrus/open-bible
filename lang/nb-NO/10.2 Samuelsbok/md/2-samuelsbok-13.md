@@ -223,4 +223,4 @@ Så hadde Absalom flyktet og dratt til Gesjur, og han var der i tre år.
 ## 2 Samuel 13:39
 
 Og kong Davids hjerte lengtet etter å dra ut til Absalom;  
-og han var i angst over sin sønn Amnons død.
+for han var blitt trøstet over sin sønn Amnons død.

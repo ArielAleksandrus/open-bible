@@ -9,7 +9,7 @@ Josjafat, kongen av Juda, kom trygt tilbake til sitt hus i Jerusalem.
 ## 2 Krønikebok 19:2
 
 Og Jehu, sønn av Hanani, seeren, gikk ut for å møte ham og sa til kong Josjafat:  
-"Skal du hjelpe de ugudelige og elske dem som hater Herren, og slik bringe vrede over deg selv fra Herren?
+"Skal du hjelpe de ugudelige og elske dem som hater Herren? På grunn av dette har vrede kommet over deg fra Herren.
 
 ---
 

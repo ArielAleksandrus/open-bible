@@ -34,7 +34,7 @@ Maten du spiser skal veies, tjue sekel om dagen; du skal spise det til bestemte 
 Vannet du drikker skal være en sjettedel av en hin etter mål; du skal drikke det til bestemte tider.
 
 ## Esekiel 4:12
-Du skal spise det som en byggkake, bakt i deres påsyn over et uvanlig brensel.”
+Du skal spise det som en byggkake, bakt i deres påsyn over tørr menneskemøkk.”
 
 ## Esekiel 4:13
 Herren sa, “På denne måten skal Israels sønner spise sitt brød urent blant de nasjonene hvor jeg vil spre dem.”

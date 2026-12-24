@@ -129,7 +129,7 @@ Dette er budskapet som Herren har talt mot ham:
 
 ## 2 Kongebok 19:22
 
-> Mot hvem har du hevet din røst og løftet dine øyne i stolthet?  
+> Hvem har du hånet og spottet? Mot hvem har du hevet din røst og løftet dine øyne i stolthet?  
 > Mot Israels Hellige!
 
 ## 2 Kongebok 19:23

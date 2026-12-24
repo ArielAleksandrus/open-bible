@@ -160,7 +160,7 @@ og utformingen av alt han hadde forestilt seg,
 ## 1 Krønikebok 28:19
 
 > “Alle disse detaljene,” sa David,  
-> “lot Herren meg forstå gjennom sin veiledning,  
+> “lot Herren meg forstå i skrift ved sin hånd,  
 > alle intrikatene i denne utformingen.”
 
 ---

@@ -70,7 +70,7 @@ Han tok byens eldste og disiplinerte mennene i Sukkot med ørkentorner og tistle
 
 ## Dommerne 8:17
 
-Han rev også ned tårnet i Pnuel og behandlet mennene i byen.
+Han rev også ned tårnet i Pnuel og drepte mennene i byen.
 
 ## Dommerne 8:18
 

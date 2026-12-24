@@ -10,7 +10,7 @@ Saul tok ham den dagen og tillot ham ikke å vende tilbake til sin fars hus.
 
 ## 1 Samuel 18:3
 
-Da inngikk Jonatan en pakt med David, og han var hengiven til ham; som til sin egen sjel.
+Da inngikk Jonatan en pakt med David, fordi han var hengiven til ham, som til sin egen sjel.
 
 ## 1 Samuel 18:4
 
@@ -133,4 +133,4 @@ Da Saul observerte og forstod at Herren var med David, og at Mikal, Sauls datter
 
 ## 1 Samuel 18:30
 
-Da dro filisternes kommandanter ut i kamp, og det skjedde, så ofte de dro ut, at David hadde større suksess enn alle Sauls tjenere.
+Da dro filisternes kommandanter ut i kamp, og det skjedde, så ofte de dro ut, at David hadde større suksess enn alle Sauls tjenere, så hans navn ble høyt aktet.

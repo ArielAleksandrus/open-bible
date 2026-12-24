@@ -108,7 +108,7 @@ Jesus sa til henne: "Jeg er oppstandelsen og livet. Den som tror på Meg vil lev
 
 ## Johannes 11:26
 
-og den som lever ved å ha tro på Meg vil aldri virkelig dø. Tror du dette?"
+og den som lever og tror på Meg, skal aldri dø. Tror du dette?"
 
 ## Johannes 11:27
 
@@ -218,7 +218,7 @@ Dere forstår ikke at det er bedre for dere at én mann dør for folket enn at h
 
 ## Johannes 11:51
 
-Han sa ikke dette av seg selv, faktisk, som yppersteprest hadde han allerede profetert det året at Jesus skulle dø for den jødiske nasjonen,
+Han sa ikke dette av seg selv; som yppersteprest det året profeterte han at Jesus skulle dø for den jødiske nasjonen,
 
 ## Johannes 11:52
 

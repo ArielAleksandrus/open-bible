@@ -148,7 +148,7 @@ De sa til ham: "Herre, gi oss alltid dette brødet."
 
 ## Johannes 6:35
 
-Jesus erklærte: "Jeg er livets brød. Den som kommer til meg og tror på meg, skal aldri hungre, og de skal aldri tørste igjen.
+Jesus erklærte: "Jeg er livets brød. Den som kommer til meg, skal aldri hungre, og den som tror på meg, skal aldri tørste.
 
 ## Johannes 6:36
 
@@ -186,7 +186,7 @@ Jesus svarte: "Slutt å murre blant dere.
 
 ## Johannes 6:44
 
-Ingen kan komme til meg uten at Faderen som sendte meg, først kaller dem, og jeg vil reise dem opp på den siste dag.
+Ingen kan komme til meg uten at Faderen som sendte meg, drar dem, og jeg vil reise dem opp på den siste dag.
 
 ## Johannes 6:45
 

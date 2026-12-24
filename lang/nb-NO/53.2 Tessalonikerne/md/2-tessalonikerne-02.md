@@ -42,7 +42,7 @@ og med all urettferdighetens bedrag for dem som går fortapt, fordi de ikke tok 
 
 ## 2 Tessalonikerne 2:11
 
-På grunn av dette vil Gud tillate dem å bli påvirket av en sterk villfarelse, slik at de vil tro på det som er falskt,
+På grunn av dette vil Gud sende dem en sterk villfarelse, slik at de vil tro på det som er falskt,
 
 ## 2 Tessalonikerne 2:12
 

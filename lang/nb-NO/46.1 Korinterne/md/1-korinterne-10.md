@@ -86,7 +86,7 @@ Dere kan ikke dele Herrens beger og demoners beger; dere kan ikke delta i Herren
 
 ## 1 Korinterne 10:22
 
-Eller vil vi utfordre Herrens tålmodighet? Sikkert, vi er ikke sterkere enn Ham.
+Eller vil vi vekke Herrens sjalusi? Er vi sterkere enn Ham?
 
 ## 1 Korinterne 10:23
 

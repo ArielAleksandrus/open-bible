@@ -134,7 +134,7 @@ Herren talte også til Moses og Aron og sa:
 
 ## 3 Mosebok 14:34
 
-"Når dere kommer inn i Kanaans land, som jeg gir dere til eiendom, og jeg tillater en spredende mugg i et hus i det landet,
+"Når dere kommer inn i Kanaans land, som jeg gir dere til eiendom, og jeg påfører et hus i det landet en spredende mugg,
 
 ## 3 Mosebok 14:35
 

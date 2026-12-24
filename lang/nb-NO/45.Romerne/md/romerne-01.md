@@ -2,7 +2,7 @@
 
 ## Romerne 1:1
 
-Paulus, en hengiven etterfølger av Kristus Jesus, utnevnt som apostel, bestemt for Guds evangelium—
+Paulus, en tjener av Kristus Jesus, utnevnt som apostel, bestemt for Guds evangelium—
 
 ## Romerne 1:2
 

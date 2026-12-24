@@ -57,7 +57,7 @@ Kom nå, dere som sier: "I dag eller i morgen vil vi dra til den eller den byen,
 
 ## Jakob 4:14
 
-Men dere vet ikke hvordan livet deres vil være i morgen. Dere er en tåke som viser seg en liten stund og så forsvinner.
+Men dere vet ikke hvordan livet deres vil være i morgen. Hva er livet deres? Dere er en tåke som viser seg en liten stund og så forsvinner.
 
 ## Jakob 4:15
 

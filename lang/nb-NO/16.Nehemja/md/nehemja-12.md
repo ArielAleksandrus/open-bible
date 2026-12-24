@@ -68,7 +68,7 @@ Fra Iddos, Sakarja; fra Ginnetons, Mesjullam;
 
 ## Nehemja 12:17
 
-Fra Abias, Sikri; fra Moadjas, Piltai, fra Miniamins land;
+Fra Abias, Sikri; fra Miniamins og Moadjas, Piltai;
 
 ## Nehemja 12:18
 

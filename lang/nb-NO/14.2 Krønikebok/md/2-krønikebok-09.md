@@ -50,7 +50,7 @@ Velsignet være Herren din Gud som gledet seg over deg, for å sette deg på Han
 
 ## 2 Krønikebok 9:9
 
-Så ga hun kongen hundre og tjue talenter gull, og en meget stor mengde krydder og edelstener. Aldri igjen kom det inn slike krydder som de dronningen av Saba ga kong Salomo.
+Så ga hun kongen hundre og tjue talenter gull, og en meget stor mengde krydder og edelstener. Aldri før hadde det vært slike krydder som de dronningen av Saba ga kong Salomo.
 
 ---
 

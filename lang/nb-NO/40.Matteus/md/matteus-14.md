@@ -140,7 +140,7 @@ Da de steg opp i båten, stilnet vinden.
 
 ## Matteus 14:33
 
-Da æret de som var i båten Ham og sa: "Sannelig, du er Guds Sønn."
+Da tilbad de som var i båten Ham og sa: "Sannelig, du er Guds Sønn."
 
 ---
 

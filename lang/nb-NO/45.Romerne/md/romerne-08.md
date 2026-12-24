@@ -50,7 +50,7 @@ Derfor, brødre og søstre, har vi en forpliktelse, men den er ikke til kjødet,
 
 ## Romerne 8:13
 
-for hvis dere lever etter kjødet, vil dere dø; men hvis dere ved Ånden dreper kjødets gjerninger, vil dere leve.
+for hvis dere lever etter kjødet, vil dere dø; men hvis dere ved Ånden dreper kroppens gjerninger, vil dere leve.
 
 ## Romerne 8:14
 
@@ -134,7 +134,7 @@ Hvem vil anklage dem Gud har utvalgt? Det er Gud som rettferdiggjør.
 
 ## Romerne 8:34
 
-Hvem er da den som fordømmer? Ingen. Kristus Jesus som døde—og mer enn det, som ble reist opp til liv—er ved Guds høyre hånd og går også i forbønn for oss.
+Hvem er da den som fordømmer? Kristus Jesus som døde—og mer enn det, som ble reist opp til liv—er ved Guds høyre hånd og går også i forbønn for oss.
 
 ## Romerne 8:35
 

@@ -34,7 +34,7 @@ Dere skal ikke spise kjøttet deres eller røre ved skrottene deres; de regnes s
 
 ## 3. Mosebok 11:9
 
-Blant alle skapninger som lever i vannet, kan dere spise dem som har finner og skjell.
+Blant alle skapninger som lever i vannet, enten i havet eller i elvene, kan dere spise dem som har finner og skjell.
 
 ## 3. Mosebok 11:10
 

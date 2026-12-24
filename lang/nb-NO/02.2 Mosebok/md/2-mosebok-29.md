@@ -67,7 +67,7 @@ Ta noe av blodet fra alteret og noe av salvingsoljen og sprut det på Aron og ha
 "Ta fra denne væren fettet, fetthalen, fettet som dekker innvollene, leverlappen, de to nyrene med fettet på dem, og det høyre låret. (Dette er innvielsesværen.)
 
 ## Andre Mosebok 29:23
-Fra kurven med usyret brød, ta en brødleiv, en kake av brød blandet med olje, og en flate brød.
+Fra kurven med usyret brød som er foran Herren, ta en brødleiv, en kake av brød blandet med olje, og en flate brød.
 
 ## Andre Mosebok 29:24
 Legg alt dette i hendene til Aron og hans sønner og vift det som et viftoffer for Herrens åsyn.

@@ -53,7 +53,7 @@ Så talte Herren til Manasse og hans folk, men de brydde seg ikke om Ham.
 
 ## 2 Krønikebok 33:11
 
-Som et resultat lot Herren hærførerne til kongen av Assyria komme mot dem,  
+Som et resultat førte Herren hærførerne til kongen av Assyria mot dem,  
 og de fanget Manasse med kroker, bandt ham med bronse-lenker, og tok ham til Babylon.
 
 ## 2 Krønikebok 33:12

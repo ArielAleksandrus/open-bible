@@ -96,7 +96,7 @@ Menneskesønnen går bort, slik det er skrevet om ham. Men ve det mennesket som 
 
 ## Markus 14:22
 
-Mens de spiste, tok Jesus brød, og da han hadde gitt takk, brøt han det og ga det til disiplene sine, og sa: "Ta det; dette symboliserer min kropp."
+Mens de spiste, tok Jesus brød, og da han hadde gitt takk, brøt han det og ga det til disiplene sine, og sa: "Ta det; dette er min kropp."
 
 ## Markus 14:23
 
@@ -104,7 +104,7 @@ Så tok han en kopp, og etter å ha gitt takk, tilbød han den til dem, og de dr
 
 ## Markus 14:24
 
-"Dette representerer mitt blod i pakten, som blir utøst for mange," sa han til dem.
+"Dette er mitt blod av pakten, som blir utøst for mange," sa han til dem.
 
 ## Markus 14:25
 
@@ -205,7 +205,7 @@ Mennene grep Jesus og tok ham i forvaring.
 
 ## Markus 14:47
 
-Da trakk en av dem som sto nær, sverdet sitt og slo tjeneren til ypperstepresten, og skadet øret hans.
+Da trakk en av dem som sto nær, sverdet sitt og slo tjeneren til ypperstepresten, og hogg av ham øret.
 
 ## Markus 14:48
 
@@ -227,7 +227,7 @@ En ung mann, som bare hadde på seg et linklede, fulgte Jesus. Da de grep ham,
 
 ## Markus 14:52
 
-flyktet han uten kledet, og etterlot det.
+flyktet han naken og etterlot kledet.
 
 ---
 

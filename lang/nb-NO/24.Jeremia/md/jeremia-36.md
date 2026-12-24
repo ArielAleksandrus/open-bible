@@ -31,7 +31,7 @@ I den niende måneden i det femte året til Jojakim, Josias sønn, kongen av Jud
 Da leste Baruk fra bokrullen Jeremias ord for hele folket i Herrens hus, i kammeret til Gemarja, sønn av Sjafan, skriveren, i den øvre forgården, ved inngangen til den nye porten til Herrens hus.
 
 ## Jeremia 36:11
-Da Mika, sønn av Gemarja, sønn av Sjafan, hørte alle ordene fra bokrullen,
+Da Mika, sønn av Gemarja, sønn av Sjafan, hørte alle Herrens ord fra bokrullen,
 
 ## Jeremia 36:12
 gikk han ned til skriverens kammer i det kongelige palasset, hvor alle embetsmennene satt: Elisjama skriveren, Delaja, sønn av Sjemaja, Elnatan, sønn av Akbor, Gemarja, sønn av Sjafan, Sidkia, sønn av Hananja, og alle de andre embetsmennene.

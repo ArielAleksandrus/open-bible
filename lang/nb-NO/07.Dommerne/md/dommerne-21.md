@@ -64,7 +64,7 @@ Benjaminittene vendte tilbake på den tiden, og de ga dem kvinnene fra Jabesj-Gi
 
 ## Dommerne 21:15
 
-Folket sørget over Benjamin, da Herren hadde tillatt et tomrom å oppstå blant Israels stammer.
+Folket sørget over Benjamin, da Herren hadde skapt et tomrom blant Israels stammer.
 
 ## Dommerne 21:16
 

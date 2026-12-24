@@ -28,7 +28,7 @@ Geitebukken ble overmåte stor, men da den var på høyden av sin makt, ble det 
 Ut fra ett av dem kom et lite horn, som vokste overmåte stort mot sør, øst og Det fagre land.
 
 ## Daniel 8:10
-Det vokste opp til himmelens hær, og det kastet noen av stjernene ned til jorden og tråkket på dem.
+Det vokste opp til himmelens hær, og det kastet noen av hæren og noen av stjernene ned til jorden og tråkket på dem.
 
 ## Daniel 8:11
 Det opphøyde seg til å være like stor som hærens høvding; det fjernet det daglige offeret fra Herren, og Hans helligdom ble styrtet.

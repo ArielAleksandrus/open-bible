@@ -2,7 +2,7 @@
 
 ## Apostlenes gjerninger 25:1
 
-Noen dager etter at han var kommet til provinsen, dro Festus opp til Jerusalem fra Cæsarea.
+Tre dager etter at han var kommet til provinsen, dro Festus opp til Jerusalem fra Cæsarea.
 
 ## Apostlenes gjerninger 25:2
 

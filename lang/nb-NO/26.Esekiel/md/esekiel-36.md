@@ -76,7 +76,7 @@ For jeg vil ta dere fra blant nasjonene, samle dere fra alle landene, og bringe 
 Jeg vil stenke rent vann på dere, og dere skal bli rene; jeg vil rense dere fra all deres urenhet og fra alle deres avguder.
 
 ## Esekiel 36:26
-Jeg vil gi dere et fornyet hjerte og innstille en ny ånd i dere; jeg vil ta bort deres harde hjerte og gi dere et følsomt hjerte.
+Jeg vil gi dere et nytt hjerte og legge en ny ånd i dere; jeg vil ta bort deres steinhjerte og gi dere et kjøtthjerte.
 
 ## Esekiel 36:27
 Og jeg vil legge min Ånd i dere og få dere til å følge mine forskrifter og være nøye med å overholde mine lover.

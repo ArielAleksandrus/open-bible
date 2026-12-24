@@ -54,7 +54,7 @@ Men markene og landsbyene rundt byen hadde blitt gitt til Kaleb, Jefunnes sønn,
 
 ## Josva 21:13
 
-Så de ga byen Hebron til Arons etterkommere. (en tilfluktsby for den som hadde drept noen utilsiktet), de ga også Arons etterkommere byene Libna,
+Så de ga byen Hebron til Arons etterkommere (en tilfluktsby for den som hadde drept noen utilsiktet); de ga også Arons etterkommere byene Libna,
 
 ## Josva 21:14
 

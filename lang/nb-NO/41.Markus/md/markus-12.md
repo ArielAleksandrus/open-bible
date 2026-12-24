@@ -159,7 +159,7 @@ David, talende ved Den Hellige Ånd, sa:
 
 ## Markus 12:37
 
-Hvis David selv kaller ham 'Herre.' Hvordan kan han da være hans sønn?" Den store mengden lyttet til ham med glede.
+David selv kaller ham 'Herre.' Hvordan kan han da være hans sønn?" Den store mengden lyttet til ham med glede.
 
 ## Markus 12:38
 

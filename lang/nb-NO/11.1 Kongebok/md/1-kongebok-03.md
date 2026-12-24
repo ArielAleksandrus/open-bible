@@ -106,7 +106,7 @@ og holdt en fest for alle sine tjenere.
 
 ## 1 Kongebok 3:16
 
-Deretter kom to kvinner som var kjent for sitt yrke til kongen og sto foran ham.
+Deretter kom to kvinner som var prostituerte, til kongen og sto foran ham.
 
 ## 1 Kongebok 3:17
 

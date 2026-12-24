@@ -10,7 +10,7 @@ og sa: «Omvend dere, for himmelriket er nær.»
 
 ## Matteus 3:3
 
-Dette er han som profeten Jesaja talte om: «En røst av en som roper i ørkenen: ‘Forbered Herrens vei, gjør hans stier rette i ødemarken.’»
+Dette er han som profeten Jesaja talte om: «En røst av en som roper i ørkenen: ‘Forbered Herrens vei, gjør hans stier rette.’»
 
 ## Matteus 3:4
 

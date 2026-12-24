@@ -162,4 +162,4 @@ Da vil dere huske å adlyde alle Mine bud og være viet til deres Gud.
 
 ## 4 Mosebok 15:41
 
-Jeg er Herren deres Gud, som befridde dere fra Egypt for å være deres Gud."
+Jeg er Herren deres Gud, som befridde dere fra Egypt for å være deres Gud. Jeg er Herren deres Gud."

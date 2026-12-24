@@ -76,7 +76,7 @@ Vi har hørt rapporter om dem, og våre hender er svake. Angst har grepet oss, s
 Unngå å gå ut på markene eller gå på veiene, for fienden har et sverd, og det er terror på alle kanter.
 
 ## Jeremias 6:26
-Kle dere i sekkelerret og dekk dere med aske; klag med dyp sorg som for en eneste sønn, for plutselig vil ødeleggeren komme over oss.
+Å, mitt folks datter, kle dere i sekkelerret og dekk dere med aske; klag med dyp sorg som for en eneste sønn, for plutselig vil ødeleggeren komme over oss.
 
 ## Jeremias 6:27
 ‘Jeg har gjort deg til en tester av metaller og mitt folk til malmen, så du kan observere og undersøke deres veier.

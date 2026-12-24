@@ -15,7 +15,7 @@ Salomo holdt fast ved disse i kjærlighet.
 ## 1 Kongebok 11:3
 
 Han hadde syv hundre hustruer av kongelig byrd, og tre hundre medhustruer,  
-og hans hustruer påvirket hans hjerte.
+og hans hustruer vendte hans hjerte bort.
 
 ## 1 Kongebok 11:4
 
@@ -31,7 +31,7 @@ og Milkom, ammonittenes avgud.
 
 ## 1 Kongebok 11:6
 
-Salomo handlet på en måte som mishaget Herren,  
+Salomo gjorde det som var ondt i Herrens øyne,  
 og fulgte ikke Herren fullt ut,  
 slik hans far David hadde gjort.
 

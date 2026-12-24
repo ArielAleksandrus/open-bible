@@ -58,7 +58,7 @@ Dette er grunnen til at selv den første pakten ikke ble innviet uten blod.
 Da Moses hadde forkynt hver befaling i loven for hele folket, tok han blodet av kalver og geiter, med vann, skarlagen ull og isop, og stenket bokrullen og hele folket.
 
 ## Hebreerne 9:20
-Han erklærte: "Dette representerer blodet av pakten, som Gud har befalt dere å holde."
+Han erklærte: "Dette er blodet av pakten, som Gud har befalt dere å holde."
 
 ## Hebreerne 9:21
 På samme måte stenket han med blod både tabernaklet og alle karene som ble brukt i seremoniene.

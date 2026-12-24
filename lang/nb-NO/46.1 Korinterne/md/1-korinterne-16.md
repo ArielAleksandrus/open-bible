@@ -82,7 +82,7 @@ Alle de troende sender dere hilsener. Omfavn hverandre med et hellig kyss.
 
 ## 1 Korinter 16:21
 
-Se denne hilsenen er skrevet av meg, Paulus, med min egen hånd.
+Denne hilsenen er skrevet av meg, Paulus, med min egen hånd.
 
 ## 1 Korinter 16:22
 

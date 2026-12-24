@@ -122,7 +122,7 @@ Og han tok en kopp, og etter å ha gitt takk, ga han den til dem, og sa, “Drik
 
 ## Matteus 26:28
 
-for dette representerer mitt blod av pakten, som utgytes for mange til syndenes forlatelse.
+for dette er mitt blod av pakten, som utgytes for mange til syndenes forlatelse.
 
 ## Matteus 26:29
 

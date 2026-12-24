@@ -30,7 +30,7 @@ Hadde dere forstått hva dette betyr: ‘Jeg ønsker barmhjertighet, ikke offer,
 
 ## Matteus 12:8
 
-For Menneskesønnen har myndighet over sabbaten.»
+For Menneskesønnen er Herre over sabbaten.»
 
 ---
 
@@ -75,9 +75,9 @@ Dette ble gjort for å oppfylle det som var talt gjennom profeten Jesaja:
 ## Matteus 12:18
 
 > «Se, Min tjener som Jeg har utvalgt,
-> Min elskede utvalgte som Min sjel har behag i;
-> Jeg har lagt Min Ånd på ham,
-> han skal bringe rettferdighet til nasjonene.
+> Min elskede, som Min sjel har behag i;
+> Jeg vil legge Min Ånd på ham,
+> og han skal forkynne rettferdighet for nasjonene.
 
 ## Matteus 12:19
 

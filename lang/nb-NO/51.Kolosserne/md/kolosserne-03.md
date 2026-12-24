@@ -18,7 +18,7 @@ Når Kristus, som er deres liv, åpenbares, da skal også dere åpenbares med ha
 
 ## Kolosserne 3:5
 
-Derfor, betrakt delene av deres jordiske natur som døde for seksuell umoral, urenhet, lidenskap, onde lyster og grådighet, som er avgudsdyrkelse.
+Derfor, drep delene av deres jordiske natur: seksuell umoral, urenhet, lidenskap, onde lyster og grådighet, som er avgudsdyrkelse.
 
 ## Kolosserne 3:6
 
@@ -70,7 +70,7 @@ Hva enn dere gjør, i ord eller gjerning, gjør alt i Herren Jesu navn, og takk 
 
 ## Kolosserne 3:18
 
-Hustruer, tilpass dere deres ektemenn, som det sømmer seg i Herren.
+Hustruer, underordne dere deres ektemenn, som det sømmer seg i Herren.
 
 ## Kolosserne 3:19
 
@@ -78,7 +78,7 @@ Ektemenn, elsk deres hustruer og vær ikke slemme mot dem.
 
 ## Kolosserne 3:20
 
-Barn, hør på deres foreldre i alt, for dette er til behag for Herren.
+Barn, adlyd deres foreldre i alt, for dette er til behag for Herren.
 
 ## Kolosserne 3:21
 

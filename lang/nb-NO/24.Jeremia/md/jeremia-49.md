@@ -28,7 +28,7 @@ Flykt, vend tilbake, bo i dypet, dere innbyggere i Dedan, for jeg vil bringe uly
 Hvis drueplukkere kom til deg, ville de ikke etterlate noen etterhøst? Hvis tyver kom om natten, ville de ikke stjele bare så mye de ønsket?
 
 ## Jeremias 49:10
-Men jeg vil kle av Esau; jeg vil avdekke hans skjulesteder, så han ikke kan skjule seg. Hans etterkommere og hans brødre er ødelagt, og han er ikke mer.
+Men jeg vil kle av Esau; jeg vil avdekke hans skjulesteder, så han ikke kan skjule seg. Hans etterkommere, hans brødre og hans naboer er ødelagt, og han er ikke mer.
 
 ## Jeremias 49:11
 La dine foreldreløse barn bli igjen; jeg vil holde dem i live. Dine enker kan også stole på meg.”

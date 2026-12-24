@@ -166,8 +166,8 @@ For David steg ikke opp til himmelen, men han sa,
 
 ## Apostlenes gjerninger 2:35
 
-> inntil jeg legger dine fiender
-> under dine føtter.”’
+> inntil jeg gjør dine fiender
+> til en fotskammel for dine føtter.”’
 
 ## Apostlenes gjerninger 2:36
 

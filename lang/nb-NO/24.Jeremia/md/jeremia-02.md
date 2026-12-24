@@ -58,7 +58,7 @@ Hvorfor går du nå til Egypt for å drikke Nilens vann? Og hvorfor går du til 
 Din ondskap vil korrigere deg, og ditt frafall vil irettesette deg. Tenk da og innse hvor ondt og bittert det er for deg å forlate Herren din Gud og ikke ha ærefrykt for meg," erklærer Herren, hærskarenes Gud.
 
 ## Jeremias 2:20
-"For lenge siden brøt du av ditt åk og rev av dine bånd; du sa, 'Jeg vil ikke tjene deg!' Ja, på hver høyde og under hvert frodig tre la du deg ned som en utro.
+"For lenge siden brøt du av ditt åk og rev av dine bånd; du sa, 'Jeg vil ikke tjene deg!' Ja, på hver høyde og under hvert frodig tre la du deg ned som en prostituert.
 
 ## Jeremias 2:21
 Jeg hadde plantet deg som en utvalgt vinstokk, et helt trofast frø. Hvordan har du da vendt deg mot meg til en korrupt, vill vinstokk?

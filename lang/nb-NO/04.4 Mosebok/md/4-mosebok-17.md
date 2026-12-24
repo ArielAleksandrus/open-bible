@@ -30,7 +30,7 @@ Moses la stavene foran Herren i vitnesbyrdets telt.
 
 ## Fjerde Mosebok 17:8
 
-Dagen etter gikk Moses inn i teltet og så at Arons stav, som representerte Levis stamme, hadde spiret, blomstret og båret mandler.
+Dagen etter gikk Moses inn i teltet og så at Arons stav, som representerte Levis stamme, hadde spiret, skutt knopper, blomstret og båret mandler.
 
 ## Fjerde Mosebok 17:9
 

@@ -74,7 +74,7 @@ Jeg vil redde deg fra ditt eget folk og fra hedningene. Jeg sender deg til dem
 
 ## Apostlenes gjerninger 26:18
 
-for å åpne deres øyne og vende dem fra mørke til lys, og fra Satans makt til Gud, så de kan få tilgivelse for synder og en plass blant dem som er helliget ved troen på meg.’
+for å åpne deres øyne og vende dem fra mørke til lys, og fra Satans makt til Gud, så de kan få tilgivelse for synder og en arv blant dem som er helliget ved troen på meg.’
 
 ---
 

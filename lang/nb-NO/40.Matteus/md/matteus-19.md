@@ -82,7 +82,7 @@ Han svarte: «Hvorfor spør du meg om hva som er godt? Det er bare Én som er go
 
 ## Matteus 19:19
 
-respekter din far og mor, og ta vare på din neste som deg selv.»
+hedre din far og mor, og elsk din neste som deg selv.»
 
 ## Matteus 19:20
 

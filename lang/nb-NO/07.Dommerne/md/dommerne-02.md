@@ -70,7 +70,7 @@ Da utnevnte Herren dommere som reddet dem fra dem som plyndret dem.
 
 ## Dommerne 2:17
 
-Men de hørte ikke på sine dommere, men drev hor med andre guder og tilba dem. De vendte raskt bort fra den vei deres fedre hadde gått, som hadde adlydt Herrens bud.
+Men de hørte ikke på sine dommere, men drev hor med andre guder og tilba dem. De vendte raskt bort fra den vei deres fedre hadde gått, som hadde adlydt Herrens bud; de gjorde ikke som deres fedre hadde gjort.
 
 ## Dommerne 2:18
 

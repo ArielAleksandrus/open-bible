@@ -25,7 +25,7 @@ Hvis noen blir funnet å ha kidnappet en medisraelitt og behandlet dem som hande
 Vær svært forsiktig i tilfeller av besmittende hudsykdommer for å gjøre nøyaktig som de levittiske prestene instruerer deg. Følg nøye det jeg har befalt dem.
 
 ## Femte Mosebok 24:9
-Husk hva som skjedde med Miriam ved Herren din Gud under deres reise ut av Egypt.
+Husk hva Herren din Gud gjorde med Miriam under deres reise ut av Egypt.
 
 ## Femte Mosebok 24:10
 Når du gir et lån av noe slag til din nabo, må du ikke gå inn i deres hus for å hente pantet.

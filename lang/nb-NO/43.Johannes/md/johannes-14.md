@@ -62,7 +62,7 @@ Hvis dere ber meg om noe i mitt navn, vil jeg oppfylle det.
 
 ## Johannes 14:15
 
-«For hvis dere elsker meg, vil dere holde mine bud.
+«Hvis dere elsker meg, vil dere holde mine bud.
 
 ## Johannes 14:16
 
@@ -74,7 +74,7 @@ sannhetens Ånd. Verden kan ikke ta imot ham, fordi den verken ser ham eller kje
 
 ## Johannes 14:18
 
-Jeg vil ikke etterlate dere alene uten hjelp; jeg kommer til dere.
+Jeg vil ikke etterlate dere som foreldreløse; jeg kommer til dere.
 
 ## Johannes 14:19
 

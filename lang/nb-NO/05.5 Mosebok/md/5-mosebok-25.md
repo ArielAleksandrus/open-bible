@@ -10,7 +10,7 @@ Hvis den skyldige personen fortjener en pisking, skal dommeren få ham til å le
 Dommeren må ikke gi mer enn førti slag, så din medisraelitt ikke blir foraktet i dine øyne ved å bli slått for mye.
 
 ## Femte Mosebok 25:4
-Ikke hindre en okse fra å spise mens den arbeider med å treske kornet.
+Ikke sett munnkurv på en okse mens den arbeider med å treske kornet.
 
 ## Femte Mosebok 25:5
 Hvis brødre bor sammen og en av dem dør uten en sønn, må enken ikke gifte seg utenfor familien. Hennes avdøde manns bror skal gifte seg med henne og utføre svogers plikt overfor henne.
@@ -34,7 +34,7 @@ Hans familie skal bli kjent i Israel som Den Uskoede Hus.
 Hvis to menn slåss og kona til den ene griper inn for å redde sin mann fra hans angriper, og hun rekker ut og griper ham i hans edlere deler,
 
 ## Femte Mosebok 25:12
-skal du ta passende tiltak. Vis ingen mildhet.
+skal du hogge av henne hånden. Vis ingen mildhet.
 
 ## Femte Mosebok 25:13
 Ha ikke forskjellige vekter i din pose—en tung, en lett.

@@ -44,7 +44,7 @@ Jeg hører mange hviske, "Redsel på alle kanter! Anklag ham! La oss anklage ham
 
 ## Jeremia 20:11
 
-Men Herren er med meg som en mektig kriger; derfor vil mine forfølgere snuble og ikke vinne. De vil bli satt i stor skam, deres vanære vil aldri bli glemt.
+Men Herren er med meg som en mektig kriger; derfor vil mine forfølgere snuble og ikke vinne. De vil bli satt i stor skam, for de har ikke lykkes; deres vanære vil aldri bli glemt.
 
 ## Jeremia 20:12
 
@@ -56,7 +56,7 @@ Syng for Herren, pris Herren! For han redder den trengendes liv fra de ondes hen
 
 ## Jeremia 20:14
 
-Må dagen for min fødsel bli glemt! Må dagen min mor fødte meg ikke bli feiret!
+Forbannet være dagen for min fødsel! Må dagen min mor fødte meg ikke bli feiret!
 
 ## Jeremia 20:15
 

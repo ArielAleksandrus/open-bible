@@ -61,7 +61,7 @@ Blodhevneren skal henrette morderen; når hevneren møter morderen, skal hevnere
 Hvis noen skyver en annen ut av hat, eller kaster noe på dem med ondsinnet hensikt, som resulterer i død,
 
 ## 4 Mosebok 35:21
-eller hvis noen slår en annen med fiendtlighet og forårsaker død, er gjerningsmannen en morder og må dø. Blodhevneren skal henrette morderen når de møtes.
+eller hvis noen slår en annen med hånden i fiendtlighet og forårsaker død, er gjerningsmannen en morder og må dø. Blodhevneren skal henrette morderen når de møtes.
 
 ## 4 Mosebok 35:22
 "Men hvis noen skyver en annen plutselig uten fiendtlighet, eller kaster noe på dem uten ondsinnet hensikt,

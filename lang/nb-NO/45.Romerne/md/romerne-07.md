@@ -70,7 +70,7 @@ For dypt inni meg gleder jeg meg over Guds lov;
 men jeg ser en annen lov i arbeid i meg, som fører krig mot loven i mitt sinn og gjør meg til en fange av syndens lov som er i arbeid i min kropp.
 
 ## Romerne 7:24
-For et plaget menneske jeg er! Hvem vil redde meg fra denne kroppen som er underlagt døden?
+For et elendig menneske jeg er! Hvem vil redde meg fra denne kroppen som er underlagt døden?
 
 ## Romerne 7:25
-Takket være Gud, som redder meg gjennom Jesus Kristus, vår Herre! Så da, jeg selv i mitt sinn er en slave til Guds lov, men i mitt kjød en slave til syndens lov.
+Takk være Gud gjennom Jesus Kristus, vår Herre! Så da, jeg selv i mitt sinn er en slave til Guds lov, men i mitt kjød en slave til syndens lov.
