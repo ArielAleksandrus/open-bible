@@ -13,7 +13,7 @@ Akajibu, “Mnaposali, semeni:
 
 ## Luka 11:3
 
-> Utupe leo mkate wetu wa kila siku.
+> Utupe kila siku mkate wetu wa kila siku.
 
 ## Luka 11:4
 

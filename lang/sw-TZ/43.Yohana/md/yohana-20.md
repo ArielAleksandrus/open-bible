@@ -118,7 +118,7 @@ Kisha akamwambia Tomasi, “Weka kidole chako hapa; tazama mikono yangu. Nyoosha
 
 ## Yohana 20:28
 
-Tomasi akamwambia, “Wewe ni Bwana wangu na Mungu wangu!”
+Tomasi akamwambia, “Bwana wangu na Mungu wangu!”
 
 ## Yohana 20:29
 

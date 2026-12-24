@@ -92,7 +92,7 @@ Asubuhi, walipokuwa wakipita, wakaona mtini umenyauka kutoka mizizi yake.
 
 ## Marko 11:21
 
-Petro akakumbuka na kumwambia Yesu, “Rabi, tazama! Mtini uliousema umenyauka!”
+Petro akakumbuka na kumwambia Yesu, “Rabi, tazama! Mtini ulioulaani umenyauka!”
 
 ## Marko 11:22
 

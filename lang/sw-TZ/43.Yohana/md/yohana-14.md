@@ -74,7 +74,7 @@ Roho wa kweli. Ulimwengu hauwezi kumpokea, kwa sababu hauwezi kumwona wala kumta
 
 ## Yohana 14:18
 
-Sitawaacha peke yenu bila msaada; nitakuja kwenu.
+Sitawaacha yatima; nitakuja kwenu.
 
 ## Yohana 14:19
 

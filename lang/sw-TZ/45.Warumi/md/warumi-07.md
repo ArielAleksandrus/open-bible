@@ -73,4 +73,4 @@ lakini naona sheria nyingine ikifanya kazi ndani yangu, ikipigana na sheria ya a
 Ni mtu mwenye shida kiasi gani mimi! Ni nani atakayeniokoa kutoka kwa mwili huu unaokabiliwa na mauti?
 
 ## Warumi 7:25
-Shukrani kwa Mungu, anayeniokoa kupitia Yesu Kristo Bwana wetu! Kwa hiyo, mimi mwenyewe katika akili yangu ni mtumwa wa sheria ya Mungu, lakini katika mwili wangu ni mtumwa wa sheria ya dhambi.
+Shukrani kwa Mungu, kupitia Yesu Kristo Bwana wetu! Kwa hiyo, mimi mwenyewe katika akili yangu ni mtumwa wa sheria ya Mungu, lakini katika mwili wangu ni mtumwa wa sheria ya dhambi.

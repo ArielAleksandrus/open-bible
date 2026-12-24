@@ -57,7 +57,7 @@ Sasa njoni, ninyi mnaosema, “Leo au kesho tutaenda katika mji huu au ule, tuta
 
 ## Yakobo 4:14
 
-Hata hivyo, hamjui maisha yenu yatakuwaje kesho. Ninyi ni ukungu unaoonekana kwa muda mfupi kisha hutoweka.
+Hata hivyo, hamjui maisha yenu yatakuwaje kesho. Maisha yenu ni nini? Ninyi ni ukungu unaoonekana kwa muda mfupi kisha hutoweka.
 
 ## Yakobo 4:15
 

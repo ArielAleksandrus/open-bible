@@ -76,7 +76,7 @@ Hili lilitendeka ili kutimiza yale yaliyosemwa kupitia nabii Isaya:
 
 > “Tazama, Mtumishi Wangu niliyemchagua,
 > Mpendwa wangu ambaye nafsi Yangu inapendezwa naye;
-> Nimeweka Roho Yangu juu yake,
+> Nitaweka Roho Yangu juu yake,
 > naye atatangaza haki kwa mataifa.
 
 ## Mathayo 12:19

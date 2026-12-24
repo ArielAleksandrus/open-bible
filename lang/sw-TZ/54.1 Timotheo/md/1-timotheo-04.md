@@ -2,7 +2,7 @@
 
 ## 1 Timotheo 4:1
 
-Lakini Roho anasema wazi kwamba nyakati za baadaye wengine watajitenga na imani, wakisikiliza roho za udanganyifu na mafundisho ya uovu,
+Lakini Roho anasema wazi kwamba nyakati za baadaye wengine watajitenga na imani, wakisikiliza roho za udanganyifu na mafundisho ya mashetani,
 
 ## 1 Timotheo 4:2
 
@@ -34,7 +34,7 @@ kwa maana mazoezi ya mwili yana faida kidogo, lakini utauwa una faida katika kil
 
 ## 1 Timotheo 4:9
 
-Hii ni kauli inayostahili kukubaliwa kabisa.
+Hii ni kauli ya kuaminika, inayostahili kukubaliwa kabisa.
 
 ## 1 Timotheo 4:10
 

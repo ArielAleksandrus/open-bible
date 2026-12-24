@@ -66,7 +66,7 @@ Basi, jihadharini sana jinsi mnavyoishi—mkiwa na hekima,
 
 ## Waefeso 5:16
 
-mkitumia vizuri kila fursa, kwa sababu nyakati ni ngumu.
+mkitumia vizuri kila fursa, kwa sababu nyakati ni za uovu.
 
 ## Waefeso 5:17
 
@@ -94,7 +94,7 @@ Wake, watiini waume zenu wenyewe, kama kwa Bwana.
 
 ## Waefeso 5:23
 
-Kwa maana mume ni kiongozi wa mke kama vile Kristo alivyo kiongozi wa kanisa, mwili wake, ambaye ndiye Mwokozi.
+Kwa maana mume ni kichwa cha mke kama vile Kristo alivyo kichwa cha kanisa, mwili wake, ambaye ndiye Mwokozi.
 
 ## Waefeso 5:24
 

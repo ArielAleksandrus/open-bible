@@ -176,7 +176,7 @@ Ikawa Elisabeti aliposikia salamu ya Mariamu, mtoto mchanga akacheza tumboni mwa
 
 ## Luka 1:42
 
-Akapaza sauti kwa nguvu akasema, “Umebarikiwa wewe katika wanawake, naye aliyekutwa tumboni mwako amebarikiwa!
+Akapaza sauti kwa nguvu akasema, “Umebarikiwa wewe katika wanawake, na tunda la tumbo lako limebarikiwa!
 
 ## Luka 1:43
 

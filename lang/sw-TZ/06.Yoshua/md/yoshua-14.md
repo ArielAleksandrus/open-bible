@@ -34,7 +34,7 @@ Na sasa, tazama, Bwana amenihifadhi hai, kama Alivyoahidi, miaka hii arobaini na
 Bado nina nguvu leo kama nilivyokuwa siku ile Musa aliponituma; nguvu zangu sasa ni kama zilivyokuwa wakati huo, kwa vita na kwa kutoka na kuingia.
 
 ## Yoshua 14:12
-Sasa nipe nchi hii ya vilima ambayo Bwana aliniahidi siku ile. Ulisikia wakati huo kwamba Waanaki walikuwa huko, na miji mikubwa yenye ngome, lakini kwa msaada wa Bwana, nitawafukuza kama Alivyosema.”
+Sasa nipe nchi hii ya vilima ambayo Bwana aliniahidi siku ile. Ulisikia wakati huo kwamba Waanaki walikuwa huko, na miji mikubwa yenye ngome, lakini labda kwa msaada wa Bwana nitawafukuza kama Alivyosema.”
 
 ## Yoshua 14:13
 Kisha Yoshua akambariki Kalebu mwana wa Yefune na kumpa Hebroni kuwa urithi wake.

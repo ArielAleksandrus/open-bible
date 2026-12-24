@@ -2,7 +2,7 @@
 
 ## Mambo ya Walawi 13:1
 
-Bwana akasema na Musa, akamwambia,
+Bwana akasema na Musa na Haruni, akawaambia,
 
 ## Mambo ya Walawi 13:2
 

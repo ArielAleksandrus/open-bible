@@ -82,7 +82,7 @@ Bwana aliwafukuza mbele yetu mataifa yote, pamoja na Waamori, waliokuwa wakiishi
 
 ## Yoshua 24:19
 
-Yoshua akawaambia watu, “Huenda mkapata ugumu kumtumikia Bwana. Yeye ni Mungu mtakatifu; ni Mungu mwenye wivu. Hataacha uasi wenu na dhambi zenu.
+Yoshua akawaambia watu, “Hamwezi kumtumikia Bwana. Yeye ni Mungu mtakatifu; ni Mungu mwenye wivu. Hataacha uasi wenu na dhambi zenu.
 
 ## Yoshua 24:20
 

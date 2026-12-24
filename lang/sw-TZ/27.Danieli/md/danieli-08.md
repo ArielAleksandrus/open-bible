@@ -28,7 +28,7 @@ Mbuzi akawa mkuu sana, lakini alipokuwa katika kilele cha nguvu zake, pembe kubw
 Kutoka mojawapo ya hizo pembe kulikuja pembe ndogo, ambayo ilikua sana kuelekea kusini, mashariki, na Nchi Nzuri.
 
 ## Danieli 8:10
-Ilienea hadi kwa jeshi la mbinguni, na ikaangusha baadhi ya nyota chini ya ardhi na kuzikanyaga.
+Ilienea hadi kwa jeshi la mbinguni, na ikaangusha baadhi ya jeshi hilo na baadhi ya nyota hadi duniani na kuzikanyaga.
 
 ## Danieli 8:11
 Ilijitukuza kuwa sawa na mkuu wa jeshi la Bwana; iliondoa dhabihu ya kila siku kutoka kwa Bwana, na patakatifu pake pakavunjwa.

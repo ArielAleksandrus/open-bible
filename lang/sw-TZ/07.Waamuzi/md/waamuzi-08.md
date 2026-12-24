@@ -70,7 +70,7 @@ Alichukua wazee wa mji na kuwaadhibu watu wa Sukothi kwa miiba na michongoma ya 
 
 ## Waamuzi 8:17
 
-Pia akabomoa mnara wa Penueli na kuwatendea watu wa mji huo.
+Pia akabomoa mnara wa Penueli na kuwaua watu wa mji huo.
 
 ## Waamuzi 8:18
 

@@ -90,7 +90,7 @@ Kisha Wareubeni, Wagadi, na nusu ya kabila la Manase wakajibu vichwa vya koo za 
 
 ## Yoshua 22:22
 
-“Mwenyezi Mungu, Mungu, Bwana! Anajua, na Israeli na ijue. Ikiwa hii imekuwa katika uasi au kutotii Bwana, usituhurumie leo.
+“Mwenyezi Mungu, Mungu, Bwana! Mwenyezi Mungu, Mungu, Bwana! Anajua, na Israeli na ijue. Ikiwa hii imekuwa katika uasi au kutotii Bwana, usituhurumie leo.
 
 ## Yoshua 22:23
 

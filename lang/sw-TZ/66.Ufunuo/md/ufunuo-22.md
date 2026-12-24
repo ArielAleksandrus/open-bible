@@ -58,7 +58,7 @@ Heri wale wanaoosha mavazi yao, ili wapate haki ya kula kutoka kwenye mti wa uzi
 
 ## Ufunuo 22:15
 
-Nje wako wale wanaofanya uchawi, uasherati, uuaji, ibada ya sanamu, na wote wanaopenda na kutenda udanganyifu.
+Nje wako mbwa na wale wanaofanya uchawi, uasherati, uuaji, ibada ya sanamu, na wote wanaopenda na kutenda udanganyifu.
 
 ## Ufunuo 22:16
 

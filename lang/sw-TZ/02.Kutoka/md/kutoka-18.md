@@ -54,7 +54,7 @@ Siku iliyofuata, Musa aliketi kuhukumu watu, nao wakasimama kumzunguka kuanzia a
 
 ## Kutoka 18:14
 
-Mkwewe Musa alipoona yote aliyokuwa akiwafanyia watu, akauliza, “Ni nini hiki unachowafanyia watu? Kwa nini unaketi peke yako kama hakimu huku watu wote wakisimama kukuzunguka kuanzia asubuhi mpaka jioni?”
+Mkwe wa Musa alipoona yote aliyokuwa akiwafanyia watu, akauliza, “Ni nini hiki unachowafanyia watu? Kwa nini unaketi peke yako kama hakimu huku watu wote wakisimama kukuzunguka kuanzia asubuhi mpaka jioni?”
 
 ## Kutoka 18:15
 
@@ -66,7 +66,7 @@ Wanapokuwa na mgogoro, huletwa kwangu, nami nahukumu kati ya pande hizo na kuwaj
 
 ## Kutoka 18:17
 
-Mkwewe Musa akamwambia, “Unachokifanya si kizuri.
+Mkwe wa Musa akamwambia, “Unachokifanya si kizuri.
 
 ## Kutoka 18:18
 

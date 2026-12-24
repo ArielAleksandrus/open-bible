@@ -31,7 +31,7 @@ Nchi inaomboleza na kudhoofika, Lebanoni inaona aibu na kunyauka; Sharoni ni kam
 “Sasa nitachukua hatua,” asema Bwana. “Sasa nitainuliwa; sasa nitainuliwa juu.
 
 ## Isaya 33:11
-Mnachukua makapi, mnazaa mabua; pumzi yangu itawateketeza kama moto.
+Mnachukua mimba ya makapi, mnazaa mabua; pumzi yenu itawateketeza kama moto.
 
 ## Isaya 33:12
 Watu watateketezwa kama chokaa, kama miiba iliyokatwa inayowashwa moto.

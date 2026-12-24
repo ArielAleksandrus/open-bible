@@ -145,7 +145,7 @@ watashirikiana sawa sawa.”
 
 ## 1 Samweli 30:25
 
-Tangu siku hiyo na kuendelea, ilianzishwa kama sheria na amri kwa Israeli.
+Tangu siku hiyo na kuendelea, ilianzishwa kama sheria na amri kwa Israeli hadi leo.
 
 ---
 

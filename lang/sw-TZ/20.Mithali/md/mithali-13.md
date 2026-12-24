@@ -78,7 +78,7 @@ Tamaa iliyotimizwa ni tamu kwa nafsi, lakini wapumbavu huchukia kuacha uovu.
 
 ## Mithali 13:20
 
-Shirikiana na wenye hekima nawe utakuwa na hekima, kwa maana rafiki wa wapumbavu hupata madhara.
+Shirikiana na wenye hekima nawe utakuwa na hekima, lakini rafiki wa wapumbavu hupata madhara.
 
 ## Mithali 13:21
 

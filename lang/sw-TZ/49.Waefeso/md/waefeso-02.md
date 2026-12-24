@@ -2,7 +2,7 @@
 
 ## Waefeso 2:1
 
-Nanyi mlikuwa wafu kiroho katika makosa na dhambi zenu,
+Nanyi mlikuwa wafu katika makosa na dhambi zenu,
 
 ## Waefeso 2:2
 
@@ -18,7 +18,7 @@ Lakini Mungu, ambaye ni mwingi wa rehema, kwa sababu ya upendo wake mkuu kwetu,
 
 ## Waefeso 2:5
 
-hata tulipokuwa wafu kiroho katika makosa yetu, alitufanya hai pamoja na Kristo—kwa neema mmeokolewa—
+hata tulipokuwa wafu katika makosa yetu, alitufanya hai pamoja na Kristo—kwa neema mmeokolewa—
 
 ## Waefeso 2:6
 

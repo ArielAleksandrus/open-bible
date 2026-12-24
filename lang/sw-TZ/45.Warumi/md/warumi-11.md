@@ -138,7 +138,7 @@ vivyo hivyo nao wamekuwa waasi sasa ili nao wapokee rehema kwa sababu ya rehema 
 
 ## Warumi 11:32
 
-Kwa maana Mungu amewaacha wote kuwa waasi ili aweze kuwaonea rehema wote.
+Kwa maana Mungu amewafunga wote katika uasi ili aweze kuwaonea rehema wote.
 
 ## Warumi 11:33
 

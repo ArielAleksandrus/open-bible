@@ -45,7 +45,7 @@ Nchi upande wa kusini ilikuwa ya Efraimu na ile ya kaskazini ya Manase. Bahari i
 
 ## Yoshua 17:11
 
-Ndani ya Isakari na Asheri, Manase pia alikuwa na Beth Shani, Ibleamu, na watu wa Dori, Endori, Taana, na Megido—kila moja na makazi yake ya jirani.
+Ndani ya Isakari na Asheri, Manase pia alikuwa na Beth Shani, Ibleamu, na watu wa Dori, Endori, Taanaki, na Megido—kila moja na makazi yake ya jirani.
 
 ## Yoshua 17:12
 

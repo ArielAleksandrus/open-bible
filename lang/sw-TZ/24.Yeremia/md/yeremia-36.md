@@ -31,7 +31,7 @@ Katika mwezi wa tisa wa mwaka wa tano wa Yehoyakimu mwana wa Yosia, mfalme wa Yu
 Kisha Baruku alisoma kutoka kwenye gombo maneno ya Yeremia kwa watu wote katika nyumba ya Bwana, katika chumba cha Gemaria mwana wa Shafani mwandishi, katika ua wa juu, kwenye ingilio la Lango Jipya la nyumba ya Bwana.
 
 ## Yeremia 36:11
-Wakati Mikaya mwana wa Gemaria, mwana wa Shafani, aliposikia maneno yote kutoka kwenye gombo,
+Wakati Mikaya mwana wa Gemaria, mwana wa Shafani, aliposikia maneno yote ya Bwana kutoka kwenye gombo,
 
 ## Yeremia 36:12
 alishuka kwenda kwenye chumba cha mwandishi katika jumba la kifalme, ambapo maafisa wote walikuwa wameketi: Elishama mwandishi, Delaia mwana wa Shemaya, Elnathani mwana wa Akbori, Gemaria mwana wa Shafani, Sedekia mwana wa Hanania, na maafisa wengine wote.

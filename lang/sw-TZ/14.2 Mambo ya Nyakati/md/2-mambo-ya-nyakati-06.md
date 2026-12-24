@@ -25,7 +25,7 @@ wakati kusanyiko lote la Israeli liliposimama.
 
 Akatangaza,  
 “Abarikiwe Bwana, Mungu wa Israeli,  
-aliyemwambia baba yangu Daudi,  
+aliyemwambia baba yangu Daudi kwa kinywa chake,  
 na ametimiza kwa mikono yake, akisema,
 
 ---
@@ -124,7 +124,7 @@ umenena kwa kinywa chako na umetimiza kwa mkono wako, kama ilivyo leo.
 
 Sasa basi, Bwana, Mungu wa Israeli, weka kwa mtumishi wako, baba yangu Daudi,  
 kile ulichomwahidi, ukisema,  
-‘Hutakosa mtu wa kuketi kwenye kiti cha enzi cha Israeli,  
+‘Hutakosa mtu wa kuketi mbele yangu kwenye kiti cha enzi cha Israeli,  
 ikiwa tu wanao wataangalia njia zao,  
 kutembea katika sheria yangu kama ulivyotembea mbele yangu.’
 

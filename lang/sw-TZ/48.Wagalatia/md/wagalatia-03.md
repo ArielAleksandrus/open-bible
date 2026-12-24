@@ -106,7 +106,7 @@ Kwa maana ninyi nyote ni watoto wa Mungu kwa njia ya imani katika Kristo Yesu.
 
 ## Wagalatia 3:27
 
-Kwa maana ninyi nyote mliozaliwa katika Kristo mmemvaa Kristo.
+Kwa maana ninyi nyote mliobatizwa katika Kristo mmemvaa Kristo.
 
 ## Wagalatia 3:28
 

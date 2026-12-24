@@ -42,7 +42,7 @@ na kwa udanganyifu wote wa uovu kwa wale wanaopotea, kwa sababu hawakupokea upen
 
 ## 2 Wathesalonike 2:11
 
-Kwa sababu hii, Mungu atawaruhusu waathiriwe na udanganyifu wenye nguvu, ili waamini uongo,
+Kwa sababu hii, Mungu atawaletea udanganyifu wenye nguvu, ili waamini uongo,
 
 ## 2 Wathesalonike 2:12
 

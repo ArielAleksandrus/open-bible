@@ -67,7 +67,7 @@ Chukua baadhi ya damu kutoka madhabahuni na baadhi ya mafuta ya upako na uinyuny
 “Chukua kutoka kwa kondoo huyu mafuta, mkia mnene, mafuta yanayofunika matumbo, kipande kirefu cha ini, figo mbili pamoja na mafuta yaliyo juu yake, na paja la kulia. (Huyu ni kondoo wa kutawazwa.)
 
 ## Kutoka 29:23
-Kutoka kwenye kikapu cha mikate isiyotiwa chachu, chukua mkate mmoja, keki moja ya mkate iliyochanganywa na mafuta, na mkate mmoja mwembamba.
+Kutoka kwenye kikapu cha mikate isiyotiwa chachu kilicho mbele za Bwana, chukua mkate mmoja, keki moja ya mkate iliyochanganywa na mafuta, na mkate mmoja mwembamba.
 
 ## Kutoka 29:24
 Weka vitu hivi vyote mikononi mwa Aroni na wanawe na uviinue kama sadaka ya kuinuliwa mbele za Bwana.

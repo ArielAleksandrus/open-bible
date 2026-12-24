@@ -54,9 +54,7 @@ Wote hawa walikuwa chini ya uongozi wa baba yao
 ## 1 Mambo ya Nyakati 25:7
 
 Idadi yao waliokuwa wamefundishwa kuimba kwa Bwana,  
-pamoja na ndugu zao, wote waliokuwa na ujuzi, ilikuwa
-
-> 288.
+pamoja na ndugu zao, wote waliokuwa na ujuzi, ilikuwa 288.
 
 ---
 

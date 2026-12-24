@@ -70,7 +70,7 @@ Solomoni akamwambia Mungu,
 
 ## 2 Mambo ya Nyakati 1:9
 
-> Na sasa, Bwana Mungu, ahadi yako kwa baba yangu Daudi imetimizwa,  
+> Na sasa, Bwana Mungu, ahadi yako kwa baba yangu Daudi na itimizwe,  
 > kwa kuwa umenifanya mimi kuwa mfalme juu ya watu wengi kama mavumbi ya dunia.
 
 ---

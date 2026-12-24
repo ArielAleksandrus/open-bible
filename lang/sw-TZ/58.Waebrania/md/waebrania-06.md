@@ -13,7 +13,7 @@ Na hili tutafanya, ikiwa Mungu ataruhusu.
 Kwa maana haiwezekani kwa wale ambao wamewahi kupewa nuru, ambao wameonja kipawa cha mbinguni na wamekuwa washiriki wa Roho Mtakatifu,
 
 ## Waebrania 6:5
-na wameonja utajiri wa neno la Mungu na nguvu za enzi ijayo,
+na wameonja uzuri wa neno la Mungu na nguvu za enzi ijayo,
 
 ## Waebrania 6:6
 na kisha wameanguka, kurudishwa tena kwenye toba, kwa kuwa wanamsulubisha Mwana wa Mungu tena na kumweka wazi kwa aibu.

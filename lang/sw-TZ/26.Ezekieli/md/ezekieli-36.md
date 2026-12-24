@@ -76,7 +76,7 @@ Kwa maana nitawachukua kutoka kati ya mataifa, nitawakusanya kutoka nchi zote, n
 Nitawanyunyizia maji safi, nanyi mtakuwa safi; nitawatakasa kutoka uchafu wenu wote na kutoka sanamu zenu zote.
 
 ## Ezekieli 36:26
-Nitawapa moyo mpya na kuweka roho mpya ndani yenu; nitaondoa moyo wenu mgumu na kuwapa moyo wa nyama.
+Nitawapa moyo mpya na kuweka roho mpya ndani yenu; nitaondoa moyo wenu wa jiwe na kuwapa moyo wa nyama.
 
 ## Ezekieli 36:27
 Nami nitaweka Roho Yangu ndani yenu na kuwafanya mfuate amri Zangu na kuwa waangalifu kuzishika sheria Zangu.

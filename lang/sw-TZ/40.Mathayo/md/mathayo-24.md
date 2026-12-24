@@ -225,4 +225,4 @@ Bwana wa mtumishi huyo atakuja siku asiyotarajia na saa asiyoijua.
 
 ## Mathayo 24:51
 
-Atamwadhibu vikali na kumweka sehemu moja na wanafiki, ambapo kutakuwa na kilio na kusaga meno.
+Atamkata vipande vipande na kumweka sehemu moja na wanafiki, ambapo kutakuwa na kilio na kusaga meno.

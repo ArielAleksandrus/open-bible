@@ -61,7 +61,7 @@ Mkomoaji wa damu ndiye atakayemwua muuaji; mkomoaji atakapokutana na muuaji, ata
 Ikiwa mtu atamsukuma mwingine kwa chuki, au kumtupia kitu kwa nia mbaya, na kusababisha kifo,
 
 ## Hesabu 35:21
-au ikiwa mtu atampiga mwingine kwa uadui, na kusababisha kifo, mtenda ni muuaji na lazima auawe. Mkomoaji wa damu atamwua muuaji wanapokutana.
+au ikiwa mtu atampiga mwingine kwa mkono wake kwa uadui, na kusababisha kifo, mtenda ni muuaji na lazima auawe. Mkomoaji wa damu atamwua muuaji wanapokutana.
 
 ## Hesabu 35:22
 “‘Hata hivyo, ikiwa mtu atamsukuma mwingine ghafla bila uadui, au kumtupia kitu chochote bila nia mbaya,

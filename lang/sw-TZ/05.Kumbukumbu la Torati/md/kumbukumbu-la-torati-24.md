@@ -25,7 +25,7 @@ Mtu yeyote akipatikana akimteka nyara Mwisraeli mwenzake na kumfanya kama bidhaa
 Jihadharini sana katika kesi za magonjwa ya ngozi yanayotia unajisi kufanya kama makuhani Walawi wanavyokuagiza. Fuata kwa makini kile nilichowaamuru.
 
 ## Kumbukumbu la Torati 24:9
-Kumbuka kilichomtokea Miriamu kwa Bwana Mungu wako wakati wa safari yenu kutoka Misri.
+Kumbuka kile Bwana Mungu wako alichomtendea Miriamu wakati wa safari yenu kutoka Misri.
 
 ## Kumbukumbu la Torati 24:10
 Unapokopesha jirani yako aina yoyote ya mkopo, usiingie ndani ya nyumba yake kuchukua rehani.

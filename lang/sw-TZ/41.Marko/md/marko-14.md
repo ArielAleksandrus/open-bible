@@ -96,7 +96,7 @@ Mwana wa Adamu ataenda kama ilivyoandikwa kumhusu. Lakini ole wake mtu yule atak
 
 ## Marko 14:22
 
-Walipokuwa wakila, Yesu akachukua mkate, na alipokwisha kushukuru, akaumega na kuwapa wanafunzi wake, akisema, “Chukueni; huu unawakilisha mwili wangu.”
+Walipokuwa wakila, Yesu akachukua mkate, na alipokwisha kushukuru, akaumega na kuwapa wanafunzi wake, akisema, “Chukueni; huu ndio mwili wangu.”
 
 ## Marko 14:23
 
@@ -104,7 +104,7 @@ Kisha akachukua kikombe, na baada ya kushukuru, akawapa, nao wote wakanywa kutok
 
 ## Marko 14:24
 
-“Hii inawakilisha damu yangu ya agano, inayomwagika kwa ajili ya wengi,” akawaambia.
+“Hii ndiyo damu yangu ya agano, inayomwagika kwa ajili ya wengi,” akawaambia.
 
 ## Marko 14:25
 
@@ -205,7 +205,7 @@ Wale watu wakamkamata Yesu na kumchukua.
 
 ## Marko 14:47
 
-Kisha mmoja wa wale waliokuwa karibu akachomoa upanga wake na kumpiga mtumishi wa kuhani mkuu, akimjeruhi sikio lake.
+Kisha mmoja wa wale waliokuwa karibu akachomoa upanga wake na kumpiga mtumishi wa kuhani mkuu, akamkata sikio lake.
 
 ## Marko 14:48
 
@@ -227,7 +227,7 @@ Kijana mmoja, akiwa amevaa vazi la kitani pekee, alikuwa akimfuata Yesu. Walipom
 
 ## Marko 14:52
 
-alikimbia bila vazi lake, akiliacha nyuma.
+alikimbia uchi, akiliacha vazi lake nyuma.
 
 ---
 

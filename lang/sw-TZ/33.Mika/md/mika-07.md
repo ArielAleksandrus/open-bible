@@ -38,9 +38,9 @@
 
 ## Mika 7:6
 
-> Kumuweka mwana dhidi ya baba yake,  
-> binti dhidi ya mama yake,  
-> na mkwe dhidi ya mama mkwe wake;  
+> Kwa maana mwana humdharau baba yake,  
+> binti humwinukia mama yake,  
+> na mkwe humwinukia mama mkwe wake;  
 > Adui za mtu ni watu wa nyumbani mwake mwenyewe.
 
 ## Mika 7:7

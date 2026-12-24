@@ -60,7 +60,7 @@ Ilikuwa siku ya Maandalizi ya Pasaka, kama saa sita mchana. Akawaambia Wayahudi,
 
 ## Yohana 19:15
 
-Wakapiga kelele, “Mwondoe! Msulubishe!” Pilato akauliza, “Je, nimsulubishe Mfalme wenu?” Makuhani wakuu wakajibu, “Hatuna mfalme ila Kaisari.”
+Wakapiga kelele, “Mwondoe! Mwondoe! Msulubishe!” Pilato akauliza, “Je, nimsulubishe Mfalme wenu?” Makuhani wakuu wakajibu, “Hatuna mfalme ila Kaisari.”
 
 ---
 

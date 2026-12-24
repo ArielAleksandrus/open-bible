@@ -7,7 +7,7 @@ Kwa wale wanaoishi kama wageni, waliotawanyika katika Ponto, Galatia, Kapadokia,
 
 ## 1 Petro 1:2
 
-sawasawa na ufahamu wa awali wa Mungu Baba, kwa kazi ya kutakasa ya Roho, ili kumtii Yesu Kristo na kutakaswa kwa damu yake:  
+sawasawa na ufahamu wa awali wa Mungu Baba, kwa kazi ya kutakasa ya Roho, ili kumtii Yesu Kristo na kunyunyiziwa damu yake:  
 Neema na amani na iwe kwenu kwa wingi.
 
 ## 1 Petro 1:3

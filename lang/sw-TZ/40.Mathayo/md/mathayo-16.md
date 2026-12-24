@@ -24,7 +24,7 @@ Wanafunzi walipovuka kwenda upande mwingine wa bahari, walitambua kuwa wamesahau
 
 ## Mathayo 16:6
 
-Yesu akawaonya, “Jihadharini na mkae macho dhidi ya ushawishi wa Mafarisayo na Masadukayo.”
+Yesu akawaonya, “Jihadharini na mkae macho dhidi ya chachu ya Mafarisayo na Masadukayo.”
 
 ## Mathayo 16:7
 
@@ -78,7 +78,7 @@ Nami nakuambia kwamba wewe ni Petro, na juu ya mwamba huu nitalijenga kanisa lan
 
 ## Mathayo 16:19
 
-Nitakukabidhi mamlaka ya ufalme wa mbinguni; utakachofunga duniani kitafungwa mbinguni, na utakachofungua duniani kitafunguliwa mbinguni.”
+Nitakukabidhi funguo za ufalme wa mbinguni; utakachofunga duniani kitafungwa mbinguni, na utakachofungua duniani kitafunguliwa mbinguni.”
 
 ## Mathayo 16:20
 

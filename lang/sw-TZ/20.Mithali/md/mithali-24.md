@@ -72,7 +72,7 @@ Usifurahi adui yako akianguka, wala moyo wako usishangilie anapojikwaa,
 
 ## Mithali 24:18
 
-ili Bwana asione na kugeuza uso wake kutoka kwake.
+Bwana asije akaona na kuchukizwa, na kugeuza ghadhabu yake kutoka kwake.
 
 ## Mithali 24:19
 

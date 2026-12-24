@@ -26,7 +26,7 @@ ili watu wapate kujua toka maawio ya jua hata machweo yake ya kwamba hakuna mwin
 
 ## Isaya 45:7
 
-Ninaumba nuru na kuumba giza, naleta fanaka na kuruhusu changamoto; mimi, Bwana, nafanya mambo haya yote.
+Ninaumba nuru na kuumba giza, naleta fanaka na kuumba maafa; mimi, Bwana, nafanya mambo haya yote.
 
 ## Isaya 45:8
 

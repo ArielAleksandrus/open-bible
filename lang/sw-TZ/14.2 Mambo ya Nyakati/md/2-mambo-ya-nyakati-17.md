@@ -2,7 +2,7 @@
 
 ## 2 Mambo ya Nyakati 17:1
 
-Yehoshafati mwanawe akawa mfalme badala yake, naye akajionyesha kuwa na nguvu juu ya Israeli.
+Yehoshafati mwanawe akawa mfalme badala yake, naye akajiimarisha dhidi ya Israeli.
 
 ---
 
@@ -89,7 +89,7 @@ Hii ilikuwa hesabu yao kulingana na nyumba za baba zao:
 
 ## 2 Mambo ya Nyakati 17:15
 
-> na karibu naye, Yehonani mkuu, na pamoja naye 280,000;
+> na karibu naye, Yehohanani mkuu, na pamoja naye 280,000;
 
 ---
 

@@ -10,7 +10,7 @@ Lakini yule anayeingia kwa lango ndiye mchungaji wa kondoo.
 
 ## Yohana 10:3
 
-Mlinzi wa lango humruhusu kuingia, na kondoo huja wanaposikia sauti yake. Huwaita kondoo wake kwa majina na wanamfuata.
+Mlinzi wa lango humruhusu kuingia, na kondoo huisikiliza sauti yake. Huwaita kondoo wake kwa majina na kuwaongoza nje.
 
 ## Yohana 10:4
 
@@ -32,7 +32,7 @@ Basi Yesu akasema tena, “Amin, amin nawaambia, mimi ndimi lango la kondoo.
 
 ## Yohana 10:8
 
-Wote waliokuja kabla yangu walikuwa kama wezi na wanyang'anyi, lakini kondoo hawakuwasikiliza.
+Wote waliokuja kabla yangu walikuwa wezi na wanyang'anyi, lakini kondoo hawakuwasikiliza.
 
 ## Yohana 10:9
 
@@ -46,7 +46,7 @@ Mwizi huja tu ili aibe, aue, na kuharibu; mimi nimekuja ili wawe na uzima na waw
 
 ## Yohana 10:11
 
-“Mimi ndimi mchungaji mwema. Mchungaji mwema yuko tayari kutoa maisha yake kwa ajili ya kondoo.
+“Mimi ndimi mchungaji mwema. Mchungaji mwema hutoa maisha yake kwa ajili ya kondoo.
 
 ## Yohana 10:12
 
@@ -62,7 +62,7 @@ Hukimbia kwa sababu yeye ni mtu wa kuajiriwa na hana wasiwasi kwa ajili ya kondo
 
 ## Yohana 10:15
 
-kama vile Baba anavyonitambua nami ninavyomtambua Baba; nami niko tayari kutoa maisha yangu kwa ajili ya kondoo.
+kama vile Baba anavyonitambua nami ninavyomtambua Baba; nami natoa maisha yangu kwa ajili ya kondoo.
 
 ## Yohana 10:16
 
@@ -156,7 +156,7 @@ vipi kuhusu yule ambaye Baba amemtenga na kumtuma ulimwenguni? Kwa nini basi mna
 
 ## Yohana 10:37
 
-Ikiwa siwezi kufanya kazi za Baba yangu, msiniamini.
+Ikiwa sifanyi kazi za Baba yangu, msiniamini.
 
 ## Yohana 10:38
 

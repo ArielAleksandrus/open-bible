@@ -76,7 +76,7 @@ Tumesikia habari zao, na mikono yetu ni dhaifu. Uchungu umetushika, maumivu kama
 Epukeni kutoka kwenda mashambani au kutembea barabarani, kwa maana adui ana upanga, na kuna hofu kila upande.
 
 ## Yeremia 6:26
-Vikeni nguo za gunia na mjifunike majivu; ombolezeni kwa maombolezo makuu kama kwa mwana pekee, kwa maana ghafla mharibifu atakuja juu yetu.
+Ee binti ya watu wangu, vikeni nguo za gunia na mjifunike majivu; ombolezeni kwa maombolezo makuu kama kwa mwana pekee, kwa maana ghafla mharibifu atakuja juu yetu.
 
 ## Yeremia 6:27
 ‘Nimekufanya kuwa mjaribu wa metali na watu wangu madini, ili uweze kutazama na kuchunguza njia zao.

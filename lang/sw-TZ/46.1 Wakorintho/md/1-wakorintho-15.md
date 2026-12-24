@@ -18,7 +18,7 @@ na kwamba alizikwa, na siku ya tatu alifufuka, kama ilivyotabiriwa na Maandiko,
 
 ## 1 Wakorintho 15:5
 
-Kwa maana alimtokea Kefa, kisha wale Kumi na Wawili.
+na kwamba alimtokea Kefa, kisha wale Kumi na Wawili.
 
 ## 1 Wakorintho 15:6
 
@@ -181,7 +181,7 @@ Ingawa hupandwa kama mwili wa asili, hufufuliwa kama mwili wa kiroho. Ikiwa kuna
 
 ## 1 Wakorintho 15:45
 
-Kama ilivyoandikwa: “Mtu wa kwanza, Adamu, akawa hai.” na Adamu wa mwisho akawa roho yenye kuhuisha.
+Kama ilivyoandikwa: “Mtu wa kwanza, Adamu, akawa nafsi hai”; na Adamu wa mwisho akawa roho yenye kuhuisha.
 
 ## 1 Wakorintho 15:46
 

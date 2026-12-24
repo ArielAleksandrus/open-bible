@@ -214,4 +214,4 @@ Na mkiwasalimu ndugu zenu tu, mnafanya nini zaidi ya wengine? Hata watu wa matai
 
 ## Mathayo 5:48
 
-Kwa hiyo, jitahidini kuwa wakamilifu kama Baba yenu wa mbinguni alivyo mkamilifu.
+Kwa hiyo, iweni wakamilifu kama Baba yenu wa mbinguni alivyo mkamilifu.

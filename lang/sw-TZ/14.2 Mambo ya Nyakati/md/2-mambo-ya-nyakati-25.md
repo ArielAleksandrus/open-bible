@@ -112,7 +112,7 @@ Ndipo hasira ya Bwana ikawaka dhidi ya Amasia, naye akamtuma nabii aliyemwambia,
 ## 2 Mambo ya Nyakati 25:16
 
 Alipokuwa akizungumza naye, mfalme akasema,  
-“Nani aliyekuweka kuwa mshauri wa kifalme? Acha kuzungumza! Au utapigwa chini!”  
+“Nani aliyekuweka kuwa mshauri wa kifalme? Acha kuzungumza! Kwa nini upigwe?”  
 Ndipo nabii akaacha na kusema,  
 “Ninajua kwamba Mungu amepanga kukuangamiza, kwa sababu umefanya hivi na hukusikiliza shauri langu.”
 

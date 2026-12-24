@@ -86,7 +86,7 @@ Uliwakomboa watu Wako Israeli kutoka Misri kwa ishara za miujiza na maajabu, kwa
 
 ## Yeremia 32:22
 
-Uliwapa nchi hii Uliyoahidi kwa baba zao, nchi yenye utajiri na wingi.
+Uliwapa nchi hii Uliyoahidi kwa baba zao, nchi inayotiririka maziwa na asali.
 
 ## Yeremia 32:23
 

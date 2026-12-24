@@ -70,7 +70,7 @@ Hata hivyo, kama utaamua kutokujisalimisha, Bwana amenionyesha hili:
 “Wake zako wote na watoto wako watachukuliwa kwa Wakaldayo. Wewe mwenyewe hutapona kutoka mikononi mwao, bali utatekwa na mfalme wa Babeli; na mji huu utachomwa moto.”
 
 ## Yeremia 38:24
-Ndipo Sedekia akamwambia Yeremia, “Usimwambie mtu yeyote kuhusu mazungumzo haya, au unaweza kuwa hatarini.
+Ndipo Sedekia akamwambia Yeremia, “Usimwambie mtu yeyote kuhusu mazungumzo haya, la sivyo utakufa.
 
 ## Yeremia 38:25
 Kama maafisa wakisikia kwamba nimezungumza na wewe na wakikuja kwako na kusema, ‘Tuambie ulichomwambia mfalme na mfalme alichokuambia; usitufiche au tutakuua,’

@@ -42,7 +42,7 @@ Lakini mlitoka kwenda kuona nini? Nabii? Naam, nawaambia, na zaidi ya nabii.
 
 ## Mathayo 11:10
 
-Huyu ndiye aliyeandikwa katika maandiko: Tazama, namtuma mjumbe wangu mbele yako, atakayeandaa njia yako mbele yako.’
+Huyu ndiye aliyeandikwa katika maandiko: ‘Tazama, namtuma mjumbe wangu mbele yako, atakayeandaa njia yako mbele yako.’
 
 ## Mathayo 11:11
 

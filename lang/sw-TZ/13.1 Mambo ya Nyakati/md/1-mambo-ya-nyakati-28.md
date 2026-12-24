@@ -160,7 +160,7 @@ na muundo wa yote aliyokuwa ameyaona,
 ## 1 Mambo ya Nyakati 28:19
 
 > “Maelezo haya yote,” alisema Daudi,  
-> “Bwana alinifanya nielewe kupitia mwongozo Wake,  
+> “Bwana alinifanya nielewe kwa maandishi kwa mkono Wake,  
 > maelezo yote ya muundo huu.”
 
 ---

@@ -132,11 +132,11 @@ kama Musa mtumishi wa Bwana alivyowaamuru Waisraeli, kama ilivyoandikwa katika K
 
 ## Yoshua 8:32
 
-Mbele ya Waisraeli, Yoshua aliandika juu ya mawe nakala ya sheria ya Musa.
+Mbele ya Waisraeli, Yoshua aliandika juu ya mawe nakala ya sheria ya Musa, ambayo alikuwa ameiandika.
 
 ## Yoshua 8:33
 
-Israeli wote, pamoja na wazee wao, maafisa, na waamuzi, walikuwa wamesimama pande zote za sanduku la agano la Bwana, wakikabili makuhani Walawi waliolibeba. Wote, wageni waliokuwa wakiishi kati yao na wazaliwa wa asili walikuwepo. Nusu ya watu walikuwa mbele ya Mlima Gerizimu na nusu mbele ya Mlima Ebali, kama Musa mtumishi wa Bwana alivyowaamuru alipowabariki watu wa Israeli.
+Israeli wote, pamoja na wazee wao, maafisa, na waamuzi, walikuwa wamesimama pande zote za sanduku la agano la Bwana, wakikabili makuhani Walawi waliolibeba. Wote, wageni waliokuwa wakiishi kati yao na wazaliwa wa asili walikuwepo. Nusu ya watu walikuwa mbele ya Mlima Gerizimu na nusu mbele ya Mlima Ebali, kama Musa mtumishi wa Bwana alivyokuwa ameamuru, ili kuwabariki watu wa Israeli.
 
 ## Yoshua 8:34
 

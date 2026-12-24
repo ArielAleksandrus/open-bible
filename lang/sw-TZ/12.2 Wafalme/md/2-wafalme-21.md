@@ -146,7 +146,7 @@ na kumwua mfalme katika nyumba yake mwenyewe.
 
 ## 2 Wafalme 21:24
 
-Kisha watu wa nchi wakawashughulikia wale waliopanga njama dhidi ya Mfalme Amoni,  
+Kisha watu wa nchi wakawaua wote waliopanga njama dhidi ya Mfalme Amoni,  
 na wakamfanya mwanawe Yosia kuwa mfalme badala yake.
 
 ---

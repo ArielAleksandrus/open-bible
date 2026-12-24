@@ -64,7 +64,7 @@ Wabenyamini wakarudi wakati huo, na wakawapa wale wanawake wa Yabeshi-gileadi am
 
 ## Waamuzi 21:15
 
-Watu wakaomboleza kwa ajili ya Benyamini, kwa kuwa Bwana alikuwa ameruhusu pengo kutokea miongoni mwa makabila ya Israeli.
+Watu wakaomboleza kwa ajili ya Benyamini, kwa kuwa Bwana alikuwa amefanya pengo miongoni mwa makabila ya Israeli.
 
 ## Waamuzi 21:16
 

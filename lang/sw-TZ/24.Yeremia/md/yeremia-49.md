@@ -28,7 +28,7 @@ Kimbieni, rudini nyuma, kaeni katika vilindi, enyi wenyeji wa Dedani, kwa maana 
 Kama wachumaji wa zabibu wangekuja kwako, je, hawangaliacha baadhi ya masalio? Kama wezi wangekuja usiku, je, hawangetuwa tu kiasi walichotaka?
 
 ## Yeremia 49:10
-Lakini nitamvua Esau uchi; nitafunua maficho yake, ili asiweze kujificha. Wazao wake na ndugu zake wameangamizwa, naye hayupo tena.
+Lakini nitamvua Esau uchi; nitafunua maficho yake, ili asiweze kujificha. Wazao wake, ndugu zake, na jirani zake wameangamizwa, naye hayupo tena.
 
 ## Yeremia 49:11
 Waacheni yatima wako; nitawahifadhi hai. Wajane wako pia wanaweza kuniamini.”

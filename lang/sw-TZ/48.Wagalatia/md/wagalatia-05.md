@@ -26,7 +26,7 @@ Katika Kristo Yesu, kutahiriwa au kutokutahiriwa hakuna umuhimu wowote. Kinachoj
 
 ## Wagalatia 5:7
 
-Mlikuwa mkiendelea vizuri. Ni nani aliyewazuia msiifuate kweli?
+Mlikuwa mkikimbia vizuri. Ni nani aliyewazuia msiifuate kweli?
 
 ## Wagalatia 5:8
 

@@ -127,7 +127,7 @@ Huu ndio ujumbe ambao Bwana amesema dhidi yake:
 
 ## 2 Wafalme 19:22
 
-> Ni nani ambaye umemwinulia sauti yako na kuinua macho yako kwa kiburi?  
+> Ni nani uliyemdhihaki na kumkufuru? Ni nani ambaye umemwinulia sauti yako na kuinua macho yako kwa kiburi?  
 > Ni dhidi ya Mtakatifu wa Israeli!
 
 ## 2 Wafalme 19:23

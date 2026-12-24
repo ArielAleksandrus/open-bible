@@ -106,7 +106,7 @@ na kufanya karamu kwa watumishi wake wote.
 
 ## 1 Wafalme 3:16
 
-Baadaye, wanawake wawili waliokuwa wakijulikana kwa biashara yao walikuja kwa mfalme na kusimama mbele yake.
+Baadaye, wanawake wawili waliokuwa makahaba walikuja kwa mfalme na kusimama mbele yake.
 
 ## 1 Wafalme 3:17
 

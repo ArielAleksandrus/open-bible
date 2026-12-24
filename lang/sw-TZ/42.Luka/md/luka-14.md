@@ -96,7 +96,7 @@ Yule mtumishi akarudi na kumweleza bwana wake jambo hili. Yule mwenye nyumba aka
 
 ## Luka 14:23
 
-Ndipo yule bwana akamwambia mtumishi wake, ‘Nenda katika barabara na njia za mashambani na uwashawishi waje, ili nyumba yangu ijae.
+Ndipo yule bwana akamwambia mtumishi wake, ‘Nenda katika barabara na njia za mashambani na uwalazimishe waingie, ili nyumba yangu ijae.
 
 ## Luka 14:24
 

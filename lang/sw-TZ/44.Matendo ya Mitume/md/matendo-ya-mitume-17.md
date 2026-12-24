@@ -116,7 +116,7 @@ ili wapate kumtafuta Mungu, ikiwa pengine wanaweza kumhisi na kumpata, ingawa ha
 
 ## Matendo ya Mitume 17:28
 
-Kwa maana kupitia yeye tunaishi, tunatembea, na tuna uhai wetu, kama hata baadhi ya washairi wenu wamesema, ‘Kwa maana sisi ni uzao wake.’
+Kwa maana ndani yake tunaishi, tunatembea, na tuna uhai wetu, kama hata baadhi ya washairi wenu wamesema, ‘Kwa maana sisi ni uzao wake.’
 
 ## Matendo ya Mitume 17:29
 

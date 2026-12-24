@@ -72,7 +72,7 @@ bidhaa za dhahabu, fedha, vito vya thamani, na lulu; kitani nzuri, zambarau, har
 
 ## Ufunuo 18:13
 
-manukato ya kunukia, marashi, na uvumba; divai, mafuta ya zeituni, unga mzuri, na ngano; mifugo na magari, na watu wanaouzwa kama watumwa.
+mdalasini, viungo, uvumba, manemane, na ubani; divai, mafuta ya zeituni, unga mzuri, na ngano; ng'ombe, kondoo, farasi, na magari; na miili na roho za watumwa.
 
 ## Ufunuo 18:14
 

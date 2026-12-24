@@ -50,7 +50,7 @@ Na ahimidiwe Bwana Mungu wako aliyekupenda, akakuweka juu ya kiti chake cha enzi
 
 ## 2 Mambo ya Nyakati 9:9
 
-Kisha akampa mfalme talanta mia na ishirini za dhahabu, na kiasi kikubwa sana cha vikolezi na vito vya thamani. Hakuna vikolezi vilivyoingia tena kama vile ambavyo malkia wa Sheba alimpa Mfalme Sulemani.
+Kisha akampa mfalme talanta mia na ishirini za dhahabu, na kiasi kikubwa sana cha vikolezi na vito vya thamani. Havijawahi kuwepo vikolezi kama vile ambavyo malkia wa Sheba alimpa Mfalme Sulemani.
 
 ---
 

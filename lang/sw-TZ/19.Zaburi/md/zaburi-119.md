@@ -899,7 +899,7 @@
 
 ## Zaburi 119:164
 
-> Nakusifu mchana kutwa  
+> Nakusifu mara saba kwa siku  
 > Kwa sababu ya hukumu zako za haki.
 
 ## Zaburi 119:165

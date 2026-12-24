@@ -15,7 +15,7 @@ Sulemani alishikamana na hawa kwa upendo.
 ## 1 Wafalme 11:3
 
 Alikuwa na wake mia saba wa kifalme, na masuria mia tatu,  
-na wake zake walimshawishi moyo wake.
+na wake zake wakaupotosha moyo wake.
 
 ## 1 Wafalme 11:4
 
@@ -31,7 +31,7 @@ na Milkomu, sanamu ya Waamoni.
 
 ## 1 Wafalme 11:6
 
-Sulemani alitenda kwa njia isiyompendeza Bwana,  
+Sulemani alitenda maovu machoni pa Bwana,  
 na hakumfuata Bwana kikamilifu,  
 kama Daudi baba yake alivyofanya.
 
@@ -94,7 +94,7 @@ aliwaua wanaume wote wa Edomu.
 ## 1 Wafalme 11:16
 
 Kwa maana Yoabu na Israeli wote walikaa huko miezi sita,  
-hadi alipomaliza wanaume wote wa Edomu.
+hadi alipowaua wanaume wote wa Edomu.
 
 ## 1 Wafalme 11:17
 

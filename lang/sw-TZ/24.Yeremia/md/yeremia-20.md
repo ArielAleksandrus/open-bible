@@ -44,7 +44,7 @@ Ninasikia wengi wakinong'ona, “Hofu kila upande! Mshutumu! Tumshutumu!” Rafi
 
 ## Yeremia 20:11
 
-Lakini Bwana yu pamoja nami kama shujaa mwenye nguvu; kwa hiyo watesi wangu watajikwaa na kushindwa. Watawekwa katika aibu kuu, fedheha yao haitasahaulika kamwe.
+Lakini Bwana yu pamoja nami kama shujaa mwenye nguvu; kwa hiyo watesi wangu watajikwaa na kushindwa. Watawekwa katika aibu kuu, kwa maana hawakufanikiwa; fedheha yao haitasahaulika kamwe.
 
 ## Yeremia 20:12
 

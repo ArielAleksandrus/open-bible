@@ -102,7 +102,7 @@ Wapendwa, tuombeeni.
 
 ## 1 Wathesalonike 5:26
 
-Salimianeni kwa busu takatifu.
+Wasalimuni ndugu wote kwa busu takatifu.
 
 ## 1 Wathesalonike 5:27
 

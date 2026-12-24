@@ -50,7 +50,7 @@ si kwa matendo bali kwa yeye aitaye, aliambiwa, “Mkubwa atamtumikia mdogo.”
 
 ## Warumi 9:13
 
-Kama ilivyoandikwa: “Yakobo nimempenda, lakini Esau sikumpendelea.”
+Kama ilivyoandikwa: “Yakobo nimempenda, lakini Esau nimemchukia.”
 
 ## Warumi 9:14
 

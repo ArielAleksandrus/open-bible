@@ -38,7 +38,7 @@ Kwa namna ya kusema, kupitia Abrahamu hata Lawi, ambaye hupokea zaka, amelipa za
 
 ## Waebrania 7:10
 
-kwa maana alikuwa hajazaliwa bado, hajazalishwa na baba zake wakati Melkizedeki alipokutana naye.
+kwa maana alikuwa bado katika mwili wa babu yake wakati Melkizedeki alipokutana naye.
 
 ## Waebrania 7:11
 

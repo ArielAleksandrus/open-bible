@@ -68,7 +68,7 @@ Kutoka kwa Iddo, Zekaria; kutoka kwa Ginethoni, Meshulamu;
 
 ## Nehemia 12:17
 
-Kutoka kwa Abiya, Zikri; kutoka kwa Moadia, Piltai, wa nchi ya Miniamini;
+Kutoka kwa Abiya, Zikri; kutoka kwa Miniamini na Moadia, Piltai;
 
 ## Nehemia 12:18
 

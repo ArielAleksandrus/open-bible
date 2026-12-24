@@ -10,7 +10,7 @@ Mafundisho yangu na yateremke kama mvua, maneno yangu yadondoke kama umande, kam
 
 ## Kumbukumbu la Torati 32:3
 
-Kwa maana nitalitangaza jina la Bwana; nimpe Mungu wetu utukufu!
+Kwa maana nitalitangaza jina la Bwana; mpeni Mungu wetu utukufu!
 
 ## Kumbukumbu la Torati 32:4
 

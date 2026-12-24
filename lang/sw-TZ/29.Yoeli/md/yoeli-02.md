@@ -148,7 +148,7 @@ Bwana akawajibu watu wake:
 
 ## Yoeli 2:21
 
-> Usiogope, nchi ya Yuda;
+> Usiogope, ee nchi;
 > furahi na ushangilie,
 > kwa maana Bwana amefanya mambo makuu!
 

@@ -15,7 +15,7 @@ kama ilivyoandikwa katika nabii Isaya:
 
 > Sauti ya mtu aliaye nyikani:
 > ‘Andaa njia ya Bwana;
-> nyoosheni njia kuu jangwani kwa ajili ya Mungu wetu’”
+> yanyoosheni mapito yake.’”
 
 ## Marko 1:4
 

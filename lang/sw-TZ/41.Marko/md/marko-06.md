@@ -170,7 +170,7 @@ Kisha akawaagiza watu wote waketi katika makundi kwenye nyasi za kijani.
 
 ## Marko 6:40
 
-Basi wakaketi katika makundi yaliyopangwa.
+Basi wakaketi katika makundi ya watu mia mia na hamsini hamsini.
 
 ## Marko 6:41
 

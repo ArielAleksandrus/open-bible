@@ -30,7 +30,7 @@ Musa akaweka fimbo mbele za Bwana katika hema ya ushuhuda.
 
 ## Hesabu 17:8
 
-Siku iliyofuata, Musa aliingia hemani na kuona kwamba fimbo ya Aroni, inayowakilisha kabila la Lawi, ilikuwa imechipua, kuchanua maua, na kutoa mlozi.
+Siku iliyofuata, Musa aliingia hemani na kuona kwamba fimbo ya Aroni, inayowakilisha kabila la Lawi, ilikuwa imechipua, kutoa vitumba, kuchanua maua, na kuzaa lozi.
 
 ## Hesabu 17:9
 

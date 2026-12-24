@@ -37,10 +37,10 @@ na mume wake akisikia na kubaki kimya, basi nadhiri zake zote zitakuwa halali.
 Lakini ikiwa mume wake anazifuta anaposikia, basi hazimfunga. Bwana atamwachilia.
 
 ## Hesabu 30:13
-Mume wake anaweza kuthibitisha au kufuta nadhiri yoyote au kiapo anachofanya.
+Mume wake anaweza kuthibitisha au kufuta nadhiri yoyote au kiapo anachofanya cha kujinyima.
 
 ## Hesabu 30:14
-Ikiwa anabaki kimya siku baada ya siku, anathibitisha nadhiri na ahadi zake zote.
+Ikiwa anabaki kimya siku baada ya siku, anathibitisha nadhiri na ahadi zake zote. Amezithibitisha, kwa sababu hakumwambia lolote siku aliyosikia kuzihusu.
 
 ## Hesabu 30:15
 Lakini ikiwa anazifuta baadaye, anabeba jukumu la hatia yake.

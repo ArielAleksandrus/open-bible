@@ -116,7 +116,7 @@ Hawakuelewa kwamba alikuwa akizungumza nao kuhusu Baba yake.
 
 ## Yohana 8:28
 
-Basi Yesu akasema, “Wakati Baba atakapomwinua Mwana wa Adamu, ndipo mtakapojua na kuelewa kwamba mimi ndiye - na kwamba sifanyi kitu kwa uwezo wangu mwenyewe, bali nasema tu yale Baba aliyenifundisha.
+Basi Yesu akasema, “Wakati mtakapomwinua Mwana wa Adamu, ndipo mtakapojua na kuelewa kwamba mimi ndiye - na kwamba sifanyi kitu kwa uwezo wangu mwenyewe, bali nasema tu yale Baba aliyenifundisha.
 
 ## Yohana 8:29
 

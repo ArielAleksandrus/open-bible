@@ -58,7 +58,7 @@ Sasa kwa nini uende Misri kunywa maji ya Nile? Na kwa nini uende Ashuru kunywa m
 Uovu wako utakurekebisha, na kurudi nyuma kwako kutakukemea. Fikiria basi na utambue jinsi ilivyo mbaya na chungu kwako kumwacha Bwana Mungu wako na kutokuwa na hofu yangu,” asema Bwana, Mungu wa majeshi.
 
 ## Yeremia 2:20
-“Zamani ulivunja nira yako na ukakatilia mbali vifungo vyako; ulisema, ‘Sitakutumikia!’ Hakika, juu ya kila kilima kirefu na chini ya kila mti wenye majani mengi umelala chini kama mzinzi.
+“Zamani ulivunja nira yako na ukakatilia mbali vifungo vyako; ulisema, ‘Sitakutumikia!’ Hakika, juu ya kila kilima kirefu na chini ya kila mti wenye majani mengi umelala chini kama kahaba.
 
 ## Yeremia 2:21
 Nilikuwa nimekupanda kama mzabibu bora, mbegu yenye uaminifu kabisa. Je, umegeukaje dhidi yangu na kuwa mzabibu mwitu, ulioharibika?

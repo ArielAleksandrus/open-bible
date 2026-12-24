@@ -62,7 +62,7 @@ Mimi mwenyewe nitawatunza kondoo wangu na kuwafanya wapumzike, asema Bwana Mweny
 
 ## Ezekieli 34:16
 
-Nitawatafuta waliopotea na kuwarudisha waliotangatanga. Nitawafunga waliojeruhiwa na kuwatia nguvu walio dhaifu, lakini nitashughulika na walio wanene na wenye nguvu. Nitachunga kondoo kwa haki.
+Nitawatafuta waliopotea na kuwarudisha waliotangatanga. Nitawafunga waliojeruhiwa na kuwatia nguvu walio dhaifu, lakini nitawaangamiza walio wanene na wenye nguvu. Nitachunga kondoo kwa haki.
 
 ## Ezekieli 34:17
 

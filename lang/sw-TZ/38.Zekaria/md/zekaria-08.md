@@ -40,7 +40,7 @@ Hata hivyo, sasa nitawatendea mabaki ya watu hawa tofauti na zamani,” asema Bw
 Kama vile mlivyokuwa laana kati ya mataifa, nyumba ya Yuda na nyumba ya Israeli, ndivyo nitakavyowaokoa, nanyi mtakuwa baraka. Msiogope, bali mikono yenu na iwe imara.”
 
 ## Zekaria 8:14
-Hivi ndivyo asemavyo Bwana wa majeshi: “Kama vile nilivyokusudia kuwaletea maafa wakati baba zenu waliponikasirisha,” asema Bwana wa majeshi,
+Hivi ndivyo asemavyo Bwana wa majeshi: “Kama vile nilivyokusudia kuwaletea maafa wakati baba zenu waliponikasirisha, nami sikughairi,” asema Bwana wa majeshi,
 
 ## Zekaria 8:15
 “ndivyo nilivyokusudia kufanya mema tena kwa Yerusalemu na kwa nyumba ya Yuda. Msiogope.

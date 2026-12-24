@@ -14,7 +14,7 @@ Mjaribu akamjia na kusema, “Kama wewe ni Mwana wa Mungu, amuru mawe haya yawe 
 
 ## Mathayo 4:4
 
-Lakini Yesu akajibu, “Imeandikwa: ‘Mwanadamu haishi kwa mkate tu, bali kwa kila neno litokalo katika kinywa cha Bwana.’”
+Lakini Yesu akajibu, “Imeandikwa: ‘Mwanadamu haishi kwa mkate tu, bali kwa kila neno litokalo katika kinywa cha Mungu.’”
 
 ## Mathayo 4:5
 

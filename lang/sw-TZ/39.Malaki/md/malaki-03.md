@@ -2,7 +2,7 @@
 
 ## Malaki 3:1
 
-"Tazama, nitamtuma mjumbe wangu mbele yako, atakayeandaa njia yako mbele yangu. Ghafla Bwana mnayemtafuta atakuja hekaluni kwake; mjumbe wa agano, mnayemfurahia, tazama, anakuja," asema Bwana wa majeshi.
+"Tazama, nitamtuma mjumbe wangu, atakayeandaa njia mbele yangu. Ghafla Bwana mnayemtafuta atakuja hekaluni kwake; mjumbe wa agano, mnayemfurahia, tazama, anakuja," asema Bwana wa majeshi.
 
 ## Malaki 3:2
 

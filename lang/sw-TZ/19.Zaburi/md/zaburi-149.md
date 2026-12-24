@@ -36,7 +36,7 @@
 
 ## Zaburi 149:7
 
-> Ili kuleta haki kwa mataifa,  
+> Ili kulipiza kisasi juu ya mataifa,  
 > Na kuleta adhabu kwa watu,
 
 ## Zaburi 149:8

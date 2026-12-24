@@ -25,7 +25,7 @@ Wazee wa Moabu na Midiani wakaondoka, wakichukua nao ada ya uaguzi. Walipofika k
 Balaamu akawaambia, “Kaeni hapa usiku huu, nami nitawaletea jibu ambalo Bwana atanipa.” Kwa hiyo viongozi wa Moabu wakakaa naye.
 
 ## Hesabu 22:9
-Bwana akamjia Balaamu na kuuliza, “Hawa watu walio pamoja nawe ni nani?”
+Mungu akamjia Balaamu na kuuliza, “Hawa watu walio pamoja nawe ni nani?”
 
 ## Hesabu 22:10
 Balaamu akamjibu Mungu, “Balaki, mwana wa Sipori, mfalme wa Moabu, amenituma ujumbe huu:

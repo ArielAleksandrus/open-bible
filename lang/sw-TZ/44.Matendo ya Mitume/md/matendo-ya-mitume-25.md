@@ -2,7 +2,7 @@
 
 ## Matendo ya Mitume 25:1
 
-Siku chache baada ya kufika katika mkoa huo, Festo alisafiri kwenda Yerusalemu kutoka Kaisaria.
+Siku tatu baada ya kufika katika mkoa huo, Festo alisafiri kwenda Yerusalemu kutoka Kaisaria.
 
 ## Matendo ya Mitume 25:2
 

@@ -94,4 +94,4 @@ Nimempa Misri kama malipo kwa juhudi zake kwa sababu yeye na jeshi lake walifany
 
 ## Ezekieli 29:21
 
-“Siku hiyo, nitafanya nguvu kuibuka kwa nyumba ya Israeli, nami nitakupa uwezo wa kusema miongoni mwao. Ndipo watajua kuwa mimi ndimi Bwana.”
+“Siku hiyo, nitachipusha pembe kwa ajili ya nyumba ya Israeli, nami nitafungua kinywa chako miongoni mwao. Ndipo watajua kuwa mimi ndimi Bwana.”

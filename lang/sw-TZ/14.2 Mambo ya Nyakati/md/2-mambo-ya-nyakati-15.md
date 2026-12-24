@@ -74,7 +74,7 @@ Wakaingia katika agano la kumtafuta Bwana Mungu wa baba zao kwa moyo wao wote na
 
 ## 2 Mambo ya Nyakati 15:13
 
-na wale ambao hawakumtafuta Bwana Mungu wa Israeli walikabiliwa na adhabu kali, bila kujali hali yao au jinsia yao.
+na wale ambao hawakumtafuta Bwana Mungu wa Israeli wangeuawa, wakubwa kwa wadogo, wanaume kwa wanawake.
 
 ---
 

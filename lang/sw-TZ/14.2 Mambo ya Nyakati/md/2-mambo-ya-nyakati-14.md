@@ -8,7 +8,7 @@ Abiya alikufa na kuzikwa katika mji wa Daudi; mwanawe Asa akawa mfalme baada yak
 
 ## 2 Mambo ya Nyakati 14:2
 
-Asa alitenda kwa namna iliyompendeza na kuwa ya haki mbele za Bwana Mungu,
+Asa alitenda yaliyo mema na ya haki machoni pa Bwana Mungu wake,
 
 ---
 
@@ -86,4 +86,4 @@ Wakaharibu miji yote iliyozunguka Gerari, kwa kuwa hofu ya Bwana ilikuwa imewaan
 
 ## 2 Mambo ya Nyakati 14:15
 
-Pia wakawapiga wale waliomiliki mifugo, na wakachukua idadi kubwa ya kondoo na ngamia. Kisha wakarudi Yerusalemu.
+Pia wakayapiga mahema ya wale waliomiliki mifugo, na wakachukua idadi kubwa ya kondoo na ngamia. Kisha wakarudi Yerusalemu.

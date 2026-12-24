@@ -58,7 +58,7 @@ Wakati wa adhuhuri, Ee mfalme, niliona nuru kutoka mbinguni, yenye kung'aa zaidi
 
 ## Matendo ya Mitume 26:14
 
-Sote tulianguka chini, nami nikasikia sauti ikisema nami kwa Kiebrania, ‘Sauli, Sauli, kwa nini unanitesa? Ni vigumu kwako kupiga teke dhidi ya miiba.’
+Sote tulianguka chini, nami nikasikia sauti ikisema nami kwa Kiebrania, ‘Sauli, Sauli, kwa nini unanitesa? Ni vigumu kwako kupiga teke dhidi ya michokoo.’
 
 ## Matendo ya Mitume 26:15
 
@@ -74,7 +74,7 @@ Nitakuokoa kutoka kwa watu wako na kutoka kwa Mataifa. Ninakutuma kwao
 
 ## Matendo ya Mitume 26:18
 
-kufungua macho yao na kuwageuza kutoka gizani kwenda nuruni, na kutoka katika nguvu za Shetani kwenda kwa Mungu, ili wapate msamaha wa dhambi na nafasi miongoni mwa wale waliotakaswa kwa imani ndani yangu.’
+kufungua macho yao na kuwageuza kutoka gizani kwenda nuruni, na kutoka katika nguvu za Shetani kwenda kwa Mungu, ili wapate msamaha wa dhambi na urithi miongoni mwa wale waliotakaswa kwa imani ndani yangu.’
 
 ---
 

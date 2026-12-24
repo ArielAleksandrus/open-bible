@@ -54,8 +54,6 @@ Lakini yule anayemchukia ndugu yake au dada yake yuko gizani na anatembea gizani
 > Nawaandikia, akina baba,  
 > kwa sababu mnamjua Yeye aliye tangu mwanzo.  
 > Nawaandikia, vijana,  
-> kwa sababu mmemshinda yule mwovu.  
-> Nimewaandikia, vijana,  
 > kwa sababu mmemshinda yule mwovu.
 
 ## 1 Yohana 2:14

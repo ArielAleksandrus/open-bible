@@ -68,7 +68,7 @@ Daudi alichukua shaba nyingi sana,
 
 ## 1 Mambo ya Nyakati 18:9
 
-Baada ya kusikia ushindi wa Daudi juu ya jeshi lote la Hadadezeri mfalme wa Soba,
+Tou mfalme wa Hamathi aliposikia ushindi wa Daudi juu ya jeshi lote la Hadadezeri mfalme wa Soba,
 
 ---
 

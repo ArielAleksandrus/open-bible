@@ -63,7 +63,7 @@ na vilikuwa vimeunganishwa na nyumba kwa mbao za mwerezi.
 
 ## 1 Wafalme 6:11
 
-Kisha Bwana akamjia Sulemani, akisema,
+Kisha neno la Bwana likamjia Sulemani, likisema,
 
 ## 1 Wafalme 6:12
 
