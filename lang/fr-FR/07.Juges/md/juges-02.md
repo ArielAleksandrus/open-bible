@@ -70,7 +70,7 @@ Alors le Seigneur désigna des juges qui les sauvèrent de ceux qui les pillaien
 
 ## Juges 2:17
 
-Cependant, ils n'écoutèrent pas leurs juges, mais se prostituèrent à d'autres dieux et les adorèrent. Ils s'écartèrent rapidement de la voie que leurs ancêtres avaient suivie, qui avaient obéi aux commandements du Seigneur.
+Cependant, ils n'écoutèrent pas leurs juges, mais se prostituèrent à d'autres dieux et les adorèrent. Ils s'écartèrent rapidement de la voie que leurs ancêtres avaient suivie, qui avaient obéi aux commandements du Seigneur ; ils ne firent pas comme leurs ancêtres.
 
 ## Juges 2:18
 

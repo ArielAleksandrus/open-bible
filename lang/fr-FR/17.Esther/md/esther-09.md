@@ -28,7 +28,7 @@ Dans la forteresse de Suse, les Juifs tuèrent et détruisirent cinq cents homme
 
 ## Esther 9:7
 
-Parschandatha, Dalphon, Aspatha,
+Ils tuèrent Parschandatha, Dalphon, Aspatha,
 
 ## Esther 9:8
 

@@ -112,7 +112,7 @@ Cependant, je ne considère ma vie comme n'ayant aucune valeur pour moi ; mon se
 
 ## Actes 20:26
 
-C'est pourquoi je vous déclare aujourd'hui que je suis libre de la responsabilité de chacun de vous.
+C'est pourquoi je vous déclare aujourd'hui que je suis innocent du sang de tous.
 
 ## Actes 20:27
 

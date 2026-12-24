@@ -43,7 +43,7 @@ Il a pris un membre de la famille royale et a fait une alliance avec lui, le met
 afin que le royaume soit humilié, ne s'exaltant pas, mais maintenant l'alliance pour survivre.
 
 ## Ézéchiel 17:15
-Mais il s'est rebellé contre lui en envoyant ses envoyés en Égypte pour des chevaux et une grande armée. Réussira-t-il ? Peut-il rompre l'alliance et s'échapper ?
+Mais il s'est rebellé contre lui en envoyant ses envoyés en Égypte pour des chevaux et une grande armée. Réussira-t-il ? Celui qui fait de telles choses échappera-t-il ? Peut-il rompre l'alliance et s'échapper ?
 
 ## Ézéchiel 17:16
 Aussi sûrement que je vis, déclare le Seigneur Souverain, il mourra à Babylone, dans le pays du roi qui l'a mis sur le trône, dont il a méprisé le serment et dont il a rompu l'alliance.

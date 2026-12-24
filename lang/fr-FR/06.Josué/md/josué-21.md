@@ -54,7 +54,7 @@ Cependant, les champs et les villages autour de la ville avaient été donnés �
 
 ## Josué 21:13
 
-Ainsi, ils donnèrent la ville d'Hébron aux descendants d'Aaron. (une ville de refuge pour celui qui tuait quelqu'un involontairement), ils donnèrent aussi aux descendants d'Aaron les villes de Libna,
+Ainsi, ils donnèrent la ville d'Hébron aux descendants d'Aaron (une ville de refuge pour celui qui tuait quelqu'un involontairement) ; ils donnèrent aussi aux descendants d'Aaron les villes de Libna,
 
 ## Josué 21:14
 

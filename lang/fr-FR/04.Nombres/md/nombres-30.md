@@ -37,10 +37,10 @@ et que son mari l'entend et reste silencieux, alors tous ses vœux seront valabl
 Mais si son mari les annule quand il les entend, alors ils ne sont pas contraignants. Le Seigneur la libérera.
 
 ## Nombres 30:13
-Son mari peut confirmer ou annuler tout vœu ou serment qu'elle fait.
+Son mari peut confirmer ou annuler tout vœu ou serment qu'elle fait pour s'imposer une privation.
 
 ## Nombres 30:14
-S'il reste silencieux jour après jour, il confirme tous ses vœux et engagements.
+S'il reste silencieux jour après jour, il confirme tous ses vœux et engagements. Il les a confirmés, parce qu'il ne lui a rien dit le jour où il en a entendu parler.
 
 ## Nombres 30:15
 Mais s'il les annule plus tard, il porte la responsabilité de sa faute.

@@ -30,8 +30,8 @@ Dis à Tyr, qui siège à l'entrée de la mer, marchande des peuples vers de nom
 
 > Des chênes de Bashan
 > ils ont fait tes rames ;
-> ton pont était incrusté d'ivoire de buis
-> des côtes de Chypre.
+> ton pont, en buis
+> des côtes de Chypre, était incrusté d'ivoire.
 
 ## Ézéchiel 27:7
 

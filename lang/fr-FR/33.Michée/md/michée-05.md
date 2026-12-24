@@ -9,9 +9,9 @@
 
 ## Michée 5:2
 
-> “Et toi, Bethléem, dans le pays de Juda,  
-> tu n'es nullement la moindre parmi les chefs de Juda ;  
-> car de toi sortira un chef qui paîtra Mon peuple Israël.  
+> “Mais toi, Bethléem Éphrata,  
+> petite parmi les clans de Juda,  
+> de toi sortira pour Moi celui qui dominera sur Israël.  
 > Ses temps de sortie sont depuis longtemps,  
 > Depuis les jours de l'éternité.”
 

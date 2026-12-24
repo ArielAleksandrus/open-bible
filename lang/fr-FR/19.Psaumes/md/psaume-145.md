@@ -71,10 +71,7 @@
 ## Psaume 145:13
 
 > Ton royaume est un royaume éternel,  
-> Et ta domination dure à travers toutes les générations.
-
----
-
+> Et ta domination dure à travers toutes les générations.  
 > Le Seigneur est digne de confiance dans toutes ses promesses  
 > et fidèle dans tout ce qu'il fait.
 

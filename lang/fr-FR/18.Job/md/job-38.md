@@ -89,7 +89,7 @@ Alors le Seigneur parla à Job depuis le tourbillon et dit :
 
 ## Job 38:17
 
-> Les secrets de la mort t'ont-ils été montrés ?
+> Les portes de la mort t'ont-elles été montrées ?
 > As-tu vu les portes du royaume de l'ombre ?
 
 ## Job 38:18

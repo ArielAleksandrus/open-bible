@@ -10,7 +10,7 @@ et proclamant : « Repentez-vous, car le royaume des cieux est proche. »
 
 ## Matthieu 3:3
 
-C'est de lui que le prophète Ésaïe a parlé : « Une voix crie dans le désert : ‘Préparez le chemin du Seigneur, rendez droits dans le désert une route pour notre Dieu.’ »
+C'est de lui que le prophète Ésaïe a parlé : « Une voix crie dans le désert : ‘Préparez le chemin du Seigneur, rendez droits ses sentiers.’ »
 
 ## Matthieu 3:4
 

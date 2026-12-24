@@ -40,7 +40,7 @@ Cependant, je traiterai maintenant le reste de ce peuple différemment que par l
 Tout comme vous avez été une malédiction parmi les nations, maison de Juda et maison d'Israël, ainsi je vous sauverai, et vous serez une bénédiction. N'ayez pas peur, mais que vos mains soient fortes. »
 
 ## Zacharie 8:14
-Ainsi parle le Seigneur des armées : « Tout comme j'avais décidé d'apporter le désastre sur vous lorsque vos ancêtres m'ont provoqué à la colère, » dit le Seigneur des armées,
+Ainsi parle le Seigneur des armées : « Tout comme j'avais décidé d'apporter le désastre sur vous lorsque vos ancêtres m'ont provoqué à la colère, et que je n'ai pas fléchi, » dit le Seigneur des armées,
 
 ## Zacharie 8:15
 « ainsi j'ai décidé de faire du bien à nouveau à Jérusalem et à la maison de Juda. N'ayez pas peur.

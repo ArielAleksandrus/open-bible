@@ -146,7 +146,7 @@ et tuèrent le roi dans sa propre maison.
 
 ## 2 Rois 21:24
 
-Alors le peuple du pays fit justice de ceux qui avaient conspiré contre le roi Amon,  
+Alors le peuple du pays tua tous ceux qui avaient conspiré contre le roi Amon,  
 et ils établirent son fils Josias comme roi à sa place.
 
 ---

@@ -130,7 +130,7 @@ Mais Joas répondit à la foule hostile : « Plaiderez-vous la cause de Baal ? L
 
 ## Juges 6:32
 
-Ainsi, parce que Gédéon avait abattu l'autel de Baal, ils lui donnèrent le nom de Jérobaal, disant : « Que Baal conteste avec lui. »
+Ainsi, parce que Gédéon avait abattu l'autel de Baal, ils lui donnèrent le nom de Jerubbaal, disant : « Que Baal conteste avec lui. »
 
 ## Juges 6:33
 

@@ -54,7 +54,7 @@ Achaz répondit : « Je ne demanderai rien, je ne tenterai pas l'Éternel. »
 
 ## Ésaïe 7:14
 
-C'est pourquoi le Seigneur lui-même vous donnera un signe : Voici, la jeune vierge deviendra enceinte, elle enfantera un fils, et elle lui donnera le nom d'Emmanuel.
+C'est pourquoi le Seigneur lui-même vous donnera un signe : Voici, la vierge deviendra enceinte, elle enfantera un fils, et elle lui donnera le nom d'Emmanuel.
 
 ## Ésaïe 7:15
 

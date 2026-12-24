@@ -78,7 +78,7 @@ mais il ne descendit pas dans sa maison.
 
 ## 2 Samuel 11:14
 
-Le matin, David donna une lettre à Joab qu'il envoya avec Urie.
+Le matin, David écrivit une lettre à Joab qu'il envoya avec Urie.
 
 ## 2 Samuel 11:15
 

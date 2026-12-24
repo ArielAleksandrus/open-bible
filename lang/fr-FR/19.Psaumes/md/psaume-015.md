@@ -29,8 +29,5 @@
 ## Psaume 15:5
 
 > Il ne prête pas son argent injustement,  
-> Et n'accepte pas de pot-de-vin contre l'innocent.
-
----
-
+> Et n'accepte pas de pot-de-vin contre l'innocent.  
 > Quiconque vit de cette manière restera inébranlable.

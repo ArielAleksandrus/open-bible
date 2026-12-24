@@ -108,7 +108,7 @@ Jésus lui dit : « Je suis la résurrection et la vie. Quiconque croit en Moi v
 
 ## Jean 11:26
 
-et quiconque vit en ayant foi en Moi ne mourra jamais vraiment. Crois-tu cela ? »
+et quiconque vit et croit en Moi ne mourra jamais. Crois-tu cela ? »
 
 ## Jean 11:27
 
@@ -218,7 +218,7 @@ Vous ne comprenez pas qu'il vaut mieux pour vous qu'un seul homme meure pour le 
 
 ## Jean 11:51
 
-Il ne dit pas cela de son propre chef, en fait, en tant que grand prêtre, il avait déjà prophétisé cette année-là que Jésus mourrait pour la nation juive,
+Il ne dit pas cela de son propre chef ; en fait, en tant que grand prêtre cette année-là, il prophétisa que Jésus mourrait pour la nation juive,
 
 ## Jean 11:52
 

@@ -15,7 +15,7 @@ comme il est écrit dans le prophète Ésaïe :
 
 > Une voix crie dans le désert :
 > ‘Préparez le chemin du Seigneur ;
-> rendez droits dans le désert une route pour notre Dieu’ »
+> rendez droits ses sentiers’ »
 
 ## Marc 1:4
 

@@ -96,10 +96,7 @@
 ## Psaume 72:17
 
 > Que son nom subsiste à toujours;  
-> Que son nom se perpétue tant que le soleil brillera;
-
----
-
+> Que son nom se perpétue tant que le soleil brillera;  
 > Que les hommes se bénissent en lui,  
 > Que toutes les nations le disent heureux!
 

@@ -30,7 +30,7 @@ mais faisant miséricorde à des milliers qui m'aiment et suivent mes commandeme
 
 ## Exode 20:8
 
-« Observe le jour du sabbat, pour le sanctifier.
+« Souviens-toi du jour du sabbat, pour le sanctifier.
 
 ## Exode 20:9
 

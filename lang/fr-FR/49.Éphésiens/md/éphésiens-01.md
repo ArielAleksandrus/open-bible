@@ -26,7 +26,7 @@ Il nous a prédestinés dans son amour à être ses enfants d'adoption par Jésu
 
 ## Éphésiens 1:7
 
-En lui nous avons la rédemption par son sacrifice, la rémission des péchés, selon la richesse de sa grâce
+En lui nous avons la rédemption par son sang, la rémission des péchés, selon la richesse de sa grâce
 
 ## Éphésiens 1:8
 

@@ -37,7 +37,7 @@ Quand bien même les montagnes s'éloigneraient et les collines seraient ébranl
 Je ferai tes créneaux de rubis, tes portes de cristal, et tous tes murs de pierres précieuses.
 
 ## Ésaïe 54:13
-Tous tes enfants seront guidés par le Seigneur, et leur paix sera abondante.
+Tous tes enfants seront enseignés par le Seigneur, et leur paix sera abondante.
 
 ## Ésaïe 54:14
 Dans la justice tu seras établie; tu seras loin de l'oppression, et tu ne craindras pas; la terreur sera éloignée; elle ne s'approchera pas de toi.

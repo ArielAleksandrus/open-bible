@@ -54,9 +54,7 @@ Tous ceux-ci étaient sous la direction de leur père
 ## 1 Chroniques 25:7
 
 Leur nombre, ceux qui étaient formés pour chanter au Seigneur,  
-avec leurs parents, tous ceux qui étaient habiles, était de
-
-> 288.
+avec leurs parents, tous ceux qui étaient habiles, était de 288.
 
 ---
 

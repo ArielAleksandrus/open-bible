@@ -25,9 +25,6 @@ Les serviteurs du roi répondirent : « Haman se tient dans la cour. » Le roi d
 ## Esther 6:6
 
 Quand Haman entra, le roi lui demanda : « Que devrait-on faire pour l'homme que le roi désire honorer ? »
-
----
-
 Haman pensa en lui-même : « Qui le roi désirerait-il honorer plus que moi ? »
 
 ## Esther 6:7
@@ -59,9 +56,6 @@ Ensuite, Mardochée retourna à la porte du roi, mais Haman se hâta de rentrer 
 ## Esther 6:13
 
 Haman raconta à Zéresh sa femme et à tous ses amis tout ce qui lui était arrivé.
-
----
-
 Ses sages et sa femme Zéresh lui dirent : « Si Mardochée, devant qui tu as commencé à tomber, est de descendance juive, tu ne prévaudras pas contre lui, mais tu tomberas sûrement en ruine. »
 
 ## Esther 6:14

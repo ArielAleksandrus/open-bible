@@ -8,7 +8,7 @@ Abija s'est éteint et a été enterré dans la ville de David ; son fils Asa lu
 
 ## 2 Chroniques 14:2
 
-Asa agit d'une manière qui était à la fois agréable et juste devant le Seigneur Dieu,
+Asa fit ce qui était bon et droit aux yeux du Seigneur, son Dieu,
 
 ---
 
@@ -86,4 +86,4 @@ Ils détruisirent toutes les villes autour de Guérar, car la terreur du Seigneu
 
 ## 2 Chroniques 14:15
 
-Ils frappèrent également à mort ceux qui possédaient du bétail, et ils emportèrent un grand nombre de moutons et de chameaux. Puis ils retournèrent à Jérusalem.
+Ils frappèrent également les tentes de ceux qui possédaient du bétail, et ils emportèrent un grand nombre de moutons et de chameaux. Puis ils retournèrent à Jérusalem.

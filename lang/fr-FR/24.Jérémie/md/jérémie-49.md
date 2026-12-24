@@ -28,7 +28,7 @@ Fuyez, retournez, habitez dans les profondeurs, habitants de Dedân, car je vais
 Si des vendangeurs venaient chez toi, ne laisseraient-ils pas quelques grappillages ? Si des voleurs venaient de nuit, ne voleraient-ils pas seulement ce qu’ils veulent ?
 
 ## Jérémie 49:10
-Mais je dépouillerai Ésaü à nu ; je découvrirai ses cachettes, afin qu’il ne puisse se cacher. Sa descendance et ses frères sont détruits, et il n’est plus.
+Mais je dépouillerai Ésaü à nu ; je découvrirai ses cachettes, afin qu’il ne puisse se cacher. Sa descendance, ses frères et ses voisins sont détruits, et il n’est plus.
 
 ## Jérémie 49:11
 Laisse tes orphelins ; je les garderai en vie. Tes veuves aussi peuvent se fier à moi.”

@@ -214,7 +214,7 @@ Et le roi chanta un chant de deuil pour Abner et dit,
 
 ## 2 Samuel 3:35
 
-Alors tout le peuple vint pour offrir de la nourriture à David dans sa détresse,  
+Alors tout le peuple vint pour offrir de la nourriture à David dans sa détresse, alors qu'il faisait encore jour,  
 mais David jura, disant,  
 “Que Dieu me fasse ainsi, et qu'il y ajoute,  
 si je goûte du pain ou quoi que ce soit avant que le soleil ne se couche.”

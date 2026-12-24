@@ -106,7 +106,7 @@ et fit un festin pour tous ses serviteurs.
 
 ## 1 Rois 3:16
 
-Ensuite, deux femmes connues pour leur métier vinrent chez le roi et se tinrent devant lui.
+Ensuite, deux femmes prostituées vinrent chez le roi et se tinrent devant lui.
 
 ## 1 Rois 3:17
 

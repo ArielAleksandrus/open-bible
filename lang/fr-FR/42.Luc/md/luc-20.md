@@ -64,7 +64,7 @@ Ils le jetèrent donc hors de la vigne et le tuèrent. Que fera alors le propri�
 
 ## Luc 20:16
 
-Il viendra et traitera ces vignerons et donnera la vigne à d'autres. » Quand le peuple entendit cela, il dit : « Que cela n'arrive jamais ! »
+Il viendra et fera mourir ces vignerons et donnera la vigne à d'autres. » Quand le peuple entendit cela, il dit : « Que cela n'arrive jamais ! »
 
 ## Luc 20:17
 

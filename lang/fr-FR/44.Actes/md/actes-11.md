@@ -26,7 +26,7 @@ J'ai regardé dedans et j'ai vu des quadrupèdes de la terre, des bêtes sauvage
 
 ## Actes 11:7
 
-Puis j'ai entendu une voix qui m'instruisait : ‘Lève-toi, Pierre ; prépare et mange.’
+Puis j'ai entendu une voix qui m'instruisait : ‘Lève-toi, Pierre ; tue et mange.’
 
 ## Actes 11:8
 
@@ -84,7 +84,7 @@ Mais certains d'entre eux, des hommes de Chypre et de Cyrène, allèrent à Anti
 
 ## Actes 11:21
 
-La direction du Seigneur était avec eux, et un grand nombre de personnes crurent et se tournèrent vers le Seigneur.
+La main du Seigneur était avec eux, et un grand nombre de personnes crurent et se tournèrent vers le Seigneur.
 
 ## Actes 11:22
 

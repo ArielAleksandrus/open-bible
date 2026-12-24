@@ -2,7 +2,7 @@
 
 ## Éphésiens 2:1
 
-Et vous étiez spirituellement morts dans vos transgressions et vos péchés,
+Et vous étiez morts dans vos transgressions et vos péchés,
 
 ## Éphésiens 2:2
 
@@ -18,7 +18,7 @@ Cependant Dieu, qui est riche en miséricorde, à cause de son grand amour pour 
 
 ## Éphésiens 2:5
 
-même lorsque nous étions spirituellement morts dans nos transgressions, nous a rendus à la vie avec Christ—c'est par grâce que vous avez été sauvés—
+même lorsque nous étions morts dans nos transgressions, nous a rendus à la vie avec Christ—c'est par grâce que vous avez été sauvés—
 
 ## Éphésiens 2:6
 

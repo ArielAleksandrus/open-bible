@@ -82,7 +82,7 @@ Tous les croyants vous saluent. Saluez-vous les uns les autres par un saint bais
 
 ## 1 Corinthiens 16:21
 
-Voyez ce salut est écrit par moi, Paul, de ma propre main.
+Ce salut est écrit par moi, Paul, de ma propre main.
 
 ## 1 Corinthiens 16:22
 

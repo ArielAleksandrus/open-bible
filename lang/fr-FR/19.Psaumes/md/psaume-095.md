@@ -37,10 +37,7 @@
 ## Psaume 95:7
 
 > Car il est notre Dieu,  
-> Et nous sommes son peuple, le troupeau qu'il conduit.
-
----
-
+> Et nous sommes son peuple, le troupeau qu'il conduit.  
 > Aujourd'hui, si vous entendez sa voix,
 
 ## Psaume 95:8

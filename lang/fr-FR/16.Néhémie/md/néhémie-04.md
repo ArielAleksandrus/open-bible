@@ -14,7 +14,7 @@ Tobija l'Ammonite, qui était près de lui, dit : « Ce qu'ils construisent — 
 
 ## Néhémie 4:4
 
-Écoute-nous, ô notre Dieu, car nous sommes méprisés. Retourne leurs insultes sur leur propre tête et fais-les piller dans un pays de captivité.
+Écoute-nous, ô notre Dieu, car nous sommes méprisés. Retourne leurs insultes sur leur propre tête et livre-les au pillage dans un pays de captivité.
 
 ## Néhémie 4:5
 

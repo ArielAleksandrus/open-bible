@@ -50,7 +50,7 @@ non par les œuvres mais par Celui qui appelle, il lui a été dit: “L'aîné 
 
 ## Romains 9:13
 
-Comme il est exprimé dans les Écritures: “Jacob, je l'ai aimé, mais Ésaü, je ne l'ai pas favorisé.”
+Comme il est exprimé dans les Écritures: “Jacob, je l'ai aimé, mais Ésaü, je l'ai haï.”
 
 ## Romains 9:14
 

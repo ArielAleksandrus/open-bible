@@ -78,7 +78,7 @@ Les eaux dominèrent fortement sur la terre, et toutes les hautes montagnes sous
 
 ## Genèse 7:20
 
-Les eaux montèrent et submergèrent les montagnes d'une hauteur de plus de quinze coudées.
+Les eaux montèrent et submergèrent les montagnes d'une hauteur de quinze coudées.
 
 ## Genèse 7:21
 

@@ -106,4 +106,4 @@ mais maintenant révélé et rendu manifeste par les écrits prophétiques sur l
 
 ## Romains 16:27
 
-Au seul vrai Dieu, sage et digne de gloire pour toujours par Jésus-Christ. Amen.
+au seul Dieu sage soit la gloire pour toujours, par Jésus-Christ. Amen.

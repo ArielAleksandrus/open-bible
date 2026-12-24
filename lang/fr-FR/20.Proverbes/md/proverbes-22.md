@@ -92,7 +92,7 @@ N'exploite pas le pauvre parce qu'il est pauvre, ni n'écrase le nécessiteux à
 
 ## Proverbes 22:23
 
-car le Seigneur prendra en charge leur cause et rendra justice.
+car le Seigneur prendra en charge leur cause et dépouillera ceux qui les dépouillent.
 
 ---
 

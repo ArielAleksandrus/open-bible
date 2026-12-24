@@ -114,7 +114,7 @@ Au sixième mois, Dieu envoya l'ange Gabriel dans une ville de Galilée appelée
 
 ## Luc 1:27
 
-vers une jeune femme fiancée à un homme nommé Joseph, de la maison de David. Le nom de la jeune femme était Marie.
+vers une vierge fiancée à un homme nommé Joseph, de la maison de David. Le nom de la vierge était Marie.
 
 ## Luc 1:28
 
@@ -172,11 +172,11 @@ où elle entra dans la maison de Zacharie et salua Élisabeth.
 
 ## Luc 1:41
 
-Dès qu'Élisabeth entendit la salutation de Marie, l'enfant remua en elle, et Élisabeth fut remplie du Saint-Esprit.
+Dès qu'Élisabeth entendit la salutation de Marie, l'enfant tressaillit en elle, et Élisabeth fut remplie du Saint-Esprit.
 
 ## Luc 1:42
 
-Elle s'écria d'une voix forte : “Tu es bénie entre les femmes, et l'enfant que tu porteras est béni !
+Elle s'écria d'une voix forte : “Tu es bénie entre les femmes, et le fruit de ton sein est béni !
 
 ## Luc 1:43
 
@@ -293,7 +293,7 @@ Zacharie, son père, fut rempli du Saint-Esprit et prophétisa :
 
 ## Luc 1:69
 
-> Il a suscité pour nous un puissant sauveur
+> Il a suscité pour nous une corne de salut
 > dans la maison de son serviteur David,
 
 ## Luc 1:70

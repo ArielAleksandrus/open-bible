@@ -93,7 +93,7 @@ et l'Arvadien, le Tsemarien, et le Hamatien.
 
 Les fils de Sem comprenaient :
 
-> Élam, Asshur, Arpachshad, Lud, Aram,  
+> Élam, Asshur, Arpachshad, Lud et Aram.  
 > Les fils d'Aram étaient  
 > Uts, Hul, Guéter, et Méshec.
 
@@ -151,7 +151,7 @@ Ceux-ci étaient tous les fils de Joktan.
 ## 1 Chroniques 1:28
 
 > Les fils d'Abraham étaient :  
-> nommés Isaac et Ismaël.
+> Isaac et Ismaël.
 
 ## 1 Chroniques 1:29
 

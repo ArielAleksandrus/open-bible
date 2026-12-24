@@ -31,9 +31,6 @@ Un jour, les fils de Dieu vinrent se présenter devant le Seigneur, et Satan vin
 ## Job 1:7
 
 Le Seigneur demanda à Satan : « D'où viens-tu ? »
-
----
-
 Satan répondit au Seigneur : « De parcourir la terre et de m'y promener. »
 
 ## Job 1:8

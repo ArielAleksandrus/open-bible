@@ -66,7 +66,7 @@ Prenez donc garde à votre manière de vivre, en vous comportant avec sagesse,
 
 ## Éphésiens 5:16
 
-profitant de chaque occasion, car les temps sont difficiles.
+profitant de chaque occasion, car les temps sont mauvais.
 
 ## Éphésiens 5:17
 

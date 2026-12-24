@@ -7,9 +7,6 @@ Un autre jour, les fils de Dieu vinrent se présenter devant le Seigneur, et Sat
 ## Job 2:2
 
 Et le Seigneur dit à Satan : « D'où viens-tu ? »
-
----
-
 Satan répondit au Seigneur : « De parcourir la terre et de m'y promener. »
 
 ---

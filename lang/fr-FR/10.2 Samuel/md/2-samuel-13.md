@@ -223,4 +223,4 @@ Ainsi Absalom s'était enfui et était allé à Gueshur, et il y resta trois ans
 ## 2 Samuel 13:39
 
 Et le cœur du roi David aspirait à sortir vers Absalom ;  
-et il était en proie à l'angoisse à cause de la mort de son fils Amnon.
+car il était consolé de la mort de son fils Amnon.

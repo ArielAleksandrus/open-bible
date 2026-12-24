@@ -2,7 +2,7 @@
 
 ## Malachie 3:1
 
-"Voici, j'enverrai mon messager devant toi, qui préparera ton chemin devant moi. Soudain, le Seigneur que vous cherchez viendra dans son temple ; le messager de l'alliance, en qui vous prenez plaisir, voici, il vient," dit le Seigneur des armées.
+"Voici, j'enverrai mon messager, qui préparera le chemin devant moi. Soudain, le Seigneur que vous cherchez viendra dans son temple ; le messager de l'alliance, en qui vous prenez plaisir, voici, il vient," dit le Seigneur des armées.
 
 ## Malachie 3:2
 

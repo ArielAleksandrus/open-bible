@@ -53,10 +53,7 @@
 
 ## Psaume 88:9
 
-> Mon œil se consume de chagrin;
-
----
-
+> Mon œil se consume de chagrin;  
 > Je T'ai invoqué chaque jour, Seigneur;  
 > J'ai tendu mes mains vers Toi.
 

@@ -34,11 +34,11 @@ Voici ses fils nés à Jérusalem :
 
 ## 1 Chroniques 3:6
 
-> et Jibhar, Élishama et Éliphélet, sont nés
+> et Jibhar, Élishama et Éliphélet,
 
 ## 1 Chroniques 3:7
 
-> Noga, Népheg et Japhia, sont nés
+> Noga, Népheg et Japhia,
 
 ## 1 Chroniques 3:8
 

@@ -145,7 +145,7 @@ ils partageront également.”
 
 ## 1 Samuel 30:25
 
-À partir de ce jour, cela fut établi comme un statut et une ordonnance pour Israël.
+À partir de ce jour, cela fut établi comme un statut et une ordonnance pour Israël jusqu'à aujourd'hui.
 
 ---
 

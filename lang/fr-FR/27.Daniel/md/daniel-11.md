@@ -78,7 +78,7 @@ Après cela, il retournera vers les forteresses de son propre pays mais trébuch
 
 ## Daniel 11:20
 
-Son successeur enverra un officier pour percevoir des impôts afin de maintenir la splendeur royale. Cependant, en quelques années, il sera détruit, mais non dans la colère ou dans la bataille.
+Son successeur enverra un officier pour percevoir des impôts afin de maintenir la splendeur royale. Cependant, en quelques jours, il sera détruit, mais non dans la colère ou dans la bataille.
 
 ## Daniel 11:21
 
@@ -118,7 +118,7 @@ Au temps fixé, il envahira de nouveau le Sud, mais cette fois le résultat sera
 
 ## Daniel 11:30
 
-Des navires des régions occidentales s'opposeront à lui, et il perdra courage. Puis il retournera et déversera sa fureur contre l'alliance sacrée. Il reviendra et montrera de la faveur à ceux qui abandonnent l'alliance sacrée.
+Des navires de Kittim s'opposeront à lui, et il perdra courage. Puis il retournera et déversera sa fureur contre l'alliance sacrée. Il reviendra et montrera de la faveur à ceux qui abandonnent l'alliance sacrée.
 
 ## Daniel 11:31
 
@@ -174,7 +174,7 @@ Il prendra le contrôle des trésors d'or et d'argent et de toutes les richesses
 
 ## Daniel 11:44
 
-Mais les rapports de l'est et du nord l'alarmeront, et il partira dans une fureur : pour détruire et anéantir beaucoup.
+Mais les rapports de l'est et du nord l'alarmeront, et il partira avec fureur pour détruire et anéantir beaucoup.
 
 ## Daniel 11:45
 

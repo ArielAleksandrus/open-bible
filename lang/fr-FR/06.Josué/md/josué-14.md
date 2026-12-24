@@ -34,7 +34,7 @@ Et maintenant, voici, le Seigneur m'a gardé en vie, comme Il l'avait promis, ce
 Je suis encore aussi fort aujourd'hui que le jour où Moïse m'envoya ; ma force est maintenant comme elle était alors, pour le combat et pour sortir et entrer.
 
 ## Josué 14:12
-Donne-moi donc cette région montagneuse que le Seigneur m'a promise ce jour-là. Tu as entendu alors que les Anakites y étaient, avec de grandes villes fortifiées, mais avec l'aide du Seigneur, je les chasserai comme Il l'a dit. »
+Donne-moi donc cette région montagneuse que le Seigneur m'a promise ce jour-là. Tu as entendu alors que les Anakites y étaient, avec de grandes villes fortifiées, mais peut-être qu'avec l'aide du Seigneur, je les chasserai comme Il l'a dit. »
 
 ## Josué 14:13
 Josué bénit alors Caleb fils de Jephunné et lui accorda Hébron comme héritage.

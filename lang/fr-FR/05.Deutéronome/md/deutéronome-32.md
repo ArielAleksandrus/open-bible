@@ -10,7 +10,7 @@ Que mon enseignement tombe comme la pluie, que mes paroles distillent comme la r
 
 ## Deutéronome 32:3
 
-Car je proclamerai le nom du Seigneur; attribuant la grandeur à notre Dieu!
+Car je proclamerai le nom du Seigneur; attribuez la grandeur à notre Dieu!
 
 ## Deutéronome 32:4
 
@@ -66,7 +66,7 @@ Ils l'ont provoqué à la jalousie avec des dieux étrangers; avec des actes abo
 
 ## Deutéronome 32:17
 
-Ils ont offert des sacrifices à des esprits qui n'étaient pas des dieux, à des dieux qu'ils n'avaient pas connus, à de nouveaux dieux qui étaient récemment apparus, que vos ancêtres n'ont pas craints.
+Ils ont offert des sacrifices à des démons qui n'étaient pas des dieux, à des dieux qu'ils n'avaient pas connus, à de nouveaux dieux qui étaient récemment apparus, que vos ancêtres n'ont pas craints.
 
 ## Deutéronome 32:18
 
@@ -78,7 +78,7 @@ Le Seigneur l'a vu et les a rejetés, à cause de la provocation de ses fils et 
 
 ## Deutéronome 32:20
 
-Et il a dit, ‘et ainsi je cacherai ma face d'eux, je verrai quelle sera leur fin; car ils sont une génération perverse, des enfants en qui il n'y a pas de fidélité.
+Et il a dit, ‘Je cacherai ma face d'eux, je verrai quelle sera leur fin; car ils sont une génération perverse, des enfants en qui il n'y a pas de fidélité.
 
 ## Deutéronome 32:21
 

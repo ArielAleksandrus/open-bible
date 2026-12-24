@@ -31,7 +31,7 @@ Le neuvième mois de la cinquième année de Jojakim, fils de Josias, roi de Jud
 Alors Baruch lut dans le rouleau les paroles de Jérémie à tout le peuple dans la maison du Seigneur, dans la chambre de Guemaria, fils de Shaphan le scribe, dans la cour supérieure, à l'entrée de la porte neuve de la maison du Seigneur.
 
 ## Jérémie 36:11
-Lorsque Michée, fils de Guemaria, fils de Shaphan, entendit toutes les paroles du rouleau,
+Lorsque Michée, fils de Guemaria, fils de Shaphan, entendit toutes les paroles du Seigneur lues dans le rouleau,
 
 ## Jérémie 36:12
 il descendit à la chambre du scribe dans le palais royal, où tous les officiers étaient assis : Elishama le scribe, Delaja, fils de Shemaja, Elnathan, fils d'Akbor, Guemaria, fils de Shaphan, Sédécias, fils de Hanania, et tous les autres officiers.

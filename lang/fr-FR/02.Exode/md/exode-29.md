@@ -67,7 +67,7 @@ Prends un peu du sang de l'autel et un peu de l'huile d'onction et asperge-le su
 “Prends de ce bélier la graisse, la queue grasse, la graisse qui couvre les entrailles, le grand lobe du foie, les deux reins avec la graisse qui les entoure, et la cuisse droite. (C'est le bélier de consécration.)
 
 ## Exode 29:23
-Dans la corbeille de pain sans levain, prends un pain, un gâteau de pain mélangé avec de l'huile, et une galette.
+Dans la corbeille de pain sans levain qui est devant le Seigneur, prends un pain, un gâteau de pain mélangé avec de l'huile, et une galette.
 
 ## Exode 29:24
 Mets tout cela dans les mains d'Aaron et de ses fils et fais-en une offrande agitée devant le Seigneur.

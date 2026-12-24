@@ -82,7 +82,7 @@ Et voici le jugement : la lumière est venue dans le monde, et les hommes ont pr
 
 ## Jean 3:20
 
-Car quiconque fait le mal déteste la lumière, de peur que ses œuvres ne soient dévoilées.
+Car quiconque fait le mal déteste la lumière et l'évite, de peur que ses œuvres ne soient dévoilées.
 
 ## Jean 3:21
 

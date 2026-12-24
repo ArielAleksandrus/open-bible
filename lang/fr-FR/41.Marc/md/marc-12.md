@@ -159,7 +159,7 @@ David, parlant par le Saint-Esprit, a dit :
 
 ## Marc 12:37
 
-Si David lui-même l'appelle ‘Seigneur.’ Comment alors peut-il être son fils ? » La grande foule l'écoutait avec plaisir.
+David lui-même l'appelle ‘Seigneur.’ Comment alors peut-il être son fils ? » La grande foule l'écoutait avec plaisir.
 
 ## Marc 12:38
 

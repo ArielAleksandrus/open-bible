@@ -49,7 +49,7 @@ En ce temps-là, Tyr sera oubliée pendant soixante-dix ans, comme les jours d'u
 « Prends une harpe, fais le tour de la ville, toi prostituée oubliée ; joue bien de la harpe, chante de nombreux chants, afin que tu sois rappelée. »
 
 ## Ésaïe 23:17
-À la fin des soixante-dix ans, le Seigneur s'occupera de Tyr. Elle reviendra à son commerce et s'engagera dans le commerce avec tous les royaumes sur la face de la terre.
+À la fin des soixante-dix ans, le Seigneur s'occupera de Tyr. Elle reviendra à son salaire et se prostituera avec tous les royaumes sur la face de la terre.
 
 ## Ésaïe 23:18
 Cependant, ses gains et ses salaires seront mis à part pour le Seigneur ; ils ne seront ni stockés ni amassés, mais ses profits fourniront une nourriture abondante et de splendides vêtements pour ceux qui habitent en présence du Seigneur.

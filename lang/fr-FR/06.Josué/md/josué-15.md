@@ -264,7 +264,7 @@ Dans la région désertique : Beth-Arabah, Middin, et Secacah,
 
 ## Josué 15:62
 
-Nibshan, la Ville du Sel, et En-Guédi — six villes, villes avec leurs villages.
+Nibshan, la Ville du Sel, et En-Guédi — six villes avec leurs villages.
 
 ## Josué 15:63
 

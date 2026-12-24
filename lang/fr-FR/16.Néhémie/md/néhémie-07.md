@@ -228,7 +228,7 @@ la lignée de Tsicha, Hasupha, Tabbahoth,
 
 ## Néhémie 7:52
 
-> la lignée de Bésaï, Meunim, et le serviteur du temple Nephushesim,
+> la lignée de Bésaï, Meunim, et Nephushesim,
 
 ## Néhémie 7:53
 
@@ -258,7 +258,7 @@ les descendants de Jaala, Darkon, et Guiddel,
 
 ## Néhémie 7:59
 
-les descendants de Shephatiah, Hattil, Pochereth-Hazzebaim, et le serviteur du temple Amon.
+les descendants de Shephatiah, Hattil, Pochereth-Hazzebaim, et Amon.
 
 ## Néhémie 7:60
 

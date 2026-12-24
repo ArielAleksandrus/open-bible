@@ -55,10 +55,7 @@
 
 ## Psaume 79:10
 
-> Pourquoi les nations diraient-elles : « Où est leur Dieu ? »
-
----
-
+> Pourquoi les nations diraient-elles : « Où est leur Dieu ? »  
 > Que la vengeance pour le sang de Tes serviteurs qui a été versé  
 > Soit connue parmi les nations sous nos yeux.
 

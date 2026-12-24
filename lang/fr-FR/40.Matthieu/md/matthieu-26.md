@@ -122,7 +122,7 @@ Et il prit une coupe, et après avoir rendu grâce, il la leur donna, en disant,
 
 ## Matthieu 26:28
 
-car ceci représente mon sang de l'alliance, qui est versé pour beaucoup pour le pardon des péchés.
+car ceci est mon sang de l'alliance, qui est versé pour beaucoup pour le pardon des péchés.
 
 ## Matthieu 26:29
 

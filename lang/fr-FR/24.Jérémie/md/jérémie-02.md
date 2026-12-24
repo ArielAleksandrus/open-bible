@@ -58,7 +58,7 @@ Pourquoi maintenant aller en Égypte pour boire les eaux du Nil ? Et pourquoi al
 Votre méchanceté vous corrigera, et vos infidélités vous réprimanderont. Considérez alors et réalisez combien il est mauvais et amer pour vous d'abandonner le Seigneur votre Dieu et de n'avoir aucune crainte de moi,” déclare le Seigneur, le Dieu des armées.
 
 ## Jérémie 2:20
-“Il y a longtemps, vous avez brisé votre joug et déchiré vos liens ; vous avez dit : ‘Je ne te servirai pas !’ En effet, sur toute colline élevée et sous tout arbre verdoyant, vous vous êtes allongés comme une infidèle.
+“Il y a longtemps, vous avez brisé votre joug et déchiré vos liens ; vous avez dit : ‘Je ne te servirai pas !’ En effet, sur toute colline élevée et sous tout arbre verdoyant, vous vous êtes allongés comme une prostituée.
 
 ## Jérémie 2:21
 Je vous avais plantés comme une vigne de choix, une semence complètement fidèle. Comment vous êtes-vous alors transformés en une vigne corrompue et sauvage ?

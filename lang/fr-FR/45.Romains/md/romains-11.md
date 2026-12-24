@@ -138,7 +138,7 @@ de même ils sont maintenant devenus désobéissants afin qu'ils reçoivent main
 
 ## Romains 11:32
 
-Car Dieu a permis à tous d'être désobéissants afin qu'il puisse avoir miséricorde envers tous.
+Car Dieu a enfermé tous les hommes dans la désobéissance afin qu'il puisse avoir miséricorde envers tous.
 
 ## Romains 11:33
 

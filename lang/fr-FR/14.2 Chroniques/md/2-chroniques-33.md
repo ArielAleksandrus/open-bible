@@ -53,7 +53,7 @@ Alors le Seigneur communiqua avec Manassé et son peuple, mais ils ne l'écoutè
 
 ## 2 Chroniques 33:11
 
-En conséquence, le Seigneur permit aux chefs de l'armée du roi d'Assyrie de venir contre eux,  
+En conséquence, le Seigneur fit venir contre eux les chefs de l'armée du roi d'Assyrie,  
 et ils capturèrent Manassé avec des crochets, le lièrent avec des chaînes de bronze, et l'emmenèrent à Babylone.
 
 ## 2 Chroniques 33:12

@@ -82,7 +82,7 @@ mais si vous refusez et vous rebellez, vous serez dévorés par l'épée. » Car
 
 ## Ésaïe 1:21
 
-Comment la ville fidèle est-elle devenue infidèle ! Elle qui était pleine de justice ! La droiture habitait en elle, mais maintenant des meurtriers.
+Comment la ville fidèle est-elle devenue une prostituée ! Elle qui était pleine de justice ! La droiture habitait en elle, mais maintenant des meurtriers.
 
 ## Ésaïe 1:22
 

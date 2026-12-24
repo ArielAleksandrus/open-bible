@@ -44,7 +44,7 @@ J'entends beaucoup murmurer, « Terreur de tous côtés ! Dénoncez-le ! Dénon�
 
 ## Jérémie 20:11
 
-Mais le Seigneur est avec moi comme un guerrier puissant ; c'est pourquoi mes persécuteurs trébucheront et ne prévaudront pas. Ils seront couverts de grande honte, leur disgrâce ne sera jamais oubliée.
+Mais le Seigneur est avec moi comme un guerrier puissant ; c'est pourquoi mes persécuteurs trébucheront et ne prévaudront pas. Ils seront couverts de grande honte, car ils n'ont pas réussi ; leur disgrâce ne sera jamais oubliée.
 
 ## Jérémie 20:12
 
@@ -56,7 +56,7 @@ Chantez au Seigneur, louez le Seigneur ! Car il sauve la vie du nécessiteux des
 
 ## Jérémie 20:14
 
-Que le jour de ma naissance soit oublié ! Que le jour où ma mère m'a donné naissance ne soit pas célébré !
+Maudit soit le jour de ma naissance ! Que le jour où ma mère m'a donné naissance ne soit pas célébré !
 
 ## Jérémie 20:15
 

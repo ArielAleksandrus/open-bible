@@ -194,10 +194,7 @@ Car les Lévites étaient plus consciencieux pour se consacrer que les prêtres.
 
 ## 2 Chroniques 29:35
 
-Il y avait aussi de nombreux holocaustes avec la graisse des sacrifices de paix et avec les libations pour les holocaustes.
-
----
-
+Il y avait aussi de nombreux holocaustes avec la graisse des sacrifices de paix et avec les libations pour les holocaustes.  
 Ainsi, le service de la maison du Seigneur fut rétabli.
 
 ## 2 Chroniques 29:36

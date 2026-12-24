@@ -160,7 +160,7 @@ et le dessin de tout ce qu'il avait imaginé,
 ## 1 Chroniques 28:19
 
 > "Tous ces détails," dit David,  
-> "le Seigneur m'a fait comprendre par sa guidance,  
+> "le Seigneur m'a fait comprendre par écrit, de sa main,  
 > toutes les subtilités de ce plan."
 
 ---

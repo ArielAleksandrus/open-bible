@@ -79,7 +79,7 @@ Et contre qui Dieu a-t-il été mécontent pendant quarante ans ? N'était-ce pa
 
 ## Hébreux 3:18
 
-Et à qui a-t-il déclaré qu'ils n'entreraient pas dans son repos, sinon à ceux qui étaient désobéissants ?
+Et à qui a-t-il juré qu'ils n'entreraient pas dans son repos, sinon à ceux qui étaient désobéissants ?
 
 ## Hébreux 3:19
 

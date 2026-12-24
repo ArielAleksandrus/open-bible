@@ -8,8 +8,5 @@
 ## Psaume 117:2
 
 > Car Sa bonté envers nous est immense,  
-> Et la fidélité du Seigneur dure à jamais.
-
----
-
+> Et la fidélité du Seigneur dure à jamais.  
 > Honorez le Seigneur !

@@ -2,7 +2,7 @@
 
 ## Lévitique 13:1
 
-Le Seigneur parla ensuite à Moïse, en disant,
+Le Seigneur parla ensuite à Moïse et à Aaron, en disant,
 
 ## Lévitique 13:2
 

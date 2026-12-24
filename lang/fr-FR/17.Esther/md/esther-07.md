@@ -39,9 +39,6 @@ Lorsque le roi revint du jardin du palais au lieu du banquet, Haman était tomb�
 ## Esther 7:9
 
 Alors Harbona, l'un des eunuques au service du roi, dit : « Voici, une potence de cinquante coudées de haut se dresse chez Haman. Il l'avait faite pour Mardochée, qui a parlé en faveur du roi. »
-
----
-
 Le roi dit : « Pendez-le dessus ! »
 
 ## Esther 7:10

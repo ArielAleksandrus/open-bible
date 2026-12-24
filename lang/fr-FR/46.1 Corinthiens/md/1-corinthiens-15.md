@@ -18,7 +18,7 @@ et qu'il a été mis au repos, et que le troisième jour il a été ressuscité,
 
 ## 1 Corinthiens 15:5
 
-Car il est apparu à Céphas, puis aux Douze.
+et qu'il est apparu à Céphas, puis aux Douze.
 
 ## 1 Corinthiens 15:6
 

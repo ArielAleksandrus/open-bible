@@ -162,4 +162,4 @@ Alors vous vous souviendrez d'obéir à tous Mes commandements et vous serez dé
 
 ## Nombres 15:41
 
-Je suis le Seigneur votre Dieu, qui vous a délivrés d'Égypte pour être votre Dieu. »
+Je suis le Seigneur votre Dieu, qui vous a délivrés d'Égypte pour être votre Dieu. Je suis le Seigneur votre Dieu. »

@@ -91,4 +91,4 @@ Quiconque apporte des ennuis à sa famille n'héritera que du vent, et le fou se
 Le fruit des justes est un arbre de vie, et les sages sauvent des vies.
 
 ## Proverbes 11:31
-Si les justes sont récompensés sur terre, combien plus les méchants et le pécheur!
+Si les justes sont rétribués sur terre, combien plus les méchants et le pécheur!

@@ -94,4 +94,4 @@ Je lui ai donné l'Égypte comme récompense pour ses efforts parce que lui et s
 
 ## Ézéchiel 29:21
 
-“En ce jour-là, je ferai surgir la force pour la maison d'Israël, et je te permettrai de parler parmi eux. Alors ils sauront que je suis le Seigneur.”
+“En ce jour-là, je ferai pousser une corne pour la maison d'Israël, et je t'ouvrirai la bouche parmi eux. Alors ils sauront que je suis le Seigneur.”

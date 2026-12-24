@@ -34,7 +34,7 @@ Enfin, fortifiez-vous dans le Seigneur et dans la force de sa puissance.
 Revêtez-vous de l'armure complète de Dieu, afin de pouvoir tenir ferme contre les ruses du diable.
 
 ## Éphésiens 6:12
-Car notre lutte n'est pas contre de simples adversaires humains, mais contre les dominations, contre les autorités, contre les puissances de ce monde de ténèbres, et contre les forces spirituelles du mal dans les lieux célestes.
+Car notre lutte n'est pas contre la chair et le sang, mais contre les dominations, contre les autorités, contre les puissances de ce monde de ténèbres, et contre les forces spirituelles du mal dans les lieux célestes.
 
 ## Éphésiens 6:13
 C'est pourquoi, prenez l'armure complète de Dieu, afin de pouvoir résister au jour mauvais, et après avoir tout surmonté, tenir ferme.

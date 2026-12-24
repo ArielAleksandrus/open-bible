@@ -172,10 +172,7 @@
 ## Psaume 37:28
 
 > Car l'Éternel aime la justice,  
-> Et il n'abandonne pas ses fidèles;
-
----
-
+> Et il n'abandonne pas ses fidèles;  
 > Ils sont toujours sous sa garde,  
 > Mais la postérité des méchants est retranchée.
 

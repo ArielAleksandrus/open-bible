@@ -57,5 +57,5 @@ L'église qui est à Babylone, élue avec vous, vous salue, ainsi que Marc, mon 
 
 ## 1 Pierre 5:14
 
-Saluez-vous les uns les autres par un geste d'amour.  
+Saluez-vous les uns les autres par un baiser d'amour.  
 Que la paix soit avec vous tous qui êtes en Christ.

@@ -160,7 +160,7 @@ Jésus dit : « Tu L'as vu maintenant ; en effet, c'est Lui qui te parle. »
 
 ## Jean 9:38
 
-L'homme répondit : « Seigneur, je crois, » et il L'honora.
+L'homme répondit : « Seigneur, je crois, » et il L'adora.
 
 ---
 

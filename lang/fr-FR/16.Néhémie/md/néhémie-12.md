@@ -68,7 +68,7 @@ Pour celle d'Iddo, Zacharie; pour celle de Guinnethon, Meshullam;
 
 ## Néhémie 12:17
 
-Pour celle d'Abija, Zicri; pour celle de Moadia, Piltai, du pays de Minjamin;
+Pour celle d'Abija, Zicri; pour celles de Minjamin et de Moadia, Piltai;
 
 ## Néhémie 12:18
 

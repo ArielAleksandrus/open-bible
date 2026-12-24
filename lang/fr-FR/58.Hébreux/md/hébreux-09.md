@@ -58,7 +58,7 @@ C'est pourquoi même la première alliance n'a pas été inaugurée sans sang.
 Lorsque Moïse eut proclamé tous les commandements de la loi à tout le peuple, il prit le sang des veaux et des boucs, avec de l'eau, de la laine écarlate et de l'hysope, et aspergea le livre et tout le peuple.
 
 ## Hébreux 9:20
-Il déclara : « Ceci représente le sang de l'alliance que Dieu vous a ordonné de respecter. »
+Il déclara : « Ceci est le sang de l'alliance que Dieu vous a ordonné de respecter. »
 
 ## Hébreux 9:21
 De la même manière, il aspergea avec le sang à la fois le tabernacle et tous les objets utilisés dans ses cérémonies.

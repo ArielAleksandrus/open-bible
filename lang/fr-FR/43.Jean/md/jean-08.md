@@ -116,7 +116,7 @@ Ils ne comprirent pas qu'Il leur parlait du Père.
 
 ## Jean 8:28
 
-Alors Jésus dit : « Quand le Père aura élevé le Fils de l'Homme, alors vous saurez et comprendrez que Je suis - et que Je ne fais rien de Moi-même, mais que Je dis seulement ce que le Père M'a enseigné.
+Alors Jésus dit : « Quand vous aurez élevé le Fils de l'Homme, alors vous saurez et comprendrez que Je suis - et que Je ne fais rien de Moi-même, mais que Je dis seulement ce que le Père M'a enseigné.
 
 ## Jean 8:29
 

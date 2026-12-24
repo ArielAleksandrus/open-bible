@@ -25,10 +25,7 @@
 ## Psaume 81:5
 
 > Il l'a établi comme un témoignage en Joseph,  
-> Quand il parcourut le pays d'Égypte;
-
----
-
+> Quand il parcourut le pays d'Égypte;  
 > J'ai entendu une langue qui m'était inconnue:
 
 ---

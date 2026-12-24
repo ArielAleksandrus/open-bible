@@ -82,7 +82,7 @@ Le Seigneur a chassé devant nous toutes les nations, y compris les Amoréens, q
 
 ## Josué 24:19
 
-Josué dit au peuple : “Vous pourriez trouver difficile de servir le Seigneur. Il est un Dieu saint; Il est un Dieu jaloux. Il ne pardonnera pas votre rébellion et vos péchés.
+Josué dit au peuple : “Vous ne pouvez pas servir le Seigneur. Il est un Dieu saint; Il est un Dieu jaloux. Il ne pardonnera pas votre rébellion et vos péchés.
 
 ## Josué 24:20
 

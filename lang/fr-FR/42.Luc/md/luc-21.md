@@ -142,7 +142,7 @@ En vérité, je vous le dis, cette génération ne passera pas avant que tout ce
 
 ## Luc 21:33
 
-Bien que le ciel et la terre passent, mes paroles ne passeront jamais.
+Le ciel et la terre passeront, mais mes paroles ne passeront jamais.
 
 ---
 

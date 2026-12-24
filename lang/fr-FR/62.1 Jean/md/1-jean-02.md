@@ -54,8 +54,6 @@ Mais celui qui déteste son frère ou sa sœur est dans les ténèbres et marche
 > Je vous écris, pères,  
 > parce que vous connaissez Celui qui est dès le commencement.  
 > Je vous écris, jeunes gens,  
-> parce que vous avez vaincu le malin.  
-> Je vous ai écrit, jeunes gens,  
 > parce que vous avez vaincu le malin.
 
 ## 1 Jean 2:14

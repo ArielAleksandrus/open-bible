@@ -76,7 +76,7 @@ Car Je vous prendrai d'entre les nations, Je vous rassemblerai de tous les pays,
 Je répandrai sur vous une eau pure, et vous serez purifiés ; Je vous purifierai de toutes vos impuretés et de toutes vos idoles.
 
 ## Ézéchiel 36:26
-Je vous accorderai un cœur renouvelé et insufflerai un esprit nouveau en vous ; J'enlèverai votre cœur inflexible et vous donnerai un cœur réceptif.
+Je vous donnerai un cœur nouveau et mettrai un esprit nouveau en vous ; J'enlèverai votre cœur de pierre et vous donnerai un cœur de chair.
 
 ## Ézéchiel 36:27
 Et Je mettrai Mon Esprit en vous et vous ferai suivre Mes décrets et veiller à observer Mes lois.

@@ -6,7 +6,7 @@ Un message du Seigneur me parvint :
 
 ## Ézéchiel 16:2
 
-« Humain, informe Jérusalem de ses actions détestables.
+« Fils de l'homme, informe Jérusalem de ses actions détestables.
 
 ## Ézéchiel 16:3
 

@@ -74,7 +74,7 @@ Ils entrèrent dans une alliance pour chercher le Seigneur Dieu de leurs pères 
 
 ## 2 Chroniques 15:13
 
-et ceux qui ne cherchaient pas le Seigneur Dieu d'Israël faisaient face à de graves conséquences, quel que soit leur statut ou leur sexe.
+et ceux qui ne cherchaient pas le Seigneur Dieu d'Israël seraient mis à mort, petits ou grands, hommes ou femmes.
 
 ---
 

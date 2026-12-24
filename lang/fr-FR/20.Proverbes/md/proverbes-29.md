@@ -54,7 +54,7 @@ Le pauvre et le tyran partagent ceci : le Seigneur éclaire les yeux de tous deu
 
 ## Proverbes 29:14
 
-Quand un roi juge les pauvres avec équité, son règne sera fermement établi.
+Quand un roi juge les pauvres avec équité, son règne sera établi pour toujours.
 
 ---
 

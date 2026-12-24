@@ -2,7 +2,7 @@
 
 ## Romains 1:1
 
-Paul, un fervent disciple de Jésus-Christ, désigné comme apôtre, consacré à l'Évangile de Dieu—
+Paul, serviteur de Jésus-Christ, désigné comme apôtre, consacré à l'Évangile de Dieu—
 
 ## Romains 1:2
 

@@ -96,7 +96,7 @@ Le serviteur revint rapporter cela à son maître. Le propriétaire de la maison
 
 ## Luc 14:23
 
-Alors le maître dit à son serviteur : ‘Va sur les routes et les chemins de campagne et pousse-les à entrer, afin que ma maison soit pleine.
+Alors le maître dit à son serviteur : ‘Va sur les routes et les chemins de campagne et force-les à entrer, afin que ma maison soit pleine.
 
 ## Luc 14:24
 

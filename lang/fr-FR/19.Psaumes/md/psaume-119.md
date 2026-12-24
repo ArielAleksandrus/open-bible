@@ -899,7 +899,7 @@
 
 ## Psaume 119:164
 
-> Je Te loue tout au long de la journée  
+> Je Te loue sept fois par jour  
 > À cause de Tes justes jugements.
 
 ## Psaume 119:165

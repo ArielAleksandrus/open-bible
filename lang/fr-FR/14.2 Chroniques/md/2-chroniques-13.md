@@ -29,7 +29,7 @@ Abija se tint sur le mont Tsemaraïm, situé dans la région montagneuse d'Éphr
 
 ## 2 Chroniques 13:5
 
-Ne savez-vous pas que le Seigneur Dieu d'Israël a accordé la royauté sur Israël à David et à ses descendants pour toujours par une alliance indissoluble ?
+Ne savez-vous pas que le Seigneur Dieu d'Israël a accordé la royauté sur Israël à David et à ses descendants pour toujours par une alliance de sel ?
 
 ---
 

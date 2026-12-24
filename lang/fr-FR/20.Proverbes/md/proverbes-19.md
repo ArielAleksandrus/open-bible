@@ -106,7 +106,7 @@ Celui qui vole son père et chasse sa mère est un fils honteux et déshonorant.
 
 ## Proverbes 19:27
 
-Si tu cesses d'écouter l'instruction, tu t'éloigneras des paroles de la connaissance.
+Si tu cesses d'écouter l'instruction, mon fils, tu t'éloigneras des paroles de la connaissance.
 
 ## Proverbes 19:28
 

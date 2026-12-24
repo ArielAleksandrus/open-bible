@@ -15,7 +15,7 @@ Salomon s'attacha à elles par amour.
 ## 1 Rois 11:3
 
 Il avait sept cents femmes de naissance royale et trois cents concubines,  
-et ses femmes influencèrent son cœur.
+et ses femmes détournèrent son cœur.
 
 ## 1 Rois 11:4
 
@@ -31,7 +31,7 @@ et Milcom, l'idole des Ammonites.
 
 ## 1 Rois 11:6
 
-Salomon agit d'une manière qui déplut au Seigneur,  
+Salomon fit ce qui est mal aux yeux du Seigneur,  
 et ne suivit pas complètement le Seigneur,  
 comme l'avait fait David son père.
 

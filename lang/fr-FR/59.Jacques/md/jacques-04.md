@@ -57,7 +57,7 @@ Venez maintenant, vous qui dites : « Aujourd'hui ou demain nous irons dans tell
 
 ## Jacques 4:14
 
-Pourtant, vous ne savez pas ce que votre vie sera demain. Vous êtes une vapeur qui apparaît pour un peu de temps et puis disparaît.
+Pourtant, vous ne savez pas ce que votre vie sera demain. Qu'est-ce que votre vie ? Vous êtes une vapeur qui apparaît pour un peu de temps et puis disparaît.
 
 ## Jacques 4:15
 

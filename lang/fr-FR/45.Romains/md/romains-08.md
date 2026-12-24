@@ -50,7 +50,7 @@ Ainsi donc, frères et sœurs, nous avons une obligation, mais elle n'est pas en
 
 ## Romains 8:13
 
-car si vous vivez selon la chair, vous mourrez ; mais si par l'Esprit vous faites mourir les actions de la chair, vous vivrez.
+car si vous vivez selon la chair, vous mourrez ; mais si par l'Esprit vous faites mourir les actions du corps, vous vivrez.
 
 ## Romains 8:14
 
@@ -134,7 +134,7 @@ Qui portera une accusation contre ceux que Dieu a choisis ? C'est Dieu qui justi
 
 ## Romains 8:34
 
-Qui donc condamne ? Personne. Christ Jésus qui est mort—et plus encore, qui est ressuscité à la vie—est à la droite de Dieu et intercède aussi pour nous.
+Qui donc condamne ? Christ Jésus qui est mort—et plus encore, qui est ressuscité à la vie—est à la droite de Dieu et intercède aussi pour nous.
 
 ## Romains 8:35
 

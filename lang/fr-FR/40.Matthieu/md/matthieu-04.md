@@ -14,7 +14,7 @@ Le tentateur s'approcha de lui et dit : « Si tu es le Fils de Dieu, ordonne que
 
 ## Matthieu 4:4
 
-Mais Jésus répondit : « Il est écrit : ‘L'homme ne vivra pas de pain seulement, mais de toute parole qui sort de la bouche du Seigneur.’ »
+Mais Jésus répondit : « Il est écrit : ‘L'homme ne vivra pas de pain seulement, mais de toute parole qui sort de la bouche de Dieu.’ »
 
 ## Matthieu 4:5
 

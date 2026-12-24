@@ -1,7 +1,7 @@
 # Colossiens Chapitre 1
 
 ## Colossiens 1:1
-Paul, messager de Christ Jésus par la volonté de Dieu, avec Timothée notre frère,
+Paul, apôtre de Christ Jésus par la volonté de Dieu, avec Timothée notre frère,
 
 ## Colossiens 1:2
 Aux saints et fidèles frères et sœurs en Christ à Colosses : Grâce et paix à vous de la part de Dieu notre Père.
@@ -40,16 +40,16 @@ rendant grâce au Père, qui vous a qualifiés pour partager l'héritage des sai
 Car il nous a délivrés de la domination des ténèbres et nous a transférés dans le royaume du Fils qu'il aime,
 
 ## Colossiens 1:14
-en qui nous avons la rédemption et le pardon.
+en qui nous avons la rédemption, le pardon des péchés.
 
 ## Colossiens 1:15
-Le Fils reflète le Dieu invisible, le premier-né de toute la création.
+Le Fils est l'image du Dieu invisible, le premier-né de toute la création.
 
 ## Colossiens 1:16
 Car en lui toutes choses ont été créées : choses dans le ciel et sur la terre, visibles et invisibles, trônes ou dominations ou autorités ou pouvoirs ; toutes choses ont été créées par lui et pour lui.
 
 ## Colossiens 1:17
-Il existait avant toutes choses, et par lui toutes choses sont maintenues ensemble.
+Il est avant toutes choses, et par lui toutes choses sont maintenues ensemble.
 
 ## Colossiens 1:18
 Et il est la tête du corps, l'église ; il est le commencement et le premier-né d'entre les morts, afin qu'il ait la suprématie en toutes choses.

@@ -11,7 +11,7 @@
 > Là, j'entrerai en jugement avec elles
 > au sujet de mon peuple et de mon héritage, Israël,
 > qu'elles ont dispersé parmi les nations
-> et dont elles ont partagé le pays.
+> et elles ont partagé mon pays.
 
 ## Joël 3:3
 
@@ -21,7 +21,7 @@
 
 ## Joël 3:4
 
-“Et vous, que me voulez-vous, Tyr, Sidon, et toutes les régions de la Philistie? Voulez-vous me rendre quelque chose? Si vous me rendez, je ferai promptement retomber votre rétribution sur vos têtes.
+“Et vous, que me voulez-vous, Tyr, Sidon, et toutes les régions de la Philistie? Voulez-vous me rendre quelque chose? Si vous me rendez la pareille, je ferai promptement retomber votre rétribution sur vos têtes.
 
 ## Joël 3:5
 

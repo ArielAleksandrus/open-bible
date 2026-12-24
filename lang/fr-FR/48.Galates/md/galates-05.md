@@ -26,7 +26,7 @@ En Christ Jésus, ni la circoncision ni l'incirconcision n'ont de valeur. Ce qui
 
 ## Galates 5:7
 
-Vous progressiez bien. Qui vous a empêchés de suivre la vérité ?
+Vous couriez bien. Qui vous a empêchés de suivre la vérité ?
 
 ## Galates 5:8
 
