@@ -2,7 +2,7 @@
 
 ## Malaki 3:1
 
-"Se, jag skall sända min budbärare framför dig, som skall bereda vägen inför mig. Plötsligt skall Herren som ni söker komma till sitt tempel; förbundets budbärare, i vilken ni har behag, se, han kommer," säger Herren Sebaot.
+"Se, jag skall sända min budbärare, som skall bereda vägen inför mig. Plötsligt skall Herren som ni söker komma till sitt tempel; förbundets budbärare, i vilken ni har behag, se, han kommer," säger Herren Sebaot.
 
 ## Malaki 3:2
 
@@ -18,7 +18,7 @@ Då skall Judas och Jerusalems offer vara Herrens behag, såsom i forna dagar oc
 
 ## Malaki 3:5
 
-"Och jag skall komma nära er för dom; och jag skall vara ett snabbt vittne mot trollkarlarna, mot äktenskapsbrytarna, mot lögnarna, och mot dem som förtrycker sin tjänare hans lön, änkan och den faderlöse, och som förnekar främlingen rättvisa, och vägrar att frukta mig," säger Herren Sebaot.
+"Och jag skall komma nära er för dom; och jag skall vara ett snabbt vittne mot trollkarlarna, mot äktenskapsbrytarna, mot lögnarna, och mot dem som förtrycker daglönaren när det gäller hans lön, änkan och den faderlöse, och som förnekar främlingen rättvisa, och vägrar att frukta mig," säger Herren Sebaot.
 
 ## Malaki 3:6
 

@@ -31,7 +31,7 @@ Vid den tiden tog vi landet från de två kungarna av amoréerna som var bortom 
 Vi tog alla städer på platån, hela Gilead och hela Bashan ända till Salka och Edrei, städer i Ogs rike i Bashan.
 
 ## Femte Mosebok 3:11
-(Og, kungen av Bashan, var den sista av refaéerna. Hans säng var gjord av järn och var mer än nio alnar lång och fyra alnar bred. Den finns fortfarande i Rabba hos ammoniterna.)
+(Og, kungen av Bashan, var den sista av refaéerna. Hans säng var gjord av järn och var nio alnar lång och fyra alnar bred. Den finns fortfarande i Rabba hos ammoniterna.)
 
 ## Femte Mosebok 3:12
 Av det land vi tog över vid den tiden gav jag rubeniterna och gaditerna området norr om Aroer vid Arnons dal, inklusive halva bergslandet Gilead, tillsammans med dess städer.

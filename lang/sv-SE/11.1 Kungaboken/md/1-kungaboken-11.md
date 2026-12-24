@@ -15,7 +15,7 @@ Salomo höll fast vid dessa i kärlek.
 ## 1 Kungaboken 11:3
 
 Han hade sju hundra hustrur av kunglig börd och tre hundra bihustrur,  
-och hans hustrur påverkade hans hjärta.
+och hans hustrur vände bort hans hjärta.
 
 ## 1 Kungaboken 11:4
 
@@ -31,7 +31,7 @@ och Milkom, ammoniternas avgud.
 
 ## 1 Kungaboken 11:6
 
-Salomo handlade på ett sätt som misshagade Herren,  
+Salomo gjorde det som var ont i Herrens ögon,  
 och följde inte Herren helt,  
 som hans fader David hade gjort.
 

@@ -70,7 +70,7 @@ Han tog stadens äldste och disciplinerade männen i Suckot med öknens törnen 
 
 ## Domarboken 8:17
 
-Han rev också ner tornet i Penuel och behandlade männen i staden.
+Han rev också ner tornet i Penuel och dödade männen i staden.
 
 ## Domarboken 8:18
 

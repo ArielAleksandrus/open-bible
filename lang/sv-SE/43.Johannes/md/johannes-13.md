@@ -70,7 +70,7 @@ Sannerligen, sannerligen säger jag er, ingen tjänare är större än sin herre
 
 ## Johannes 13:17
 
-Om ni vet detta, kommer ni att bli välsignade när ni gör det.
+Om ni vet detta, kommer ni att bli välsignade om ni gör det.
 
 ---
 

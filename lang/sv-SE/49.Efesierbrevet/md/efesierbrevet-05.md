@@ -66,7 +66,7 @@ Var därför mycket noga med hur ni lever—agera klokt,
 
 ## Efesierbrevet 5:16
 
-och ta vara på varje tillfälle, eftersom tiderna är utmanande.
+och ta vara på varje tillfälle, eftersom tiderna är onda.
 
 ## Efesierbrevet 5:17
 
@@ -94,7 +94,7 @@ Hustrur, underordna er era egna män, som till Herren.
 
 ## Efesierbrevet 5:23
 
-För mannen är hustruns ledare, liksom Kristus är kyrkans ledare, hans kropp, av vilken Han är Frälsaren.
+För mannen är hustruns huvud, liksom Kristus är kyrkans huvud, hans kropp, av vilken Han är Frälsaren.
 
 ## Efesierbrevet 5:24
 

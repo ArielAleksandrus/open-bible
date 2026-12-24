@@ -2,7 +2,7 @@
 
 ## Romarbrevet 1:1
 
-Paulus, en hängiven efterföljare av Kristus Jesus, utsedd till apostel, avsedd för Guds evangelium—
+Paulus, Kristi Jesu tjänare, utsedd till apostel, avsedd för Guds evangelium—
 
 ## Romarbrevet 1:2
 

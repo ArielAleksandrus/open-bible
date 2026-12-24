@@ -43,7 +43,7 @@ Han tog en medlem av kungafamiljen och gjorde ett förbund med honom, satte hono
 så att riket skulle ödmjukas, inte upphöja sig, utan upprätthålla förbundet för att överleva.
 
 ## Hesekiel 17:15
-Men han gjorde uppror mot honom genom att skicka sina sändebud till Egypten efter hästar och en stor armé. Ska han lyckas? Kan han bryta förbundet och undkomma?
+Men han gjorde uppror mot honom genom att skicka sina sändebud till Egypten efter hästar och en stor armé. Ska han lyckas? Ska den som gör sådant undkomma? Kan han bryta förbundet och undkomma?
 
 ## Hesekiel 17:16
 Så sant jag lever, säger Herren Gud, han ska dö i Babylon, i landet hos den kung som satte honom på tronen, vars ed han föraktade och vars förbund han bröt.

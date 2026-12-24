@@ -96,7 +96,7 @@ Tjänaren återvände och rapporterade detta till sin herre. Husets ägare blev 
 
 ## Lukas 14:23
 
-Då instruerade mästaren sin tjänare, 'Gå ut till vägarna och landsvägarna och uppmana dem att komma in, så att mitt hus blir fullt.
+Då instruerade mästaren sin tjänare, 'Gå ut till vägarna och landsvägarna och nödga dem att komma in, så att mitt hus blir fullt.
 
 ## Lukas 14:24
 

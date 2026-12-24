@@ -223,4 +223,4 @@ Så Absalom hade flytt och gått till Gesur, och han var där i tre år.
 ## 2 Samuelsboken 13:39
 
 Och kung Davids hjärta längtade efter att gå ut till Absalom;  
-och han var i ångest över sin son Amnons död.
+för han hade blivit tröstad över sin son Amnons död.

@@ -79,7 +79,7 @@ Och med vilka var Gud missnöjd under fyrtio år? Var det inte med dem som synda
 
 ## Hebreerbrevet 3:18
 
-Och till vilka förklarade han att de inte skulle komma in i hans vila, om inte till dem som var olydiga?
+Och till vilka svor han att de inte skulle komma in i hans vila, om inte till dem som var olydiga?
 
 ## Hebreerbrevet 3:19
 

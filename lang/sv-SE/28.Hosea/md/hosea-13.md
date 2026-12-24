@@ -75,14 +75,14 @@
 
 ## Hosea 13:13
 
-> Han är som en son som saknar visdom,  
+> Födslovåndor kommer över honom, men han är en son som saknar visdom,  
 > För han dröjer när det är dags att födas.
 
 ## Hosea 13:14
 
 > Ska jag rädda dem från Sheols makt?  
 > Ska jag återlösa dem från döden?  
-> Död, var är dina törnen?  
+> Död, var är dina plågor?  
 > Sheol, var är din gadd?  
 > Medlidande ska döljas från Min åsyn.
 

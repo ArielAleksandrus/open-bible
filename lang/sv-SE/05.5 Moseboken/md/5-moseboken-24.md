@@ -25,7 +25,7 @@ Om någon ertappas med att kidnappa en medisraelit och behandla dem som handelsv
 Var mycket noga i fall av orena hudsjukdomar att göra exakt som de levitiska prästerna instruerar dig. Följ noggrant vad jag har befallt dem.
 
 ## Femte Moseboken 24:9
-Minns vad som hände med Mirjam av Herren din Gud under er resa ut ur Egypten.
+Minns vad Herren din Gud gjorde med Mirjam under er resa ut ur Egypten.
 
 ## Femte Moseboken 24:10
 När du lånar ut något till din granne, gå inte in i deras hus för att hämta panten.

@@ -28,7 +28,7 @@ Men om hennes man annullerar dem den dag han hör om dem, ska det hon lovat inte
 Varje löfte som en änka eller frånskild kvinna avger är bindande för henne.
 
 ## Fjärde Moseboken 30:10
-Om en kvinna som bor med sin man avger ett löfte eller löfte,
+Om en kvinna som bor med sin man avger ett löfte eller en förpliktelse,
 
 ## Fjärde Moseboken 30:11
 och hennes man hör det och förblir tyst, då ska alla hennes löften vara giltiga.
@@ -37,10 +37,10 @@ och hennes man hör det och förblir tyst, då ska alla hennes löften vara gilt
 Men om hennes man upphäver dem när han hör dem, då är de inte bindande. Herren ska frikalla henne.
 
 ## Fjärde Moseboken 30:13
-Hennes man kan bekräfta eller annullera varje löfte eller ed hon avger.
+Hennes man kan bekräfta eller annullera varje löfte eller ed hon avger om att försaka något.
 
 ## Fjärde Moseboken 30:14
-Om han förblir tyst dag efter dag, bekräftar han alla hennes löften och löften.
+Om han förblir tyst dag efter dag, bekräftar han alla hennes löften och förpliktelser. Han har bekräftat dem, eftersom han inte sade något till henne den dag han hörde om dem.
 
 ## Fjärde Moseboken 30:15
 Men om han annullerar dem senare, bär han ansvaret för hennes skuld.

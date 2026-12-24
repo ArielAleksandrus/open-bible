@@ -30,8 +30,8 @@ Säg till Tyrus, som sitter vid havets port, handelsman för folken till många 
 
 > Av ekar från Bashan
 > gjorde de dina åror;
-> ditt däck var inlagt med elfenben från buxbom
-> från Cyperns kuster.
+> ditt däck, av buxbom från Cyperns kuster,
+> var inlagt med elfenben.
 
 ## Hesekiel 27:7
 

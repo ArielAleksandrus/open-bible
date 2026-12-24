@@ -37,7 +37,7 @@ I ett ögonblick av vrede vände jag mig bort från dig, men med bestående godh
 Jag ska göra dina tinnar av rubiner, dina portar av kristall, och alla dina murar av dyrbara stenar.
 
 ## Jesaja 54:13
-Alla dina barn ska bli vägledda av Herren, och deras frid ska vara stor.
+Alla dina barn ska bli undervisade av Herren, och deras frid ska vara stor.
 
 ## Jesaja 54:14
 I rättfärdighet ska du bli grundad; du ska vara långt från förtryck, och du ska inte frukta; skräck ska vara långt borta; den ska inte komma nära dig.

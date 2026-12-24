@@ -15,7 +15,7 @@ som det står skrivet hos profeten Jesaja:
 
 > En röst ropar i öknen:
 > ‘Bered väg för Herren;
-> gör hans stigar raka i ödemarken’”
+> gör hans stigar raka’”
 
 ## Markus 1:4
 

@@ -138,7 +138,7 @@ så har de nu blivit olydiga för att de också nu kan få barmhärtighet som et
 
 ## Romarbrevet 11:32
 
-För Gud har tillåtit alla att vara olydiga så att han kan visa barmhärtighet mot dem alla.
+För Gud har inneslutit alla i olydnad så att han kan visa barmhärtighet mot dem alla.
 
 ## Romarbrevet 11:33
 

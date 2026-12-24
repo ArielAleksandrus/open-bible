@@ -7,7 +7,7 @@ Paulus, Guds tjänare och Jesu Kristi apostel, för Guds utvaldas tro och kunska
 i hoppet om evigt liv, som Gud, som inte ljuger, lovade för länge sedan,
 
 ## Titus 1:3
-och nu, vid den bestämda tiden, har uppenbarat genom förkunnelsen som anförtrotts mig genom befallningen från Gud vår Frälsare,
+och nu, vid den bestämda tiden, har uppenbarat sitt ord genom förkunnelsen som anförtrotts mig genom befallningen från Gud vår Frälsare,
 
 ## Titus 1:4
 Till Titus, min sanna son i vår gemensamma tro: Nåd och frid från Gud Fadern och Kristus Jesus vår Frälsare.

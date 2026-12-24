@@ -84,7 +84,7 @@ Men några av dem, män från Cypern och Kyrene, gick till Antiochia och börjad
 
 ## Apostlagärningarna 11:21
 
-Herrens vägledning var med dem, och ett stort antal människor trodde och vände sig till Herren.
+Herrens hand var med dem, och ett stort antal människor trodde och vände sig till Herren.
 
 ## Apostlagärningarna 11:22
 

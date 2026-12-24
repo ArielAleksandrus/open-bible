@@ -6,7 +6,7 @@ Ett budskap från Herren kom till mig:
 
 ## Hesekiel 16:2
 
-"Människa, informera Jerusalem om hennes avskyvärda handlingar.
+"Människobarn, informera Jerusalem om hennes avskyvärda handlingar.
 
 ## Hesekiel 16:3
 

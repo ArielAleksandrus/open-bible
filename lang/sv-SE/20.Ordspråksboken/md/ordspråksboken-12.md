@@ -61,7 +61,7 @@ Sanningsenligt tal är bestående, men bedrägliga ord är kortlivade.
 De som hyser bedrägeri i sina hjärtan smider onda planer, men de som främjar fred upplever glädje.
 
 ## Ordspråksboken 12:21
-De rättfärdiga drabbas inte av bestående skada, men de ogudaktiga är fyllda av bekymmer.
+De rättfärdiga drabbas inte av någon skada, men de ogudaktiga är fyllda av bekymmer.
 
 ## Ordspråksboken 12:22
 Herren avskyr lögnaktiga läppar, men han gläds åt dem som är pålitliga.

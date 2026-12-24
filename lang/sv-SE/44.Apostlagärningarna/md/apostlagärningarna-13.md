@@ -151,7 +151,7 @@ Gud uppväckte honom från de döda, så att han aldrig skulle bli föremål fö
 
 Så står det också på annat ställe:
 
-> 'Du ska inte låta din Helige någonsin förgås.'
+> 'Du ska inte låta din Helige se förgängelse.'
 
 ## Apostlagärningarna 13:36
 

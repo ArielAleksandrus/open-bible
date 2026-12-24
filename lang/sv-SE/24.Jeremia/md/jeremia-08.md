@@ -80,7 +80,7 @@ Lyssna till mitt folks rop från ett avlägset land: "Är Herren inte i Sion? Ä
 
 ## Jeremia 8:20
 
-"Skördetiden har gått, sommaren är inte över, och ändå har vi inte blivit räddade."
+"Skördetiden har gått, sommaren är över, och ändå har vi inte blivit räddade."
 
 ## Jeremia 8:21
 

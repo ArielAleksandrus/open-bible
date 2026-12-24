@@ -50,7 +50,7 @@ Därför profetera och säg till dem: 'Så säger den Suveräne Herren: Mitt fol
 
 ## Hesekiel 37:13
 
-Då ska ni inse att jag är Herren, när jag öppnar era gravar och för er upp från dem.
+Då ska ni, mitt folk, inse att jag är Herren, när jag öppnar era gravar och för er upp från dem.
 
 ## Hesekiel 37:14
 

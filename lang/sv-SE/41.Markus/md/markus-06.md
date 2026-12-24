@@ -170,7 +170,7 @@ Sedan befallde han dem att låta alla människor sätta sig ner i grupper på de
 
 ## Markus 6:40
 
-Så de satte sig ner i organiserade grupper.
+Så de satte sig ner i grupper om hundra och om femtio.
 
 ## Markus 6:41
 

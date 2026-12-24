@@ -18,7 +18,7 @@ När Kristus, som är ert liv, träder fram, då ska också ni träda fram med h
 
 ## Kolosserbrevet 3:5
 
-Därför, betrakta delarna av er jordiska natur som döda för sexuell omoral, orenhet, passion, onda begär och girighet, vilket är avgudadyrkan.
+Döda därför delarna av er jordiska natur: sexuell omoral, orenhet, passion, onda begär och girighet, vilket är avgudadyrkan.
 
 ## Kolosserbrevet 3:6
 
@@ -78,7 +78,7 @@ Män, älska era hustrur och var inte hårda mot dem.
 
 ## Kolosserbrevet 3:20
 
-Barn, lyssna på era föräldrar i allt, för detta behagar Herren.
+Barn, lyd era föräldrar i allt, för detta behagar Herren.
 
 ## Kolosserbrevet 3:21
 

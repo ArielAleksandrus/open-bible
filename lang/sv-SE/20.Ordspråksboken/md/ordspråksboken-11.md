@@ -91,4 +91,4 @@ Den som bringar problem över sin familj kommer att ärva endast vind, och dåre
 De rättfärdigas frukt är ett livets träd, och de visa räddar liv.
 
 ## Ordspråksboken 11:31
-Om de rättfärdiga belönas på jorden, hur mycket mer de ogudaktiga och syndaren!
+Om de rättfärdiga får vad de förtjänar på jorden, hur mycket mer de ogudaktiga och syndaren!

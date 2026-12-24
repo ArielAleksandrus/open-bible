@@ -56,8 +56,8 @@ Detta är vad Herren Gud säger angående Edom—
 ## Obadja 1:8
 
 > På den dagen," förklarar Herren,  
-> "ska jag avlägsna visa män från Edom,  
-> Och förståelse från Esaus berg.
+> "ska jag inte avlägsna visa män från Edom,  
+> Och förståelse från Esaus berg?
 
 ## Obadja 1:9
 

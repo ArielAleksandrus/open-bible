@@ -46,7 +46,7 @@ Den som har öron, låt dem höra vad Anden säger till församlingarna.
 Jag känner till dina gärningar, att du varken är kall eller varm. Jag önskar att du vore antingen kall eller varm!
 
 ## Uppenbarelseboken 3:16
-Eftersom du är ljum—varken varm eller kall—är jag på väg att förkasta dig.
+Eftersom du är ljum—varken varm eller kall—är jag på väg att spy ut dig ur min mun.
 
 ## Uppenbarelseboken 3:17
 Du säger, 'Jag är rik; jag har förvärvat rikedom och behöver ingenting.' Men du inser inte att du är eländig, ömkansvärd, fattig, blind och naken.

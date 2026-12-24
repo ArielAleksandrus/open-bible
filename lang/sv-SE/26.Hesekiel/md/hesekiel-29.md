@@ -94,4 +94,4 @@ Jag har gett honom Egypten som en belöning för hans ansträngningar eftersom h
 
 ## Hesekiel 29:21
 
-"På den dagen ska jag låta styrka uppstå för Israels hus, och jag ska göra det möjligt för dig att tala bland dem. Då ska de veta att jag är Herren."
+"På den dagen ska jag låta ett horn växa fram för Israels hus, och jag ska öppna din mun bland dem. Då ska de veta att jag är Herren."

@@ -162,4 +162,4 @@ Då ska ni komma ihåg att lyda alla Mina bud och vara hängivna er Gud.
 
 ## Fjärde Mosebok 15:41
 
-Jag är Herren er Gud, som befriade er från Egypten för att vara er Gud."
+Jag är Herren er Gud, som befriade er från Egypten för att vara er Gud. Jag är Herren er Gud."

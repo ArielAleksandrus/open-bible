@@ -110,7 +110,7 @@ Sannerligen, sannerligen säger jag er, om inte ett vetekorn faller i jorden och
 
 ## Johannes 12:25
 
-Den som älskar sitt liv kommer att förlora det, medan den som inte bryr sig om sitt liv i denna värld kommer att bevara det till evigt liv.
+Den som älskar sitt liv kommer att förlora det, medan den som hatar sitt liv i denna värld kommer att bevara det till evigt liv.
 
 ## Johannes 12:26
 

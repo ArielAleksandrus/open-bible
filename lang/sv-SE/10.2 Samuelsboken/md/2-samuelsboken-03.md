@@ -214,7 +214,7 @@ Och kungen sjöng en sorgesång för Avner och sade,
 
 ## 2 Samuelsboken 3:35
 
-Då kom alla människor för att ge mat till David i hans nöd,  
+Då kom alla människor för att ge mat till David i hans nöd medan det ännu var dag,  
 men David svor och sade,  
 "Må Gud göra så mot mig, och mer därtill,  
 om jag smakar bröd eller något annat innan solen går ner."

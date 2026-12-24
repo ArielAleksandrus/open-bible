@@ -13,7 +13,7 @@ Han svarade: "När ni ber, säg:
 
 ## Lukas 11:3
 
-> Ge oss idag vårt dagliga bröd.
+> Ge oss varje dag vårt dagliga bröd.
 
 ## Lukas 11:4
 
@@ -58,7 +58,7 @@ Eller om han ber om ett ägg, kommer att erbjuda honom en skorpion?
 
 ## Lukas 11:13
 
-Om ni då, fastän ni är bristfälliga, vet hur ni ska ge goda gåvor till era barn, hur mycket mer ska inte er himmelske Fader ge den helige Ande till dem som ber Honom!"
+Om ni då, fastän ni är onda, vet hur ni ska ge goda gåvor till era barn, hur mycket mer ska inte er himmelske Fader ge den helige Ande till dem som ber Honom!"
 
 ---
 
@@ -88,7 +88,7 @@ Om jag driver ut demoner genom Beelzebul, genom vem driver då era anhängare ut
 
 ## Lukas 11:20
 
-Men om jag driver ut demoner genom Guds kraft, då har Guds rike kommit över er.
+Men om jag driver ut demoner genom Guds finger, då har Guds rike kommit över er.
 
 ## Lukas 11:21
 

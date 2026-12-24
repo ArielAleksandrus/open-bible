@@ -50,7 +50,7 @@ Därför, bröder och systrar, har vi en skyldighet, men den är inte till kött
 
 ## Romarbrevet 8:13
 
-för om ni lever efter köttet, kommer ni att möta döden; men om ni genom Anden dödar köttets gärningar, kommer ni att ha liv.
+för om ni lever efter köttet, kommer ni att möta döden; men om ni genom Anden dödar kroppens gärningar, kommer ni att ha liv.
 
 ## Romarbrevet 8:14
 
@@ -134,7 +134,7 @@ Vem kommer att anklaga dem som Gud har utvalt? Det är Gud som rättfärdiggör.
 
 ## Romarbrevet 8:34
 
-Vem är då den som fördömer? Ingen. Kristus Jesus som dog—och mer än så, som uppstod till liv—är på Guds högra sida och går också i förbön för oss.
+Vem är då den som fördömer? Kristus Jesus som dog—och mer än så, som uppstod till liv—är på Guds högra sida och går också i förbön för oss.
 
 ## Romarbrevet 8:35
 

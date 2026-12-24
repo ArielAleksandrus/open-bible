@@ -146,7 +146,7 @@ och dödade kungen i hans eget hus.
 
 ## 2 Kungaboken 21:24
 
-Då tog folket i landet hand om dem som hade konspirerat mot kung Amon,  
+Då dödade folket i landet alla dem som hade konspirerat mot kung Amon,  
 och de gjorde hans son Josia till kung i hans ställe.
 
 ---

@@ -76,7 +76,7 @@ Vi har hört rapporter om dem, och våra händer är svaga. Ångest har gripit o
 Undvik att gå ut på fälten eller gå på vägarna, för fienden har ett svärd, och det finns skräck på alla sidor.
 
 ## Jeremia 6:26
-Klä er i säckväv och täck er med aska; klaga med djup sorg som för en endason, för plötsligt kommer fördärvaren över oss.
+O mitt folks dotter, klä dig i säckväv och täck dig med aska; klaga med djup sorg som för en endason, för plötsligt kommer fördärvaren över oss.
 
 ## Jeremia 6:27
 'Jag har gjort dig till en prövare av metaller och mitt folk till malmen, för att du ska kunna observera och granska deras vägar.

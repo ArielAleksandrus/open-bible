@@ -57,5 +57,5 @@ Församlingen i Babylon, utvald tillsammans med er, sänder er hälsningar, lika
 
 ## 1 Petrus 5:14
 
-Utbyt varma hälsningar med varandra med en kärleksfull gest.  
+Utbyt varma hälsningar med varandra med en kärlekens kyss.  
 Må frid vara med er alla som är i Kristus.

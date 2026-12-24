@@ -82,7 +82,7 @@ Detta är domen: Ljuset har kommit in i världen, men människorna älskade mör
 
 ## Johannes 3:20
 
-De som gör det onda undviker ljuset, av rädsla för att deras gärningar ska avslöjas.
+De som gör det onda hatar ljuset och undviker det, av rädsla för att deras gärningar ska avslöjas.
 
 ## Johannes 3:21
 

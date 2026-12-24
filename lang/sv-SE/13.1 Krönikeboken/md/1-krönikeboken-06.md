@@ -115,7 +115,7 @@ Meraris söner var:
 
 Av Gershom:
 
-> Libni som blev far till, Jahat som blev far till, Simma
+> Libni som blev far till, Jahat som blev far till, Simma som blev far till,
 
 ## 1 Krönikeboken 6:21
 
@@ -127,11 +127,11 @@ Av Gershom:
 
 Kehats släktlinje bestod av:
 
-> Amminadab som blev far till, Korah som blev far till, Assir,
+> Amminadab som blev far till, Korah som blev far till, Assir som blev far till,
 
 ## 1 Krönikeboken 6:23
 
-> Elkana som blev far till, Ebjasaf som blev far till, Assir,
+> Elkana som blev far till, Ebjasaf som blev far till, Assir som blev far till,
 
 ## 1 Krönikeboken 6:24
 
@@ -231,11 +231,11 @@ Hemans släkting Asaf stod vid hans högra sida,
 
 ## 1 Krönikeboken 6:40
 
-> vars far var Mikael, som var far till Baaseja, vars far var Malkia,
+> vars far var Mikael, vars far var Baaseja, vars far var Malkia,
 
 ## 1 Krönikeboken 6:41
 
-> vars far var Etni, som var far till Sera, vars far var Adaja,
+> vars far var Etni, vars far var Sera, vars far var Adaja,
 
 ## 1 Krönikeboken 6:42
 
@@ -243,7 +243,7 @@ Hemans släkting Asaf stod vid hans högra sida,
 
 ## 1 Krönikeboken 6:43
 
-> vars far var Jahat, som var far till Gershom, vars far var Levi.
+> vars far var Jahat, vars far var Gershom, vars far var Levi.
 
 ---
 
@@ -251,19 +251,19 @@ Hemans släkting Asaf stod vid hans högra sida,
 
 På vänster sida var deras släktingar,
 
-> Meraris söner: Etan vars far var Kishi, som var far till Abdi, vars far var Malluk,
+> Meraris söner: Etan vars far var Kishi, vars far var Abdi, vars far var Malluk,
 
 ## 1 Krönikeboken 6:45
 
-> vars far var Hashabja, som var far till Amasja, vars far var Hilkia,
+> vars far var Hashabja, vars far var Amasja, vars far var Hilkia,
 
 ## 1 Krönikeboken 6:46
 
-> vars far var Amzi, som var far till Bani, vars far var Shemer,
+> vars far var Amzi, vars far var Bani, vars far var Shemer,
 
 ## 1 Krönikeboken 6:47
 
-> vars far var Mahli, som var far till Musi, vars far var Merari, vars far var Levi.
+> vars far var Mahli, vars far var Musi, vars far var Merari, vars far var Levi.
 
 ---
 

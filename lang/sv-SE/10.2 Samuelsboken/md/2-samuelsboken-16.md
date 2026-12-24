@@ -72,7 +72,7 @@ vem ska då säga, ’Varför har du gjort så?’”
 
 Då sa David till Abisai och till alla sina tjänare,  
 ”Se, min egen son, som kom från min kropp, söker mitt liv;  
-hur mycket mer nu denna benjaminite?  
+hur mycket mer nu denna benjaminit?  
 Lämna honom ifred och låt honom förbanna, för Herren har sagt till honom.
 
 ## 2 Samuelsboken 16:12

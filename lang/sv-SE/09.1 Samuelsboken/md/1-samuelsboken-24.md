@@ -80,7 +80,7 @@ Som det gamla ordspråket säger,
 ## 1 Samuelsboken 24:14
 
 Efter vem har Israels kung gått ut?  
-Vem förföljer du? En simpel hund, en enda loppa?
+Vem förföljer du? En död hund, en enda loppa?
 
 ## 1 Samuelsboken 24:15
 

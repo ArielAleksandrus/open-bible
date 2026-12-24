@@ -1,7 +1,7 @@
 # Kolosserbrevet Kapitel 1
 
 ## Kolosserbrevet 1:1
-Paulus, en sändebud av Kristus Jesus genom Guds vilja, tillsammans med vår broder Timoteus,
+Paulus, Kristi Jesu apostel genom Guds vilja, tillsammans med vår broder Timoteus,
 
 ## Kolosserbrevet 1:2
 Till de heliga och trogna bröderna och systrarna i Kristus i Kolossai: Nåd och frid till er från Gud vår Fader.
@@ -40,10 +40,10 @@ tacka Fadern, som har kvalificerat er att dela i de heligas arv i ljusets rike.
 För han har räddat oss från mörkrets välde och överfört oss till den älskade Sonens rike,
 
 ## Kolosserbrevet 1:14
-i vilken vi har återlösning och förlåtelse.
+i vilken vi har återlösning, syndernas förlåtelse.
 
 ## Kolosserbrevet 1:15
-Sonen återspeglar den osynlige Guden, den förstfödde över hela skapelsen.
+Sonen är den osynlige Gudens avbild, den förstfödde över hela skapelsen.
 
 ## Kolosserbrevet 1:16
 För i honom skapades allt: saker i himlen och på jorden, synliga och osynliga, vare sig troner eller herravälden eller härskare eller myndigheter; allt har skapats genom honom och för honom.

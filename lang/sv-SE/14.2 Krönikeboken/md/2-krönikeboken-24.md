@@ -35,7 +35,7 @@ Men leviterna agerade inte snabbt.
 ## 2 Krönikeboken 24:6
 
 Så kungen kallade till sig Jojada, översteprästen, och sade till honom,  
-"Varför har du inte krävt att leviterna ska hämta in från Juda och från Jerusalem den insamling som Moses, Herrens tjänare, föreskrev för vittnesbördets tält?"
+"Varför har du inte krävt att leviterna ska hämta in från Juda och från Jerusalem den insamling som Moses, Herrens tjänare, och Israels församling föreskrev för vittnesbördets tält?"
 
 ---
 

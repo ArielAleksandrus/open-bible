@@ -70,7 +70,7 @@ Då utsåg Herren domare som räddade dem från dem som plundrade dem.
 
 ## Domarboken 2:17
 
-Men de lyssnade inte på sina domare, utan prostituerade sig med andra gudar och tillbad dem. De vände snabbt bort från den väg deras förfäder hade vandrat, som hade lytt Herrens bud.
+Men de lyssnade inte på sina domare, utan prostituerade sig med andra gudar och tillbad dem. De vände snabbt bort från den väg deras förfäder hade vandrat, som hade lytt Herrens bud; de gjorde inte som deras förfäder hade gjort.
 
 ## Domarboken 2:18
 

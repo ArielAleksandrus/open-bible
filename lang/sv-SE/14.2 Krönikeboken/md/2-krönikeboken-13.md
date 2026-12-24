@@ -29,7 +29,7 @@ Abia tog ställning på berget Semaraim, beläget i Efraims bergsbygd, och förk
 
 ## 2 Krönikeboken 13:5
 
-Är ni inte medvetna om att Herren, Israels Gud, gav kungadömet över Israel till David och hans ättlingar för evigt genom ett bindande förbund?
+Är ni inte medvetna om att Herren, Israels Gud, gav kungadömet över Israel till David och hans ättlingar för evigt genom ett saltförbund?
 
 ---
 

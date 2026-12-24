@@ -58,7 +58,7 @@ Saliga är de som tvättar sina kläder, så att de får rätt till livets träd
 
 ## Uppenbarelseboken 22:15
 
-Utanför är de som ägnar sig åt trolldom, omoral, mord, avgudadyrkan, och alla som älskar och utövar lögn.
+Utanför är hundarna och de som ägnar sig åt trolldom, omoral, mord, avgudadyrkan, och alla som älskar och utövar lögn.
 
 ## Uppenbarelseboken 22:16
 

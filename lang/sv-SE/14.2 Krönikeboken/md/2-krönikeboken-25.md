@@ -112,7 +112,7 @@ Då brann Herrens vrede mot Amazja, och Han sände honom en profet som sade till
 ## 2 Krönikeboken 25:16
 
 Medan han talade till honom, sade kungen:  
-”Vem har utsett dig till kunglig rådgivare? Sluta tala! Annars blir du nedslagen!”  
+”Vem har utsett dig till kunglig rådgivare? Sluta tala! Varför skulle du bli nedslagen?”  
 Då slutade profeten och sade:  
 ”Jag vet att Gud har planerat att förgöra dig, eftersom du har gjort detta och inte lyssnat på mitt råd.”
 

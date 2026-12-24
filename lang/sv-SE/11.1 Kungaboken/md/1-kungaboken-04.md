@@ -66,7 +66,7 @@ också regionen Argob, som är i Basan—sextio stora städer med murar och bron
 
 ## 1 Kungaboken 4:14
 
-Ahinadab, var Iddos son, i Mahanajim;
+Ahinadab, Iddos son, i Mahanajim;
 
 ## 1 Kungaboken 4:15
 
@@ -78,11 +78,11 @@ Baana, Hushajs son - ansvarig för Aser och Bealot;
 
 ## 1 Kungaboken 4:17
 
-Joshafat, var Paruas son, i Isaskar;
+Joshafat, Paruas son, i Isaskar;
 
 ## 1 Kungaboken 4:18
 
-Shimei, var Elas son, i Benjamin;
+Shimei, Elas son, i Benjamin;
 
 ## 1 Kungaboken 4:19
 

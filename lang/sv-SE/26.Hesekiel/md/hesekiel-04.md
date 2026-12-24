@@ -34,7 +34,7 @@ Den mat du äter ska vägas, tjugo shekel per dag; du ska äta den vid bestämda
 Det vatten du dricker ska vara en sjättedel av en hin efter mått; du ska dricka det vid bestämda tider.
 
 ## Hesekiel 4:12
-Du ska äta det som en kornkaka, bakad i deras åsyn över ett ovanligt bränsle.”
+Du ska äta det som en kornkaka, bakad i deras åsyn över torkad människogödsel.”
 
 ## Hesekiel 4:13
 Herren sade, ”På detta sätt ska Israels söner äta sitt bröd orent bland de nationer där jag ska skingra dem.”

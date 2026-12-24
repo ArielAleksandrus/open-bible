@@ -64,7 +64,7 @@ Benjaminiterna återvände vid den tiden, och de gav dem kvinnorna från Jabesh-
 
 ## Domarboken 21:15
 
-Folket sörjde för Benjamin, eftersom Herren hade tillåtit ett tomrum att uppstå bland Israels stammar.
+Folket sörjde för Benjamin, eftersom Herren hade gjort ett tomrum bland Israels stammar.
 
 ## Domarboken 21:16
 

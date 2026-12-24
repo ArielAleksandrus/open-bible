@@ -54,9 +54,7 @@ Alla dessa var under deras fars ledning
 ## 1 Krönikeboken 25:7
 
 Deras antal som var tränade i att sjunga till Herren,  
-med sina släktingar, alla som var skickliga, var
-
-> 288.
+med sina släktingar, alla som var skickliga, var 288.
 
 ---
 

@@ -2,7 +2,7 @@
 
 ## 1 Timoteus 4:1
 
-Men Anden säger tydligt att i senare tider ska några avfalla från tron och hålla sig till vilseledande andar och onda läror,
+Men Anden säger tydligt att i senare tider ska några avfalla från tron och hålla sig till vilseledande andar och demoners läror,
 
 ## 1 Timoteus 4:2
 
@@ -34,7 +34,7 @@ för fysisk träning har ett visst värde, men gudsfruktan är värdefull i alla
 
 ## 1 Timoteus 4:9
 
-Detta är ett uttalande värt full acceptans.
+Detta är ett pålitligt uttalande, värt full acceptans.
 
 ## 1 Timoteus 4:10
 

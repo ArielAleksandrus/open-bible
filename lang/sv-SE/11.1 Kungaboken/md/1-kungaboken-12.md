@@ -137,7 +137,7 @@ för att strida mot Israels hus för att återställa riket till Rehabeam, Salom
 
 ## 1 Kungaboken 12:22
 
-Men Herrens budskap kom till Shemaja, Guds man, och sade,
+Men Guds budskap kom till Shemaja, Guds man, och sade,
 
 ## 1 Kungaboken 12:23
 

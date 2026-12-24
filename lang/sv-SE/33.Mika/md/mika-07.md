@@ -38,9 +38,9 @@
 
 ## Mika 7:6
 
-> Att sätta en son mot sin far,  
-> en dotter mot sin mor,  
-> och svärdotter mot sin svärmor;  
+> För en son vanärar sin far,  
+> en dotter reser sig mot sin mor,  
+> och en svärdotter mot sin svärmor;  
 > En persons fiender är hans egna husfolk.
 
 ## Mika 7:7

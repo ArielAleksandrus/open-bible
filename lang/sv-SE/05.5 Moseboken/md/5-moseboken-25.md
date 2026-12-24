@@ -10,7 +10,7 @@ Om den skyldige förtjänar att bli slagen, ska domaren låta honom lägga sig n
 Domaren får inte utdela fler än fyrtio slag, så att din medisraelit inte blir föraktad i dina ögon genom att bli slagen alltför mycket.
 
 ## 5 Moseboken 25:4
-Hindra inte en oxe från att äta medan den arbetar med att tröska säden.
+Bind inte munnen på en oxe medan den arbetar med att tröska säden.
 
 ## 5 Moseboken 25:5
 Om bröder bor tillsammans och en av dem dör utan en son, får änkan inte gifta sig utanför familjen. Hennes avlidne mans bror ska gifta sig med henne och fullgöra svågerns plikt mot henne.
@@ -34,7 +34,7 @@ Hans familj ska i Israel kallas Det Osandalades Hus.
 Om två män slåss och den enes hustru ingriper för att rädda sin man från hans angripare, och hon sträcker ut handen och griper honom i hans könsdelar,
 
 ## 5 Moseboken 25:12
-ska du vidta lämpliga åtgärder. Visa ingen mildhet.
+ska du hugga av hennes hand. Visa ingen mildhet.
 
 ## 5 Moseboken 25:13
 Ha inte olika vikter i din väska—en tung, en lätt.

@@ -112,7 +112,7 @@ Men jag anser inte mitt liv värt något för mig; mitt enda mål är att fullbo
 
 ## Apostlagärningarna 20:26
 
-Därför förklarar jag för er idag att jag är fri från ansvaret för någon av er.
+Därför förklarar jag för er idag att jag är oskyldig till allas blod.
 
 ## Apostlagärningarna 20:27
 

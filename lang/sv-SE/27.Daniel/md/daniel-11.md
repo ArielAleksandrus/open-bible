@@ -78,7 +78,7 @@ Efter detta ska han vända tillbaka mot fästningarna i sitt eget land men ska s
 
 ## Daniel 11:20
 
-Hans efterträdare ska skicka ut en tjänsteman för att samla in skatter för att upprätthålla den kungliga prakten. Men inom några år ska han förstöras, dock inte i vrede eller i strid.
+Hans efterträdare ska skicka ut en tjänsteman för att samla in skatter för att upprätthålla den kungliga prakten. Men inom några dagar ska han förstöras, dock inte i vrede eller i strid.
 
 ## Daniel 11:21
 
@@ -118,7 +118,7 @@ Vid den bestämda tiden ska han invadera Södern igen, men denna gång ska utfal
 
 ## Daniel 11:30
 
-Skepp från de västra regionerna ska motsätta sig honom, och han ska tappa modet. Sedan ska han vända tillbaka och utgjuta sin vrede mot det heliga förbundet. Han ska återvända och visa välvilja mot dem som överger det heliga förbundet.
+Skepp från Kittim ska motsätta sig honom, och han ska tappa modet. Sedan ska han vända tillbaka och utgjuta sin vrede mot det heliga förbundet. Han ska återvända och visa välvilja mot dem som överger det heliga förbundet.
 
 ## Daniel 11:31
 
@@ -174,7 +174,7 @@ Han ska få kontroll över skatterna av guld och silver och alla Egyptens rikedo
 
 ## Daniel 11:44
 
-Men rapporter från öster och norr ska oroa honom, istället ska han ge sig ut i raseri: för att förstöra och förinta många.
+Men rapporter från öster och norr ska oroa honom, och han ska ge sig ut i raseri för att förstöra och förinta många.
 
 ## Daniel 11:45
 

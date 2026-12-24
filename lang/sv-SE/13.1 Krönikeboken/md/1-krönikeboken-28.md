@@ -160,7 +160,7 @@ och designen av allt han hade föreställt sig,
 ## 1 Krönikeboken 28:19
 
 > "Alla dessa detaljer," sade David,  
-> "lät Herren mig förstå genom sin vägledning,  
+> "lät Herren mig förstå i skrift genom sin hand,  
 > alla detaljer i denna design."
 
 ---

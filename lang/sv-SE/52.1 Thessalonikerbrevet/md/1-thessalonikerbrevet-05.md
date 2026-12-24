@@ -102,7 +102,7 @@ Kära vänner, be för oss.
 
 ## 1 Thessalonikerbrevet 5:26
 
-Ge en varm hälsning till alla bröder och systrar.
+Hälsa alla bröder och systrar med en helig kyss.
 
 ## 1 Thessalonikerbrevet 5:27
 

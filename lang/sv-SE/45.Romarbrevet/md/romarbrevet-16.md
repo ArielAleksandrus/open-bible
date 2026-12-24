@@ -78,7 +78,7 @@ Er lydnad är känd för alla, och jag gläder mig över er; men jag vill att ni
 
 ## Romarbrevet 16:20
 
-Fridens Gud ska snart lägga Satan under era fötter. Vår Herre Jesu nåd vare med er.
+Fridens Gud ska snart krossa Satan under era fötter. Vår Herre Jesu nåd vare med er.
 
 ## Romarbrevet 16:21
 
@@ -106,4 +106,4 @@ men nu uppenbarad och gjord känd genom profetiska skrifter på den evige Gudens
 
 ## Romarbrevet 16:27
 
-Till den ende sanne Guden, vis och värdig all ära för evigt genom Jesus Kristus. Amen.
+Till den ende vise Guden vare ära för evigt genom Jesus Kristus. Amen.

@@ -13,7 +13,7 @@ Och detta ska vi göra, om Gud tillåter.
 För det är omöjligt för dem som en gång blivit upplysta, som har smakat den himmelska gåvan och blivit delaktiga av den Helige Ande,
 
 ## Hebreerbrevet 6:5
-och har upplevt rikedomarna i Guds ord och krafterna i den kommande tidsåldern,
+och har smakat det goda i Guds ord och krafterna i den kommande tidsåldern,
 
 ## Hebreerbrevet 6:6
 och sedan har fallit av, att bli återställda till omvändelse, eftersom de korsfäster Guds Son på nytt och utsätter Honom för offentlig skam.

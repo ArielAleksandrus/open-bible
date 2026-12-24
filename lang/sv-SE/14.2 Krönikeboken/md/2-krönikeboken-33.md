@@ -53,7 +53,7 @@ Så talade Herren till Manasse och hans folk, men de brydde sig inte om honom.
 
 ## 2 Krönikeboken 33:11
 
-Som ett resultat tillät Herren befälhavarna för den assyriske kungens armé att komma emot dem,  
+Som ett resultat förde Herren befälhavarna för den assyriske kungens armé emot dem,  
 och de fångade Manasse med krokar, band honom med bronskedjor och förde honom till Babylon.
 
 ## 2 Krönikeboken 33:12

@@ -34,7 +34,7 @@ Ni får inte äta deras kött eller röra vid deras kadaver; de är orena för e
 
 ## 3 Mosebok 11:9
 
-Bland alla varelser som lever i vattnet får ni äta de som har fenor och fjäll.
+Bland alla varelser som lever i vattnet, vare sig i haven eller i floderna, får ni äta de som har fenor och fjäll.
 
 ## 3 Mosebok 11:10
 

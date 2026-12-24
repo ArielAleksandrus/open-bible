@@ -58,7 +58,7 @@ Om någon äter en helig offergåva av misstag, måste de ersätta prästen för
 
 ## 3 Mosebok 22:15
 
-Prästerna måste säkerställa att de heliga offergåvorna som israeliterna frambär till Herren behandlas med respekt
+Prästerna får inte vanhelga de heliga offergåvorna som israeliterna frambär till Herren
 
 ## 3 Mosebok 22:16
 

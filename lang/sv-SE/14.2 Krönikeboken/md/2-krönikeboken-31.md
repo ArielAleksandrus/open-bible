@@ -94,7 +94,7 @@ som troget fördelade portioner till sina bröder efter avdelningar, oavsett om 
 
 ## 2 Krönikeboken 31:16
 
-utan hänsyn till deras genealogiska registrering, till männen från trettio år och uppåt—  
+utan hänsyn till deras genealogiska registrering, till alla av manligt kön från tre år och uppåt—  
 alla som gick in i Herrens hus för sina dagliga plikter—  
 för deras arbete i deras uppgifter enligt deras avdelningar;
 

@@ -66,7 +66,7 @@ Såningsmannen sår ordet.
 
 ## Markus 4:15
 
-Några är som säden vid vägen där ordet sås. Så snart de hör det, kommer motståndaren och tar bort ordet som såtts i dem.
+Några är som säden vid vägen där ordet sås. Så snart de hör det, kommer Satan och tar bort ordet som såtts i dem.
 
 ## Markus 4:16
 

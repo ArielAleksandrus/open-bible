@@ -148,7 +148,7 @@ De sade till honom: "Herre, ge oss alltid detta bröd."
 
 ## Johannes 6:35
 
-Jesus förklarade: "Jag är livets bröd. Den som kommer till mig och tror på mig, ska aldrig hungra, och de ska aldrig törsta igen.
+Jesus förklarade: "Jag är livets bröd. Den som kommer till mig ska aldrig hungra, och den som tror på mig ska aldrig törsta.
 
 ## Johannes 6:36
 
@@ -186,7 +186,7 @@ Jesus svarade: "Sluta mumla bland er.
 
 ## Johannes 6:44
 
-Ingen kan komma till mig om inte Fadern som har sänt mig, först kallar dem, och så ska jag uppväcka dem på den sista dagen.
+Ingen kan komma till mig om inte Fadern som har sänt mig drar dem, och jag ska uppväcka dem på den sista dagen.
 
 ## Johannes 6:45
 

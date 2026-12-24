@@ -173,7 +173,7 @@ Och han sade,
 
 ## 1 Krönikeboken 11:20
 
-Vad gäller Abshai, Joabs bror, var han hövding över de trettio.
+Vad gäller Abisai, Joabs bror, var han hövding över de trettio.
 
 > Han svingade sitt spjut mot trehundra och dödade dem,  
 > och han hade ett namn liksom de tre.

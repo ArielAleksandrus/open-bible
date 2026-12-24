@@ -34,7 +34,7 @@ Och nu, se, Herren har hållit mig vid liv, precis som Han lovade, dessa fyrtiof
 Jag är fortfarande lika stark idag som jag var den dag Mose sände mig ut; min styrka nu är som den var då, för strid och för att gå ut och komma in.
 
 ## Josua 14:12
-Ge mig nu detta bergsland som Herren lovade mig den dagen. Du hörde då att anakiterna var där, med stora befästa städer, men med Herrens hjälp, skall jag driva ut dem som Han sade."
+Ge mig nu detta bergsland som Herren lovade mig den dagen. Du hörde då att anakiterna var där, med stora befästa städer, men kanske skall jag med Herrens hjälp driva ut dem som Han sade."
 
 ## Josua 14:13
 Josua välsignade då Kaleb, Jefunnes son, och gav honom Hebron som hans arv.

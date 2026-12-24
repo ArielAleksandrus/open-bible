@@ -2,7 +2,7 @@
 
 ## 3 Mosebok 13:1
 
-Herren talade till Mose och sade:
+Herren talade till Mose och Aron och sade:
 
 ## 3 Mosebok 13:2
 

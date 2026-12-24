@@ -34,7 +34,7 @@ Då instruerade kungen Ebed-Melek, kushiten, "Ta trettio män härifrån med dig
 Så tog Ebed-Melek männen med sig och gick till ett rum under skattkammaren i palatset. Han tog några utslitna kläder och trasor därifrån och lät dem ner med rep till Jeremia i cisternen.
 
 ## Jeremia 38:12
-Ebed-Melek, kushiten, sade till Jeremia, "Lägg dessa utslitna kläder och trasor under dina armar för att skydda repen." Och Jeremia gjorde så,
+Ebed-Melek, kushiten, sade till Jeremia, "Lägg dessa utslitna kläder och trasor under dina armar som skydd mot repen." Och Jeremia gjorde så,
 
 ## Jeremia 38:13
 och de drog upp honom med repen och förde honom ut ur cisternen. Jeremia stannade på vaktgården.
@@ -70,7 +70,7 @@ Men om du väljer att inte ge dig, har Herren visat mig detta:
 "Alla dina hustrur och barn ska föras ut till kaldeerna. Du själv ska inte undkomma deras händer, utan ska bli tillfångatagen av den babyloniske kungen; och denna stad ska brännas ner."
 
 ## Jeremia 38:24
-Sedan sade Sidkia till Jeremia, "Låt ingen få veta om detta samtal, annars kan du vara i fara.
+Sedan sade Sidkia till Jeremia, "Låt ingen få veta om detta samtal, annars kommer du att dö.
 
 ## Jeremia 38:25
 Om furstarna hör att jag har talat med dig och kommer till dig och säger, 'Berätta för oss vad du sade till kungen och vad kungen sade till dig; dölj det inte för oss annars dödar vi dig,'

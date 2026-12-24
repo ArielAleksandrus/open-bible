@@ -140,7 +140,7 @@ När de steg i båten, lade sig vinden.
 
 ## Matteus 14:33
 
-Då hyllade de som var i båten Honom och sade: "Sannerligen, Du är Guds Son."
+Då tillbad de som var i båten Honom och sade: "Sannerligen, Du är Guds Son."
 
 ---
 

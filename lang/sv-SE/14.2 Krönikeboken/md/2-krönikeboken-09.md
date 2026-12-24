@@ -50,7 +50,7 @@ Välsignad vare Herren din Gud som har funnit behag i dig och satt dig på sin t
 
 ## 2 Krönikeboken 9:9
 
-Sedan gav hon kungen etthundratjugo talenter guld, och en mycket stor mängd kryddor och ädelstenar. Aldrig mer kom sådana kryddor in som de som drottningen av Saba gav till kung Salomo.
+Sedan gav hon kungen etthundratjugo talenter guld, och en mycket stor mängd kryddor och ädelstenar. Aldrig förr hade det funnits sådana kryddor som de som drottningen av Saba gav till kung Salomo.
 
 ---
 

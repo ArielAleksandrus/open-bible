@@ -24,7 +24,7 @@ När lärjungarna gick över till andra sidan sjön, insåg de att de hade glöm
 
 ## Matteus 16:6
 
-Jesus varnade dem, “Var försiktiga och håll er vakna mot fariseernas och sadduceernas inflytande.”
+Jesus varnade dem, “Var försiktiga och håll er vakna mot fariseernas och sadduceernas surdeg.”
 
 ## Matteus 16:7
 

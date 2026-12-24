@@ -34,7 +34,7 @@ Till sist, var starka i Herren och i hans mäktiga kraft.
 Ta på er hela Guds vapenrustning, så att ni kan stå fasta mot djävulens listiga angrepp.
 
 ## Efesierbrevet 6:12
-För vår kamp är inte mot enbart mänskliga motståndare, utan mot härskarna, mot myndigheterna, mot makterna i denna mörka värld, och mot ondskans andekrafter i himlarymderna.
+För vår kamp är inte mot kött och blod, utan mot härskarna, mot myndigheterna, mot makterna i denna mörka värld, och mot ondskans andekrafter i himlarymderna.
 
 ## Efesierbrevet 6:13
 Ta därför på er hela Guds vapenrustning, så att ni kan stå emot på den onda dagen, och efter att ha gjort allt, stå fasta.

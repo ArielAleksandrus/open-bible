@@ -30,7 +30,7 @@ Du ska inte blotta din fars nakenhet, vilket är din mors nakenhet. Hon är din 
 
 ## 3 Mosebok 18:8
 
-Du ska inte hjälpa till att klä av din fars hustru, det är som om du gjorde din far naken.
+Du ska inte blotta din fars hustrus nakenhet; det är som om du gjorde din far naken.
 
 ## 3 Mosebok 18:9
 
@@ -58,11 +58,11 @@ Du ska inte blotta din fars brors hustrus nakenhet; hon är din faster.
 
 ## 3 Mosebok 18:15
 
-Du ska inte hjälpa till att klä av din svärdotter, eftersom hon är din sons hustru.
+Du ska inte blotta din svärdotters nakenhet, eftersom hon är din sons hustru; du ska inte blotta hennes nakenhet.
 
 ## 3 Mosebok 18:16
 
-Du ska inte hjälpa till att klä av din brors hustru, eftersom det skulle vanära din bror.
+Du ska inte blotta din brors hustrus nakenhet, eftersom det skulle vanära din bror.
 
 ## 3 Mosebok 18:17
 

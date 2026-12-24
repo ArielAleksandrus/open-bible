@@ -76,7 +76,7 @@ För jag ska ta er från bland nationerna, samla er från alla länder och föra
 Jag ska stänka rent vatten på er, och ni ska bli rena; jag ska rena er från alla era orenheter och från alla era avgudar.
 
 ## Hesekiel 36:26
-Jag ska ge er ett förnyat hjärta och ingjuta en ny ande i er; jag ska ta bort ert hårda hjärta och ge er ett lyhört hjärta.
+Jag ska ge er ett nytt hjärta och sätta en ny ande i er; jag ska ta bort ert stenhjärta och ge er ett hjärta av kött.
 
 ## Hesekiel 36:27
 Och jag ska lägga min Ande i er och få er att följa mina stadgar och vara noga med att hålla mina lagar.

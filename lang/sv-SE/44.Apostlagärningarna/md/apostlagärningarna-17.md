@@ -116,7 +116,7 @@ så att de skulle söka Gud, om de möjligen skulle kunna treva sig fram till ho
 
 ## Apostlagärningarna 17:28
 
-För genom honom lever vi, rör oss och är till, som även några av era egna poeter har sagt, 'För vi är verkligen hans avkomma.'
+För i honom lever vi, rör oss och är till, som även några av era egna poeter har sagt, 'För vi är verkligen hans avkomma.'
 
 ## Apostlagärningarna 17:29
 

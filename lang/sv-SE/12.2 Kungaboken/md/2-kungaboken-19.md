@@ -129,7 +129,7 @@ Detta är budskapet som Herren har talat mot honom:
 
 ## 2 Kungaboken 19:22
 
-> Mot vem har du höjt din röst och lyft dina ögon i stolthet?  
+> Vem har du hånat och hädat? Mot vem har du höjt din röst och lyft dina ögon i stolthet?  
 > Mot Israels Helige!
 
 ## 2 Kungaboken 19:23

@@ -122,7 +122,7 @@ Och han tog en bägare, och efter att ha tackat, gav han den till dem och sa, �
 
 ## Matteus 26:28
 
-för detta representerar mitt blod av förbundet, som utgjuts för många till syndernas förlåtelse.
+för detta är mitt blod av förbundet, som utgjuts för många till syndernas förlåtelse.
 
 ## Matteus 26:29
 

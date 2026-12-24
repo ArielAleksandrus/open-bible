@@ -26,7 +26,7 @@ och hennes bosättningar på fastlandet ska bli slagna med svärd. Då ska de ve
 
 ## Hesekiel 26:7
 
-För så säger Herren Gud: Se, jag ska föra mot Tyrus Nebukadnessar, kungen av Babylon, kungarnas kung, med hästar, vagnar, kavalleri och en stor armé.
+För så säger Herren Gud: Se, jag ska från norr föra mot Tyrus Nebukadnessar, kungen av Babylon, kungarnas kung, med hästar, vagnar, kavalleri och en stor armé.
 
 ## Hesekiel 26:8
 

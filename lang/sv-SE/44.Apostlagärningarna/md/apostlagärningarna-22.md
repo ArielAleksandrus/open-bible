@@ -14,7 +14,7 @@ När de hörde honom tala till dem på hebreiska, blev de ännu tystare; och han
 
 ## Apostlagärningarna 22:4
 
-Jag förföljde denna Väg obevekligt, band och satte både män och kvinnor i fängelser,
+Jag förföljde denna Väg ända till döden, band och satte både män och kvinnor i fängelser,
 
 ## Apostlagärningarna 22:5
 

@@ -18,7 +18,7 @@ och att Han blev lagd till vila, och på den tredje dagen blev Han uppväckt, so
 
 ## 1 Korinthierbrevet 15:5
 
-För Han visade sig för Kefas, och sedan för de Tolf.
+och att Han visade sig för Kefas, och sedan för de Tolv.
 
 ## 1 Korinthierbrevet 15:6
 
@@ -181,7 +181,7 @@ Så är det med de dödas uppståndelse. Kroppen planteras förgänglig, den upp
 
 ## 1 Korinthierbrevet 15:45
 
-Som det står skrivet: "Den första människan, Adam, blev levande." och den sista Adam blev en livgivande ande.
+Som det står skrivet: "Den första människan, Adam, blev en levande själ"; den sista Adam blev en livgivande ande.
 
 ## 1 Korinthierbrevet 15:46
 

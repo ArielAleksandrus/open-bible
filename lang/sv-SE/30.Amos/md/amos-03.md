@@ -2,7 +2,7 @@
 
 ## Amos 3:1
 
-Hör detta ord som Herren har talat mot er, Israels folk, mot hela familjen som Han förde upp från Egyptens land:
+Hör detta ord som Herren har talat mot er, Israels folk, mot hela familjen som jag förde upp från Egyptens land:
 
 ## Amos 3:2
 

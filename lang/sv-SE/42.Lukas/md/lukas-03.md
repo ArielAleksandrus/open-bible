@@ -18,14 +18,14 @@ Som det står skrivet i boken med orden från profeten Jesaja:
 
 > ”En röst ropar i öknen:
 > 'Bered väg för Herren;
-> gör stigarna raka i ödemarken för vår Gud.
+> gör stigarna raka för honom.
 
 ## Lukas 3:5
 
 > Varje dal skall fyllas,
 > och varje berg och höjd skall sänkas.
-> Det ojämna skall bli jämnt,
-> och det oländiga landet en slätt.
+> De krokiga vägarna skall bli raka,
+> och de ojämna vägarna släta.
 
 ## Lukas 3:6
 

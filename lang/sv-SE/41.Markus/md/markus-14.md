@@ -96,7 +96,7 @@ Människosonen går bort, så som det är skrivet om honom. Men ve den man genom
 
 ## Markus 14:22
 
-Medan de åt, tog Jesus bröd, och när han hade tackat, bröt han det och gav det till sina lärjungar och sade: "Ta det; detta symboliserar min kropp."
+Medan de åt, tog Jesus bröd, och när han hade tackat, bröt han det och gav det till sina lärjungar och sade: "Ta det; detta är min kropp."
 
 ## Markus 14:23
 
@@ -104,7 +104,7 @@ Sedan tog han en bägare, och efter att ha tackat, erbjöd han den till dem, och
 
 ## Markus 14:24
 
-"Detta representerar mitt blod i förbundet, som utgjuts för många," sade han till dem.
+"Detta är mitt blod i förbundet, som utgjuts för många," sade han till dem.
 
 ## Markus 14:25
 
@@ -205,7 +205,7 @@ Männen grep Jesus och tog honom i förvar.
 
 ## Markus 14:47
 
-Då drog en av dem som stod nära sitt svärd och slog översteprästens tjänare och skadade hans öra.
+Då drog en av dem som stod nära sitt svärd och slog översteprästens tjänare och högg av hans öra.
 
 ## Markus 14:48
 
@@ -227,7 +227,7 @@ En ung man, klädd endast i ett linnetyg, följde Jesus. När de grep honom,
 
 ## Markus 14:52
 
-flydde han utan sitt plagg och lämnade det kvar.
+flydde han naken och lämnade sitt plagg kvar.
 
 ---
 
