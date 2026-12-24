@@ -80,7 +80,7 @@ Lytt til ropet fra mitt folk fra et fjernt land: "Er Herren ikke i Sion? Er henn
 
 ## Jeremias 8:20
 
-"Høsttiden er forbi, sommeren er ikke over, og likevel er vi ikke blitt frelst."
+"Høsttiden er forbi, sommeren er slutt, og likevel er vi ikke blitt frelst."
 
 ## Jeremias 8:21
 

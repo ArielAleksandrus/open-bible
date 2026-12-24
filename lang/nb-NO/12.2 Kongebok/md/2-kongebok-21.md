@@ -146,7 +146,7 @@ og drepte kongen i hans eget hus.
 
 ## 2 Kongebok 21:24
 
-Da håndterte folket i landet dem som hadde konspirert mot kong Amon,  
+Da drepte folket i landet alle dem som hadde konspirert mot kong Amon,  
 og de utnevnte hans sønn Josjia til konge i hans sted.
 
 ---

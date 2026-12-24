@@ -84,7 +84,7 @@ Men noen av dem, menn fra Kypros og Kyrene, dro til Antiokia og begynte å tale 
 
 ## Apostlenes gjerninger 11:21
 
-Herrens veiledning var med dem, og et stort antall mennesker trodde og vendte seg til Herren.
+Herrens hånd var med dem, og et stort antall mennesker trodde og vendte seg til Herren.
 
 ## Apostlenes gjerninger 11:22
 

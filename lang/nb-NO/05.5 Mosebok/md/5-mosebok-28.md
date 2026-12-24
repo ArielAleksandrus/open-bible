@@ -142,7 +142,7 @@ De vil være et tegn og et under for deg og dine etterkommere for all tid.
 Fordi du ikke tjente Herren din Gud med glede og gladhet i tiden med velstand,
 
 ## Femte Mosebok 28:48
-derfor vil du i sult og tørst, i nakenhet og ytterste fattigdom, tjene fiendene Herren sender mot deg. Han vil legge et tungt åk på din nakke inntil Han har ødelagt deg.
+derfor vil du i sult og tørst, i nakenhet og ytterste fattigdom, tjene fiendene Herren sender mot deg. Han vil legge et åk av jern på din nakke inntil Han har ødelagt deg.
 
 ## Femte Mosebok 28:49
 Herren vil bringe en nasjon mot deg fra et fjernt sted, fra jordens ender, som en ørn som stuper ned, en nasjon hvis språk du ikke vil forstå,

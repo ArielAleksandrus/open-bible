@@ -75,14 +75,14 @@
 
 ## Hosea 13:13
 
-> Han er som en sønn som mangler visdom,  
+> Fødselsveer kommer over ham, men han er en sønn som mangler visdom,  
 > For han forsinker når det er tid for å bli født.
 
 ## Hosea 13:14
 
 > Skal jeg redde dem fra Sheols makt?  
 > Skal jeg forløse dem fra døden?  
-> Død, hvor er dine torner?  
+> Død, hvor er dine plager?  
 > Sheol, hvor er din brodd?  
 > Medlidenhet vil være skjult for Mitt ansikt.
 

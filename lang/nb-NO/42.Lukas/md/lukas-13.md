@@ -148,7 +148,7 @@ Likevel må jeg fortsette min reise i dag, i morgen og neste dag—for det er ik
 
 ## Lukas 13:34
 
-Å Jerusalem, Jerusalem, du som skader profetene og steiner dem som er sendt til deg, hvor ofte har jeg ønsket å samle dine barn, som en høne samler kyllingene under vingene, men dere ville ikke.
+Å Jerusalem, Jerusalem, du som dreper profetene og steiner dem som er sendt til deg, hvor ofte har jeg ønsket å samle dine barn, som en høne samler kyllingene under vingene, men dere ville ikke.
 
 ## Lukas 13:35
 

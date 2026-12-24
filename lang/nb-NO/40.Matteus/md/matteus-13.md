@@ -193,7 +193,7 @@ Menneskesønnen skal sende ut sine engler, og de skal samle ut av hans rike alt 
 
 ## Matteus 13:42
 
-De skal kaste dem i den brennende ovnen, der det skal være sorg og tenners gnissel.
+De skal kaste dem i den brennende ovnen, der det skal være gråt og tenners gnissel.
 
 ## Matteus 13:43
 
@@ -225,7 +225,7 @@ Slik skal det skje ved verdens ende. Englene skal komme og skille de onde fra de
 
 ## Matteus 13:50
 
-og kaste dem i ildovnen, der det skal være sorg og tenners gnissel.
+og kaste dem i ildovnen, der det skal være gråt og tenners gnissel.
 
 ---
 

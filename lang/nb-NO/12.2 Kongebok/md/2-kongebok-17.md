@@ -225,7 +225,7 @@ og dere skal ikke frykte andre guder.
 ## 2 Kongebok 17:38
 
 Og den pakt som jeg har inngått med dere,  
-skal dere huske,  
+skal dere ikke glemme,  
 og dere skal ikke frykte andre guder.
 
 ## 2 Kongebok 17:39

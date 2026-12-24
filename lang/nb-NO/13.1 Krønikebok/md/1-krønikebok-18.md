@@ -68,7 +68,7 @@ tok David meget bronse,
 
 ## 1 Krønikebok 18:9
 
-Da han hørte om Davids seier over hele hæren til Hadadezer, kongen av Soba,
+Da Tou, kongen av Hamat, hørte om Davids seier over hele hæren til Hadadezer, kongen av Soba,
 
 ---
 

@@ -72,7 +72,7 @@ varer av gull, sølv, edelstener og perler; fint lin, purpur, silke og skarlagen
 
 ## Åpenbaringen 18:13
 
-aromatiske krydder, parfymer og røkelse; vin, olivenolje, fint mel og hvete; husdyr og vogner, og mennesker handlet som slaver.
+kanel, krydder, røkelse, myrra og virak; vin, olivenolje, fint mel og hvete; storfe, sauer, hester og vogner; og slavers kropper og sjeler.
 
 ## Åpenbaringen 18:14
 

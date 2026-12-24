@@ -2,7 +2,7 @@
 
 ## 3. Mosebok 13:1
 
-Herren talte til Moses og sa:
+Herren talte til Moses og Aron og sa:
 
 ## 3. Mosebok 13:2
 

@@ -46,8 +46,8 @@
 
 ## Salme 17:8
 
-> Vokt meg som den kjæreste;  
-> Skjul meg under dine vinges skygge
+> Vokt meg som din øyesten;  
+> Skjul meg under dine vingers skygge
 
 ## Salme 17:9
 

@@ -10,7 +10,7 @@ Jeg roser dere for at dere husker meg i alle ting og for at dere holder fast på
 
 ## 1 Korinter 11:3
 
-Jeg ønsker at dere skal forstå at Kristus er lederen for hver mann, mannen er lederen for en kvinne, og Gud er lederen for Kristus.
+Jeg ønsker at dere skal forstå at Kristus er hodet for hver mann, mannen er hodet for en kvinne, og Gud er hodet for Kristus.
 
 ## 1 Korinter 11:4
 
@@ -98,7 +98,7 @@ Og etter å ha gitt takk, brøt Han det og sa: "Dette er Min kropp, som er for d
 
 ## 1 Korinter 11:25
 
-På samme måte, etter måltidet, tok Han begeret og sa: "Dette begeret representerer den nye pakt i Mitt blod; gjør dette, hver gang dere drikker det, til minne om Meg."
+På samme måte, etter måltidet, tok Han begeret og sa: "Dette begeret er den nye pakt i Mitt blod; gjør dette, hver gang dere drikker det, til minne om Meg."
 
 ## 1 Korinter 11:26
 

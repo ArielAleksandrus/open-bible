@@ -214,7 +214,7 @@ Og kongen sang en sørgesang for Abner og sa,
 
 ## 2 Samuel 3:35
 
-Da kom hele folket for å gi mat til David i hans nød,  
+Da kom hele folket for å gi mat til David i hans nød mens det ennå var dag,  
 men David sverget og sa,  
 "Måtte Gud gjøre slik mot meg, og mer også,  
 hvis jeg smaker brød eller noe annet før solen går ned."

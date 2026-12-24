@@ -62,7 +62,7 @@ Jeg vil personlig ta meg av mine sauer og få dem til å legge seg, sier den suv
 
 ## Esekiel 34:16
 
-Jeg vil lete etter de tapte og hente tilbake de bortkomne. Jeg vil forbinde de skadde og styrke de svake, men jeg vil håndtere de fete og de sterke. Jeg vil være hyrde for flokken med rettferdighet.
+Jeg vil lete etter de tapte og hente tilbake de bortkomne. Jeg vil forbinde de skadde og styrke de svake, men jeg vil ødelegge de fete og de sterke. Jeg vil være hyrde for flokken med rettferdighet.
 
 ## Esekiel 34:17
 

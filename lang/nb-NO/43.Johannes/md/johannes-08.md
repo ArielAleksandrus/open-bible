@@ -116,7 +116,7 @@ De forsto ikke at Han talte til dem om Sin Far.
 
 ## Johannes 8:28
 
-Så Jesus sa, “Når Faderen har løftet opp Menneskesønnen, da skal dere vite og forstå at Jeg er Han - og at Jeg ikke gjør noe på egen hånd, men taler bare det Faderen har lært Meg.
+Så Jesus sa, “Når dere har løftet opp Menneskesønnen, da skal dere vite og forstå at Jeg er Han - og at Jeg ikke gjør noe på egen hånd, men taler bare det Faderen har lært Meg.
 
 ## Johannes 8:29
 

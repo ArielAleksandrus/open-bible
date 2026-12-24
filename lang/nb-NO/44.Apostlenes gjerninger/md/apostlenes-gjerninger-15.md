@@ -67,9 +67,9 @@ Profetenes budskap stemmer overens med dette, som det står skrevet:
 ## Apostlenes gjerninger 15:16
 
 > 'Etter dette vil jeg vende tilbake
-> og gjenreise Davids falne hus.
-> Jeg vil gjenoppbygge dets ruiner,
-> og jeg vil sette det opp igjen,
+> og gjenreise Davids falne hytte.
+> Jeg vil gjenoppbygge dens ruiner,
+> og jeg vil sette den opp igjen,
 
 ## Apostlenes gjerninger 15:17
 

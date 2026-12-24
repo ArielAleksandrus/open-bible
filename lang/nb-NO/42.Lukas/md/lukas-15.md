@@ -100,7 +100,7 @@ Hent gjøkalven og slakt den. La oss spise og feire.
 
 ## Lukas 15:24
 
-For denne sønnen min var som død og er blitt levende igjen; han var mistet og er funnet.’ Og de begynte å feire.
+For denne sønnen min var død og er blitt levende igjen; han var mistet og er funnet.’ Og de begynte å feire.
 
 ---
 
@@ -134,4 +134,4 @@ Men når denne sønnen din kommer tilbake, han som har sløst bort eiendommen di
 
 ## Lukas 15:32
 
-Men det var nødvendig å feire og være glad, for denne broren din var som død, men nå er han levende igjen; han var mistet og er funnet.’»
+Men det var nødvendig å feire og være glad, for denne broren din var død, men nå er han levende igjen; han var mistet og er funnet.’»

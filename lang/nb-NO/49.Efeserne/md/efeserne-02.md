@@ -2,7 +2,7 @@
 
 ## Efeserne 2:1
 
-Og dere var åndelig livløse i deres overtredelser og synder,
+Og dere var døde i deres overtredelser og synder,
 
 ## Efeserne 2:2
 
@@ -18,7 +18,7 @@ Men Gud, som er rik på miskunn, på grunn av sin store kjærlighet til oss,
 
 ## Efeserne 2:5
 
-gjorde oss levende med Kristus, selv da vi var åndelig livløse i våre overtredelser—av nåde er dere frelst—
+gjorde oss levende med Kristus, selv da vi var døde i våre overtredelser—av nåde er dere frelst—
 
 ## Efeserne 2:6
 

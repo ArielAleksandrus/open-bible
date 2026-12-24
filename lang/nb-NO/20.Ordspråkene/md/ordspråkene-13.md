@@ -78,7 +78,7 @@ Et oppfylt ønske er søtt for sjelen, men dårer avskyr å vende seg bort fra d
 
 ## Ordspråkene 13:20
 
-Hold selskap med de vise og bli vis, for en følgesvenn av dårer lider skade.
+Hold selskap med de vise og bli vis, men en følgesvenn av dårer lider skade.
 
 ## Ordspråkene 13:21
 

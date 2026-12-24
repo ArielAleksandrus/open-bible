@@ -2,7 +2,7 @@
 
 ## Malaki 3:1
 
-"Se, jeg sender min budbærer foran deg, som skal rydde veien for meg. Plutselig skal Herren, som dere søker, komme til sitt tempel; paktens budbærer, som dere gleder dere over, se, han kommer," sier Herren, hærskarenes Gud.
+"Se, jeg sender min budbærer, som skal rydde veien for meg. Plutselig skal Herren, som dere søker, komme til sitt tempel; paktens budbærer, som dere gleder dere over, se, han kommer," sier Herren, hærskarenes Gud.
 
 ## Malaki 3:2
 

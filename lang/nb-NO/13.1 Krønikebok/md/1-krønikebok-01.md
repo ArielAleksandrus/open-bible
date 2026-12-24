@@ -151,7 +151,7 @@ Disse var alle Joktans sønner.
 ## 1 Krønikebok 1:28
 
 > Abrahams sønner var:  
-> kalt Isak og Ismael.
+> Isak og Ismael.
 
 ## 1 Krønikebok 1:29
 

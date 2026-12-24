@@ -70,7 +70,7 @@ Men hvis du velger å ikke overgi deg, har Herren vist meg dette:
 "Alle dine koner og barn skal bli ført ut til kaldeerne. Du selv skal ikke slippe unna deres hender, men skal bli tatt til fange av kongen av Babylon; og denne byen skal bli brent ned."
 
 ## Jeremias 38:24
-Da sa Sidkia til Jeremias: "Ikke la noen få vite om denne samtalen, ellers kan du være i fare.
+Da sa Sidkia til Jeremias: "Ikke la noen få vite om denne samtalen, ellers vil du dø.
 
 ## Jeremias 38:25
 Hvis lederne hører at jeg har snakket med deg og kommer til deg og sier: 'Fortell oss hva du sa til kongen og hva kongen sa til deg; skjul det ikke for oss, ellers dreper vi deg,'

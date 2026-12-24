@@ -49,7 +49,7 @@ På den tiden vil Tyrus bli glemt i sytti år, som dagene til én konge. På slu
 "Ta opp en harpe, gå rundt i byen, du glemte skjøge; spill harpen godt, syng mange sanger, slik at du kan bli husket."
 
 ## Jesaja 23:17
-På slutten av sytti år vil Herren ta seg av Tyrus. Hun vil vende tilbake til sin handel og vil engasjere seg i handel med alle rikene på jordens overflate.
+På slutten av sytti år vil Herren ta seg av Tyrus. Hun vil vende tilbake til sin skjøgelønn og vil drive hor med alle rikene på jordens overflate.
 
 ## Jesaja 23:18
 Likevel vil hennes inntekter og hennes lønn bli satt til side for Herren; de vil ikke bli lagret eller hamstret, men hennes fortjeneste vil gi rikelig mat og praktfulle klær for dem som bor i Herrens nærvær.

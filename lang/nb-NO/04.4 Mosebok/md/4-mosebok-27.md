@@ -66,7 +66,7 @@ Moses talte da til Herren,
 
 ## Fjerde Mosebok 27:17
 
-en som vil lede dem ut og bringe dem inn, så Herrens folk ikke vil være som sauer uten hyrde.”
+en som vil gå ut og inn foran dem, og som vil lede dem ut og bringe dem inn, så Herrens folk ikke vil være som sauer uten hyrde.”
 
 ## Fjerde Mosebok 27:18
 

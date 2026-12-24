@@ -66,7 +66,7 @@ Såmannen sår ordet.
 
 ## Markus 4:15
 
-Noen er som korn langs veien hvor ordet blir sådd. Så snart de hører det, kommer motstanderen og tar bort ordet som ble sådd i dem.
+Noen er som korn langs veien hvor ordet blir sådd. Så snart de hører det, kommer Satan og tar bort ordet som ble sådd i dem.
 
 ## Markus 4:16
 

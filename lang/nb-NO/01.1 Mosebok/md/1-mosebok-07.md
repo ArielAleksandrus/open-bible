@@ -78,7 +78,7 @@ Vannet hersket kraftig over jorden, og alle de høye fjellene under hele himmele
 
 ## Første Mosebok 7:20
 
-Vannet steg og dekket fjellene til en dybde på mer enn femten alen.
+Vannet steg og dekket fjellene til en dybde på femten alen.
 
 ## Første Mosebok 7:21
 

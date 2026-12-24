@@ -37,10 +37,10 @@ og hennes mann hører det og forblir taus, da skal alle hennes løfter være gyl
 Men hvis hennes mann annullerer dem når han hører dem, da er de ikke bindende. Herren vil løse henne.
 
 ## Fjerde Mosebok 30:13
-Hennes mann kan bekrefte eller annullere ethvert løfte eller ed hun gir.
+Hennes mann kan bekrefte eller annullere ethvert løfte eller ed hun gir for å forsake noe.
 
 ## Fjerde Mosebok 30:14
-Hvis han forblir taus dag etter dag, bekrefter han alle hennes løfter og forpliktelser.
+Hvis han forblir taus dag etter dag, bekrefter han alle hennes løfter og forpliktelser. Han har bekreftet dem, fordi han ikke sa noe til henne den dagen han hørte om dem.
 
 ## Fjerde Mosebok 30:15
 Men hvis han annullerer dem senere, bærer han ansvar for hennes skyld.

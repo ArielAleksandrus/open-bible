@@ -211,7 +211,7 @@ hvor
 
 ## Markus 9:49
 
-For alle skal bli renset med ild.
+For alle skal bli saltet med ild.
 
 ## Markus 9:50
 

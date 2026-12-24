@@ -28,7 +28,7 @@ Innenfor festningen i Susa drepte og ødela jødene fem hundre menn.
 
 ## Ester 9:7
 
-Parsjandata, Dalfon, Aspata,
+De drepte Parsjandata, Dalfon, Aspata,
 
 ## Ester 9:8
 

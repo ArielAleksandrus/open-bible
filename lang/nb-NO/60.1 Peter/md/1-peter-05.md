@@ -57,5 +57,5 @@ Kirken i Babylon, utvalgt sammen med dere, sender dere hilsener, og det gjør og
 
 ## 1 Peter 5:14
 
-Gi hverandre varme hilsener med en kjærlighetsgest.  
+Gi hverandre varme hilsener med et kjærlighetskyss.  
 Må fred være med dere alle som er i Kristus.

@@ -74,7 +74,7 @@ Deres kropper ble brakt tilbake til Sikem og lagt i graven som Abraham hadde kj√
 
 ## Apostlenes gjerninger 7:18
 
-Inntil en ny konge sto frem over Egypt som ikke kjente Josef.
+Da sto det frem en ny konge over Egypt som ikke kjente Josef.
 
 ## Apostlenes gjerninger 7:19
 

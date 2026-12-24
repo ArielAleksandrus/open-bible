@@ -26,7 +26,7 @@ slik at folk fra solens oppgang til dens nedgang kan vite at det ikke er noen fo
 
 ## Jesaja 45:7
 
-Jeg skaper lys og former mørke, jeg bringer velstand og tillater utfordringer; jeg, Herren, gjør alle disse tingene.
+Jeg skaper lys og former mørke, jeg bringer velstand og skaper ulykke; jeg, Herren, gjør alle disse tingene.
 
 ## Jesaja 45:8
 

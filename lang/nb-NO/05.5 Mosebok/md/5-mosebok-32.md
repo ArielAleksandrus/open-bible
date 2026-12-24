@@ -10,7 +10,7 @@ Må min lære falle som regnet, mine ord dryppe som dugg, som lett regn på det 
 
 ## Femte Mosebok 32:3
 
-For jeg vil forkynne Herrens navn; tilskrive vår Gud storhet!
+For jeg vil forkynne Herrens navn; tilskriv vår Gud storhet!
 
 ## Femte Mosebok 32:4
 
@@ -66,7 +66,7 @@ De vakte hans sjalusi med fremmede guder; med avskyelige handlinger gjorde de ha
 
 ## Femte Mosebok 32:17
 
-De ofret til ånder som ikke var guder, til guder de ikke hadde kjent, til nye guder som nylig hadde kommet, som deres forfedre ikke fryktet.
+De ofret til demoner som ikke var guder, til guder de ikke hadde kjent, til nye guder som nylig hadde kommet, som deres forfedre ikke fryktet.
 
 ## Femte Mosebok 32:18
 
@@ -78,7 +78,7 @@ Herren så det og forkastet dem, på grunn av provokasjonen fra hans sønner og 
 
 ## Femte Mosebok 32:20
 
-Og han sa: ‘og så vil jeg skjule mitt ansikt for dem, jeg ser hva deres ende vil bli; for de er en fordervet slekt, barn i hvem det ikke er trofasthet.
+Og han sa: ‘Jeg vil skjule mitt ansikt for dem, jeg ser hva deres ende vil bli; for de er en fordervet slekt, barn i hvem det ikke er trofasthet.
 
 ## Femte Mosebok 32:21
 
@@ -150,7 +150,7 @@ Da vil han si om dem, ‘Hvor er deres guder, deres klippe som de søkte tilfluk
 
 ## Femte Mosebok 32:38
 
-som da, fortærte fett av ofrene og drakk vinen av drikkofferet? La dem reise seg og hjelpe dere, la dem være deres beskyttelse!
+som fortærte fettet av ofrene og drakk vinen av drikkofferet? La dem reise seg og hjelpe dere, la dem være deres beskyttelse!
 
 ## Femte Mosebok 32:39
 

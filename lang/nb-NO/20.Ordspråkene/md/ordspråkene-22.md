@@ -92,7 +92,7 @@ Utnytt ikke de fattige fordi de er fattige, og knus ikke de trengende i porten,
 
 ## Ordspråkene 22:23
 
-for Herren vil ta opp deres sak og vil bringe rettferdighet.
+for Herren vil ta opp deres sak og vil plyndre dem som plyndrer dem.
 
 ---
 

@@ -18,7 +18,7 @@ Som det står skrevet i boken med profeten Jesajas ord:
 
 > “En røst roper i ødemarken:
 > ‘Gjør Herrens vei klar;
-> gjør i ørkenen en rett vei for vår Gud.
+> gjør hans stier rette.
 
 ## Lukas 3:5
 

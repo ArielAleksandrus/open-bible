@@ -43,7 +43,7 @@ Han tok et medlem av kongefamilien og gjorde en pakt med ham, satte ham under ed
 slik at riket skulle ydmykes, ikke opphøye seg, men opprettholde pakten for å overleve.
 
 ## Esekiel 17:15
-Men han gjorde opprør mot ham ved å sende sine sendebud til Egypt for hester og en stor hær. Vil han lykkes? Kan han bryte pakten og slippe unna?
+Men han gjorde opprør mot ham ved å sende sine sendebud til Egypt for hester og en stor hær. Vil han lykkes? Vil den som gjør slike ting, slippe unna? Kan han bryte pakten og slippe unna?
 
 ## Esekiel 17:16
 Så sant jeg lever, erklærer den suverene Herren, han skal dø i Babylon, i landet til kongen som satte ham på tronen, hvis ed han foraktet og hvis pakt han brøt.

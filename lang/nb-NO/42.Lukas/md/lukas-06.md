@@ -96,7 +96,7 @@ Han vendte seg til disiplene sine og sa:
 > Salige er dere som er sultne nå,
 > for dere skal bli mettet.
 > Salige er dere som gråter nå,
-> for dere skal finne glede.
+> for dere skal le.
 
 ## Lukas 6:22
 

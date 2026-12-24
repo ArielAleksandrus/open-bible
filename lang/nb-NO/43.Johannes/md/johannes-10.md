@@ -10,7 +10,7 @@ Men den som går inn gjennom porten, er hyrden til sauene.
 
 ## Johannes 10:3
 
-Portvokteren lar ham komme inn, og sauene kommer når de hører hans stemme. Han kaller sine egne sauer ved navn, og de følger ham.
+Portvokteren lar ham komme inn, og sauene hører hans stemme. Han kaller sine egne sauer ved navn og fører dem ut.
 
 ## Johannes 10:4
 
@@ -32,7 +32,7 @@ Så Jesus sa igjen: "Sannelig, sannelig sier jeg dere: Jeg er porten for sauene.
 
 ## Johannes 10:8
 
-Alle som kom før meg var som tyver og røvere, men sauene hørte ikke på dem.
+Alle som kom før meg var tyver og røvere, men sauene hørte ikke på dem.
 
 ## Johannes 10:9
 
@@ -46,7 +46,7 @@ Tyven kommer bare for å stjele, drepe og ødelegge; jeg er kommet for at de ska
 
 ## Johannes 10:11
 
-"Jeg er den gode hyrde. Den gode hyrde er villig til å gi sitt liv for sauene.
+"Jeg er den gode hyrde. Den gode hyrde gir sitt liv for sauene.
 
 ## Johannes 10:12
 
@@ -62,7 +62,7 @@ Han løper bort fordi han er en leiearbeider og ikke bryr seg om sauene.
 
 ## Johannes 10:15
 
-slik som Faderen kjenner meg og jeg kjenner Faderen; og jeg er villig til å gi mitt liv for sauene.
+slik som Faderen kjenner meg og jeg kjenner Faderen; og jeg gir mitt liv for sauene.
 
 ## Johannes 10:16
 
@@ -156,7 +156,7 @@ hva da med den som Faderen har helliget og sendt til verden? Hvorfor anklager de
 
 ## Johannes 10:37
 
-Hvis jeg ikke kan gjøre min Fars gjerninger, tro meg ikke.
+Hvis jeg ikke gjør min Fars gjerninger, tro meg ikke.
 
 ## Johannes 10:38
 

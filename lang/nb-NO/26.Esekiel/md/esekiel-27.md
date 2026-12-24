@@ -30,8 +30,8 @@ Si til Tyrus, som sitter ved inngangen til havet, kjøpmann for folk til mange k
 
 > Av eik fra Basan
 > laget de dine årer;
-> dekket ditt var innlagt med elfenben fra buksbom
-> fra Kypros' kyster.
+> dekket ditt, av buksbom
+> fra Kypros' kyster, var innlagt med elfenben.
 
 ## Esekiel 27:7
 

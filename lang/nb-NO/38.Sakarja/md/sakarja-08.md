@@ -40,7 +40,7 @@ Men nå vil jeg behandle restene av dette folket annerledes enn før,” erklær
 Slik som dere har vært en forbannelse blant nasjonene, Judas hus og Israels hus, slik vil jeg frelse dere, og dere skal være en velsignelse. Frykt ikke, men la deres hender være sterke.”
 
 ## Sakarja 8:14
-Dette sier Herren over hærskarene: “Slik som jeg hadde bestemt å bringe ulykke over dere da deres forfedre vakte min vrede,” sier Herren over hærskarene,
+Dette sier Herren over hærskarene: “Slik som jeg hadde bestemt å bringe ulykke over dere da deres forfedre vakte min vrede, og jeg ikke angret det,” sier Herren over hærskarene,
 
 ## Sakarja 8:15
 “slik har jeg bestemt å gjøre godt igjen mot Jerusalem og Judas hus. Frykt ikke.

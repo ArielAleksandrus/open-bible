@@ -130,7 +130,7 @@ Fra Harims slekt: Elieser, Jissia, Malkia, Sjemaja, Sjimeon,
 
 ## Esra 10:32
 
-Inkludert Benjamin, Malluk og Sjemarja.
+Benjamin, Malluk og Sjemarja.
 
 ## Esra 10:33
 

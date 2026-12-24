@@ -18,7 +18,7 @@ I ham var liv, og det livet var lyset for alle mennesker.
 
 ## Johannes 1:5
 
-Lyset skinner så klart i mørket, at mørket ikke kan overvinne det.
+Lyset skinner i mørket, og mørket kan ikke overvinne det.
 
 ---
 
@@ -72,7 +72,7 @@ Av hans fylde har vi alle mottatt nåde over nåde.
 
 ## Johannes 1:17
 
-For slik som loven ble gitt ved Moses; nåde og sannhet ble gitt ved Jesus Kristus.
+For loven ble gitt ved Moses; nåde og sannhet ble gitt ved Jesus Kristus.
 
 ## Johannes 1:18
 

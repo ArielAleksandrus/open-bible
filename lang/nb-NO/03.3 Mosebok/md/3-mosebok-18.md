@@ -30,7 +30,7 @@ Du skal ikke avdekke din fars nakenhet, som er din mors nakenhet. Hun er din mor
 
 ## 3. Mosebok 18:8
 
-Du skal ikke kle av din fars kone, det er som om du gjør din far naken.
+Du skal ikke avdekke nakenheten til din fars kone; det er som om du gjør din far naken.
 
 ## 3. Mosebok 18:9
 
@@ -58,11 +58,11 @@ Du skal ikke avdekke din fars brors kones nakenhet; hun er din tante.
 
 ## 3. Mosebok 18:15
 
-Du skal ikke kle av din svigerdatter, da hun er din sønns kone.
+Du skal ikke avdekke din svigerdatters nakenhet, da hun er din sønns kone; du skal ikke avdekke hennes nakenhet.
 
 ## 3. Mosebok 18:16
 
-Du skal ikke kle av din brors kone, da det ville vanære din bror.
+Du skal ikke avdekke nakenheten til din brors kone, da det ville vanære din bror.
 
 ## 3. Mosebok 18:17
 

@@ -54,9 +54,7 @@ Alle disse var under deres fars veiledning
 ## 1 Krønikebok 25:7
 
 Deres antall som var opplært i å synge for Herren,  
-med sine slektninger, alle som var dyktige, var
-
-> 288.
+med sine slektninger, alle som var dyktige, var 288.
 
 ---
 

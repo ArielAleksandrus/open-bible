@@ -78,7 +78,7 @@ Etter dette vil han vende tilbake mot festningene i sitt eget land, men vil snub
 
 ## Daniel 11:20
 
-Hans etterfølger vil sende ut en embetsmann for å kreve inn skatter for å opprettholde den kongelige prakt. I løpet av få år vil han imidlertid bli ødelagt, men ikke i vrede eller i kamp.
+Hans etterfølger vil sende ut en embetsmann for å kreve inn skatter for å opprettholde den kongelige prakt. I løpet av få dager vil han imidlertid bli ødelagt, men ikke i vrede eller i kamp.
 
 ## Daniel 11:21
 
@@ -118,7 +118,7 @@ På den fastsatte tid vil han igjen invadere sør, men denne gangen vil utfallet
 
 ## Daniel 11:30
 
-Skip fra de vestlige regionene vil motsette seg ham, og han vil miste motet. Så vil han vende tilbake og utøse sin vrede mot den hellige pakt. Han vil vende tilbake og vise velvilje mot dem som forlater den hellige pakt.
+Skip fra Kittim vil motsette seg ham, og han vil miste motet. Så vil han vende tilbake og utøse sin vrede mot den hellige pakt. Han vil vende tilbake og vise velvilje mot dem som forlater den hellige pakt.
 
 ## Daniel 11:31
 
@@ -174,7 +174,7 @@ Han vil få kontroll over skattene av gull og sølv og alle rikdommene i Egypt, 
 
 ## Daniel 11:44
 
-Men rapportene fra øst og nord vil skremme ham, i stedet vil han sette ut i raseri: for å ødelegge og utslette mange.
+Men rapportene fra øst og nord vil skremme ham, og han vil sette ut i raseri for å ødelegge og utslette mange.
 
 ## Daniel 11:45
 

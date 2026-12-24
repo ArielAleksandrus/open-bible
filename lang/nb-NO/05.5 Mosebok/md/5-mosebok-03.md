@@ -31,7 +31,7 @@ På den tiden tok vi landet fra de to amorittkongene som var bortenfor Jordan, f
 Vi tok alle byene på sletten, hele Gilead og hele Basan så langt som Salka og Edrei, byene i kongeriket til Og i Basan.
 
 ## Femte Mosebok 3:11
-(Og, kongen av Basan, var den siste av refaittene. Hans seng var laget av jern og var mer enn ni alen lang og fire alen bred. Den er fortsatt i Rabba hos ammonittene.)
+(Og, kongen av Basan, var den siste av refaittene. Hans seng var laget av jern og var ni alen lang og fire alen bred. Den er fortsatt i Rabba hos ammonittene.)
 
 ## Femte Mosebok 3:12
 Av landet vi tok over på den tiden, ga jeg rubenittene og gadittene territoriet nord for Aroer ved Arnon-dalen, inkludert halve fjellandet i Gilead, sammen med byene der.

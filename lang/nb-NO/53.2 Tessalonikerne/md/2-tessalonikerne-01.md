@@ -3,7 +3,7 @@
 ## 2 Tessalonikerne 1:1
 
 Fra Paulus, Silvanus og Timoteus,  
-til menigheten i Tessalonika, av Gud vår Far og Herren Jesus Kristus:
+til menigheten i Tessalonika, i Gud vår Far og Herren Jesus Kristus:
 
 ## 2 Tessalonikerne 1:2
 

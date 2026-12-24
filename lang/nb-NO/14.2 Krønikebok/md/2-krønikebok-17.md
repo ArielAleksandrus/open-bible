@@ -2,7 +2,7 @@
 
 ## 2 Krønikebok 17:1
 
-Hans sønn Josjafat ble konge etter ham, og han styrket sin makt over Israel.
+Hans sønn Josjafat ble konge etter ham, og han styrket seg mot Israel.
 
 ---
 

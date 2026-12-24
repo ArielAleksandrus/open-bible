@@ -66,7 +66,7 @@ også regionen Argob, som er i Basan—seksti store byer med murer og bronseport
 
 ## 1 Kongebok 4:14
 
-Ahinadab, var sønn av Iddo, i Mahanajim;
+Ahinadab, sønn av Iddo, i Mahanajim;
 
 ## 1 Kongebok 4:15
 
@@ -78,11 +78,11 @@ Baana, sønn av Husjai - ansvarlig for Asjer og Bealot;
 
 ## 1 Kongebok 4:17
 
-Josjafat, var sønn av Parua, i Issakar;
+Josjafat, sønn av Parua, i Issakar;
 
 ## 1 Kongebok 4:18
 
-Sjimi, var sønn av Ela, i Benjamin;
+Sjimi, sønn av Ela, i Benjamin;
 
 ## 1 Kongebok 4:19
 

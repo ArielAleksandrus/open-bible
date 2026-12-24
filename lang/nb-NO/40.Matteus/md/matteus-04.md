@@ -14,7 +14,7 @@ Fristeren kom til ham og sa: «Hvis du er Guds Sønn, si at disse steinene skal 
 
 ## Matteus 4:4
 
-Men Jesus svarte: «Det står skrevet: ‘Mennesket lever ikke av brød alene, men av hvert ord som går ut av Herrens munn.’»
+Men Jesus svarte: «Det står skrevet: ‘Mennesket lever ikke av brød alene, men av hvert ord som går ut av Guds munn.’»
 
 ## Matteus 4:5
 

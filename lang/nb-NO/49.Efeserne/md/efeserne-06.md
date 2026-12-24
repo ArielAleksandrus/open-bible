@@ -34,7 +34,7 @@ Til slutt, vær sterke i Herren og i Hans veldige kraft.
 Ta på Guds fulle rustning, så dere kan stå fast mot djevelens listige angrep.
 
 ## Efeserne 6:12
-For vår kamp er ikke mot bare menneskelige motstandere, men mot maktene, mot myndighetene, mot kreftene i denne mørke verden, og mot ondskapens åndelige krefter i himmelrommet.
+For vår kamp er ikke mot kjøtt og blod, men mot maktene, mot myndighetene, mot kreftene i denne mørke verden, og mot ondskapens åndelige krefter i himmelrommet.
 
 ## Efeserne 6:13
 Derfor, ta på Guds fulle rustning, så dere kan være i stand til å stå imot på den onde dag, og etter å ha gjort alt, stå fast.

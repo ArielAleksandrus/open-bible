@@ -170,7 +170,7 @@ Så befalte han dem å få alle til å sette seg ned i grupper på det grønne g
 
 ## Markus 6:40
 
-Så satte de seg ned i organiserte grupper.
+Så satte de seg ned i grupper på hundre og på femti.
 
 ## Markus 6:41
 

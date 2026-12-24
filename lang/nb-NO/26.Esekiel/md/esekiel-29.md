@@ -94,4 +94,4 @@ Jeg har gitt ham Egypt som en belønning for hans innsats fordi han og hans hær
 
 ## Esekiel 29:21
 
-“På den dagen vil jeg få styrke til å oppstå for Israels hus, og jeg vil gjøre det mulig for deg å tale blant dem. Da skal de vite at jeg er Herren.”
+“På den dagen vil jeg få et horn til å spire frem for Israels hus, og jeg vil åpne din munn blant dem. Da skal de vite at jeg er Herren.”

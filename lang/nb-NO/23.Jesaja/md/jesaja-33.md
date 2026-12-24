@@ -31,7 +31,7 @@ Landet sørger og visner, Libanon skammer seg og visner; Sharon er som en ørken
 “Nå vil jeg handle,” sier Herren. “Nå vil jeg bli opphøyd; nå vil jeg bli løftet opp.
 
 ## Jesaja 33:11
-Dere unnfanger agner, dere føder halm; min ånde vil fortære dere som ild.
+Dere unnfanger agner, dere føder halm; deres egen ånde vil fortære dere som ild.
 
 ## Jesaja 33:12
 Folkene vil bli brent til kalk, som avskårne tornebusker satt i brann.

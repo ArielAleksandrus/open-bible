@@ -34,7 +34,7 @@ Og nå, se, Herren har holdt meg i live, akkurat som Han lovet, disse førtifem 
 Jeg er fortsatt like sterk i dag som jeg var den dagen Moses sendte meg ut; min styrke nå er som den var da, for kamp og for å gå ut og komme inn.
 
 ## Josva 14:12
-Gi meg nå dette fjellandet som Herren lovet meg den dagen. Du hørte da at anakittene var der, med store befestede byer, men med Herrens hjelp vil jeg drive dem ut som Han sa."
+Gi meg nå dette fjellandet som Herren lovet meg den dagen. Du hørte da at anakittene var der, med store befestede byer, men kanskje vil jeg med Herrens hjelp drive dem ut som Han sa."
 
 ## Josva 14:13
 Josva velsignet da Kaleb, Jefunnes sønn, og ga ham Hebron som hans arvelodd.

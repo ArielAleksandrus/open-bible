@@ -58,7 +58,7 @@ Salige er de som vasker sine kapper, så de kan ha rett til livets tre og gå in
 
 ## Åpenbaringen 22:15
 
-Utenfor er de som driver med trolldom, umoral, mord, avgudsdyrkelse, og alle som elsker og praktiserer løgn.
+Utenfor er hundene og de som driver med trolldom, umoral, mord, avgudsdyrkelse, og alle som elsker og praktiserer løgn.
 
 ## Åpenbaringen 22:16
 

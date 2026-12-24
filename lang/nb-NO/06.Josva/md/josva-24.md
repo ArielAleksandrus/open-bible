@@ -82,7 +82,7 @@ Herren drev ut for oss alle folkene, inkludert amorittene, som bodde i landet. V
 
 ## Josva 24:19
 
-Josva sa til folket: «Dere kan finne det vanskelig å tjene Herren. Han er en hellig Gud; han er en nidkjær Gud. Han vil ikke overse deres opprør og deres synder.
+Josva sa til folket: «Dere er ikke i stand til å tjene Herren. Han er en hellig Gud; han er en nidkjær Gud. Han vil ikke overse deres opprør og deres synder.
 
 ## Josva 24:20
 

@@ -26,7 +26,7 @@ I Kristus Jesus har verken omskjærelse eller ikke-omskjærelse noen betydning. 
 
 ## Galaterne 5:7
 
-Dere var i god fremgang. Hvem hindret dere fra å følge sannheten?
+Dere løp godt. Hvem hindret dere fra å følge sannheten?
 
 ## Galaterne 5:8
 

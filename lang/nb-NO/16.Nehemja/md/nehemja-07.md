@@ -228,7 +228,7 @@ etterkommerne av Siha, Hasufa, Tabbaot,
 
 ## Nehemja 7:52
 
-> etterkommerne av Besai, Meunim og tempeltjeneren Nefusjim,
+> etterkommerne av Besai, Meunim og Nefusjim,
 
 ## Nehemja 7:53
 
@@ -258,7 +258,7 @@ etterkommerne av Jaala, Darkon og Giddel,
 
 ## Nehemja 7:59
 
-etterkommerne av Sjefatja, Hattil, Pokeret-Hassebaim og tempeltjeneren Amon.
+etterkommerne av Sjefatja, Hattil, Pokeret-Hassebaim og Amon.
 
 ## Nehemja 7:60
 

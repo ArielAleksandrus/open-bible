@@ -91,4 +91,4 @@ Den som bringer trøbbel over sin familie vil arve bare vind, og dåren vil tjen
 De rettferdiges frukt er et livets tre, og de vise redder liv.
 
 ## Ordspråkene 11:31
-Hvis de rettferdige blir belønnet på jorden, hvor mye mer de ugudelige og synderen!
+Hvis de rettferdige får gjengjeld på jorden, hvor mye mer de ugudelige og synderen!

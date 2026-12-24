@@ -106,7 +106,7 @@ Den som raner sin far og driver ut sin mor, er en skammelig og vanærende sønn.
 
 ## Ordspråkene 19:27
 
-Hvis du slutter å høre på instruksjon, vil du avvike fra kunnskapens ord.
+Hvis du slutter å høre på instruksjon, min sønn, vil du avvike fra kunnskapens ord.
 
 ## Ordspråkene 19:28
 

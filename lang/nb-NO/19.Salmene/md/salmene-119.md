@@ -899,7 +899,7 @@
 
 ## Salme 119:164
 
-> Jeg priser deg hele dagen  
+> Jeg priser deg syv ganger om dagen  
 > På grunn av dine rettferdige dommer.
 
 ## Salme 119:165

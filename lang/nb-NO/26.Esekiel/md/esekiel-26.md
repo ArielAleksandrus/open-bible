@@ -26,7 +26,7 @@ og hennes bosetninger på fastlandet skal bli drept med sverd. Da skal de vite a
 
 ## Esekiel 26:7
 
-For dette sier den suverene Herren: Se, jeg vil bringe mot Tyrus Nebukadnesar, kongen av Babylon, kongenes konge, med hester, vogner, kavaleri og en stor hær.
+For dette sier den suverene Herren: Se, jeg vil bringe mot Tyrus fra nord Nebukadnesar, kongen av Babylon, kongenes konge, med hester, vogner, kavaleri og en stor hær.
 
 ## Esekiel 26:8
 

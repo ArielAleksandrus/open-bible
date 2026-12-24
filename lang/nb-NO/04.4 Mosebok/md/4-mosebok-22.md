@@ -25,7 +25,7 @@ De eldste i Moab og Midjan dro av sted, og de tok med seg betaling for spådomsk
 Bileam sa til dem: «Bli her natten over, så skal jeg gi dere svaret Herren gir meg.» Så ble Moabs ledere hos ham.
 
 ## Fjerde Mosebok 22:9
-Herren nærmet seg Bileam og spurte: «Hvem er disse mennene som er hos deg?»
+Gud nærmet seg Bileam og spurte: «Hvem er disse mennene som er hos deg?»
 
 ## Fjerde Mosebok 22:10
 Bileam svarte Gud: «Balak, Sippors sønn, kongen av Moab, sendte meg dette budskapet:
@@ -94,10 +94,10 @@ Eselet sa til Bileam: «Er jeg ikke ditt eget esel, som du har ridd på hele dit
 Da lot Herren Bileam se klart, og han så Herrens engel stå i veien med et løftet sverd. Så bøyde han seg lavt og falt ned på sitt ansikt.
 
 ## Fjerde Mosebok 22:32
-Herrens engel spurte ham: «Hvorfor har du slått eselet ditt disse tre gangene? Jeg har kommet hit for å motsette meg deg fordi din vei er en hensynsløs en foran meg.
+Herrens engel spurte ham: «Hvorfor har du slått eselet ditt disse tre gangene? Jeg har kommet hit for å motsette meg deg fordi din vei er hensynsløs for meg.
 
 ## Fjerde Mosebok 22:33
-Eselet så meg og svingte unna meg disse tre gangene. Hadde det ikke svingt unna, ville jeg nå ha tatt ditt liv, men jeg ville ha spart det.»
+Eselet så meg og svingte unna meg disse tre gangene. Hadde det ikke svingt unna, ville jeg nå ha tatt ditt liv, men jeg ville ha spart eselet.»
 
 ## Fjerde Mosebok 22:34
 Bileam sa til Herrens engel: «Jeg har syndet. Jeg skjønte ikke at du sto i veien for å motsette deg meg. Hvis du er misfornøyd, vil jeg gå tilbake.»

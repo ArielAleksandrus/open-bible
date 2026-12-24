@@ -21,11 +21,11 @@ og Han begynte å undervise dem og sa:
 ## Matteus 5:5
 
 > Salige er de saktmodige,
-> de skal arve jorden.
+> for de skal arve jorden.
 
 ## Matteus 5:6
 
-> Salige er de som hungrer etter rettferdighet,
+> Salige er de som hungrer og tørster etter rettferdighet,
 > for de skal bli mettet.
 
 ## Matteus 5:7
@@ -214,4 +214,4 @@ Og om dere hilser bare på deres egne, hva gjør dere da mer enn andre? Gjør ik
 
 ## Matteus 5:48
 
-Derfor, strev etter å være fullkomne, slik som deres himmelske Far er fullkommen.
+Derfor, vær fullkomne, slik som deres himmelske Far er fullkommen.

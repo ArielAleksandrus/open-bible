@@ -30,7 +30,7 @@ Eller gjorde jeg noe galt ved å ydmyke meg selv så dere kunne bli opphøyd, fo
 
 ## 2 Korinter 11:8
 
-Jeg tok støtte fra andre menigheter, aksepterte deres hjelp for å tjene dere;
+Jeg plyndret andre menigheter, tok imot deres hjelp for å tjene dere;
 
 ## 2 Korinter 11:9
 

@@ -38,9 +38,9 @@
 
 ## Mika 7:6
 
-> Å sette en sønn mot sin far,  
-> en datter mot sin mor,  
-> og svigerdatter mot sin svigermor;  
+> For en sønn vanærer sin far,  
+> en datter reiser seg mot sin mor,  
+> og en svigerdatter mot sin svigermor;  
 > En persons fiender er hans egne husfolk.
 
 ## Mika 7:7

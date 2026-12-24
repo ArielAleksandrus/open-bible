@@ -8,7 +8,7 @@ Abia døde og ble gravlagt i Davids by; hans sønn Asa etterfulgte ham som konge
 
 ## 2 Krønikebok 14:2
 
-Asa handlet på en måte som var både behagelig og rettferdig for Herren Gud,
+Asa gjorde det som var godt og rett i Herren sin Guds øyne,
 
 ---
 
@@ -86,4 +86,4 @@ De ødela alle byene rundt Gerar, for Herrens frykt hadde falt over dem; og de p
 
 ## 2 Krønikebok 14:15
 
-De slo også i hjel dem som eide buskap, og de tok med seg store mengder sauer og kameler. Så vendte de tilbake til Jerusalem.
+De slo også teltene til dem som eide buskap, og de tok med seg store mengder sauer og kameler. Så vendte de tilbake til Jerusalem.

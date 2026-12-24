@@ -67,7 +67,7 @@ Jeg har gitt henne tid til å vende om fra sin umoral, men hun er uvillig.
 Se, jeg vil kaste henne på en lidelsesseng, og de som begår ekteskapsbrudd med henne vil lide sterkt, med mindre de omvender seg fra hennes veier.
 
 ## Åpenbaringen 2:23
-Jeg vil bringe dom over hennes barn. Da vil alle menighetene vite at jeg er Han som gransker hjerter og sinn, og jeg vil gi hver av dere etter deres gjerninger.
+Jeg vil slå hennes barn i hjel. Da vil alle menighetene vite at jeg er Han som gransker hjerter og sinn, og jeg vil gi hver av dere etter deres gjerninger.
 
 ## Åpenbaringen 2:24
 Nå sier jeg til resten av dere i Tyatira, til dere som ikke holder fast ved hennes lære og ikke har lært det noen kaller Satans dype hemmeligheter, jeg vil ikke legge noen annen byrde på dere,

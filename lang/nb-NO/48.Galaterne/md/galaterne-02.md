@@ -42,7 +42,7 @@ De ba oss bare om å huske de fattige, noe jeg også ivrig ønsket å gjøre.
 
 ## Galaterne 2:11
 
-Men da Kefas kom til Antiokia, talte jeg åpent til ham, for han var tydelig i feil.
+Men da Kefas kom til Antiokia, sto jeg ham imot ansikt til ansikt, for han var tydelig i feil.
 
 ## Galaterne 2:12
 

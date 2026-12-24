@@ -26,7 +26,7 @@ til pris for sin nådes herlighet, som Han fritt har gitt oss i Den Elskede.
 
 ## Efeserne 1:7
 
-I Ham har vi forløsning ved Hans offer, syndenes forlatelse, i samsvar med rikdommen av Hans nåde
+I Ham har vi forløsning ved Hans blod, syndenes forlatelse, i samsvar med rikdommen av Hans nåde
 
 ## Efeserne 1:8
 

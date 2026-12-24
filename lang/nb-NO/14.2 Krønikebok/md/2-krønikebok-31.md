@@ -94,7 +94,7 @@ som trofast fordelte porsjoner til sine brødre etter avdelinger, enten store el
 
 ## 2 Krønikebok 31:16
 
-uten hensyn til deres slektsregister, til mennene fra tretti år og oppover—  
+uten hensyn til deres slektsregister, til alle av hankjønn fra tre år og oppover—  
 alle som kom inn i Herrens hus for sine daglige forpliktelser—  
 for deres arbeid i deres plikter etter deres avdelinger;
 

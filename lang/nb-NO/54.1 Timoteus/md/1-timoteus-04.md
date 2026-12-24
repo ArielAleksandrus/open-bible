@@ -2,7 +2,7 @@
 
 ## 1 Timoteus 4:1
 
-Men Ånden sier tydelig at i senere tider skal noen falle fra troen, idet de gir etter for villedende ånder og onde lærdommer,
+Men Ånden sier tydelig at i senere tider skal noen falle fra troen, idet de gir etter for villedende ånder og demoners lærdommer,
 
 ## 1 Timoteus 4:2
 
@@ -34,7 +34,7 @@ for fysisk trening har noe verdi, men gudfryktighet er verdifull i alle henseend
 
 ## 1 Timoteus 4:9
 
-Dette er et utsagn verdig full aksept.
+Dette er et troverdig utsagn, verdig full aksept.
 
 ## 1 Timoteus 4:10
 

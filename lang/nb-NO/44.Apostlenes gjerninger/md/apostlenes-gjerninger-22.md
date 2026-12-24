@@ -14,7 +14,7 @@ Da de hørte ham tale til dem på hebraisk, ble de enda mer stille; og han sa:
 
 ## Apostlenes gjerninger 22:4
 
-Jeg forfulgte denne Veien nådeløst, bandt og satte både menn og kvinner i fengsler,
+Jeg forfulgte denne Veien til døden, bandt og satte både menn og kvinner i fengsler,
 
 ## Apostlenes gjerninger 22:5
 

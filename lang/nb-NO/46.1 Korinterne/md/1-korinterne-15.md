@@ -18,7 +18,7 @@ og at Han ble lagt til hvile, og på den tredje dagen ble Han oppreist, som foru
 
 ## 1 Korinter 15:5
 
-For Han viste seg for Kefas, og deretter for de tolv.
+og at Han viste seg for Kefas, og deretter for de tolv.
 
 ## 1 Korinter 15:6
 
@@ -181,7 +181,7 @@ Selv om den blir plantet som en naturlig kropp, blir den oppreist som en åndeli
 
 ## 1 Korinter 15:45
 
-Som det står skrevet: "Det første mennesket, Adam, ble levende." og den siste Adam ble en livgivende ånd.
+Som det står skrevet: "Det første mennesket, Adam, ble en levende sjel"; den siste Adam ble en livgivende ånd.
 
 ## 1 Korinter 15:46
 

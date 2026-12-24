@@ -137,7 +137,7 @@ for å kjempe mot Israels hus for å gjenopprette kongeriket til Rehabeam, Salom
 
 ## 1 Kongebok 12:22
 
-Men Herrens budskap kom til Sjemaja, Guds mann, og sa,
+Men Guds budskap kom til Sjemaja, Guds mann, og sa,
 
 ## 1 Kongebok 12:23
 
