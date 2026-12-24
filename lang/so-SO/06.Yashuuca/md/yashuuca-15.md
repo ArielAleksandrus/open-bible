@@ -264,7 +264,7 @@ Gobolka cidlada: Beyt Carabaah, Middiin, iyo Seecaakah,
 
 ## Yashuuca 15:62
 
-Nibshaan, Magaalada Milixda, iyo Ceeyn Gedi —lix magaalo, magaalooyinkoodii iyo tuulooyinkoodii.
+Nibshaan, Magaalada Milixda, iyo Ceeyn Gedi —lix magaalo iyo tuulooyinkoodii.
 
 ## Yashuuca 15:63
 

@@ -100,7 +100,7 @@ Waxay u dhiibeen khamri la qasay mirra, laakiin ma uu qaadan.
 
 ## Markos 15:24
 
-Way iskutallaabta ku qodbeen oo waxay qaybsadeen dharkiisii, iyagoo kuraas ku ridaya si ay u go'aamiyaan mid kasta wuxuu qaadan lahaa.
+Way iskutallaabta ku qodbeen oo waxay qaybsadeen dharkiisii, iyagoo qori tuuraya si ay u go'aamiyaan mid kasta wuxuu qaadan lahaa.
 
 ## Markos 15:25
 

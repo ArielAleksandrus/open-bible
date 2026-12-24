@@ -31,7 +31,7 @@ Sidaas daraaddeed waxaan u ooyi doonaa sida Yaaser u ooyay canabka Sibmaah. Waxa
 Farxad iyo raynrayn waa laga saaray beeraha; canablayda, ma jiro hees ama qaylo farxadeed; cidina ma tunto khamriga ee cadaadiska, waayo waxaan aamusiiyay qaylada.
 
 ## Ishacyaah 16:11
-Qalbigaagu wuxuu u baroortaa Moo'aab sida codka shareerka, naftayda ugu hooseysa ee Kiir Xareseth.
+Qalbigaygu wuxuu u baroortaa Moo'aab sida codka shareerka, naftayda ugu hooseysana waxay u baroortaa Kiir Xareseth.
 
 ## Ishacyaah 16:12
 Marka Moo'aab ay muuqato goobteeda sare, way daalaysaa; marka ay tagto macbudkeeda inay ku tukato, waxba kama faa'iideysto.

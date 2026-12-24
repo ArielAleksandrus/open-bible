@@ -10,7 +10,7 @@ Waxbarashadaydu ha ku dhacdo sida roobka, erayadaydu ha ku da'aan sida sayaxa, s
 
 ## Sharciga Kunoqoshadiisa 32:3
 
-Waayo, waxaan ku dhawaaqi doonaa magaca Rabbiga; waxaan u nisbayn doonaa weynaanta Eebbeheen!
+Waayo, waxaan ku dhawaaqi doonaa magaca Rabbiga; weynaan u nisbeeya Eebbeheen!
 
 ## Sharciga Kunoqoshadiisa 32:4
 
@@ -66,7 +66,7 @@ Waxay ka careysiisiiyeen ilaahyo shisheeye; waxay ku cadhaysiiyeen falal karaahi
 
 ## Sharciga Kunoqoshadiisa 32:17
 
-Waxay u bixiyeen allabariyo ruuxyo aan ahayn ilaahyo, ilaahyo aanay aqoon, ilaahyo cusub oo dhowaan soo muuqday, kuwaasoo awowayaashiin aanay ka cabsan.
+Waxay u bixiyeen allabariyo jinniyo aan ahayn ilaahyo, ilaahyo aanay aqoon, ilaahyo cusub oo dhowaan soo muuqday, kuwaasoo awowayaashiin aanay ka cabsan.
 
 ## Sharciga Kunoqoshadiisa 32:18
 

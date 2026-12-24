@@ -82,7 +82,7 @@ Rabbigu wuxuu naga hor kaxeeyey quruumihii oo dhan, oo ay ku jiraan reer Amor, o
 
 ## Yashuuca 24:19
 
-Yashuuca wuxuu dadkii ku yidhi, “Waxaa laga yaabaa inaad ku adkaato inaad Rabbiga u adeegtaan. Isagu waa Eebbe quduus ah; waa Eebbe masayr leh. Isagu ma dhaafi doono caasinimadaada iyo dembiyadaada.
+Yashuuca wuxuu dadkii ku yidhi, “Ma awooddaan inaad Rabbiga u adeegtaan. Isagu waa Eebbe quduus ah; waa Eebbe masayr leh. Isagu ma dhaafi doono caasinimadaada iyo dembiyadaada.
 
 ## Yashuuca 24:20
 

@@ -160,7 +160,7 @@ Ciise wuxuu ku yidhi, “Waad aragtay isaga; dhab ahaantii, waa kan kula hadlaya
 
 ## Yooxanaa 9:38
 
-Ninkii ayaa ku jawaabay, “Sayidow, waan rumaysanahay,” wuuna sharfay isaga.
+Ninkii ayaa ku jawaabay, “Sayidow, waan rumaysanahay,” wuuna caabuday isaga.
 
 ---
 

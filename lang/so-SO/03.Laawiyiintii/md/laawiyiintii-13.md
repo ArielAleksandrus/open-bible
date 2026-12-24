@@ -2,7 +2,7 @@
 
 ## Laawiyiintii 13:1
 
-Markaasaa Rabbigu Muuse la hadlay oo wuxuu ku yidhi,
+Markaasaa Rabbigu Muuse iyo Haaruun la hadlay oo wuxuu ku yidhi,
 
 ## Laawiyiintii 13:2
 

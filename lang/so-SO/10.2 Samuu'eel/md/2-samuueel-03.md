@@ -213,7 +213,7 @@ Boqorkuna wuxuu u qaaday gabay barooran oo ku saabsan Abner oo wuxuu yidhi,
 
 ## 2 Samuu'eel 3:35
 
-Markaasaa dadkii oo dhammu waxay u yimaadeen inay cunto siiyaan Daa'uud isagoo murugaysan,  
+Markaasaa dadkii oo dhammu waxay u yimaadeen inay cunto siiyaan Daa'uud isagoo murugaysan intii ay weli maalin ahayd,  
 laakiin Daa'uud wuxuu ku dhaartay, isagoo leh,  
 “Eebbe ha igu sameeyo sidaas, oo ha ka sii badsado,  
 haddii aan wax kibis ah ama wax kale dhadhamiyo intaan qorraxdu dhicin.”

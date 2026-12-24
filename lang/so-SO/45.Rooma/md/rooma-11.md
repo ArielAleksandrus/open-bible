@@ -138,7 +138,7 @@ sidaas oo kale iyaguna hadda waxay noqdeen caasiyiin si ay iyaguna hadda u helaa
 
 ## Rooma 11:32
 
-Waayo, Eebbe wuxuu u oggolaaday qof walba inuu caasiyoobo si uu ugu naxariisto dhammaantood.
+Waayo, Eebbe wuxuu qof walba ku xidhay caasinimo si uu ugu naxariisto dhammaantood.
 
 ## Rooma 11:33
 

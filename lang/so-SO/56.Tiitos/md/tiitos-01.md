@@ -7,7 +7,7 @@ Bawlos, addoonka Eebbe iyo rasuulka Ciise Masiix, rumaysadka kuwa Eebbe doortay 
 rajada nolosha weligeed ah, taasoo Eebbe, oo aan been sheegin, uu ballanqaaday waqtiyo hore,
 
 ## Tiitos 1:3
-oo haatan, wakhtigii loogu talagalay, uu muujiyey iyada oo loo marayo wacdi lagu aaminay amarka Eebbe Badbaadiyeheenna,
+oo haatan, wakhtigii loogu talagalay, uu ereygiisa ku muujiyey wacdi laygu aaminay amarka Eebbe Badbaadiyeheenna,
 
 ## Tiitos 1:4
 Tiitos, wiilkayga runta ah ee rumaysadkeenna wadaagga ah: Nimco iyo nabad Eebbe Aabbaha ah iyo Masiixa Ciise Badbaadiyeheenna.

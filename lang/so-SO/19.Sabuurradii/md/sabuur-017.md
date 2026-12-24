@@ -46,7 +46,7 @@
 
 ## Sabuurka 17:8
 
-> I ilaali sida midka la jecel yahay;  
+> I ilaali sida ishaada;  
 > I hoos geli baalashaada hoostooda.
 
 ## Sabuurka 17:9

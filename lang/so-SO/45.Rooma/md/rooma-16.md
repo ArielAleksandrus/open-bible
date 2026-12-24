@@ -78,7 +78,7 @@ Addeeciddiinnu waa la wada og yahay, waxaana idiinku faraxsanahay; laakiin waxaa
 
 ## Rooma 16:20
 
-Eebbe nabadda wuxuu dhawaan ka dhigi doonaa Shaydaan inuu cagihiinna hoostooda ku dhaco. Nimcada Rabbigeenna Ciise ha idinla jirto.
+Eebbe nabadda wuxuu dhawaan Shaydaan ku burburin doonaa cagihiinna hoostooda. Nimcada Rabbigeenna Ciise ha idinla jirto.
 
 ## Rooma 16:21
 
@@ -106,4 +106,4 @@ laakiin hadda la muujiyey oo la ogaaday iyada oo loo marayo qoraallada nebiyada 
 
 ## Rooma 16:27
 
-Eebbe kaliya oo runta ah, oo xigmad leh oo mudan in lagu ammaano weligiis iyada oo loo marayo Ciise Masiix. Aamiin.
+Eebbaha keliya ee xigmadda leh ammaan ha u ahaato weligiis iyada oo loo marayo Ciise Masiix. Aamiin.

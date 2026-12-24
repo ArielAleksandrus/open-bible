@@ -62,7 +62,7 @@ Aniga qudhaydu waxaan daryeeli doonaa idahayga oo waxaan ka dhigi doonaa inay se
 
 ## Xeeqi'eel 34:16
 
-Waxaan raadin doonaa kuwa lumay oo waxaan soo celin doonaa kuwa lunsan. Waxaan duubi doonaa kuwa dhaawacan oo waxaan xoogayn doonaa kuwa tabarta yar, laakiin waxaan la macaamili doonaa kuwa buuran iyo kuwa xooggan. Waxaan ku adhijiri doonaa adhiga caddaalad.
+Waxaan raadin doonaa kuwa lumay oo waxaan soo celin doonaa kuwa lunsan. Waxaan duubi doonaa kuwa dhaawacan oo waxaan xoogayn doonaa kuwa tabarta yar, laakiin waxaan baabbi'in doonaa kuwa buuran iyo kuwa xooggan. Waxaan ku adhijiri doonaa adhiga caddaalad.
 
 ## Xeeqi'eel 34:17
 

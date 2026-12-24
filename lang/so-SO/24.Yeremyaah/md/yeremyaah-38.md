@@ -70,7 +70,7 @@ Si kastaba ha ahaatee, haddii aad doorato inaadan isu dhiibin, Rabbigu wuxuu i t
 “Dhammaan naagahaaga iyo carruurtaadaba waxaa loo soo saari doonaa Kaldayaanka. Adiguna kama baxsan doontid gacantooda, laakiin waxaa ku qabsan doona boqorka Baabuloon; magaaladana dab baa lagu gubi doonaa.”
 
 ## Yeremyaah 38:24
-Markaasaa Sidqiyaah wuxuu Yeremyaah ku yidhi, “Ha u oggolaan qofna inuu ogaado wada hadalkan, ama waxaad noqon kartaa khatar.
+Markaasaa Sidqiyaah wuxuu Yeremyaah ku yidhi, “Ha u oggolaan qofna inuu ogaado wada hadalkan, haddii kale waad dhiman doontaa.
 
 ## Yeremyaah 38:25
 Haddii saraakiishu maqlaan inaan kula hadlay oo ay kuu yimaadaan oo ay ku yidhaahdaan, ‘Noo sheeg waxaad ku tidhi boqorka iyo waxa boqorku kuu sheegay; ha ka qarin waxba ama waan ku dili doonaa,’

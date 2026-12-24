@@ -142,7 +142,7 @@ Waxay noqon doonaan calaamad iyo yaab adiga iyo farcankaaga wakhti walba.
 Maxaa yeelay ma aadan u adeegsan Eebbe Ilaahaaga farxad iyo raynrayn wakhtiga barwaaqada,
 
 ## Sharciga Kunoqoshadiisa 28:48
-sidaas darteed gaajo iyo harraad, qaawan iyo saboolnimo daran, waxaad u adeegsan doontaa cadowga Eebbe kuu soo diray. Wuxuu ku dul saari doonaa harqood culus ilaa uu kaa baabi'iyo.
+sidaas darteed gaajo iyo harraad, qaawan iyo saboolnimo daran, waxaad u adeegi doontaa cadowga Eebbe kuu soo diray. Wuxuu ku dul saari doonaa harqood bir ah ilaa uu kaa baabi'iyo.
 
 ## Sharciga Kunoqoshadiisa 28:49
 Eebbe wuxuu kugu soo kaxayn doonaa quruun meel fog, dhulka darafyadiisa, sida gorgor ku soo degaya, quruun aanad afkooda fahmi karin,

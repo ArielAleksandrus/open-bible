@@ -29,7 +29,7 @@ Abiiyaah wuxuu istaagay Buur Semaraayim, oo ku taal dhulka buuraha ah ee Efrayim
 
 ## Taariikhdii Labaad 13:5
 
-Miyaadan ogeyn in Rabbiga Eebbe ee reer binu Israa'iil uu boqornimada Israa'iil siiyey Daa'uud iyo farcankiisa weligood axdi adag?
+Miyaadan ogeyn in Rabbiga Eebbe ee reer binu Israa'iil uu boqornimada Israa'iil siiyey Daa'uud iyo farcankiisa weligood axdi milix ah?
 
 ---
 

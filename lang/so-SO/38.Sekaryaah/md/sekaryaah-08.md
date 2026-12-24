@@ -40,7 +40,7 @@ Si kastaba ha ahaatee, hadda waxaan ula dhaqmi doonaa hadhaaga dadkan si ka duwa
 Sida aad habaar ugu ahayd quruumaha dhexdooda, reer Yahuudah iyo reer Israa'iilow, sidaas ayaan idiin badbaadin doonaa, oo waxaad noqon doontaan barako. Ha baqanina, laakiin gacmihiinnu ha xoogaystaan.”
 
 ## Sekarya 8:14
-Kanu waa waxa Rabbiga ciidammadu leeyahay: “Sida aan go'aansaday inaan masiibo idinku soo dejiyo markii awowayaashiin iigu kiciyeen cadhada,” ayaa Rabbiga ciidammadu leeyahay,
+Kanu waa waxa Rabbiga ciidammadu leeyahay: “Sida aan go'aansaday inaan masiibo idinku soo dejiyo markii awowayaashiin iigu kiciyeen cadhada, oo aanan ka noqon,” ayaa Rabbiga ciidammadu leeyahay,
 
 ## Sekarya 8:15
 “sidaas ayaan go'aansaday inaan mar kale wanaag u sameeyo Yeruusaalem iyo reer Yahuudah. Ha baqanina.

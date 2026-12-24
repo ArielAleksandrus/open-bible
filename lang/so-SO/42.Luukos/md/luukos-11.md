@@ -13,7 +13,7 @@ Wuxuu ugu jawaabay, “Markaad tukataan, waxaad dhahdaan:
 
 ## Luukos 11:3
 
-> Maalintan qudheeda, kibis maalinleheenna na sii.
+> Maalin kasta, kibis maalinleheenna na sii.
 
 ## Luukos 11:4
 
@@ -88,7 +88,7 @@ Haddii aan jinniyada ku saaro Bey'elzebuul, yaa iyaga ku saara xertiinna? Sidaas
 
 ## Luukos 11:20
 
-Laakiin haddii aan jinniyada ku saaro xoogga Eebbe, markaas boqortooyada Eebbe waa idinku timid.
+Laakiin haddii aan jinniyada ku saaro farta Eebbe, markaas boqortooyada Eebbe waa idinku timid.
 
 ## Luukos 11:21
 

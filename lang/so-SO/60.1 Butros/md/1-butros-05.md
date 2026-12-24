@@ -57,5 +57,5 @@ Kaniisadda ku sugan Baabuloon, oo idinla wada xushay, waxay idiin soo diraysaa s
 
 ## 1 Butros 5:14
 
-Isku salaama si diirran oo jacayl ah.  
+Isku salaama si diirran, idinkoo isku dhunkanaya dhunkasho jacayl ah.  
 Nabad ha idinla jirto dhammaantiin oo ku sugan Masiixa.

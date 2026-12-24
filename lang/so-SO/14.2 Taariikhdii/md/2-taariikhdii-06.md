@@ -25,7 +25,7 @@ intii ururkii reer binu Israa'iil oo dhan ay taagnaayeen.
 
 Wuxuu ku dhawaaqay,  
 “Waxaa barakaysan Eebbe, Ilaaha reer binu Israa'iil,  
-kaasoo la hadlay aabbahay Daa'uud,  
+kaasoo afkiisa kula hadlay aabbahay Daa'uud,  
 oo ku sameeyey gacmihiisa, isagoo leh,
 
 ---
@@ -124,7 +124,7 @@ afkaaga ayaad ku hadashay oo gacantaada ayaad ku oofisay, sida ay tahay maanta.
 
 Haddaba, Eebbow, Ilaaha reer binu Israa'iil, u ilaali addoonkaaga, aabbahay Daa'uud,  
 wixii aad u ballanqaadday, adigoo leh,  
-‘Adigu ma waayi doontid nin ku fadhiya carshiga Israa'iil,  
+‘Adigu ma waayi doontid nin hortayda ku fadhiya carshiga Israa'iil,  
 haddii wiilashaadu ay daryeelaan jidkooda,  
 si ay ugu socdaan sharcigayga sidaad hortayda ugu socotay.’
 

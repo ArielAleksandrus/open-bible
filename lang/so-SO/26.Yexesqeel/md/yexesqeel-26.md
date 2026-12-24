@@ -26,7 +26,7 @@ iyo deegaannadeeda dhulka weyn lagu layn doonaa seef. Markaasay garan doonaan in
 
 ## Xesekiya 26:7
 
-Waayo, Eebbe Sarreeye wuxuu leeyahay: Bal eeg, waxaan kugu soo kicin doonaa Turos Nebukadnesar boqorka Baabuloon, boqorka boqorrada, oo wata fardo, gaadiid dagaal, fardooley, iyo ciidan weyn.
+Waayo, Eebbe Sarreeye wuxuu leeyahay: Bal eeg, waxaan Turos kaga soo kicin doonaa xagga waqooyi Nebukadnesar boqorka Baabuloon, boqorka boqorrada, oo wata fardo, gaadiid dagaal, fardooley, iyo ciidan weyn.
 
 ## Xesekiya 26:8
 

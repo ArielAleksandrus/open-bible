@@ -28,7 +28,7 @@ Orgi wuxuu noqday mid aad u weyn, laakiin markuu awooddiisa ugu sarreeyay, geesk
 Midkood waxaa ka soo baxay gees yar, kaas oo aad u weynaa dhanka koonfur, bari, iyo Dhulka Quruxda Badan.
 
 ## Daanyeel 8:10
-Wuxuu kor u kacay ciidanka samada, oo qaar ka mid ah xiddigihii ayuu dhulka ku tuuray oo ku tuntey.
+Wuxuu kor u kacay ciidanka samada, oo qaar ka mid ah ciidankii iyo qaar ka mid ah xiddigihii ayuu dhulka ku tuuray oo ku tuntey.
 
 ## Daanyeel 8:11
 Wuxuu isku koryeelay inuu la mid noqdo taliyaha ciidanka Eebbe; wuxuu meesha ka saaray allabarigii maalinlaha ahaa ee Eebbe, oo meeshiisii quduuska ahayd waa la dumiyey.

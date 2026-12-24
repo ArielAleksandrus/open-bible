@@ -98,7 +98,7 @@ Oo markuu mahadnaqay, ayuu jebiyey oo yidhi, “Tanu waa jidhkayga, oo idinka aa
 
 ## 1 Korintos 11:25
 
-Sidoo kale, cashada dabadeed, wuxuu qaatay koobka, isagoo leh, “Koobkani wuxuu metelaa axdiga cusub ee dhiiggayga; tan sameeya, mar kasta oo aad cabtaan, si aad ii xasuusataan.”
+Sidoo kale, cashada dabadeed, wuxuu qaatay koobka, isagoo leh, “Koobkani waa axdiga cusub ee dhiiggayga; tan sameeya, mar kasta oo aad cabtaan, si aad ii xasuusataan.”
 
 ## 1 Korintos 11:26
 

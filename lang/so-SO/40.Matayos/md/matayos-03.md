@@ -10,7 +10,7 @@ oo leh, “Toobadkeena, waayo, boqortooyadii jannada waa dhow dahay.”
 
 ## Matayos 3:3
 
-Kanu waa kii nebi Isayos ka hadlay: “Cod baa ka yeedhaya cidlada, ‘Jidka Rabbiga diyaarsha, oo cidlada jid toosan u sameeya Ilaaheenna.’”
+Kanu waa kii nebi Isayos ka hadlay: “Cod baa ka yeedhaya cidlada, ‘Jidka Rabbiga diyaarsha, oo waddooyin toosan isaga u sameeya.’”
 
 ## Matayos 3:4
 

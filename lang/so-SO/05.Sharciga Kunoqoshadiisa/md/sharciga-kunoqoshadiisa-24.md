@@ -25,7 +25,7 @@ Haddii qof la helo isagoo afduubaya Israa'iil kale oo ula dhaqmaya sida badeecad
 Si aad u taxaddar badan kiisas cudurada maqaarka nijaasta ah inaad si sax ah u sameysid sida wadaaddada Laawiyiinta ah ay idinku amraan. Si taxaddar leh u raac waxa aan iyaga ku amray.
 
 ## Sharciga Kunoqoshadiisa 24:9
-Xusuuso wixii ku dhacay Maryam ee Eebbe Ilaahiinna ah intaad safarka ka soo baxdeen Masar.
+Xusuuso wixii Eebbe Ilaahiinnu ku sameeyey Maryam intaad safarka ka soo baxdeen Masar.
 
 ## Sharciga Kunoqoshadiisa 24:10
 Markaad amaah nooc kasta ah siiso deriskaaga, ha galin gurigooda si aad u soo ururiso ballanqaadka.

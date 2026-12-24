@@ -58,7 +58,7 @@ Haddii qof si kama' ah u cuno allabariga quduuska ah, waa inuu magdhow u sameeya
 
 ## Laawiyiintii 22:15
 
-Wadaadku waa inuu hubiyaa in allabaryada quduuska ah ee reer binu Israa'iil ay Rabbiga u hibeeyaan lagu maamuuso
+Wadaaddadu waa inaanay nijaasin allabaryada quduuska ah ee reer binu Israa'iil ay Rabbiga u hibeeyaan
 
 ## Laawiyiintii 22:16
 

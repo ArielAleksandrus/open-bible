@@ -84,7 +84,7 @@
 
 ## Sabuurka 37:14
 
-> Kuwa sharka leh waxay diyaariyaan hubkooda  
+> Kuwa sharka leh seefta ayay la soo baxaan oo qaansada ayay xoodaan  
 > Si ay u soo ridaan kuwa saboolka ah iyo kuwa baahan,  
 > Si ay u waxyeelleeyaan kuwa si toosan u socda.
 

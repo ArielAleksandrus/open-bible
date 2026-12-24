@@ -2,7 +2,7 @@
 
 ## Ishacyaah 53:1
 
-Yaa markaas helay warbixintayada? Yaa markaas arkay gacanta xoogga leh ee Rabbiga?
+Yaa markaas rumaystay warbixintayada? Yaa markaas arkay gacanta xoogga leh ee Rabbiga?
 
 ## Ishacyaah 53:2
 
@@ -26,7 +26,7 @@ Dhammaanteen waxaan u leexannay sida ido, midkeen kastaana wuxuu raacay waddadii
 
 ## Ishacyaah 53:7
 
-Wuxuu ahaa mid la dulmay oo dhibaataysnaa, hase yeeshee Wuxuu aamusnaa; waxaa loo kaxeeyey sida wan loo gawraco, iyo sida ido hortiisa kuwa xiira ay aamusnaan, sidaasuu u aamusnaa.
+Wuxuu ahaa mid la dulmay oo dhibaataysnaa, hase yeeshee afkiisa ma uu furin; waxaa loo kaxeeyey sida wan loo gawraco, iyo sida ido hortiisa kuwa xiira ay aamusnaan, sidaasuu afkiisa u furi waayay.
 
 ## Ishacyaah 53:8
 

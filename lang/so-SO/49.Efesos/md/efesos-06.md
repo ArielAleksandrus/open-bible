@@ -34,7 +34,7 @@ Ugu dambayntii, ku xoogaysta Eebbe iyo xooggiisa awoodda weyn.
 Gashada hubka buuxa ee Eebbe, si aad ugu adkeysan kartaan khiyaamada shaydaanka.
 
 ## Efesos 6:12
-Waayo, dagaalkayagu ma aha oo keliya kuwa bini'aadamka ah, laakiin waa kuwa xukuma, kuwa awoodda leh, kuwa awoodda leh ee adduunkan mugdiga ah, iyo kuwa ruuxiga ah ee sharka ku jira meelaha samada.
+Waayo, dagaalkayagu ma aha mid ka gees ah hilib iyo dhiig, laakiin waa mid ka gees ah kuwa xukuma, kuwa awoodda leh, kuwa awoodda leh ee adduunkan mugdiga ah, iyo kuwa ruuxiga ah ee sharka ku jira meelaha samada.
 
 ## Efesos 6:13
 Sidaa darteed, qaata hubka buuxa ee Eebbe, si aad u awooddaan inaad iska caabbisaan maalinta sharka leh, oo aad wax walba samayseen, si aad ugu adkeysataan.

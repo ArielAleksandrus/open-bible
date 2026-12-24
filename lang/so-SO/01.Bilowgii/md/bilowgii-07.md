@@ -78,7 +78,7 @@ Biyuhu aad bay ugu bateen dhulka, oo dhammaan buuraha dhaadheer ee samada hoosto
 
 ## Bilowgii 7:20
 
-Biyuhu way kaceen oo waxay qariyeen buuraha qoto dheer oo ka badan shan iyo toban dhudhun.
+Biyuhu way kaceen oo waxay qariyeen buuraha qoto dheer oo ah shan iyo toban dhudhun.
 
 ## Bilowgii 7:21
 

@@ -9,7 +9,7 @@ Yehooshaafaad, boqorkii Yahuudah, wuxuu nabad ku soo gaaray gurigiisii Yeruusaal
 ## Taariikhdii Labaad 19:2
 
 Markaasaa Yehuu ina Xanaani oo wax arkaa u soo baxay inuu la kulmo, wuxuuna ku yidhi Boqor Yehooshaafaad,  
-“Ma waxaad caawinaysaa kuwa sharka leh oo waxaad jeclaanaysaa kuwa Eebbe neceb, oo sidaas miyaad cadhada Eebbe isugu keenaysaa?
+“Ma waxaad caawinaysaa kuwa sharka leh oo waxaad jeclaanaysaa kuwa Eebbe neceb? Sidaas daraaddeed cadho ayaa kaaga timid xagga Eebbe.
 
 ---
 

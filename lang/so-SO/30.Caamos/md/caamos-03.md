@@ -2,7 +2,7 @@
 
 ## Aamos 3:1
 
-Maqla ereygan uu Rabbigu idinku hadlay, dadka reer binu Israa'iilow, iyo qoyska oo dhan oo uu ka soo kaxeeyey dalka Masar:
+Maqla ereygan uu Rabbigu idinku hadlay, dadka reer binu Israa'iilow, iyo qoyska oo dhan oo aan ka soo kaxeeyey dalka Masar:
 
 ## Aamos 3:2
 

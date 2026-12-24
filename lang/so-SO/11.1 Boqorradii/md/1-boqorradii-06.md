@@ -63,7 +63,7 @@ waxayna ku xidhnaayeen guriga alwaaxyo kedar ah.
 
 ## 1 Boqorradii 6:11
 
-Markaasaa Eebbe u yimid Sulaaymaan, isagoo leh,
+Markaasaa erayga Eebbe u yimid Sulaaymaan, isagoo leh,
 
 ## 1 Boqorradii 6:12
 

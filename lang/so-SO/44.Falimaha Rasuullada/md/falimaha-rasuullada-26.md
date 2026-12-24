@@ -74,7 +74,7 @@ Waxaan kaa samatabbixin doonaa dadkiinna iyo kuwa aan Yuhuudda ahayn. Waxaan kuu
 
 ## Falimaha Rasuullada 26:18
 
-si aad indhahooda u furto oo aad uga soo jeediso gudcurka iftiinka, iyo xukunka Shaydaanka oo ay ugu soo jeestaan Eebbe, si ay u helaan dembidhaaf iyo meel kuwa lagu quduuseeyey iimaanka igu qabo.’
+si aad indhahooda u furto oo aad uga soo jeediso gudcurka iftiinka, iyo xukunka Shaydaanka oo ay ugu soo jeestaan Eebbe, si ay u helaan dembidhaaf iyo dhaxal ay la qaybsadaan kuwa lagu quduuseeyey iimaanka igu qabo.’
 
 ---
 

@@ -61,7 +61,7 @@ Hadalkii runta ahaa waa mid sii jira, laakiin erayada khiyaanada ah waa kuwo gaa
 Kuwa khiyaano ku haya qalbigooda waxay hindisaan shar, laakiin kuwa nabadda dhiirrigeliya waxay la kulmaan farxad.
 
 ## Maahmaahyadii 12:21
-Kuwa xaqa ah ma la kulmaan waxyeello joogto ah, laakiin kuwa sharka leh waxaa ka buuxa dhibaato.
+Kuwa xaqa ah ma la kulmaan waxyeello, laakiin kuwa sharka leh waxaa ka buuxa dhibaato.
 
 ## Maahmaahyadii 12:22
 Eebbe wuxuu karhaa bushimaha beenta ah, laakiin wuxuu ku farxaa kuwa lagu aamini karo.

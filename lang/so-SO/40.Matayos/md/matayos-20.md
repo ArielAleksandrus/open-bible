@@ -116,7 +116,7 @@ kii doonaya inuu noqdo midka ugu horreeya waa inuu noqdaa adeegiinna—
 
 ## Matayos 20:28
 
-waayo, Wiilka Aadanaha uma iman in loo adeego, laakiin inuu adeego, oo naftiisa u bixiyo furasho badan.”
+sida Wiilka Aadanahu uusan u iman in loo adeego, laakiin inuu adeego, oo naftiisa u bixiyo furashada dad badan.”
 
 ---
 

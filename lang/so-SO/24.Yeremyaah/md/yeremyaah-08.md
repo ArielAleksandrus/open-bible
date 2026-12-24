@@ -80,7 +80,7 @@ Dhagaysta qaylada dadkayga oo ka timid dhul fog: “Rabbigu ma joogo Siyoon? Boq
 
 ## Yeremyaah 8:20
 
-“Xilliga goosashada waa dhammaaday, xagaaguna ma dhammaan, welina lama badbaadin.”
+“Xilliga goosashada waa dhammaaday, xagaaguna wuu dhammaaday, welina lama badbaadin.”
 
 ## Yeremyaah 8:21
 

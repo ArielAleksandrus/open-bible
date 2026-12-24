@@ -194,7 +194,7 @@ kii doonaya inuu hore u jiro waa inuu noqdaa addoonka dhammaan.
 
 ## Markos 10:45
 
-Waayo, xataa Wiilka Aadanaha uma iman in loo adeego, laakiin inuu adeego, oo naftiisa u bixiyo furasho badan aawadood.”
+Waayo, xataa Wiilka Aadanaha uma iman in loo adeego, laakiin inuu adeego, oo naftiisa u bixiyo furashada dad badan.”
 
 ---
 

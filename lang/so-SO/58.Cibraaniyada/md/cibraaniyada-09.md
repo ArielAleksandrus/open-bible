@@ -58,7 +58,7 @@ Tani waa sababta xataa axdiga hore aan lagu bilaabin dhiig la'aan.
 Markii Muuse uu u sheegay dadka oo dhan amarradii sharciga, wuxuu qaatay dhiigga weylaha iyo riya, oo biyo, dhogor guduudan, iyo xusbi, oo wuxuu ku rusheeyey kitaabka iyo dadka oo dhan.
 
 ## Cibraaniyada 9:20
-Wuxuu ku dhawaaqay, “Tani waxay matalaysaa dhiigga axdiga, kaas oo Eebbe idinku amray inaad xajisaan.”
+Wuxuu ku dhawaaqay, “Kani waa dhiigga axdiga, kaas oo Eebbe idinku amray inaad xajisaan.”
 
 ## Cibraaniyada 9:21
 Sidoo kale, wuxuu dhiig ku rusheeyey teendhada iyo dhammaan weelasha loo adeegsaday xafladaha.

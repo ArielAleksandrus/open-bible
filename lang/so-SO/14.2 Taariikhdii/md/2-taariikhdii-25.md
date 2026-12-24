@@ -112,7 +112,7 @@ Markaasaa cadhadii Eebbe ku kacday Amasyaah, oo wuxuu u soo diray nebi ku yidhi,
 ## 2 Taariikhdii 25:16
 
 Intuu la hadlayay ayuu boqorkii ku yidhi,  
-"Yaa kaa dhigay la-taliye boqortooyo? Jooji hadalka! Ama waa lagu dili doonaa!"  
+"Yaa kaa dhigay la-taliye boqortooyo? Jooji hadalka! Maxaa laguu dilayaa?"  
 Markaasaa nebigu joojiyey oo wuxuu yidhi,  
 "Waan ogahay in Eebbe qorsheeyey inuu ku baabbi'iyo, maxaa yeelay, waxaad samaysay tan oo aadan dhegaysan taladaydii."
 

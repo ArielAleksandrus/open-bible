@@ -142,7 +142,7 @@ oo loogu talagalay kibista tusmada, allabariga hadhuudhka joogtada ah iyo allaba
 
 ## Nehemyaah 10:34
 
-Sidoo kale, waxaan ku riday kuraas wadaaddada, reer Laawiga, iyo dadka si loo keeno alwaax, oo loo keeno guriga Eebbeheen, iyadoo loo eegayo qoysaskeenna, wakhtiyo cayiman sannad kasta, si loogu shido meesha allabariga Rabbiga Eebbeheen, sida ku qoran sharciga.
+Sidoo kale, waxaan qori u tuurnay wadaaddada, reer Laawiga, iyo dadka si loo keeno alwaax, oo loo keeno guriga Eebbeheen, iyadoo loo eegayo qoysaskeenna, wakhtiyo cayiman sannad kasta, si loogu shido meesha allabariga Rabbiga Eebbeheen, sida ku qoran sharciga.
 
 ## Nehemyaah 10:35
 

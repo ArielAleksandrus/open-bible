@@ -50,7 +50,7 @@ Sidaas daraaddeed wax sii sheeg oo ku dheh, ‘Kanu waa waxa Sayidka Eebbe leeya
 
 ## Xeseki'eel 37:13
 
-Markaas waxaad garan doontaan inaan anigu ahay Rabbiga, marka aan furo xabaalihiinna oo idinka soo saaro.
+Markaas, dadkaygiiyow, waxaad garan doontaan inaan anigu ahay Rabbiga, marka aan furo xabaalihiinna oo idinka soo saaro.
 
 ## Xeseki'eel 37:14
 

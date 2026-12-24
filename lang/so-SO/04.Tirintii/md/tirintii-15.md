@@ -162,4 +162,4 @@ Markaas ayaad xusuusan doontaan inaad addeecdaan amarradayda oo dhan oo aad u no
 
 ## Tirintii 15:41
 
-Anigu waxaan ahay Rabbiga Eebihiin, oo idinka soo bixiyey Masar si aan Eebbe idiin noqdo.”
+Anigu waxaan ahay Rabbiga Eebihiin, oo idinka soo bixiyey Masar si aan Eebbe idiin noqdo. Anigu waxaan ahay Rabbiga Eebihiin.”

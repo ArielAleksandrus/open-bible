@@ -2,7 +2,7 @@
 
 ## Rooma 1:1
 
-Bawlos, oo ah raacsanaha Ciise Masiix, loo doortay inuu noqdo rasuul, loo xilsaaray injiilka Eebbe—
+Bawlos, oo ah addoonka Ciise Masiix, loo doortay inuu noqdo rasuul, loo xilsaaray injiilka Eebbe—
 
 ## Rooma 1:2
 

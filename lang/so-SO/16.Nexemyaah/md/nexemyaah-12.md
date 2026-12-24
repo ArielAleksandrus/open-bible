@@ -68,7 +68,7 @@ Qoyska Iddo waxaa ka soo jeeday Sekaryaah; qoyska Ginnetoon waxaa ka soo jeeday 
 
 ## Nehemyaah 12:17
 
-Qoyska Abiiyaah waxaa ka soo jeeday Zikrii; qoyska Mowadyaah waxaa ka soo jeeday Piltay, oo ka yimid dhulka Miniyaamiin;
+Qoyska Abiiyaah waxaa ka soo jeeday Zikrii; qoyska Miniyaamiin iyo qoyska Mowadyaah waxaa ka soo jeeday Piltay;
 
 ## Nehemyaah 12:18
 

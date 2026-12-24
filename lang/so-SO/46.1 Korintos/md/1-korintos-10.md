@@ -86,7 +86,7 @@ Ma wadaagi kartaan koobka Eebbe iyo koobka jinniyada; ma ka qaybqaadan kartaan m
 
 ## 1 Korintos 10:22
 
-Ama ma dooneynaa inaan kicino dulqaadka Eebbe? Hubaal, ma nihin kuwo ka xoog badan isaga.
+Ama ma dooneynaa inaan Eebbe ka maseersiinno? Hubaal, ma nihin kuwo ka xoog badan isaga.
 
 ## 1 Korintos 10:23
 

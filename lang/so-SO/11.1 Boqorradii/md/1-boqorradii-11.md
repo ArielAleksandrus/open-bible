@@ -14,8 +14,8 @@ Sulaymaan wuxuu ku dhegganaa kuwaas jacayl dartii.
 
 ## 1 Boqorradii 11:3
 
-Wuxuu lahaa toddoba boqol oo naagood oo boqortooyo ah, iyo saddex boqol oo haween la dhaxlay,  
-naagihiisuna waxay saameeyeen qalbigiisa.
+Wuxuu lahaa toddoba boqol oo naagood oo boqortooyo ah, iyo saddex boqol oo haween la qabo,  
+naagihiisuna waxay leexiyeen qalbigiisa.
 
 ## 1 Boqorradii 11:4
 
@@ -31,7 +31,7 @@ iyo Milcom, sanamkii reer Cammoon.
 
 ## 1 Boqorradii 11:6
 
-Sulaymaan wuxuu ku dhaqmay si aan raalli ka ahayn Eebbe,  
+Sulaymaan wuxuu sameeyey wax shar ah hortii Eebbe,  
 mana uu raacin Eebbe si buuxda,  
 sida Daa'uud aabbihiis u sameeyey.
 

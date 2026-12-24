@@ -93,7 +93,7 @@ Markaasaa addoommadii boqorka waxay ku yidhaahdeen,
 ## 2 Samuu'eel 15:16
 
 Markaasaa boqorkii baxay, iyo dhammaan reerkiisii oo la socday.  
-Laakiin boqorku wuxuu ka tagay toban naagood oo suuxsan si ay guriga u ilaaliyaan.
+Laakiin boqorku wuxuu ka tagay toban naagood oo la qabo si ay guriga u ilaaliyaan.
 
 ## 2 Samuu'eel 15:17
 

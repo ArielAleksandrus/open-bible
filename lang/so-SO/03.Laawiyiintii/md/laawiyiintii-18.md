@@ -30,7 +30,7 @@ Waa inaadan qaawin ceebta aabbahaa, taas oo ah ceebta hooyadaa. Iyadu waa hooyad
 
 ## Laawiyiintii 18:8
 
-Waa inaadan caawin inaad qaaddo dharka naagta aabbahaa, taas oo ah sidaad aabbahaa u qaawisay.
+Waa inaadan qaawin ceebta naagta aabbahaa, taas oo ah sidaad aabbahaa u qaawisay.
 
 ## Laawiyiintii 18:9
 
@@ -58,11 +58,11 @@ Waa inaadan qaawin ceebta naagta adeerkaa; iyadu waa eedadaa.
 
 ## Laawiyiintii 18:15
 
-Waa inaadan caawin inaad qaaddo dharka gabadhaada guursatay, maaddaama ay tahay naagta wiilkaaga.
+Waa inaadan qaawin ceebta gabadhaada soddohda, maaddaama ay tahay naagta wiilkaaga; ha qaawin ceebteeda.
 
 ## Laawiyiintii 18:16
 
-Waa inaadan caawin inaad qaaddo dharka naagta walaalkaa, maaddaama ay sharaf dhac ku tahay walaalkaa.
+Waa inaadan qaawin ceebta naagta walaalkaa, maaddaama ay sharaf dhac ku tahay walaalkaa.
 
 ## Laawiyiintii 18:17
 

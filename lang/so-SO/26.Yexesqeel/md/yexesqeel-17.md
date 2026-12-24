@@ -43,7 +43,7 @@ Wuxuu qaatay xubin ka tirsan qoyska boqortooyada oo wuxuu la galay axdi, isagoo 
 si boqortooyadu ay u hoosaysato, oo aanay is qaadin, laakiin ay axdiga u ilaaliso si ay u sii jirto.
 
 ## Xesekiyaah 17:15
-Laakiin wuxuu ku kacay isaga isagoo diray ergooyinkiisa Masar si ay uga helaan fardo iyo ciidan weyn. Ma guulaysan doonaa? Ma jebin karaa axdiga oo baxsan karaa?
+Laakiin wuxuu ku kacay isaga isagoo diray ergooyinkiisa Masar si ay uga helaan fardo iyo ciidan weyn. Ma guulaysan doonaa? Kii waxyaalahaas sameeya ma baxsan doonaa? Ma jebin karaa axdiga oo baxsan karaa?
 
 ## Xesekiyaah 17:16
 Sida xaqiiqo ah sida aan u noolahay, ayuu leeyahay Eebbe Sarreeye, wuxuu ku dhiman doonaa Baabuloon, dhulka boqorkii isaga ku fadhiisiyay carshiga, kaasoo dhaartiisa quudhsaday iyo axdigiisa jebiyey.

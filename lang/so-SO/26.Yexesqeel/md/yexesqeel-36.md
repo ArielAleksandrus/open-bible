@@ -76,7 +76,7 @@ Waayo, waxaan idinka soo qaadi doonaa quruumaha dhexdooda, waxaan idinka soo uru
 Waxaan idinku saydhi doonaa biyo nadiif ah, oo waad nadiifi doontaan; waxaan idinka nadiifin doonaa dhammaan wasakhnimadiinna iyo dhammaan sanamyadiinna.
 
 ## Xeseki'eel 36:26
-Waxaan idin siin doonaa qalbi cusub oo waxaan idinku abuuri doonaa ruux cusub; waxaan idinka qaadi doonaa qalbiga adadag oo waxaan idin siin doonaa qalbi jilicsan.
+Waxaan idin siin doonaa qalbi cusub oo waxaan idinku abuuri doonaa ruux cusub; waxaan idinka qaadi doonaa qalbiga dhagaxa ah oo waxaan idin siin doonaa qalbi hilib ah.
 
 ## Xeseki'eel 36:27
 Oo waxaan idinku dhex dhigi doonaa Ruuxayga oo waxaan sabab u noqon doonaa inaad raacdaan xeerarkayga oo aad si taxaddar leh u dhawrtid sharcigayga.

@@ -70,7 +70,7 @@ Sulaymaan wuxuu Eebbe ku yidhi,
 
 ## Taariikhdii Labaad 1:9
 
-> Haddaba, Eebbe Ilaahow, ballantii aad u qaaday aabbahay Daa'uud waa la fuliyey,  
+> Haddaba, Eebbe Ilaahow, ballantii aad u qaaday aabbahay Daa'uud ha la fuliyo,  
 > waayo, waxaad iga dhigtay boqor dad tiro badan oo dhulka ciidda u eg.
 
 ---

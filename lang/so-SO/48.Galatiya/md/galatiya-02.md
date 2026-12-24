@@ -42,7 +42,7 @@ Waxay naga codsadeen oo keliya inaan xusuusanno masaakiinta, taas oo ahayd wax a
 
 ## Galatiya 2:11
 
-Si kastaba ha ahaatee, markii Cephas uu yimid Antiyokh, waxaan la hadlay si furan, waayo, si cad ayuu u qaldanaa.
+Si kastaba ha ahaatee, markii Cephas uu yimid Antiyokh, wejiga ayaan kaga hor imid, waayo, si cad ayuu u qaldanaa.
 
 ## Galatiya 2:12
 

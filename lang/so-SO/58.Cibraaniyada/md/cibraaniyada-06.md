@@ -13,7 +13,7 @@ Taasna waan samayn doonnaa, haddii Eebbe oggolaado.
 Waayo, waa wax aan suurtagal ahayn kuwa mar hore iftiimay, oo dhadhansaday hadiyadda jannada oo noqday kuwa Ruuxa Quduuska ah qayb ka ah,
 
 ## Cibraaniyada 6:5
-oo dhadhansaday hodantinimada ereyga Eebbe iyo xoogga wakhtiga iman doona,
+oo dhadhansaday wanaagga ereyga Eebbe iyo xoogga wakhtiga iman doona,
 
 ## Cibraaniyada 6:6
 oo haddana dhacay, in mar kale loo soo celiyo toobadkeenka, maadaama ay mar kale iskutallaabta ku qodbayaan Wiilka Eebbe oo ay ceeb u soo bandhigayaan.

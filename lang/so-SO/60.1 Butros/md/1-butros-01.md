@@ -7,7 +7,7 @@ Kuwa ku nool sidii shisheeyayaal, oo ku kala firirsan Pontus, Galatiya, Kabadook
 
 ## 1 Butros 1:2
 
-sida ku waafaqsan aqoonta hore ee Eebbe Aabbaha, iyada oo loo marayo shaqada quduusinta ee Ruuxa, si ay ugu hoggaansamaan Ciise Masiix oo ay ku nadiifnaadaan dhiiggiisa:  
+sida ku waafaqsan aqoonta hore ee Eebbe Aabbaha, iyada oo loo marayo shaqada quduusinta ee Ruuxa, si ay ugu hoggaansamaan Ciise Masiix oo loogu rusheeyo dhiiggiisa:  
 Naxariis iyo nabad ha idinku bataan.
 
 ## 1 Butros 1:3
@@ -76,7 +76,7 @@ idinkoo og inaad laydinku furanayn waxyaalo baaba'a sida lacag ama dahab oo laga
 
 ## 1 Butros 1:19
 
-laakiin dhiig qaali ah, sida wan aan iin lahayn oo aan nadiif ahayn, dhiigga Masiix.
+laakiin dhiig qaali ah, sida wan aan iin lahayn oo aan wasakh lahayn, dhiigga Masiix.
 
 ## 1 Butros 1:20
 

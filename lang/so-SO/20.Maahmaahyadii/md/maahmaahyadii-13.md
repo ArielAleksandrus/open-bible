@@ -78,7 +78,7 @@ Damaca la fuliyo wuxuu macaan yahay nafta, laakiin nacasyadu waxay neceb yihiin 
 
 ## Maahmaahyadii 13:20
 
-La soco kuwa caqliga leh oo caqli yeelo, waayo saaxiibka nacasyada wuxuu la kulmaa waxyeello.
+La soco kuwa caqliga leh oo caqli yeelo, laakiin saaxiibka nacasyada wuxuu la kulmaa waxyeello.
 
 ## Maahmaahyadii 13:21
 

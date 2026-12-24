@@ -74,7 +74,7 @@ Waxay galeen axdi ay ku doonayaan Rabbiga Ilaaha awowayaashood qalbigooda oo dha
 
 ## Taariikhdii Labaad 15:13
 
-iyo kuwa aan doondoonin Rabbiga Ilaaha reer binu Israa'iil waxay la kulmeen cawaaqib xumo daran, iyadoon loo eegin darajo ama jinsi.
+iyo in kuwa aan doondoonin Rabbiga Ilaaha reer binu Israa'iil la dilo, ha ahaadeen yar ama weyn, rag ama dumar.
 
 ---
 

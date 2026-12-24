@@ -10,7 +10,7 @@ Laakiin kii iridda ka gala waa adhijirka idaha.
 
 ## Yooxanaa 10:3
 
-Irdaha hayaha ayaa u oggolaanaya inuu galo, idahana way yimaadaan markaasay maqlaan codkiisa. Isagu wuxuu ku yeedhaa idihiisa magacooda, wayna raacaan.
+Irdaha hayaha ayaa u oggolaanaya inuu galo, idahana codkiisa ayay maqlaan. Isagu wuxuu ku yeedhaa idihiisa magacooda, dibaddana wuu u saaraa.
 
 ## Yooxanaa 10:4
 
@@ -32,7 +32,7 @@ Sidaa darteed Ciise mar kale wuxuu yidhi, “Runtii, runtii waxaan idinku leeyah
 
 ## Yooxanaa 10:8
 
-Dhammaan kuwii iga horreeyey waxay ahaayeen sida tuugo iyo dhac, laakiin iduhu ma ay dhegaysan.
+Dhammaan kuwii iga horreeyey waxay ahaayeen tuugo iyo dhac, laakiin iduhu ma ay dhegaysan.
 
 ## Yooxanaa 10:9
 
@@ -46,7 +46,7 @@ Tuuggu wuxuu yimaadaa oo keliya inuu wax xado, dilo, oo dumi; anigu waxaan u imi
 
 ## Yooxanaa 10:11
 
-“Anigu waxaan ahay adhijirka wanaagsan. Adhijirka wanaagsan wuxuu diyaar u yahay inuu naftiisa u bixiyo idaha.
+“Anigu waxaan ahay adhijirka wanaagsan. Adhijirka wanaagsan naftiisa ayuu u bixiyaa idaha.
 
 ## Yooxanaa 10:12
 
@@ -62,7 +62,7 @@ Wuxuu u cararaa maxaa yeelay waa nin la kireystay oo dan kama leh idaha.
 
 ## Yooxanaa 10:15
 
-sida Aabbuhu i garanayo, aniguna aan u garanayo Aabbaha; oo waxaan diyaar u ahay inaan naftayda u bixiyo idaha.
+sida Aabbuhu i garanayo, aniguna aan u garanayo Aabbaha; oo naftayda ayaan u bixiyaa idaha.
 
 ## Yooxanaa 10:16
 
@@ -156,7 +156,7 @@ ka warran midka Aabbuhu u doortay oo u soo diray dunida? Maxaad markaa iigu eeda
 
 ## Yooxanaa 10:37
 
-Haddii aanan samayn karin shuqullada Aabbahay, ha i rumaysanina.
+Haddii aanan samayn shuqullada Aabbahay, ha i rumaysanina.
 
 ## Yooxanaa 10:38
 

@@ -156,7 +156,7 @@ Ka dib, Yashuuca iyo reer binu Israa'iil oo dhan oo la socday waxay ka dhaqaaqee
 
 ## Yashuuca 10:37
 
-Waxay qabsadeen oo ku dhuftay seefta, iyo boqorkeedii, iyo tuulooyinkeedii, iyo dhammaan dadkii ku jiray. Cidna kama uu reebin, sidii ay ugu sameeyeen Eegloon.
+Waxay qabsadeen oo ku dhufteen seefta, iyo boqorkeedii, iyo tuulooyinkeedii, iyo dhammaan dadkii ku jiray. Cidna kama uu reebin, sidii ay ugu sameeyeen Eegloon; gebi ahaanba wuu baabbi'iyey iyada iyo dhammaan dadkii ku jiray.
 
 ## Yashuuca 10:38
 

@@ -30,7 +30,7 @@ Ama ma gef baan sameeyay anigoo is-hoosaysiinaya si aad u sarreyso, maxaa yeelay
 
 ## 2 Korintos 11:8
 
-Waxaan ka helay taageero kaniisadaha kale, anigoo aqbalay caawimadooda inaan idiin adeego;
+Waxaan dhacay kaniisadaha kale, anigoo aqbalay caawimadooda inaan idiin adeego;
 
 ## 2 Korintos 11:9
 

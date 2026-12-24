@@ -225,4 +225,4 @@ Sayidka addoonkaas ayaa imaan doona maalinta aanu filayn iyo saacad aanu ogayn.
 
 ## Matayos 24:51
 
-Wuxuu si xun u ciqaabi doonaa oo wuxuu u qoondeyn doonaa meel munaafiqiinta, halkaasoo oohin iyo ilko jirriqsi ku jiri doonaan.
+Wuu kala jari doonaa oo wuxuu u qoondeyn doonaa meel munaafiqiinta, halkaasoo oohin iyo ilko jirriqsi ku jiri doonaan.

@@ -42,7 +42,7 @@ iyo dhammaan khiyaanada xumaanta kuwa halligmaya, maxaa yeelay, ma ay soo dhowey
 
 ## 2 Tesaloniika 2:11
 
-Sababtaas daraaddeed, Eebbe wuxuu u oggolaan doonaa inay ku dhacdo khiyaano xoog leh, si ay u rumaystaan waxa been ah,
+Sababtaas daraaddeed, Eebbe wuxuu u soo diri doonaa khiyaano xoog leh, si ay u rumaystaan waxa been ah,
 
 ## 2 Tesaloniika 2:12
 

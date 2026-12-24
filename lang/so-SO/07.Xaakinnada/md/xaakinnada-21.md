@@ -64,7 +64,7 @@ Reer Benyaamiin waxay ku soo noqdeen wakhtigaas, oo waxay siiyeen haweenkii Jabe
 
 ## Xaakinnada 21:15
 
-Dadkii waxay u baroorteen Benyaamiin, maadaama Eebbe uu oggolaaday in farqi ka dhaco qabiilooyinka Israa'iil.
+Dadkii waxay u baroorteen Benyaamiin, maadaama Eebbe uu farqi ka dhex sameeyey qabiilooyinka Israa'iil.
 
 ## Xaakinnada 21:16
 

@@ -18,7 +18,7 @@ Markii Masiixa, oo ah noloshiinna, uu muuqdo, idinkuna waad la muuqan doontaan i
 
 ## Kolosay 3:5
 
-Sidaa darteed, u tiriya qaybaha dabiiciga ah ee dhulka inay dhimatay sinada, wasakhda, damaca, damacyada shar, iyo bakhaylnimada, taas oo ah sanam caabudid.
+Sidaa darteed, dila qaybihiinna dhulka ka tirsan: sinada, wasakhda, damaca, damacyada shar, iyo bakhaylnimada, taas oo ah sanam caabudid.
 
 ## Kolosay 3:6
 
@@ -70,7 +70,7 @@ Wax kasta oo aad samaysaan, hadal ama camal, ku sameeya magaca Rabbiga Ciise, id
 
 ## Kolosay 3:18
 
-Haweenka, la jaanqaada nimankiinna, sida ku habboon Rabbiga.
+Haweenka, u hoggaansama nimankiinna, sida ku habboon Rabbiga.
 
 ## Kolosay 3:19
 
@@ -78,7 +78,7 @@ Ragga, haweenkiinna jeclaada oo ha u noqonina kuwo xunxun.
 
 ## Kolosay 3:20
 
-Carruurta, waalidkiinna maqla wax kasta, sidaas ayaa Rabbiga ku faraxsan.
+Carruurta, waalidkiinna wax kasta ku addeeca, sidaas ayaa Rabbiga ku faraxsan.
 
 ## Kolosay 3:21
 

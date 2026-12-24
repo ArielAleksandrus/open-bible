@@ -34,11 +34,11 @@ Doofaarkuna sidoo kale waa wasakh idiin ah; wuxuu leeyahay qoon kala qaybsan laa
 
 ## Sharciga Kunoqoshadiisa 14:9
 
-Dhammaan makhluuqaadka ku nool biyaha, waxaad cuni kartaa wax kasta oo leh baalal iyo miisaanno.
+Dhammaan makhluuqaadka ku nool biyaha, waxaad cuni kartaa wax kasta oo leh baalal iyo qolfo.
 
 ## Sharciga Kunoqoshadiisa 14:10
 
-Laakiin wax kasta oo aan lahayn baalal iyo miisaanno waa inaan la cunin; waa wasakh idiin ah.
+Laakiin wax kasta oo aan lahayn baalal iyo qolfo waa inaan la cunin; waa wasakh idiin ah.
 
 ## Sharciga Kunoqoshadiisa 14:11
 

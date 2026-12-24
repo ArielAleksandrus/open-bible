@@ -37,10 +37,10 @@ oo ninkeeda maqlo oo uu aamuso, markaas dhammaan nidarradeedu way ansax yihiin.
 Laakiin haddii ninkeeda baabi'iyo markuu maqlo, markaas ma aha kuwo ku waajib ah. Rabbigu waa ka sii deyn doonaa.
 
 ## Tirintii 30:13
-Ninkeeda wuxuu xaq u leeyahay inuu xaqiijiyo ama kansalo nidar kasta ama dhaar ay samayso.
+Ninkeeda wuxuu xaq u leeyahay inuu xaqiijiyo ama kansalo nidar kasta ama dhaar ay samayso si ay nafteeda wax ugu diiddo.
 
 ## Tirintii 30:14
-Haddii uu aamuso maalinba maalinta ka dambaysa, wuxuu xaqiijinayaa dhammaan nidarradeeda iyo ballan qaadyadeeda.
+Haddii uu aamuso maalinba maalinta ka dambaysa, wuxuu xaqiijinayaa dhammaan nidarradeeda iyo ballan qaadyadeeda. Isagu wuu xaqiijiyey, maxaa yeelay, waxba kuma uu odhan maalintii uu maqlay.
 
 ## Tirintii 30:15
 Laakiin haddii uu kansalo goor dambe, wuxuu qaadi doonaa mas'uuliyadda dambigeeda.

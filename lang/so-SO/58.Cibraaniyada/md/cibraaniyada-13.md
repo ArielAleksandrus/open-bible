@@ -43,7 +43,7 @@ Ha ku khaldamin waxbaridyo kala duwan oo qalaad; waa faa'iido in qalbigu ku xoog
 
 ## Cibraaniyada 13:10
 
-Waxaan leenahay meel quduus ah oo kuwa u adeegaya teendhada aan loo oggolayn inay ka qaybqaataan.
+Waxaan leenahay meel allabari oo kuwa u adeegaya teendhada aan loo oggolayn inay ka qaybqaataan.
 
 ## Cibraaniyada 13:11
 
@@ -71,7 +71,7 @@ Ha illoobin inaad wanaag samayso oo aad la wadaagto kuwa kale, waayo, allabarisy
 
 ## Cibraaniyada 13:17
 
-Kalsooni ku qabta hoggaamiyeyaashiinna oo u hoggaansama amaradooda, waayo, waxay kormeerayaan nafahiinna sida kuwa xisaab ka bixin doona. U oggolow inay sidaas ku sameeyaan farxad iyo aan murugo la'aan, waayo, taas faa'iido idiin ma laha.
+Addeeca hoggaamiyeyaashiinna oo u hoggaansama amaradooda, waayo, waxay kormeerayaan nafahiinna sida kuwa xisaab ka bixin doona. U oggolow inay sidaas ku sameeyaan farxad iyo murugo la'aan, waayo, murugadu faa'iido idiin ma laha.
 
 ## Cibraaniyada 13:18
 

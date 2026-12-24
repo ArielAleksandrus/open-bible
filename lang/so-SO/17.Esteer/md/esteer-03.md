@@ -30,7 +30,7 @@ Markuu ogaaday cidda ay yihiin dadka Mordekay, wuxuu u arkay inay ka hooseyso in
 
 ## Ester 3:7
 
-Sannadkii laba iyo tobnaad ee Boqor Xerxes, bishii kowaad, bisha Nisan, pur (taas oo ah, gorof) ayaa lagu riday hortiisa Haamaan si loo go'aamiyo maalinta iyo bisha, gorofkuna wuxuu ku dhacay bishii laba iyo tobnaad, bisha Adar.
+Sannadkii laba iyo tobnaad ee Boqor Xerxes, bishii kowaad, bisha Nisan, pur (taas oo ah, qori) ayaa lagu tuuray hortiisa Haamaan si loo go'aamiyo maalinta iyo bisha, qoriguna wuxuu ku dhacay bishii laba iyo tobnaad, bisha Adar.
 
 ## Ester 3:8
 

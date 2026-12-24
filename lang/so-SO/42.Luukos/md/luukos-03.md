@@ -18,14 +18,14 @@ Siduu ugu qoran yahay kitaabka erayadii nebi Isayos:
 
 > “Cod baa ka yeedhaya cidlada:
 > ‘Jidka Rabbiga diyaariya;
-> oo cidla ha lagu toosiyo waddo Eebbeheen.
+> oo waddooyin toosan isaga u sameeya.
 
 ## Luukos 3:5
 
-> Doox kasta waa la qaadi doonaa,
+> Doox kasta waa la buuxin doonaa,
 > oo buuro iyo kurina waa la dumin doonaa.
-> Meelaha qalloocanna waa la simi doonaa,
-> oo meelaha qallafsanina dhul siman bay noqon doonaan.
+> Meelaha qalloocanna waa la toosin doonaa,
+> oo jidadka qallafsanina kuwo siman bay noqon doonaan.
 
 ## Luukos 3:6
 

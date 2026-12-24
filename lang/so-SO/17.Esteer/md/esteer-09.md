@@ -28,7 +28,7 @@ Gudaha qalcaddii Suusana, Yuhuuddii waxay dileen oo baabbi'iyeen shan boqol oo n
 
 ## Ester 9:7
 
-Parshandata, Dalfoon, Aspata,
+Waxay dileen Parshandata, Dalfoon, Aspata,
 
 ## Ester 9:8
 

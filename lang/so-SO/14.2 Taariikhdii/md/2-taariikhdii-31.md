@@ -94,7 +94,7 @@ si daacadnimo lehna waxay u qaybiyeen qaybaha walaalahood qaybahooda, ha ahaadee
 
 ## Taariikhdii Labaad 31:16
 
-iyadoo aan loo eegin diiwaankooda qabiilka, ragga ka bilaabma soddon jir iyo ka weyn—  
+iyadoo aan loo eegin diiwaankooda qabiilka, ragga ka bilaabma saddex jir iyo ka weyn—  
 kasta oo guriga Rabbiga u gala waajibaadkiisa maalin kasta—  
 shaqadooda waajibaadkooda sida qaybahooda;
 

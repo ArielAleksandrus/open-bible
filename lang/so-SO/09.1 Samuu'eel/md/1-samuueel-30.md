@@ -145,7 +145,7 @@ way wada qaybsan doonaan.”
 
 ## 1 Samuu'eel 30:25
 
-Laga bilaabo maalintaas, waxaa loo dejiyey xeer iyo nidaam oo Israa'iil u ah.
+Laga bilaabo maalintaas, waxaa loo dejiyey xeer iyo nidaam oo Israa'iil u ah ilaa maantadan.
 
 ---
 

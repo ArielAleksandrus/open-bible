@@ -58,7 +58,7 @@ Waxaa barakaysan kuwa dhaqay dharkooda, si ay xaq ugu yeeshaan geedka nolosha oo
 
 ## Muujintii 22:15
 
-Dibadda waxaa jooga kuwa sixirka ku shaqeeya, sinaysta, dilaa, sanam caabudaya, iyo kuwa jecel oo ku dhaqma khiyaamada oo dhan.
+Dibadda waxaa jooga eeyaha iyo kuwa sixirka ku shaqeeya, sinaysta, dilaa, sanam caabudaya, iyo kuwa jecel oo ku dhaqma khiyaamada oo dhan.
 
 ## Muujintii 22:16
 

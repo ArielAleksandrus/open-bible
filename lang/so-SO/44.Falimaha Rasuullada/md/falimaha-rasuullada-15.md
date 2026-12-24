@@ -67,7 +67,7 @@ Farriinta nebiyadu waxay la jaanqaadaysaa tan, sida qoran:
 ## Falimaha Rasuullada 15:16
 
 > ‘Ka dib tan, waan soo noqon doonaa
-> oo waan soo celin doonaa guriga Daawuud ee dumay.
+> oo waan soo celin doonaa teendhada Daawuud ee dumtay.
 > Waxaan dib u dhisi doonaa burburkiisa,
 > oo waxaan mar kale u taagi doonaa,
 

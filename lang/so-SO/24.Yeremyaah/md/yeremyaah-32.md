@@ -86,7 +86,7 @@ Waxaad ka badbaadisay dadkaa Israa'iil Masar adiga oo leh calaamado yaab leh iyo
 
 ## Yeremyaah 32:22
 
-Waxaad siisay dhulkan aad u ballanqaaday awowayaashood, dhul hodan ah oo barwaaqo ah.
+Waxaad siisay dhulkan aad u ballanqaaday awowayaashood, dhul caano iyo malab la socda.
 
 ## Yeremyaah 32:23
 

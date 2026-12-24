@@ -50,7 +50,7 @@ ma aha shuqullo laakiin isaga oo wacaya, waxaa loo sheegay, "Kan weyn ayaa u ade
 
 ## Rooma 9:13
 
-Sida Qorniinka lagu sheegay: "Yacquub waan jeclaaday, laakiin Ceeysu ma aanan jeclayn."
+Sida Qorniinka lagu sheegay: "Yacquub waan jeclaaday, laakiin Ceeysu waan nacay."
 
 ## Rooma 9:14
 

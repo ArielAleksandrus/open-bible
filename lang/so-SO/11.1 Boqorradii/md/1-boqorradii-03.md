@@ -106,7 +106,7 @@ wuxuuna u sameeyey ciidda dhammaan addoommadiisa.
 
 ## 1 Boqorradii 3:16
 
-Ka dib, laba dumar ah oo caan ku ahaa ganacsigooda ayaa u timid boqorka oo hortiisa istaagay.
+Ka dib, laba dumar ah oo dhillooyin ahaa ayaa u timid boqorka oo hortiisa istaagay.
 
 ## 1 Boqorradii 3:17
 

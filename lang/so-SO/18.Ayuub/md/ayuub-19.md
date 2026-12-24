@@ -26,8 +26,8 @@ Markaasaa Ayuub ka jawaabay, isagoo leh,
 
 ## Ayuub 19:6
 
-> markaas fahma inaan dareemayo inaan Eebbe i dulmiyay
-> oo aan ku wareegsanahay shabaqiisa.
+> markaas fahma in Eebbe i dulmiyay
+> oo uu shabaqiisa igu hareereeyey.
 
 ---
 

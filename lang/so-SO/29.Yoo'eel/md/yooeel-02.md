@@ -148,7 +148,7 @@ Rabbigu wuxuu ugu jawaabay dadkiisa:
 
 ## Yo'eel 2:21
 
-> Ha baqin, dalka Yahuudah;
+> Ha baqin, dhulkow;
 > farax iyo rayrayn,
 > waayo, Rabbigu wuxuu sameeyey waxyaalo waaweyn!
 

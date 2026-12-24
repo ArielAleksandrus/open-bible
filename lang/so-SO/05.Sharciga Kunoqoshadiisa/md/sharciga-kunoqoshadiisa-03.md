@@ -31,7 +31,7 @@ Waqtigaas waxaan ka qaadanay dhulka labada boqor ee reer Amor oo ku dhaafay Urdu
 Waxaan qabsanay magaalooyinkii oo dhan ee dhulka sare, Gilecaad oo dhan, iyo Bashaan oo dhan ilaa Salekah iyo Edrey, magaalooyinka boqortooyada Coog ee Bashaan.
 
 ## Sharciga Kunoqoshadiisa 3:11
-(Coog oo ahaa boqorkii Bashaan wuxuu ahaa kii ugu dambeeyey ee Refa'iim. Sariirtiisu waxay ka samaysnayd bir waxayna ahayd in ka badan sagaal dhudhun dheer iyo afar dhudhun ballaaran. Weli waxay ku taallaa Rabbah ee reer Ammon.)
+(Coog oo ahaa boqorkii Bashaan wuxuu ahaa kii ugu dambeeyey ee Refa'iim. Sariirtiisu waxay ka samaysnayd bir waxayna ahayd sagaal dhudhun dheer iyo afar dhudhun ballaaran. Weli waxay ku taallaa Rabbah ee reer Ammon.)
 
 ## Sharciga Kunoqoshadiisa 3:12
 Dhulkii aan waqtigaas qabsanay, waxaan siiyey reer Ruubeen iyo reer Gaad dhulka waqooyiga Aroceer oo ku yaal Dooxada Arnoon, oo ay ku jirto badhka buuraha Gilecaad, iyo magaalooyinkiisa.

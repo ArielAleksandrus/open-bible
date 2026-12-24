@@ -70,7 +70,7 @@ Wuxuu qaatay odayaashii magaalada oo wuxuu ku edbiyey nimankii reer Sukot qodxan
 
 ## Xaakinnada 8:17
 
-Wuxuu kaloo soo dejiyey munaaradda Penuel oo wuxuu la macaamilay nimankii magaalada.
+Wuxuu kaloo dumiyey munaaradda Penuel oo wuxuu laayay nimankii magaalada.
 
 ## Xaakinnada 8:18
 

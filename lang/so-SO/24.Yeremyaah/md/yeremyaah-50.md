@@ -109,7 +109,7 @@ Laakiin Bixiyahooda waa xoog badan yahay; Rabbiga Ciidammada waa magiciisa. Wuxu
 Seef ka soo horjeedda wadaaddadeeda wax sheega! Waxay noqon doonaan nacasyo. Seef ka soo horjeedda dagaalyahannadeeda! Waxay ku buuxsami doonaan cabsi.
 
 ## Yeremyaah 50:37
-Seef ka soo horjeedda fardaha iyo gaadiidkeeda iyo dhammaan ajaanibta safkeeda! Waxay noqon doonaan kuwa tabar daran. Seef ka soo horjeedda khasnadaha! Waa la dhici doonaa.
+Seef ka soo horjeedda fardaha iyo gaadiidkeeda iyo dhammaan ajaanibta safkeeda! Waxay noqon doonaan sida dumar. Seef ka soo horjeedda khasnadaha! Waa la dhici doonaa.
 
 ## Yeremyaah 50:38
 Abaar ku dhac biyahaheeda! Way engegi doonaan. Waayo, waa dhul sanamyo leh, waxayna waalan doonaan cabsi awgeed.

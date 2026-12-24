@@ -228,7 +228,7 @@ qoyska Siiha, Xasuufa, Tabbaacood,
 
 ## Nehemyaah 7:52
 
-> qoyska Beesay, Me'uniim, iyo adeegaha macbudka Neefushesim,
+> qoyska Beesay, Me'uniim, iyo Neefushesim,
 
 ## Nehemyaah 7:53
 
@@ -258,7 +258,7 @@ faraaciintii Yaclaa, Daarqoon, iyo Giddel,
 
 ## Nehemyaah 7:59
 
-faraaciintii Sheefatyaah, Xatiil, Fokereet-Xasseba'iim, iyo adeegaha macbudka Aamoon.
+faraaciintii Sheefatyaah, Xatiil, Fokereet-Xasseba'iim, iyo Aamoon.
 
 ## Nehemyaah 7:60
 

@@ -10,7 +10,7 @@ Hoggaamiyeyaashii wadaaddada iyo culimmadii waxay doondoonayeen jid ay Ciise ku 
 
 ## Luukos 22:3
 
-Markaasaa Shayddaan saameeyay Yuudas, oo la odhan jiray Iskariyod, oo ka mid ahaa laba-iyo-tobankii.
+Markaasaa Shayddaan galay Yuudas, oo la odhan jiray Iskariyod, oo ka mid ahaa laba-iyo-tobankii.
 
 ## Luukos 22:4
 

@@ -1,13 +1,13 @@
 # Xuseen Cutubka 1
 
 ## Xuseen 1:1
-Eraygii Rabbiga ee u yimid Xuseen ina Beeri intii lagu jiray wakhtigii Cusiyaah, Yoothaam, Aaxaas, iyo Xisqiyaah, boqorradii Yahuudah, iyo intii lagu jiray wakhtigii Yerobcaam ina Yoo'aash, boqorkii Israa'iil.
+Eraygii Rabbiga ee u yimid Hoosheeca ina Beeri intii lagu jiray wakhtigii Cusiyaah, Yoothaam, Aaxaas, iyo Xisqiyaah, boqorradii Yahuudah, iyo intii lagu jiray wakhtigii Yerobcaam ina Yoo'aash, boqorkii Israa'iil.
 
 ## Xuseen 1:2
-Markii Rabbigu bilaabay inuu Xuseen ku hadlo, wuxuu ku yidhi, “Tag, naag sinnaan leh guurso oo carruur sinnaan leh dhal, waayo, dhulku wuxuu ku eedaysan yahay sinnaan isaga oo ka tegey Rabbiga.”
+Markii Rabbigu bilaabay inuu Hoosheeca ku hadlo, wuxuu ku yidhi, “Tag, naag sinnaan leh guurso oo carruur sinnaan leh dhal, waayo, dhulku wuxuu ku eedaysan yahay sinnaan isaga oo ka tegey Rabbiga.”
 
 ## Xuseen 1:3
-Markaasaa Xuseen tegey oo guursaday Goomer oo ahayd gabadhii Diblaayim, oo waxay uuraysatay oo wiil u dhashay.
+Markaasaa Hoosheeca tegey oo guursaday Goomer oo ahayd gabadhii Diblaayim, oo waxay uuraysatay oo wiil u dhashay.
 
 ## Xuseen 1:4
 Markaasaa Rabbigu ku yidhi, “Waxaad u bixisaa Yisreeceel, waayo, dhawaan waxaan ciqaabi doonaa reer Yehuu dhiiggii Yisreeceel aawadiis, oo waxaan soo afjari doonaa boqortooyadii Israa'iil.

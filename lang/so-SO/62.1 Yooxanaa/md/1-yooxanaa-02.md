@@ -54,8 +54,6 @@ Laakiin ka neceb walaalkiis ama walaashiis wuxuu ku jiraa mugdiga oo ku socdaa m
 > Waxaan idiin qorayaa, aabbayaalow,  
 > maxaa yeelay, waad garanaysaan isaga oo ahaa bilowgii.  
 > Waxaan idiin qorayaa, dhallinyarow,  
-> maxaa yeelay, waxaad ka adkaateen kan sharka leh.  
-> Waxaan idiin qoray, dhallinyarow,  
 > maxaa yeelay, waxaad ka adkaateen kan sharka leh.
 
 ## 1 Yooxanaa 2:14

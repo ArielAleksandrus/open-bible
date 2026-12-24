@@ -134,7 +134,7 @@ Rabbiguna wuxuu sidoo kale la hadlay Muuse iyo Haaruun, isagoo leh:
 
 ## Laawiyiintii 14:34
 
-“Markaad gashaan dalka Kancaan, oo aan idin siinayo sidii dhaxal, oo aan idin oggolaado caaryada faafaysa ee guriga ku yaal dalkaas,
+“Markaad gashaan dalka Kancaan, oo aan idin siinayo sidii dhaxal, oo aan caaryo faafaysa geliyo guri ku yaal dalkaas,
 
 ## Laawiyiintii 14:35
 

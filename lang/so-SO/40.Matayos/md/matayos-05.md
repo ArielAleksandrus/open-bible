@@ -25,7 +25,7 @@ oo wuxuu bilaabay inuu baro, isagoo leh:
 
 ## Matayos 5:6
 
-> Waxaa barakaysan kuwa u oomman xaqnimada,
+> Waxaa barakaysan kuwa u gaajaysan oo u oomman xaqnimada,
 > waayo, iyaga waa la dherjin doonaa.
 
 ## Matayos 5:7
@@ -158,7 +158,7 @@ Laakiin waxaan idinku leeyahay, ha ku dhaaranina waxba: jannada maaha, waayo, wa
 
 ## Matayos 5:35
 
-dhulka maaha, waayo, waa meeshii uu ku nastay; Yeruusaalemna maaha, waayo, waa magaalada Boqorka weyn.
+dhulka maaha, waayo, waa kursiga cagihiisa; Yeruusaalemna maaha, waayo, waa magaalada Boqorka weyn.
 
 ## Matayos 5:36
 
@@ -214,4 +214,4 @@ Haddii aad salaantaan kuwa idinka midka ah oo keliya, maxaad ka badinaysaan kuwa
 
 ## Matayos 5:48
 
-Sidaa darteed, ku dadaala inaad noqotaan kuwo kaamil ah sida Aabbihiin jannada ku jira oo kale.
+Sidaa darteed, ahaada kuwo kaamil ah sida Aabbihiin jannada ku jira oo kale.

@@ -142,7 +142,7 @@ Runtii waxaan idinku leeyahay, jiilkan ma gudbi doono ilaa waxyaalahan oo dhan a
 
 ## Luukos 21:33
 
-Inkastoo samada iyo dhulku gudbi karaan, erayadaydu weligood ma gudbi doonaan.
+Samada iyo dhulku way gudbi doonaan, laakiin erayadaydu weligood ma gudbi doonaan.
 
 ---
 

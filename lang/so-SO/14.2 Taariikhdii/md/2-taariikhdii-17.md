@@ -2,7 +2,7 @@
 
 ## Taariikhdii Labaad 17:1
 
-Markaasaa Yehooshaafaad oo wiilkiisii ahaa boqor ka noqday meeshiisii, oo wuxuu isku muujiyey inuu xoog ku leeyahay Israa'iil.
+Markaasaa Yehooshaafaad oo wiilkiisii ahaa boqor ka noqday meeshiisii, oo wuu isku xoogeeyey Israa'iil ka gees ah.
 
 ---
 

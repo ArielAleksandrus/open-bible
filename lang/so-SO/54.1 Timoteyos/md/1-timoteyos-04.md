@@ -2,7 +2,7 @@
 
 ## 1 Timoteyos 4:1
 
-Laakiin Ruuxu si cad ayuu u tilmaamayaa in waqtiyo dambe qaar ka mid ah ay ka tegi doonaan rumaysadka, iyagoo dhagaysanaya ruuxyo khiyaano iyo waxbaridyo shar leh,
+Laakiin Ruuxu si cad ayuu u tilmaamayaa in waqtiyo dambe qaar ka mid ah ay ka tegi doonaan rumaysadka, iyagoo dhagaysanaya ruuxyo khiyaano iyo waxbaridyo jinniyo,
 
 ## 1 Timoteyos 4:2
 
@@ -34,7 +34,7 @@ waayo, tababarka jidhku wuxuu leeyahay qiimo yar, laakiin xagga Eebbe wuxuu qiim
 
 ## 1 Timoteyos 4:9
 
-Tani waa hadal mudan in si buuxda loo aqbalo.
+Tani waa hadal lagu kalsoonaan karo, oo mudan in si buuxda loo aqbalo.
 
 ## 1 Timoteyos 4:10
 

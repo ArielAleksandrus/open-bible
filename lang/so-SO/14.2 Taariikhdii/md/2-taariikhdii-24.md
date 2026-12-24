@@ -35,7 +35,7 @@ Laakiin reer Laawi si dhakhso ah uma ay dhaqaaqin.
 ## Taariikhdii Labaad 24:6
 
 Markaasaa boqorkii wuxuu u yeedhay Yaxoyadaah oo ahaa wadaadka sare, oo wuxuu ku yidhi,  
-“Maxaad ugu qasbi weyday reer Laawi inay ka keenaan Yahuudah iyo Yeruusaalem ururintii uu Muuseh addoonkii Eebbe u soo rogay teendhada maragga?”
+“Maxaad ugu qasbi weyday reer Laawi inay ka keenaan Yahuudah iyo Yeruusaalem ururintii uu Muuseh addoonkii Eebbe iyo shirkii reer binu Israa'iil u soo rogeen teendhada maragga?”
 
 ---
 

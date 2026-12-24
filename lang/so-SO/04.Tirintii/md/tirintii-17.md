@@ -30,7 +30,7 @@ Muuse wuxuu ushaas hortiisa dhigay Rabbiga teendhada maragga.
 
 ## Tirintii 17:8
 
-Maalintii xigtay, Muuse wuxuu galay teendhada oo arkay in usha Haaruun, oo matalaysa qabiilka reer Laawi, ay biqshay, ubaxday, oo ay soo saartay lows.
+Maalintii xigtay, Muuse wuxuu galay teendhada oo arkay in usha Haaruun, oo matalaysa qabiilka reer Laawi, ay biqshay, magooshay, ubaxday, oo ay soo saartay lows.
 
 ## Tirintii 17:9
 

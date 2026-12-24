@@ -22,13 +22,13 @@ Haaruun waa inuu bixiyo dibiga allabariga dembigiisa si uu isaga iyo reerkiisaba
 Markaasuu qaadi doonaa labada orgi oo Rabbiga hortiisa ku horjoogsan doonaa iridda teendhada kulanka.
 
 ## Laawiyiintii 16:8
-Haaruun waa inuu kuraas ku tuuraa labada orgi—mid Rabbiga iyo midka kale oo ah orgiga la eryayo.
+Haaruun waa inuu qori u tuuraa labada orgi—mid Rabbiga iyo midka kale oo ah orgiga la eryayo.
 
 ## Laawiyiintii 16:9
-Haaruun waa inuu bixiyo orgiga kuraasta Rabbiga ku dhacday oo allabariga dembiga ku bixiyo.
+Haaruun waa inuu bixiyo orgiga qoriga Rabbiga ku dhacay oo allabariga dembiga ku bixiyo.
 
 ## Laawiyiintii 16:10
-Laakiin orgiga kuraasta la eryayo ku dhacday waa in la horjoogsadaa Rabbiga hortiisa si loogu sameeyo kafaaraggud, si loogu diro cidlada sidii orgi la eryayo.
+Laakiin orgiga qoriga la eryayo ku dhacay waa in la horjoogsadaa Rabbiga hortiisa si loogu sameeyo kafaaraggud, si loogu diro cidlada sidii orgi la eryayo.
 
 ## Laawiyiintii 16:11
 Haaruun waa inuu keenaa dibiga allabariga dembigiisa si uu isaga iyo reerkiisaba kafaaraggud ugu sameeyo, oo waa inuu gowracaa dibiga allabariga dembigiisa.

@@ -3,7 +3,7 @@
 ## 2 Tesaloniika 1:1
 
 Baxay Bawlos, Silwaanus, iyo Timoteyos,  
-u qoraya kiniisadda Tesaloniika, oo ah tan Eebbe Aabbahayaga iyo Rabbiga Ciise Masiix:
+u qoraya kiniisadda Tesaloniika, ee ku jirta Eebbe Aabbahayaga iyo Rabbiga Ciise Masiix:
 
 ## 2 Tesaloniika 1:2
 

@@ -78,7 +78,7 @@ laakiin gurigiisii ma tegin.
 
 ## 2 Samuu'eel 11:14
 
-Subaxdii, Daa'uud wuxuu warqad u dhiibay Yo'aab oo wuxuu u diray Uriaah.
+Subaxdii, Daa'uud wuxuu warqad u qoray Yo'aab oo wuxuu u sii dhiibay Uriaah.
 
 ## 2 Samuu'eel 11:15
 

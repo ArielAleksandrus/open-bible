@@ -79,7 +79,7 @@ Oo yaa Eebbe ku qanci waayay afartan sannadood? Miyaanay ahayn kuwa dembaabay, k
 
 ## Cibraaniyada 3:18
 
-Oo yaa uu ku dhawaaqay inaysan geli doonin nasashadiisa, haddii aysan ahayn kuwii caasiyay?
+Oo yaa uu ugu dhaartay inaysan geli doonin nasashadiisa, haddii aysan ahayn kuwii caasiyay?
 
 ## Cibraaniyada 3:19
 

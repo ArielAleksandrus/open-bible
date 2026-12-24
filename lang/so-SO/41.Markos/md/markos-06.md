@@ -170,7 +170,7 @@ Markaasuu ku amray inay dadka fadhiisiyaan kooxo kooxo cawska cagaaran.
 
 ## Mark 6:40
 
-Markaasay u fadhiisteen kooxo habaysan.
+Markaasay u fadhiisteen kooxo boqol-boqol iyo konton-konton ah.
 
 ## Mark 6:41
 

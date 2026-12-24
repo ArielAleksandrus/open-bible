@@ -54,7 +54,7 @@ Masaakiinta iyo kali-taliyaha waxay wadaagaan waxan: Eebbe ayaa iftiimiya indhah
 
 ## Maahmaahyadii 29:14
 
-Marka boqor uu si caddaalad ah u xukumo masaakiinta, boqortooyadiisu si adag ayay u istaagi doontaa.
+Marka boqor uu si caddaalad ah u xukumo masaakiinta, boqortooyadiisu weligeed si adag ayay u istaagi doontaa.
 
 ---
 

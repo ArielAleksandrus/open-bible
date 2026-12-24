@@ -61,7 +61,7 @@ Qofka aargudashada dhiigga waa inuu dilaaga dilo; marka aarguduhu la kulmo dilaa
 Haddii qof riixo qof kale isagoo naceb, ama wax ku tuuro iyagoo ujeeddo xun leh, taasoo keenta dhimasho,
 
 ## Tirintii 35:21
-ama haddii qof ku dhufto qof kale si xaasidnimo leh, taasoo keenta dhimasho, dambiiluhu waa dilaaga waana in la dilo. Qofka aargudashada dhiigga waa inuu dilaaga dilo marka ay kulmaan.
+ama haddii qof gacantiisa ku dhufto qof kale si xaasidnimo leh, taasoo keenta dhimasho, dambiiluhu waa dilaaga waana in la dilo. Qofka aargudashada dhiigga waa inuu dilaaga dilo marka ay kulmaan.
 
 ## Tirintii 35:22
 "Si kastaba ha ahaatee, haddii qof si lama filaan ah u riixo qof kale iyadoon xaasidnimo ahayn, ama wax ku tuuro iyadoon ujeeddo xun lahayn,

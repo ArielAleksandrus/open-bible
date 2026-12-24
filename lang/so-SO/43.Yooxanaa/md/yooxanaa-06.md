@@ -186,7 +186,7 @@ Ciise ayaa ugu jawaabay, “Ha ka gunuunicina dhexdina.
 
 ## Yooxanaa 6:44
 
-Qofna ii iman kari maayo haddii Aabbaha i soo diray aanu hore ugu yeedhin, oo sidaas daraaddeed ayaan kicin doonaa maalinta ugu dambaysa.
+Qofna ii iman kari maayo haddii Aabbaha i soo diray aanu soo jiidin, aniguna waan kicin doonaa isaga maalinta ugu dambaysa.
 
 ## Yooxanaa 6:45
 

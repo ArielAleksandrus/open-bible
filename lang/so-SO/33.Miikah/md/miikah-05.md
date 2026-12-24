@@ -9,9 +9,9 @@
 
 ## Miikaah 5:2
 
-> “Adiga oo ah Beytlaxam, oo ku taal dalka Yahuudah,  
-> ma tihid mid ugu yar taliyayaasha Yahuudah;  
-> waayo, adiga waxaa kaa soo bixi doona taliye dadka Israa'iil daajiya.  
+> “Laakiin adiga, Beytlaxam Efrataah,  
+> in kastoo aad ku yar tahay qabiilooyinka Yahuudah,  
+> adiga waxaa iiga soo bixi doona mid Israa'iil taliye u ah.  
 > Waqtigii uu soo bixi lahaa waa waqti hore,  
 > Laga soo bilaabo maalmaha weligood ah.”
 

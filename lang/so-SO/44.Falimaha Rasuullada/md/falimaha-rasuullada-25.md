@@ -2,7 +2,7 @@
 
 ## Falimaha Rasuullada 25:1
 
-Maalmo yar ka dib markii uu yimid gobolka, Festus wuxuu u safray Yeruusaalem isagoo ka yimid Qaysariya.
+Saddex maalmood ka dib markii uu yimid gobolka, Festus wuxuu u safray Yeruusaalem isagoo ka yimid Qaysariya.
 
 ## Falimaha Rasuullada 25:2
 

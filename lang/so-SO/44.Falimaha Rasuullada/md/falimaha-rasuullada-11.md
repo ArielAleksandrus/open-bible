@@ -26,7 +26,7 @@ Waxaan eegay oo waxaan arkay xoolo afar lugood leh oo dhulka, dugaag, xamaarato,
 
 ## Falimaha Rasuullada 11:7
 
-Markaasaan maqlay cod igu leh, ‘Kac, Butros; diyaari oo cun.’
+Markaasaan maqlay cod igu leh, ‘Kac, Butros; gowrac oo cun.’
 
 ## Falimaha Rasuullada 11:8
 
@@ -84,7 +84,7 @@ Laakiin qaar iyaga ka mid ah, niman ka yimid Qubrus iyo Kurene, waxay tageen Ant
 
 ## Falimaha Rasuullada 11:21
 
-Hagidda Sayidka ayaa la jirtay iyaga, dad tiro badan ayaa rumaystay oo u jeestay Sayidka.
+Gacanta Sayidka ayaa la jirtay iyaga, dad tiro badan ayaa rumaystay oo u jeestay Sayidka.
 
 ## Falimaha Rasuullada 11:22
 

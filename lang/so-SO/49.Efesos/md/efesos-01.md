@@ -26,7 +26,7 @@ si loogu ammaano ammaanta nimcadiisa, taas oo uu si xor ah inoo siiyey Kan La Je
 
 ## Efesos 1:7
 
-Isaga dhexdiisa, waxaan ku leenahay soo-kabasho allabari ahaan, dembidhaaf, sida hodantinimada nimcadiisa
+Isaga dhexdiisa, waxaan ku leenahay soo-kabasho dhiiggiisa lagu helay, oo ah dembidhaafka, sida hodantinimada nimcadiisa
 
 ## Efesos 1:8
 

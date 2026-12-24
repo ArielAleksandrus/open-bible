@@ -49,7 +49,7 @@ Wakhtigaas Turos waa la illaawi doonaa toddobaatan sannadood, sida maalmaha boqo
 “Qaado kataarad, magaalo wareeg, dhillo la illaaway; kataarada si fiican u ciyaar, heeso badan ku hees, si laguu xusuusto.”
 
 ## Ishacyaah 23:17
-Dhammaadka toddobaatan sannadood, Eebbe wuxuu u soo jeesan doonaa Turos. Waxay ku soo noqon doontaa ganacsigeedii waxayna la ganacsan doontaa boqortooyooyinka oo dhan ee wejiga dhulka.
+Dhammaadka toddobaatan sannadood, Eebbe wuxuu u soo jeesan doonaa Turos. Waxay ku soo noqon doontaa mushaharkeedii waxayna la dhillaysan doontaa boqortooyooyinka oo dhan ee wejiga dhulka.
 
 ## Ishacyaah 23:18
 Hase yeeshee, faa'iidadeeda iyo mushaharkeeda waxaa loo gooni yeeli doonaa Eebbe; lama kaydin doono ama lama ururin doono, laakiin faa'iidadeedu waxay siin doontaa cunto badan iyo dhar qurux badan kuwa jooga hortiisa Eebbe.

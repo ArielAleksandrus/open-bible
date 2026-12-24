@@ -72,7 +72,7 @@ markaas yaa odhan doona, ‘Maxaad sidaas u samaysay?’”
 
 Markaasaa Daa'uud wuxuu Abiishay iyo dhammaan addoommadiisii ku yidhi,  
 “Bal eeg, wiilkayga, oo jidhkayga ka yimid, wuxuu doonayaa naftayda;  
-sidaas darteed maxay hadda kani Benyaamiin u noqon la'dahay?  
+intee ka sii badan ayuu hadda doonayaa kan reer Benyaamiin?  
 Iska daaya oo ha habaareeyo, waayo, Eebbe ayaa ku yidhi.
 
 ## 2 Samuu'eel 16:12
