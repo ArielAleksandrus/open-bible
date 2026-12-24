@@ -112,7 +112,7 @@ Tuttavia, considero la mia vita senza valore per me; il mio unico scopo è finir
 
 ## Atti 20:26
 
-Pertanto, oggi vi dichiaro che sono libero dalla responsabilità per ciascuno di voi.
+Pertanto, oggi vi dichiaro che sono innocente del sangue di tutti.
 
 ## Atti 20:27
 

@@ -78,7 +78,7 @@ La vostra obbedienza è nota a tutti, e mi rallegro per voi; ma voglio che siate
 
 ## Romani 16:20
 
-Il Dio della pace presto porterà Satana sotto i vostri piedi. La grazia del nostro Signore Gesù sia con voi.
+Il Dio della pace presto schiaccerà Satana sotto i vostri piedi. La grazia del nostro Signore Gesù sia con voi.
 
 ## Romani 16:21
 
@@ -106,4 +106,4 @@ ma ora rivelato e reso noto attraverso gli scritti profetici per comando del Dio
 
 ## Romani 16:27
 
-Al solo vero Dio, saggio e degno di gloria per sempre attraverso Gesù Cristo. Amen.
+Al solo Dio saggio sia la gloria per sempre attraverso Gesù Cristo. Amen.

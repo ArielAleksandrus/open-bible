@@ -142,7 +142,7 @@ Saranno un segno e una meraviglia per te e per i tuoi discendenti per sempre.
 Poiché non hai servito il Signore tuo Dio con gioia e letizia nel tempo della prosperità,
 
 ## Deuteronomio 28:48
-perciò nella fame e nella sete, nella nudità e nella miseria estrema, servirai i nemici che il Signore manderà contro di te. Egli metterà un pesante giogo sul tuo collo finché non ti avrà distrutto.
+perciò nella fame e nella sete, nella nudità e nella miseria estrema, servirai i nemici che il Signore manderà contro di te. Egli metterà un giogo di ferro sul tuo collo finché non ti avrà distrutto.
 
 ## Deuteronomio 28:49
 Il Signore porterà contro di te una nazione da un luogo lontano, dalle estremità della terra, come un'aquila che piomba giù, una nazione di cui non comprenderai la lingua,

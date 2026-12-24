@@ -10,7 +10,7 @@ Saul lo prese quel giorno e non gli permise di tornare a casa di suo padre.
 
 ## 1 Samuele 18:3
 
-Allora Gionatan fece un patto con Davide e gli era devoto; come alla propria anima.
+Allora Gionatan fece un patto con Davide perché gli era devoto, come alla propria anima.
 
 ## 1 Samuele 18:4
 
@@ -133,4 +133,4 @@ la paura di Saul verso Davide aumentò. Così, Saul rimase avversario di Davide 
 
 ## 1 Samuele 18:30
 
-Allora i comandanti dei Filistei uscirono in battaglia, e accadde che, ogni volta che uscivano, Davide aveva più successo di tutti i servi di Saul.
+Allora i comandanti dei Filistei uscirono in battaglia, e accadde che, ogni volta che uscivano, Davide aveva più successo di tutti i servi di Saul, così che il suo nome era molto stimato.

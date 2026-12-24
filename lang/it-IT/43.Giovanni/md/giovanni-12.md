@@ -110,7 +110,7 @@ In verità, in verità vi dico, se un chicco di grano non cade in terra e muore,
 
 ## Giovanni 12:25
 
-Chi ama la propria vita la perderà, mentre chi disprezza la propria vita in questo mondo la conserverà per la vita eterna.
+Chi ama la propria vita la perderà, mentre chi odia la propria vita in questo mondo la conserverà per la vita eterna.
 
 ## Giovanni 12:26
 

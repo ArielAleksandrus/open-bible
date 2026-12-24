@@ -277,7 +277,7 @@ e tutti i loro insediamenti che erano intorno a queste città fino a Baal.
 
 ## 1 Cronache 4:34
 
-Meshobab, Iamlec e Iosah, generarono Amazia,
+Meshobab, Iamlec, Iosah figlio di Amazia,
 
 ## 1 Cronache 4:35
 
@@ -289,7 +289,7 @@ ed Elioenai, Iaakoba, Ieshohaia, Asaia, Adiel, Iesimiel e Benaia,
 
 ## 1 Cronache 4:37
 
-e Ziza, era il figlio di Shifi, che era di Allon, che era di Iedaia, che era di Shimri, che era di Semaia—
+e Ziza figlio di Shifi, figlio di Allon, figlio di Iedaia, figlio di Shimri, figlio di Semaia—
 
 ---
 

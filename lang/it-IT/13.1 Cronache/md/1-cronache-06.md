@@ -115,7 +115,7 @@ I figli di Merari erano:
 
 Di Gherson:
 
-> Libni che generò, Iahat che generò, Zimma
+> Libni che generò, Iahat che generò, Zimma che generò,
 
 ## 1 Cronache 6:21
 
@@ -127,11 +127,11 @@ Di Gherson:
 
 La discendenza di Keat comprendeva:
 
-> Amminadab che generò, Core che generò, Assir,
+> Amminadab che generò, Core che generò, Assir che generò,
 
 ## 1 Cronache 6:23
 
-> Elcana che generò, Ebiasaf che generò, Assir,
+> Elcana che generò, Ebiasaf che generò, Assir che generò,
 
 ## 1 Cronache 6:24
 
@@ -231,11 +231,11 @@ Il parente di Eman, Asaf, stava alla sua destra,
 
 ## 1 Cronache 6:40
 
-> il cui padre era Michele, che era il padre di Baaseia, il cui padre era Malchia,
+> il cui padre era Michele, il cui padre era Baaseia, il cui padre era Malchia,
 
 ## 1 Cronache 6:41
 
-> il cui padre era Etni, che era il padre di Zera, il cui padre era Adaia,
+> il cui padre era Etni, il cui padre era Zera, il cui padre era Adaia,
 
 ## 1 Cronache 6:42
 
@@ -243,7 +243,7 @@ Il parente di Eman, Asaf, stava alla sua destra,
 
 ## 1 Cronache 6:43
 
-> il cui padre era Iahat, che era il padre di Gherson, il cui padre era Levi.
+> il cui padre era Iahat, il cui padre era Gherson, il cui padre era Levi.
 
 ---
 
@@ -251,19 +251,19 @@ Il parente di Eman, Asaf, stava alla sua destra,
 
 Alla sinistra c'erano i loro parenti,
 
-> i figli di Merari: Etan il cui padre era Kishi, che era il padre di Abdi, il cui padre era Malluch,
+> i figli di Merari: Etan il cui padre era Kishi, il cui padre era Abdi, il cui padre era Malluch,
 
 ## 1 Cronache 6:45
 
-> il cui padre era Casabia, che era il padre di Amazia, il cui padre era Chilchia,
+> il cui padre era Casabia, il cui padre era Amazia, il cui padre era Chilchia,
 
 ## 1 Cronache 6:46
 
-> il cui padre era Amzi, che era il padre di Bani, il cui padre era Semer,
+> il cui padre era Amzi, il cui padre era Bani, il cui padre era Semer,
 
 ## 1 Cronache 6:47
 
-> il cui padre era Mahli, che era il padre di Musi, il cui padre era Merari, il cui padre era Levi.
+> il cui padre era Mahli, il cui padre era Musi, il cui padre era Merari, il cui padre era Levi.
 
 ---
 

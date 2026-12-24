@@ -106,7 +106,7 @@ Chi deruba suo padre e scaccia sua madre è un figlio vergognoso e disonorevole.
 
 ## Proverbi 19:27
 
-Se smetti di ascoltare l'istruzione, ti allontanerai dalle parole della conoscenza.
+Se smetti, figlio mio, di ascoltare l'istruzione, ti allontanerai dalle parole della conoscenza.
 
 ## Proverbi 19:28
 

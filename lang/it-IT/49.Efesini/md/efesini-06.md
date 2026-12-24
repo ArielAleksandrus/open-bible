@@ -34,7 +34,7 @@ Infine, siate forti nel Signore e nella forza della sua potenza.
 Indossate l'armatura completa di Dio, affinché possiate resistere saldi contro le astuzie del diavolo.
 
 ## Efesini 6:12
-Perché la nostra lotta non è contro semplici avversari umani, ma contro i dominatori, contro le autorità, contro i poteri di questo mondo oscuro, e contro le forze spirituali del male nei luoghi celesti.
+Perché la nostra lotta non è contro carne e sangue, ma contro i dominatori, contro le autorità, contro i poteri di questo mondo oscuro, e contro le forze spirituali del male nei luoghi celesti.
 
 ## Efesini 6:13
 Perciò, prendete l'armatura completa di Dio, affinché possiate resistere nel giorno malvagio, e dopo aver fatto tutto, restare saldi.

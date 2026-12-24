@@ -64,7 +64,7 @@ I Beniaminiti tornarono in quel momento, e diedero loro le donne di Iabes di Gal
 
 ## Giudici 21:15
 
-Il popolo pianse per Beniamino, poiché il Signore aveva permesso che si verificasse un vuoto tra le tribù d'Israele.
+Il popolo pianse per Beniamino, poiché il Signore aveva aperto un vuoto tra le tribù d'Israele.
 
 ## Giudici 21:16
 

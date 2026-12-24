@@ -162,4 +162,4 @@ Allora ricorderete di obbedire a tutti i Miei comandi e sarete dedicati al vostr
 
 ## Numeri 15:41
 
-Io sono il Signore vostro Dio, che vi ha liberato dall'Egitto per essere il vostro Dio."
+Io sono il Signore vostro Dio, che vi ha liberato dall'Egitto per essere il vostro Dio. Io sono il Signore vostro Dio."

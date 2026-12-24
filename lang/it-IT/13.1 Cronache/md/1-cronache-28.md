@@ -160,7 +160,7 @@ e il progetto di tutto ciò che aveva immaginato,
 ## 1 Cronache 28:19
 
 > “Tutti questi dettagli,” disse Davide,  
-> “il Signore me li ha fatti comprendere tramite la Sua guida,  
+> “il Signore me li ha fatti comprendere per iscritto, dalla Sua mano,  
 > tutte le complessità di questo progetto.”
 
 ---

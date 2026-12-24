@@ -132,11 +132,11 @@ come Mosè, servo del Signore, aveva comandato agli Israeliti, come è scritto n
 
 ## Giosuè 8:32
 
-Alla vista degli Israeliti, Giosuè incise su pietre una copia della legge di Mosè.
+Alla vista degli Israeliti, Giosuè incise su pietre una copia della legge di Mosè, che egli aveva scritto.
 
 ## Giosuè 8:33
 
-Tutto Israele, con i loro anziani, ufficiali e giudici, stava su entrambi i lati dell'arca dell'alleanza del Signore, di fronte ai sacerdoti levitici che la portavano. Erano presenti sia gli stranieri che vivevano tra loro sia i nativi. Metà del popolo stava di fronte al monte Gerizim e metà di fronte al monte Ebal, come Mosè, servo del Signore, aveva comandato quando benedisse il popolo d'Israele.
+Tutto Israele, con i loro anziani, ufficiali e giudici, stava su entrambi i lati dell'arca dell'alleanza del Signore, di fronte ai sacerdoti levitici che la portavano. Erano presenti sia gli stranieri che vivevano tra loro sia i nativi. Metà del popolo stava di fronte al monte Gerizim e metà di fronte al monte Ebal, come Mosè, servo del Signore, aveva comandato, per benedire il popolo d'Israele.
 
 ## Giosuè 8:34
 

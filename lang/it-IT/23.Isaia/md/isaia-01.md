@@ -82,7 +82,7 @@ ma se rifiutate e vi ribellate, cadrete per la spada.” Poiché il Signore ha d
 
 ## Isaia 1:21
 
-Come è diventata infedele la città fedele! Lei che era piena di giustizia! La rettitudine dimorava in lei, ma ora assassini.
+Come è diventata una prostituta la città fedele! Lei che era piena di giustizia! La rettitudine dimorava in lei, ma ora assassini.
 
 ## Isaia 1:22
 

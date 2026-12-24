@@ -102,7 +102,7 @@ Cari amici, pregate per noi.
 
 ## 1 Tessalonicesi 5:26
 
-Estendete un caloroso saluto a tutti i fratelli e sorelle.
+Salutate tutti i fratelli e le sorelle con un santo bacio.
 
 ## 1 Tessalonicesi 5:27
 

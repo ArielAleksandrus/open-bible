@@ -13,7 +13,7 @@ Egli rispose: “Quando pregate, dite:
 
 ## Luca 11:3
 
-> Dacci oggi il nostro pane quotidiano.
+> Dacci ogni giorno il nostro pane quotidiano.
 
 ## Luca 11:4
 
@@ -58,7 +58,7 @@ O se chiede un uovo, gli offrirà uno scorpione?
 
 ## Luca 11:13
 
-Se dunque voi, che siete imperfetti, sapete dare buoni doni ai vostri figli, quanto più il vostro Padre celeste darà lo Spirito Santo a coloro che glielo chiedono!”
+Se dunque voi, che siete malvagi, sapete dare buoni doni ai vostri figli, quanto più il vostro Padre celeste darà lo Spirito Santo a coloro che glielo chiedono!”
 
 ---
 
@@ -88,7 +88,7 @@ Se io scaccio i demoni per mezzo di Beelzebul, per mezzo di chi li scacciano i v
 
 ## Luca 11:20
 
-Ma se io scaccio i demoni con il potere di Dio, allora il regno di Dio è giunto su di voi.
+Ma se io scaccio i demoni con il dito di Dio, allora il regno di Dio è giunto su di voi.
 
 ## Luca 11:21
 

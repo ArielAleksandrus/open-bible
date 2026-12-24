@@ -54,7 +54,7 @@ Il povero e il tiranno condividono questo: il Signore illumina gli occhi di entr
 
 ## Proverbi 29:14
 
-Quando un re giudica i poveri con equità, il suo regno sarà fermamente stabilito.
+Quando un re giudica i poveri con equità, il suo regno sarà fermamente stabilito per sempre.
 
 ---
 

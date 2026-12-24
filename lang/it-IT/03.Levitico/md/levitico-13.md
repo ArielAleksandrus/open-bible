@@ -2,7 +2,7 @@
 
 ## Levitico 13:1
 
-Il Signore parlò a Mosè, dicendo:
+Il Signore parlò a Mosè e ad Aaronne, dicendo:
 
 ## Levitico 13:2
 

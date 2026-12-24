@@ -30,7 +30,7 @@ Mosè pose i bastoni davanti al Signore nella tenda della testimonianza.
 
 ## Numeri 17:8
 
-Il giorno seguente, Mosè entrò nella tenda e vide che il bastone di Aronne, rappresentante la tribù di Levi, aveva germogliato, fiorito e prodotto mandorle.
+Il giorno seguente, Mosè entrò nella tenda e vide che il bastone di Aronne, rappresentante la tribù di Levi, aveva germogliato, messo le gemme, fiorito e prodotto mandorle.
 
 ## Numeri 17:9
 

@@ -130,7 +130,7 @@ Dalla linea di Harim: Eliezer, Isshijah, Malchiah, Semaia, Simeone,
 
 ## Esdra 10:32
 
-Inclusi Beniamino, Malluch e Semaia.
+Beniamino, Malluch e Semaria.
 
 ## Esdra 10:33
 

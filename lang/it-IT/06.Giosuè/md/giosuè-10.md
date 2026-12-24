@@ -156,7 +156,7 @@ Dopo, Giosuè e tutto Israele con lui salirono da Eglon a Ebron e la attaccarono
 
 ## Giosuè 10:37
 
-La catturarono e la colpirono con la spada, insieme al suo re, ai suoi villaggi e a tutti quelli che erano in essa. Non lasciò sopravvissuti, proprio come avevano fatto a Eglon.
+La catturarono e la colpirono con la spada, insieme al suo re, ai suoi villaggi e a tutti quelli che erano in essa. Non lasciò sopravvissuti, proprio come avevano fatto a Eglon; distrusse completamente la città e tutti quelli che erano in essa.
 
 ## Giosuè 10:38
 

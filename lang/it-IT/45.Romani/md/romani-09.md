@@ -50,7 +50,7 @@ non per opere ma per colui che chiama, le fu detto: “Il maggiore servirà il m
 
 ## Romani 9:13
 
-Come è espresso nelle Scritture: “Giacobbe ho amato, ma Esaù non ho favorito.”
+Come è espresso nelle Scritture: “Giacobbe ho amato, ma Esaù ho odiato.”
 
 ## Romani 9:14
 

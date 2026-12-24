@@ -86,7 +86,7 @@ Non potete partecipare al calice del Signore e al calice dei demoni; non potete 
 
 ## 1 Corinzi 10:22
 
-O vogliamo provocare la pazienza del Signore? Certamente, non siamo più forti di Lui.
+O vogliamo provocare la gelosia del Signore? Siamo forse più forti di Lui?
 
 ## 1 Corinzi 10:23
 

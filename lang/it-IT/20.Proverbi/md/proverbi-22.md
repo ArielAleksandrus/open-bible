@@ -92,7 +92,7 @@ Non sfruttare il povero perché è povero, né schiacciare i bisognosi alla port
 
 ## Proverbi 22:23
 
-perché il Signore prenderà in carico la loro causa e farà giustizia.
+perché il Signore prenderà in carico la loro causa e spoglierà quelli che li derubano.
 
 ---
 

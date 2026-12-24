@@ -78,7 +78,7 @@ Le acque prevalsero grandemente sulla terra, e tutte le alte montagne sotto l'in
 
 ## Genesi 7:20
 
-Le acque salirono e sommersero le montagne a una profondità di più di quindici cubiti.
+Le acque salirono e sommersero le montagne a una profondità di quindici cubiti.
 
 ## Genesi 7:21
 

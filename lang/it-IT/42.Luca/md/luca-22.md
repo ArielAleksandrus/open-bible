@@ -10,7 +10,7 @@ I capi dei sacerdoti e gli scribi cercavano un modo per mettere a morte Gesù, p
 
 ## Luca 22:3
 
-Allora Satana influenzò Giuda, chiamato Iscariota, che era uno dei Dodici.
+Allora Satana entrò in Giuda, chiamato Iscariota, che era uno dei Dodici.
 
 ## Luca 22:4
 

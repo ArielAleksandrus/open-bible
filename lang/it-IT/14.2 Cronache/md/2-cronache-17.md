@@ -2,7 +2,7 @@
 
 ## 2 Cronache 17:1
 
-Giosafat, suo figlio, divenne re al suo posto e si dimostrò forte su Israele.
+Giosafat, suo figlio, divenne re al suo posto e si rafforzò contro Israele.
 
 ---
 

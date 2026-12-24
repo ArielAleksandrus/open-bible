@@ -28,7 +28,7 @@ Fuggite, tornate indietro, abitate nelle profondità, voi abitanti di Dedan, per
 Se venissero da te vendemmiatori, non lascerebbero forse qualche grappolo? Se venissero ladri di notte, non ruberebbero solo quanto desiderano?
 
 ## Geremia 49:10
-Ma io spoglierò Esaù; scoprirò i suoi nascondigli, così che non potrà nascondersi. La sua discendenza e i suoi fratelli sono distrutti, ed egli non c'è più.
+Ma io spoglierò Esaù; scoprirò i suoi nascondigli, così che non potrà nascondersi. La sua discendenza, i suoi fratelli e i suoi vicini sono distrutti, ed egli non c'è più.
 
 ## Geremia 49:11
 Lascia i tuoi orfani; io li manterrò in vita. Anche le tue vedove possono confidare in me.”

@@ -112,7 +112,7 @@ Allora l'ira del Signore si accese contro Amasia, e gli mandò un profeta che gl
 ## 2 Cronache 25:16
 
 Mentre gli parlava, il re disse,  
-“Chi ti ha nominato consigliere reale? Smetti di parlare! O sarai colpito!”  
+“Chi ti ha nominato consigliere reale? Smetti di parlare! Perché dovresti essere colpito?”  
 Allora il profeta smise e disse,  
 “So che Dio ha pianificato di distruggerti, perché hai fatto questo e non hai ascoltato il mio consiglio.”
 

@@ -54,7 +54,7 @@ Tuttavia, i campi e i villaggi attorno alla città erano stati dati a Caleb figl
 
 ## Giosuè 21:13
 
-Così diedero la città di Ebron ai discendenti di Aronne. (una città di rifugio per chi uccideva qualcuno involontariamente), diedero anche ai discendenti di Aronne le città di Libna,
+Così diedero la città di Ebron ai discendenti di Aronne (una città di rifugio per chi uccideva qualcuno involontariamente); diedero anche ai discendenti di Aronne le città di Libna,
 
 ## Giosuè 21:14
 

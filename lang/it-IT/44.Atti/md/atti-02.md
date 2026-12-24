@@ -166,8 +166,8 @@ Perché Davide non è salito al cielo, eppure disse,
 
 ## Atti 2:35
 
-> finché io ponga i tuoi nemici
-> sotto i tuoi piedi.”’
+> finché io faccia dei tuoi nemici
+> lo sgabello dei tuoi piedi.”’
 
 ## Atti 2:36
 

@@ -66,7 +66,7 @@ Il seminatore semina la parola.
 
 ## Marco 4:15
 
-Alcuni sono come il seme lungo il sentiero dove la parola è seminata. Appena la odono, l'avversario viene e porta via la parola seminata in loro.
+Alcuni sono come il seme lungo il sentiero dove la parola è seminata. Appena la odono, Satana viene e porta via la parola seminata in loro.
 
 ## Marco 4:16
 

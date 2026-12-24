@@ -72,7 +72,7 @@ Non gioire quando il tuo nemico cade, e non lasciare che il tuo cuore sia conten
 
 ## Proverbi 24:18
 
-affinché il Signore non se ne accorga e distolga la sua attenzione da lui.
+affinché il Signore non se ne accorga, non disapprovi e non distolga la sua ira da lui.
 
 ## Proverbi 24:19
 

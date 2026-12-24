@@ -80,7 +80,7 @@ Ascolta il grido del mio popolo da una terra lontana: “Il Signore non è in Si
 
 ## Geremia 8:20
 
-“La stagione del raccolto è passata, l'estate non è finita, eppure non siamo stati salvati.”
+“La stagione del raccolto è passata, l'estate è finita, eppure non siamo stati salvati.”
 
 ## Geremia 8:21
 

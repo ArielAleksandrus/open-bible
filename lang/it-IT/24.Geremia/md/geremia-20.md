@@ -44,7 +44,7 @@ Sento molti sussurrare, “Terrore da ogni parte! Denunciatelo! Denunciamolo!”
 
 ## Geremia 20:11
 
-Ma il Signore è con me come un potente guerriero; perciò i miei persecutori inciamperanno e non prevarranno. Saranno coperti di grande vergogna, il loro disonore non sarà mai dimenticato.
+Ma il Signore è con me come un potente guerriero; perciò i miei persecutori inciamperanno e non prevarranno. Saranno coperti di grande vergogna, perché non hanno avuto successo; il loro disonore non sarà mai dimenticato.
 
 ## Geremia 20:12
 
@@ -56,7 +56,7 @@ Cantate al Signore, lodate il Signore! Perché egli salva la vita del bisognoso 
 
 ## Geremia 20:14
 
-Sia dimenticato il giorno della mia nascita! Non sia celebrato il giorno in cui mia madre mi ha dato alla luce!
+Maledetto sia il giorno della mia nascita! Non sia celebrato il giorno in cui mia madre mi ha dato alla luce!
 
 ## Geremia 20:15
 

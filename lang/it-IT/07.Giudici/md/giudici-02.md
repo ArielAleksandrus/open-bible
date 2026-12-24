@@ -70,7 +70,7 @@ Allora il Signore suscitò dei giudici che li salvarono dalle mani di coloro che
 
 ## Giudici 2:17
 
-Tuttavia, non ascoltarono i loro giudici, ma si prostituirono ad altri dèi e li adorarono. Si allontanarono rapidamente dalla via che i loro antenati avevano seguito, che avevano obbedito ai comandamenti del Signore.
+Tuttavia, non ascoltarono i loro giudici, ma si prostituirono ad altri dèi e li adorarono. Si allontanarono rapidamente dalla via che i loro antenati avevano seguito, che avevano obbedito ai comandamenti del Signore; essi non fecero come i loro antenati.
 
 ## Giudici 2:18
 

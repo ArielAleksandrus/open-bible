@@ -34,11 +34,11 @@ Questi furono i suoi figli nati a Gerusalemme:
 
 ## 1 Cronache 3:6
 
-> e Ibar, Elisama ed Elifelet, nacquero
+> e Ibar, Elisama ed Elifelet,
 
 ## 1 Cronache 3:7
 
-> Noga, Nefeg e Iafia, nacquero
+> Noga, Nefeg e Iafia,
 
 ## 1 Cronache 3:8
 

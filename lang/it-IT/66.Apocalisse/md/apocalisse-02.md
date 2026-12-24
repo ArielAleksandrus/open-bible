@@ -67,7 +67,7 @@ Le ho dato tempo per allontanarsi dalla sua immoralità, ma non vuole.
 Ecco, la getterò su un letto di sofferenza, e coloro che commettono adulterio con lei soffriranno intensamente, a meno che non si ravvedano delle sue vie.
 
 ## Apocalisse 2:23
-Porterò giudizio sui suoi figli. Allora tutte le chiese sapranno che io sono Colui che scruta i cuori e le menti, e ripagherò ciascuno di voi secondo le vostre opere.
+Colpirò a morte i suoi figli. Allora tutte le chiese sapranno che io sono Colui che scruta i cuori e le menti, e ripagherò ciascuno di voi secondo le vostre opere.
 
 ## Apocalisse 2:24
 Ora dico al resto di voi a Tiatira, a voi che non aderite al suo insegnamento e non avete imparato ciò che alcuni chiamano i profondi segreti di Satana, non imporrò su di voi nessun altro peso,

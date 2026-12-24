@@ -84,7 +84,7 @@
 
 ## Salmo 37:14
 
-> Gli empi preparano le loro armi  
+> Gli empi sguainano la spada e tendono l'arco  
 > Per abbattere i poveri e i bisognosi,  
 > Per colpire quelli che camminano rettamente.
 

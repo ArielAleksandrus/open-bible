@@ -2,7 +2,7 @@
 
 ## Romani 1:1
 
-Paolo, un devoto seguace di Cristo Gesù, nominato apostolo, designato per il vangelo di Dio—
+Paolo, servo di Cristo Gesù, nominato apostolo, designato per il vangelo di Dio—
 
 ## Romani 1:2
 

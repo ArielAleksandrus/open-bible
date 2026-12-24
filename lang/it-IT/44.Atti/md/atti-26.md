@@ -74,7 +74,7 @@ Ti libererò dal tuo popolo e dai Gentili. Ti mando a loro
 
 ## Atti 26:18
 
-per aprire i loro occhi e convertirli dalle tenebre alla luce, e dal potere di Satana a Dio, affinché ricevano il perdono dei peccati e un posto tra quelli santificati dalla fede in me.’
+per aprire i loro occhi e convertirli dalle tenebre alla luce, e dal potere di Satana a Dio, affinché ricevano il perdono dei peccati e un'eredità tra quelli santificati dalla fede in me.’
 
 ---
 

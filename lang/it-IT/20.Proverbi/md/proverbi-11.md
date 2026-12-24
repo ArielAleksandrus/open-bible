@@ -91,4 +91,4 @@ Chi porta guai alla propria famiglia erediterà solo vento, e lo stolto servirà
 Il frutto dei giusti è un albero di vita, e i saggi salvano vite.
 
 ## Proverbi 11:31
-Se i giusti sono ricompensati sulla terra, quanto più i malvagi e il peccatore!
+Se i giusti sono ripagati sulla terra, quanto più i malvagi e il peccatore!

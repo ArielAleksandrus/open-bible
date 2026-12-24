@@ -62,7 +62,7 @@ Mi prenderò personalmente cura delle mie pecore e le farò sdraiare, dice il Si
 
 ## Ezechiele 34:16
 
-Cercherò i perduti e riporterò i dispersi. Fascerò i feriti e rafforzerò i deboli, ma tratterò i grassi e i forti. Pascerò il gregge con giustizia.
+Cercherò i perduti e riporterò i dispersi. Fascerò i feriti e rafforzerò i deboli, ma distruggerò i grassi e i forti. Pascerò il gregge con giustizia.
 
 ## Ezechiele 34:17
 

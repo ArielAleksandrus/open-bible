@@ -66,7 +66,7 @@ Mosè parlò quindi al Signore,
 
 ## Numeri 27:17
 
-uno che li conduca fuori e li riporti dentro, affinché il popolo del Signore non sia come pecore senza pastore.”
+uno che esca ed entri davanti a loro, e che li conduca fuori e li riporti dentro, affinché il popolo del Signore non sia come pecore senza pastore.”
 
 ## Numeri 27:18
 

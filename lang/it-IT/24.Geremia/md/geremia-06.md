@@ -76,7 +76,7 @@ Abbiamo sentito rapporti su di loro, e le nostre mani sono deboli. L'angoscia ci
 Evitate di uscire nei campi o di camminare per le strade, perché il nemico ha una spada, e c'è terrore da ogni parte.
 
 ## Geremia 6:26
-Vestitevi di sacco e copritevi di cenere; lamentatevi con profondo cordoglio come per un figlio unico, perché improvvisamente il distruttore verrà su di noi.
+O figlia del mio popolo, vestiti di sacco e copriti di cenere; lamentati con profondo cordoglio come per un figlio unico, perché improvvisamente il distruttore verrà su di noi.
 
 ## Geremia 6:27
 ‘Ti ho fatto un collaudatore di metalli e il mio popolo il minerale, affinché tu possa osservare ed esaminare le loro vie.

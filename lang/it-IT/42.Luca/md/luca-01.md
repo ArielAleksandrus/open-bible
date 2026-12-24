@@ -114,7 +114,7 @@ Nel sesto mese, Dio mandò l'angelo Gabriele in una città della Galilea chiamat
 
 ## Luca 1:27
 
-a una giovane donna promessa sposa a un uomo di nome Giuseppe, della casa di Davide. Il nome della giovane donna era Maria.
+a una vergine promessa sposa a un uomo di nome Giuseppe, della casa di Davide. Il nome della vergine era Maria.
 
 ## Luca 1:28
 
@@ -172,7 +172,7 @@ dove entrò nella casa di Zaccaria e salutò Elisabetta.
 
 ## Luca 1:41
 
-Appena Elisabetta udì il saluto di Maria, il bambino si mosse dentro di lei, ed Elisabetta fu piena di Spirito Santo.
+Appena Elisabetta udì il saluto di Maria, il bambino sussultò dentro di lei, ed Elisabetta fu piena di Spirito Santo.
 
 ## Luca 1:42
 
@@ -293,7 +293,7 @@ Zaccaria, suo padre, fu pieno di Spirito Santo e cominciò a profetizzare:
 
 ## Luca 1:69
 
-> Ha suscitato per noi un potente salvatore
+> Ha suscitato per noi un corno di salvezza
 > nella casa del suo servo Davide,
 
 ## Luca 1:70
@@ -303,7 +303,7 @@ Zaccaria, suo padre, fu pieno di Spirito Santo e cominciò a profetizzare:
 ## Luca 1:71
 
 > per salvarci dai nostri nemici
-> dalla mano di tutti quelli che ci odiano—
+> e dalla mano di tutti quelli che ci odiano—
 
 ## Luca 1:72
 

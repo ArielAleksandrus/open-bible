@@ -22,7 +22,7 @@ Così Geremia andò da Ghedaliah figlio di Ahikam a Mizpah e rimase con lui tra 
 Quando tutti i comandanti delle forze in campo aperto e i loro uomini sentirono che il re di Babilonia aveva nominato Ghedaliah figlio di Ahikam come governatore del paese, e lo aveva messo a capo degli uomini, delle donne e dei bambini, quelli tra i più poveri del paese che non erano stati esiliati a Babilonia,
 
 ## Geremia 40:8
-andarono da Ghedaliah a Mizpah—insieme a Ismaele figlio di Netania, Giovanni e Gionatan figli di Kareah, Seraia figlio di Tanhumeth, i figli di Efai il Netofatita, e Iaazania figlio del Maakathita, e i loro uomini.
+andarono da Ghedaliah a Mizpah—insieme a Ismaele figlio di Netania, Giovanni e Gionatan figli di Kareah, Seraia figlio di Tanhumeth, i figli di Efai il Netofatita, e Iezania figlio del Maakathita, e i loro uomini.
 
 ## Geremia 40:9
 Ghedaliah figlio di Ahikam, figlio di Shafan, li rassicurò e i loro uomini, dicendo: “Non abbiate paura di servire i Babilonesi; stabilitevi nel paese e servite il re di Babilonia, e vi andrà bene.

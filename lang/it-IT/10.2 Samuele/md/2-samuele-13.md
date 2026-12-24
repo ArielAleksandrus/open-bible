@@ -222,5 +222,5 @@ Così Assalonne era fuggito ed era andato a Ghesur, e vi rimase per tre anni.
 
 ## 2 Samuele 13:39
 
-E il cuore del re Davide desiderava uscire verso Assalonne;  
-ed era in angoscia per la morte di suo figlio Amnon.
+E il cuore del re Davide desiderava uscire verso Assalonne,  
+perché si era consolato della morte di suo figlio Amnon.

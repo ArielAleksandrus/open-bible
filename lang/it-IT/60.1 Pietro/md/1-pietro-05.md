@@ -57,5 +57,5 @@ La chiesa che è in Babilonia, eletta insieme a voi, vi saluta, e così fa mio f
 
 ## 1 Pietro 5:14
 
-Salutatevi gli uni gli altri con un gesto d'amore.  
+Salutatevi gli uni gli altri con un bacio d'amore.  
 La pace sia con tutti voi che siete in Cristo.

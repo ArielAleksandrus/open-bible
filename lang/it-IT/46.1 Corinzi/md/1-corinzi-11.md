@@ -98,7 +98,7 @@ E dopo aver ringraziato, lo spezzò e disse: “Questo è il Mio corpo, che è p
 
 ## 1 Corinzi 11:25
 
-Allo stesso modo, dopo il pasto, prese il calice, dicendo: “Questo calice rappresenta il nuovo patto nel Mio sangue; fate questo, ogni volta che lo bevete, in memoria di Me.”
+Allo stesso modo, dopo il pasto, prese il calice, dicendo: “Questo calice è il nuovo patto nel Mio sangue; fate questo, ogni volta che lo bevete, in memoria di Me.”
 
 ## 1 Corinzi 11:26
 

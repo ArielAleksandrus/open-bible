@@ -61,7 +61,7 @@ Il discorso veritiero è duraturo, ma le parole ingannevoli sono di breve durata
 Coloro che nutrono inganno nei loro cuori tramano il male, ma coloro che promuovono la pace provano gioia.
 
 ## Proverbi 12:21
-I giusti non incontrano danni duraturi, ma i malvagi sono pieni di guai.
+I giusti non incontrano alcun danno, ma i malvagi sono pieni di guai.
 
 ## Proverbi 12:22
 Il Signore detesta le labbra bugiarde, ma si compiace di chi è degno di fiducia.

@@ -30,7 +30,7 @@ Il primo essere vivente era simile a un leone, il secondo era simile a un vitell
 
 ## Apocalisse 4:8
 
-Ognuno dei quattro esseri viventi aveva sei ali ed erano pieni di occhi tutt'intorno e all'interno; e giorno e notte non cessano mai di dire:
+Ognuno dei quattro esseri viventi aveva sei ali ed era pieno di occhi tutt'intorno e all'interno; e giorno e notte non cessano mai di dire:
 
 > “Santo, santo, santo è il Signore Dio Onnipotente,
 > che era, che è, e che viene.”

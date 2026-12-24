@@ -18,7 +18,7 @@ In lui era la vita, e la vita era la luce per tutti gli uomini.
 
 ## Giovanni 1:5
 
-La luce splende così intensamente nelle tenebre, che le tenebre non possono sopraffarla.
+La luce splende nelle tenebre, e le tenebre non possono sopraffarla.
 
 ---
 
@@ -72,7 +72,7 @@ Dalla sua pienezza noi tutti abbiamo ricevuto grazia su grazia.
 
 ## Giovanni 1:17
 
-Poiché come la legge fu data per mezzo di Mosè; grazia e verità furono date per mezzo di Gesù Cristo.
+Poiché la legge fu data per mezzo di Mosè; grazia e verità furono date per mezzo di Gesù Cristo.
 
 ## Giovanni 1:18
 

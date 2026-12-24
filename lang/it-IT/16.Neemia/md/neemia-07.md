@@ -228,7 +228,7 @@ i discendenti di Sia, Hasufa, Tabaot,
 
 ## Neemia 7:52
 
-> i discendenti di Besai, Meunim, e il servo del tempio Nefusesim,
+> i discendenti di Besai, Meunim, e Nefusesim,
 
 ## Neemia 7:53
 
@@ -258,7 +258,7 @@ i discendenti di Jaala, Darkon, e Ghiddel,
 
 ## Neemia 7:59
 
-i discendenti di Sefatia, Hattil, Pocheret-Hazzebaim, e il servo del tempio Amon.
+i discendenti di Sefatia, Hattil, Pocheret-Hazzebaim, e Amon.
 
 ## Neemia 7:60
 

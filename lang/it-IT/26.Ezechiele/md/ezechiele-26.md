@@ -26,7 +26,7 @@ e i suoi insediamenti sulla terraferma saranno uccisi dalla spada. Allora sapran
 
 ## Ezechiele 26:7
 
-Poiché così dice il Signore Sovrano: Ecco, sto per portare contro Tiro Nabucodonosor re di Babilonia, re dei re, con cavalli, carri, cavalleria e un grande esercito.
+Poiché così dice il Signore Sovrano: Ecco, sto per portare contro Tiro dal nord Nabucodonosor re di Babilonia, re dei re, con cavalli, carri, cavalleria e un grande esercito.
 
 ## Ezechiele 26:8
 

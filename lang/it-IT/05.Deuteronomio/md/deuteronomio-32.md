@@ -66,7 +66,7 @@ Lo provocarono a gelosia con dèi stranieri; con atti detestabili lo irritarono.
 
 ## Deuteronomio 32:17
 
-Offrirono sacrifici a spiriti che non erano dèi, a dèi che non avevano conosciuto, a dèi nuovi che erano apparsi di recente, che i vostri antenati non temevano.
+Offrirono sacrifici a demoni che non erano dèi, a dèi che non avevano conosciuto, a dèi nuovi che erano apparsi di recente, che i vostri antenati non temevano.
 
 ## Deuteronomio 32:18
 

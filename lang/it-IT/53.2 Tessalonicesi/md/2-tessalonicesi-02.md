@@ -42,7 +42,7 @@ e con ogni inganno di malvagità per coloro che periscono, perché non hanno acc
 
 ## 2 Tessalonicesi 2:11
 
-Per questo, Dio permetterà loro di essere influenzati da una forte illusione, affinché credano a ciò che è falso,
+Per questo, Dio manderà loro una forte illusione, affinché credano a ciò che è falso,
 
 ## 2 Tessalonicesi 2:12
 

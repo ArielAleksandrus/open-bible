@@ -34,7 +34,7 @@ Non dovete consumare la loro carne né toccare i loro cadaveri; sono considerati
 
 ## Levitico 11:9
 
-“‘Di tutte le creature che vivono nell'acqua, potete mangiare quelle che hanno pinne e squame.
+“‘Di tutte le creature che vivono nell'acqua, sia nei mari che nei fiumi, potete mangiare quelle che hanno pinne e squame.
 
 ## Levitico 11:10
 

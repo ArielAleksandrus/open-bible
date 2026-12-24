@@ -34,7 +34,7 @@ Il cibo che mangerai sarà pesato, venti sicli al giorno; lo mangerai a tempi st
 L'acqua che berrai sarà un sesto di un hin per misura; la berrai a tempi stabiliti.
 
 ## Ezechiele 4:12
-La mangerai come una focaccia d'orzo, avendola cotta alla loro vista su un combustibile insolito.”
+La mangerai come una focaccia d'orzo, avendola cotta alla loro vista su escrementi umani secchi.”
 
 ## Ezechiele 4:13
 Il Signore disse: “In questo modo i figli d'Israele mangeranno il loro pane contaminato tra le nazioni dove li disperderò.”

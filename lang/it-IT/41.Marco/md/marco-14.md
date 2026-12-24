@@ -96,7 +96,7 @@ Il Figlio dell'Uomo se ne va come è scritto di lui. Ma guai a quell'uomo per me
 
 ## Marco 14:22
 
-Mentre mangiavano, Gesù prese del pane, e dopo aver reso grazie, lo spezzò e lo diede ai suoi discepoli, dicendo: “Prendete; questo simboleggia il mio corpo.”
+Mentre mangiavano, Gesù prese del pane, e dopo aver reso grazie, lo spezzò e lo diede ai suoi discepoli, dicendo: “Prendete; questo è il mio corpo.”
 
 ## Marco 14:23
 
@@ -104,7 +104,7 @@ Poi prese un calice, e dopo aver reso grazie, lo offrì loro, e tutti ne bevvero
 
 ## Marco 14:24
 
-“Questo rappresenta il mio sangue del patto, che è versato per molti,” disse loro.
+“Questo è il mio sangue del patto, che è versato per molti,” disse loro.
 
 ## Marco 14:25
 
@@ -205,7 +205,7 @@ Gli uomini afferrarono Gesù e lo presero in custodia.
 
 ## Marco 14:47
 
-Allora uno di quelli che stavano vicino estrasse la spada e colpì il servo del sommo sacerdote, ferendogli l'orecchio.
+Allora uno di quelli che stavano vicino estrasse la spada e colpì il servo del sommo sacerdote, tagliandogli l'orecchio.
 
 ## Marco 14:48
 

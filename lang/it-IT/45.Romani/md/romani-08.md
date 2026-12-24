@@ -50,7 +50,7 @@ Pertanto, fratelli e sorelle, abbiamo un obbligo, ma non è verso la carne, per 
 
 ## Romani 8:13
 
-perché se vivete secondo la carne, affronterete la morte; ma se mediante lo Spirito fate morire le opere della carne, avrete vita.
+perché se vivete secondo la carne, affronterete la morte; ma se mediante lo Spirito fate morire le opere del corpo, avrete vita.
 
 ## Romani 8:14
 
@@ -134,7 +134,7 @@ Chi accuserà quelli che Dio ha scelto? È Dio che giustifica.
 
 ## Romani 8:34
 
-Chi allora è colui che condanna? Nessuno. Cristo Gesù che è morto—e più di questo, che è stato risuscitato alla vita—è alla destra di Dio e intercede anche per noi.
+Chi allora è colui che condanna? Cristo Gesù che è morto—e più di questo, che è stato risuscitato alla vita—è alla destra di Dio e intercede anche per noi.
 
 ## Romani 8:35
 

@@ -108,7 +108,7 @@ Gesù le disse: “Io sono la risurrezione e la vita. Chi crede in me vivrà, an
 
 ## Giovanni 11:26
 
-e chiunque vive avendo fede in me non morirà mai veramente. Credi questo?”
+e chiunque vive e crede in me non morirà mai. Credi questo?”
 
 ## Giovanni 11:27
 
@@ -218,7 +218,7 @@ Non capite che è meglio per voi che un uomo muoia per il popolo piuttosto che p
 
 ## Giovanni 11:51
 
-Non disse questo di sua iniziativa, infatti, come sommo sacerdote aveva già profetizzato quell'anno che Gesù sarebbe morto per la nazione ebraica,
+Non disse questo di sua iniziativa; infatti, come sommo sacerdote di quell'anno, profetizzò che Gesù sarebbe morto per la nazione ebraica,
 
 ## Giovanni 11:52
 

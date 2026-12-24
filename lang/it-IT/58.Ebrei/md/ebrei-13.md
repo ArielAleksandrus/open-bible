@@ -43,7 +43,7 @@ Non lasciatevi sviare da insegnamenti diversi e strani; è utile che il cuore si
 
 ## Ebrei 13:10
 
-Abbiamo un luogo sacro dal quale coloro che servono il tabernacolo non sono autorizzati a partecipare.
+Abbiamo un altare dal quale coloro che servono il tabernacolo non sono autorizzati a partecipare.
 
 ## Ebrei 13:11
 
@@ -71,7 +71,7 @@ Ricordatevi di fare il bene e di condividere con gli altri, perché tali sacrifi
 
 ## Ebrei 13:17
 
-Abbiate fiducia nei vostri capi e sottomettetevi alla loro autorità, perché vegliano sulle vostre anime come coloro che devono rendere conto. Lasciate che lo facciano con gioia e non con gemiti, perché ciò non sarebbe di alcun vantaggio per voi.
+Obbedite ai vostri capi e sottomettetevi alla loro autorità, perché vegliano sulle vostre anime come coloro che devono rendere conto. Lasciate che lo facciano con gioia e non con gemiti, perché ciò non sarebbe di alcun vantaggio per voi.
 
 ## Ebrei 13:18
 

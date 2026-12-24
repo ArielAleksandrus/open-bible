@@ -13,7 +13,7 @@ a causa delle loro azioni malvagie che Mi hanno provocato all'ira bruciando sacr
 Ho inviato a voi tutti i Miei servi, i profeti, ripetutamente, dicendo: ‘Non commettete questo atto abominevole che detesto.’
 
 ## Geremia 44:5
-Ma non avete ascoltato né inclinato le orecchie per allontanarvi dalla vostra malvagità, per cessare di bruciare sacrifici ad altri dèi.
+Ma essi non hanno ascoltato né inclinato le orecchie per allontanarsi dalla loro malvagità, per cessare di bruciare sacrifici ad altri dèi.
 
 ## Geremia 44:6
 Perciò, la Mia ira e il Mio furore si sono riversati e hanno bruciato nelle città di Giuda e nelle strade di Gerusalemme, lasciandole in rovina e desolazione come sono oggi.

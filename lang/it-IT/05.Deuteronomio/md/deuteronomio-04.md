@@ -86,7 +86,7 @@ Il Signore si adirò con me a causa tua, e giurò che non avrei attraversato il 
 
 ## Deuteronomio 4:22
 
-Rimarrò in questa terra; non attraverserò il Giordano; ma tu stai per attraversare e prendere possesso di quella buona terra.
+Devo morire in questa terra; non attraverserò il Giordano; ma tu stai per attraversare e prendere possesso di quella buona terra.
 
 ## Deuteronomio 4:23
 

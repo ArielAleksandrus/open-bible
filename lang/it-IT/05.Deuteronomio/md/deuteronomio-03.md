@@ -31,7 +31,7 @@ In quel tempo prendemmo la terra dei due re degli Amorrei che erano oltre il Gio
 Prendemmo tutte le città dell'altopiano, tutto Galaad, e tutto Basan fino a Salca e Edrei, città del regno di Og in Basan.
 
 ## Deuteronomio 3:11
-(Og re di Basan era l'ultimo dei Refaim. Il suo letto era fatto di ferro e misurava più di nove cubiti di lunghezza e quattro cubiti di larghezza. È ancora a Rabbah degli Ammoniti.)
+(Og re di Basan era l'ultimo dei Refaim. Il suo letto era fatto di ferro e misurava nove cubiti di lunghezza e quattro cubiti di larghezza. È ancora a Rabbah degli Ammoniti.)
 
 ## Deuteronomio 3:12
 Della terra che prendemmo in quel tempo, diedi ai Rubeniti e ai Gaditi il territorio a nord di Aroer presso la Valle dell'Arnon, compresa metà della regione montuosa di Galaad, insieme alle sue città.

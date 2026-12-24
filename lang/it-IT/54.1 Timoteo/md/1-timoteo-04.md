@@ -2,7 +2,7 @@
 
 ## 1 Timoteo 4:1
 
-Ora lo Spirito dice chiaramente che negli ultimi tempi alcuni si allontaneranno dalla fede, dando ascolto a spiriti fuorvianti e a dottrine diaboliche,
+Ora lo Spirito dice chiaramente che negli ultimi tempi alcuni si allontaneranno dalla fede, dando ascolto a spiriti fuorvianti e a dottrine di demoni,
 
 ## 1 Timoteo 4:2
 
@@ -34,7 +34,7 @@ perché l'allenamento fisico è utile a poco, ma la pietà è utile a tutto, ave
 
 ## 1 Timoteo 4:9
 
-Questa è una parola degna di piena accettazione.
+Questa è una parola degna di fiducia e di piena accettazione.
 
 ## 1 Timoteo 4:10
 

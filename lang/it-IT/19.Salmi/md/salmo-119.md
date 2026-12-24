@@ -899,7 +899,7 @@
 
 ## Salmo 119:164
 
-> Ti lodo tutto il giorno  
+> Ti lodo sette volte al giorno  
 > A causa dei Tuoi giusti giudizi.
 
 ## Salmo 119:165

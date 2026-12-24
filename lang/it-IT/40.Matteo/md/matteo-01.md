@@ -90,7 +90,7 @@ Tutto questo avvenne affinché si adempisse ciò che era stato detto dal Signore
 
 ## Matteo 1:23
 
-“Ecco, la giovane vergine concepirà e partorirà un figlio, e lo chiameranno Emmanuele,” che significa “Dio con noi.”
+“Ecco, la vergine concepirà e partorirà un figlio, e lo chiameranno Emmanuele,” che significa “Dio con noi.”
 
 ## Matteo 1:24
 

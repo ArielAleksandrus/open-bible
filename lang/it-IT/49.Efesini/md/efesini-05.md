@@ -66,7 +66,7 @@ Fate dunque molta attenzione a come vivete—agendo con saggezza,
 
 ## Efesini 5:16
 
-sfruttando al massimo ogni opportunità, perché i tempi sono difficili.
+sfruttando al massimo ogni opportunità, perché i tempi sono malvagi.
 
 ## Efesini 5:17
 

@@ -29,7 +29,7 @@ Abia prese posizione sul monte Zemaraim, situato nella regione montuosa di Efrai
 
 ## 2 Cronache 13:5
 
-Non sapete che il Signore Dio d'Israele ha concesso il regno su Israele a Davide e ai suoi discendenti per sempre tramite un patto vincolante?
+Non sapete che il Signore Dio d'Israele ha concesso il regno su Israele a Davide e ai suoi discendenti per sempre tramite un patto di sale?
 
 ---
 

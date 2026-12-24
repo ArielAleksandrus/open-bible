@@ -78,7 +78,7 @@ ma non scese a casa sua.
 
 ## 2 Samuele 11:14
 
-La mattina, Davide diede una lettera a Joab che la mandò con Uria.
+La mattina, Davide scrisse una lettera a Joab e la mandò con Uria.
 
 ## 2 Samuele 11:15
 

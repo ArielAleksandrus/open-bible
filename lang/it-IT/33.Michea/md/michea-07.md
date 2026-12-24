@@ -38,9 +38,9 @@
 
 ## Michea 7:6
 
-> Per mettere un figlio contro suo padre,  
-> una figlia contro sua madre,  
-> e nuora contro sua suocera;  
+> Perché il figlio disonora suo padre,  
+> la figlia si ribella a sua madre,  
+> e la nuora a sua suocera;  
 > I nemici di una persona sono le persone della sua stessa casa.
 
 ## Michea 7:7

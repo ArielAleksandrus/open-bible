@@ -7,7 +7,7 @@ Paolo, servo di Dio e apostolo di Gesù Cristo, per la fede degli eletti di Dio 
 nella speranza della vita eterna, che Dio, il quale non può mentire, ha promesso da tempi eterni,
 
 ## Tito 1:3
-e che ora, al tempo stabilito, ha manifestato mediante la predicazione affidata a me per comando di Dio nostro Salvatore,
+e che ora, al tempo stabilito, ha manifestato la sua parola mediante la predicazione affidata a me per comando di Dio nostro Salvatore,
 
 ## Tito 1:4
 a Tito, mio vero figlio nella comune fede: grazia e pace da Dio Padre e da Cristo Gesù nostro Salvatore.

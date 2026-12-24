@@ -70,7 +70,7 @@ Salomone disse a Dio,
 
 ## 2 Cronache 1:9
 
-> E ora, Signore Dio, la Tua promessa a mio padre Davide è compiuta,  
+> E ora, Signore Dio, si compia la Tua promessa a mio padre Davide,  
 > perché mi hai fatto re su un popolo numeroso come la polvere della terra.
 
 ---

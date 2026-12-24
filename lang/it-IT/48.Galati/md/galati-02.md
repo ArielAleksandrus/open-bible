@@ -42,7 +42,7 @@ Ci chiesero solo di ricordarci dei poveri, cosa che ero proprio desideroso di fa
 
 ## Galati 2:11
 
-Tuttavia, quando Cefa venne ad Antiochia, gli parlai apertamente, perché era chiaramente in errore.
+Tuttavia, quando Cefa venne ad Antiochia, mi opposi a lui a viso aperto, perché era chiaramente in errore.
 
 ## Galati 2:12
 

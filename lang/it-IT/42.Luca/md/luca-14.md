@@ -96,7 +96,7 @@ Il servo tornò e riferì questo al suo padrone. Il padrone di casa si adirò e 
 
 ## Luca 14:23
 
-Allora il padrone disse al servo: ‘Esci per le strade e le vie di campagna e convincili a entrare, affinché la mia casa sia piena.
+Allora il padrone disse al servo: ‘Esci per le strade e le vie di campagna e costringili a entrare, affinché la mia casa sia piena.
 
 ## Luca 14:24
 

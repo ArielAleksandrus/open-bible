@@ -46,7 +46,7 @@ Fai una corona d'argento e d'oro, e mettila sulla testa di Giosuè figlio di Ioz
 
 ## Zaccaria 6:12
 
-Digli: ‘Così dice il Signore degli Eserciti: “Ecco, l'uomo il cui nome è il Germoglio, perché germoglierà dal suo luogo e costruirà il tempio del Signore.
+Digli: ‘Così dice il Signore degli Eserciti: “Ecco, l'uomo il cui nome è il Germoglio, e germoglierà dal suo luogo e costruirà il tempio del Signore.
 
 ## Zaccaria 6:13
 

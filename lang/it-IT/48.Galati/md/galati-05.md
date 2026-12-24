@@ -94,7 +94,7 @@ mitezza e autocontrollo. Contro queste cose non c'è legge.
 
 ## Galati 5:24
 
-Coloro che appartengono a Cristo Gesù hanno messo a morte la carne con le sue passioni e i suoi desideri.
+Coloro che appartengono a Cristo Gesù hanno crocifisso la carne con le sue passioni e i suoi desideri.
 
 ## Galati 5:25
 

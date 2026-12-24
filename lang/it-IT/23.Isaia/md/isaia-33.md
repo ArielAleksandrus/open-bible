@@ -31,7 +31,7 @@ La terra è in lutto e languisce, il Libano è confuso e appassisce; Sharon è c
 “Ora agirò,” dice il Signore. “Ora sarò esaltato; ora sarò innalzato.
 
 ## Isaia 33:11
-Concepite paglia, partorite stoppia; il mio soffio vi consumerà come fuoco.
+Concepite paglia, partorite stoppia; il vostro soffio vi consumerà come fuoco.
 
 ## Isaia 33:12
 I popoli saranno bruciati come calce, come rovi tagliati messi a fuoco.

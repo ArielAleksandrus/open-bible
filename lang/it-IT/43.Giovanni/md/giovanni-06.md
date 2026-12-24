@@ -148,7 +148,7 @@ Essi gli dissero: “Signore, dacci sempre questo pane.”
 
 ## Giovanni 6:35
 
-Gesù dichiarò: “Io sono il pane della vita. Chi viene a me e crede in me, non avrà mai fame, né avrà mai sete.
+Gesù dichiarò: “Io sono il pane della vita. Chi viene a me non avrà mai fame, e chi crede in me non avrà mai sete.
 
 ## Giovanni 6:36
 
