@@ -43,7 +43,7 @@ Jeg vil straffe dem, der bor i Egypten, med sværd, sult og pest, ligesom jeg st
 Ingen af resterne af Juda, som er gået for at bo i Egypten, vil undslippe eller overleve for at vende tilbage til Judas land, som de længes efter at vende tilbage til og bo i; ingen vil vende tilbage undtagen nogle få flygtninge.
 
 ## Jeremias 44:15
-Da svarede alle de mænd, der vidste, at deres hustruer brændte ofre til andre guder, sammen med alle de kvinder, der stod ved—a large assembly—and all the people living in Pathros in the land of Egypt, responded to Jeremiah,
+Da svarede alle de mænd, der vidste, at deres hustruer brændte ofre til andre guder, sammen med alle de kvinder, der stod der—en stor forsamling—og hele folket, der boede i Patros i Egyptens land, Jeremias:
 
 ## Jeremias 44:16
 “Vi vil ikke høre det budskab, du har talt til os i Herrens navn!

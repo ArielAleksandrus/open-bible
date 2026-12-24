@@ -894,7 +894,7 @@
 
 ## Salme 119:163
 
-> Jeg afskyr og afskyer falskhed,  
+> Jeg hader og afskyr falskhed,  
 > Men jeg elsker din lov.
 
 ## Salme 119:164
