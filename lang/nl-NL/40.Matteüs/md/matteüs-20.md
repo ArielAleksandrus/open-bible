@@ -116,7 +116,7 @@ en wie de eerste wil zijn, moet jullie dienaar zijn—
 
 ## Matteüs 20:28
 
-want de Zoon des mensen is niet gekomen om gediend te worden, maar om te dienen, en zijn leven te geven als losprijs voor velen."
+zoals ook de Zoon des mensen niet is gekomen om gediend te worden, maar om te dienen, en zijn leven te geven als losprijs voor velen."
 
 ---
 

@@ -44,7 +44,7 @@ Ik hoor velen fluisteren, “Schrik aan alle kanten! Laten we hem aanklagen! Lat
 
 ## Jeremia 20:11
 
-Maar de Heer is met mij als een machtige krijger; daarom zullen mijn vervolgers struikelen en niet zegevieren. Zij zullen grote schande ondergaan, hun schande zal nooit worden vergeten.
+Maar de Heer is met mij als een machtige krijger; daarom zullen mijn vervolgers struikelen en niet zegevieren. Zij zullen grote schande ondergaan, want zij zijn niet geslaagd; hun schande zal nooit worden vergeten.
 
 ## Jeremia 20:12
 
@@ -56,7 +56,7 @@ Zing voor de Heer, prijs de Heer! Want hij redt het leven van de behoeftige uit 
 
 ## Jeremia 20:14
 
-Moge de dag van mijn geboorte worden vergeten! Moge de dag dat mijn moeder mij baarde niet worden gevierd!
+Vervloekt zij de dag van mijn geboorte! Moge de dag dat mijn moeder mij baarde niet worden gevierd!
 
 ## Jeremia 20:15
 

@@ -54,9 +54,7 @@ Allen waren onder leiding van hun vader
 ## 1 Kronieken 25:7
 
 Hun aantal dat getraind was in het zingen voor de Heer,  
-met hun verwanten, allen die bekwaam waren, was
-
-> 288.
+met hun verwanten, allen die bekwaam waren, was 288.
 
 ---
 

@@ -148,7 +148,7 @@ Zij zeiden tegen Hem: “Heer, geef ons altijd dit brood.”
 
 ## Johannes 6:35
 
-Jezus verklaarde: “Ik ben het brood des levens. Wie tot Mij komt en in Mij gelooft, zal nooit meer honger hebben, noch zullen zij ooit meer dorst hebben.
+Jezus verklaarde: “Ik ben het brood des levens. Wie tot Mij komt, zal nooit meer honger hebben, en wie in Mij gelooft, zal nooit meer dorst hebben.
 
 ## Johannes 6:36
 
@@ -186,7 +186,7 @@ Jezus antwoordde: “Hou op met onder elkaar te morren.
 
 ## Johannes 6:44
 
-Niemand kan tot Mij komen tenzij de Vader die Mij gezonden heeft, hen eerst roept, en zo zal Ik hen opwekken op de laatste dag.
+Niemand kan tot Mij komen tenzij de Vader die Mij gezonden heeft, hen trekt, en Ik zal hen opwekken op de laatste dag.
 
 ## Johannes 6:45
 

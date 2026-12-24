@@ -34,7 +34,7 @@ Tenslotte, wees sterk in de Heer en in de kracht van Zijn machtige kracht.
 Trek de volledige wapenrusting van God aan, zodat je standvastig kunt blijven tegen de listen van de duivel.
 
 ## Efeziërs 6:12
-Want onze strijd is niet tegen louter menselijke tegenstanders, maar tegen de heersers, tegen de autoriteiten, tegen de machten van deze duistere wereld, en tegen de geestelijke krachten van het kwaad in de hemelse gewesten.
+Want onze strijd is niet tegen vlees en bloed, maar tegen de heersers, tegen de autoriteiten, tegen de machten van deze duistere wereld, en tegen de geestelijke krachten van het kwaad in de hemelse gewesten.
 
 ## Efeziërs 6:13
 Neem daarom de volledige wapenrusting van God op, zodat je op de boze dag weerstand kunt bieden, en na alles gedaan te hebben, standvastig kunt blijven.

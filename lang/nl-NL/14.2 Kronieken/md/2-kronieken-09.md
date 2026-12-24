@@ -50,7 +50,7 @@ Gezegend zij de Heer uw God, die behagen in u schepte, om u op Zijn troon te zet
 
 ## 2 Kronieken 9:9
 
-Toen gaf zij de koning honderdtwintig talenten goud, en een zeer grote hoeveelheid specerijen en edelstenen. Nooit meer kwamen zulke specerijen binnen als die welke de koningin van Seba aan koning Salomo gaf.
+Toen gaf zij de koning honderdtwintig talenten goud, en een zeer grote hoeveelheid specerijen en edelstenen. Nooit eerder waren er zulke specerijen geweest als die welke de koningin van Seba aan koning Salomo gaf.
 
 ---
 

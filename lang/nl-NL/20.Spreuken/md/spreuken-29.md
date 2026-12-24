@@ -54,7 +54,7 @@ De armen en de tiran delen dit: de Heer verlicht de ogen van beiden.
 
 ## Spreuken 29:14
 
-Wanneer een koning de armen met rechtvaardigheid oordeelt, zal zijn heerschappij stevig gevestigd worden.
+Wanneer een koning de armen met rechtvaardigheid oordeelt, zal zijn heerschappij voor altijd stevig gevestigd worden.
 
 ---
 

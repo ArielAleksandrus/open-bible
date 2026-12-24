@@ -18,7 +18,7 @@ In hem was leven, en dat leven was het licht voor alle mensen.
 
 ## Johannes 1:5
 
-Het licht schijnt zo helder in de duisternis, dat de duisternis het niet kan overwinnen.
+Het licht schijnt in de duisternis, en de duisternis kan het niet overwinnen.
 
 ---
 
@@ -72,7 +72,7 @@ Uit zijn volheid hebben wij allen ontvangen, genade op genade.
 
 ## Johannes 1:17
 
-Want zoals de wet door Mozes gegeven werd; genade en waarheid zijn door Jezus Christus gekomen.
+Want de wet werd door Mozes gegeven; genade en waarheid zijn door Jezus Christus gekomen.
 
 ## Johannes 1:18
 

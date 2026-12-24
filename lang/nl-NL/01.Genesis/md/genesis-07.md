@@ -78,7 +78,7 @@ De wateren namen sterk toe op de aarde, en alle hoge bergen onder de gehele heme
 
 ## Genesis 7:20
 
-De wateren stegen en overdekten de bergen tot een diepte van meer dan vijftien el.
+De wateren stegen en overdekten de bergen tot een diepte van vijftien el.
 
 ## Genesis 7:21
 

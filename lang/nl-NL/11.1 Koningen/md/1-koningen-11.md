@@ -15,7 +15,7 @@ Salomo hing aan deze vrouwen uit liefde.
 ## 1 Koningen 11:3
 
 Hij had zevenhonderd vrouwen van koninklijke afkomst en driehonderd bijvrouwen,  
-en zijn vrouwen beïnvloedden zijn hart.
+en zijn vrouwen keerden zijn hart af.
 
 ## 1 Koningen 11:4
 
@@ -31,7 +31,7 @@ en Milkom, de afgod van de Ammonieten.
 
 ## 1 Koningen 11:6
 
-Salomo handelde op een manier die de Heer mishaagde,  
+Salomo deed wat kwaad was in de ogen van de Heer,  
 en volgde de Heer niet volledig,  
 zoals zijn vader David had gedaan.
 
@@ -94,7 +94,7 @@ sloeg hij alle mannen in Edom neer.
 ## 1 Koningen 11:16
 
 Want Joab en heel Israël bleven daar zes maanden,  
-totdat hij met alle mannen in Edom had afgerekend.
+totdat hij alle mannen in Edom had gedood.
 
 ## 1 Koningen 11:17
 

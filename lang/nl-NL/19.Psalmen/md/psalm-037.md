@@ -84,7 +84,7 @@
 
 ## Psalm 37:14
 
-> De goddelozen bereiden hun wapens voor  
+> De goddelozen trekken het zwaard en spannen de boog  
 > Om de armen en behoeftigen neer te slaan,  
 > Om hen die oprecht wandelen kwaad te doen.
 

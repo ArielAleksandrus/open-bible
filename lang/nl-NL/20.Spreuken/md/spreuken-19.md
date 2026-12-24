@@ -106,7 +106,7 @@ Hij die zijn vader berooft en zijn moeder verdrijft is een schandelijke en schan
 
 ## Spreuken 19:27
 
-Als je ophoudt met het opvolgen van instructies, zul je afdwalen van de woorden van kennis.
+Als je ophoudt met het opvolgen van instructies, mijn zoon, zul je afdwalen van de woorden van kennis.
 
 ## Spreuken 19:28
 

@@ -10,7 +10,7 @@ Als de schuldige persoon een pak slaag verdient, zal de rechter hem laten neerli
 De rechter mag niet meer dan veertig slagen opleggen, zodat uw medeburger niet verachtelijk wordt in uw ogen door overmatig geslagen te worden.
 
 ## Deuteronomium 25:4
-Belet een os niet te eten terwijl hij werkt om het graan te dorsen.
+U zult een os niet muilkorven terwijl hij werkt om het graan te dorsen.
 
 ## Deuteronomium 25:5
 Als broers samenwonen en een van hen sterft zonder een zoon, mag de weduwe niet buiten de familie trouwen. De broer van haar overleden man moet met haar trouwen en de plicht van een zwager aan haar vervullen.
@@ -34,7 +34,7 @@ Zijn familie zal in Israël bekend staan als Het Huis van de Onbeschoende.
 Als twee mannen vechten en de vrouw van een van hen grijpt in om haar man te redden van zijn aanvaller, en zij reikt uit en grijpt hem bij zijn geslachtsdelen,
 
 ## Deuteronomium 25:12
-moet u passende maatregelen nemen. Toon geen clementie.
+moet u haar hand afhakken. Toon geen clementie.
 
 ## Deuteronomium 25:13
 Heb geen verschillende gewichten in uw tas—een zwaar, een licht.

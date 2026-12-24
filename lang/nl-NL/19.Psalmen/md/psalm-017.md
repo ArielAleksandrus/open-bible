@@ -46,7 +46,7 @@
 
 ## Psalm 17:8
 
-> Bescherm mij als de geliefde;  
+> Bescherm mij als Uw oogappel;  
 > Beschut mij onder de dekking van Uw vleugels
 
 ## Psalm 17:9

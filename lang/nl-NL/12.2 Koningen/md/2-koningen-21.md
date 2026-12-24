@@ -146,7 +146,7 @@ en doodden de koning in zijn eigen huis.
 
 ## 2 Koningen 21:24
 
-Toen behandelde het volk van het land degenen die tegen koning Amon hadden samengespannen,  
+Toen doodde het volk van het land allen die tegen koning Amon hadden samengespannen,  
 en zij benoemden zijn zoon Josia als koning in zijn plaats.
 
 ---

@@ -58,7 +58,7 @@ Als iemand onbedoeld een heilig offer eet, moet hij de priester vergoeden voor h
 
 ## Leviticus 22:15
 
-De priesters moeten ervoor zorgen dat de heilige offers die door de Israëlieten aan de Heer worden gepresenteerd met respect worden behandeld
+De priesters mogen de heilige offers die door de Israëlieten aan de Heer worden gepresenteerd niet ontheiligen
 
 ## Leviticus 22:16
 

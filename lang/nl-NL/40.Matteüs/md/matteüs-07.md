@@ -44,7 +44,7 @@ Of als hij om een vis vraagt, zou hem een slang geven?
 
 ## Matteüs 7:11
 
-Als u dan, hoewel gebrekkig, weet hoe u goede gaven aan uw kinderen moet geven, hoeveel te meer zal uw Vader in de hemel goede dingen geven aan hen die Hem vragen!
+Als u dan, hoewel u slecht bent, weet hoe u goede gaven aan uw kinderen moet geven, hoeveel te meer zal uw Vader in de hemel goede dingen geven aan hen die Hem vragen!
 
 ---
 

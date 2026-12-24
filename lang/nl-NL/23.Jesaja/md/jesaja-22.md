@@ -50,7 +50,7 @@ Op die dag riep de Heer, de God van de legermachten, jullie op tot huilen, weekl
 
 ## Jesaja 22:13
 
-Maar in plaats daarvan is er vreugde en feestgedruis, het slachten van vee en het doden van schapen, het eten van vlees en het drinken van wijn: “Laten we eten en drinken, want morgen sterven we misschien.”
+Maar in plaats daarvan is er vreugde en feestgedruis, het slachten van vee en het doden van schapen, het eten van vlees en het drinken van wijn: “Laten we eten en drinken, want morgen sterven we.”
 
 ## Jesaja 22:14
 

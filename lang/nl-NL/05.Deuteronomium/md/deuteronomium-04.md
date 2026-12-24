@@ -86,7 +86,7 @@ De Heer was boos op mij vanwege u, en Hij zwoer dat ik de Jordaan niet zou overs
 
 ## Deuteronomium 4:22
 
-Ik zal in dit land blijven; ik zal de Jordaan niet oversteken; maar u staat op het punt over te steken en dat goede land in bezit te nemen.
+Ik moet in dit land sterven; ik zal de Jordaan niet oversteken; maar u staat op het punt over te steken en dat goede land in bezit te nemen.
 
 ## Deuteronomium 4:23
 

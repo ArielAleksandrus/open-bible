@@ -114,7 +114,7 @@ In de zesde maand zond God de engel Gabriël naar een stad in Galilea genaamd Na
 
 ## Lucas 1:27
 
-naar een jonge vrouw die verloofd was met een man genaamd Jozef, uit het huis van David. De naam van de jonge vrouw was Maria.
+naar een maagd die verloofd was met een man genaamd Jozef, uit het huis van David. De naam van de maagd was Maria.
 
 ## Lucas 1:28
 
@@ -172,11 +172,11 @@ waar zij het huis van Zacharias binnenging en Elizabeth begroette.
 
 ## Lucas 1:41
 
-Bij het horen van Maria's groet, bewoog de baby in haar, en Elizabeth werd vervuld met de Heilige Geest.
+Bij het horen van Maria's groet, sprong de baby op in haar, en Elizabeth werd vervuld met de Heilige Geest.
 
 ## Lucas 1:42
 
-Met luide stem riep zij uit: "U bent gezegend onder de vrouwen, en gezegend is het kind dat u zult dragen!
+Met luide stem riep zij uit: "U bent gezegend onder de vrouwen, en gezegend is de vrucht van uw schoot!
 
 ## Lucas 1:43
 
@@ -293,7 +293,7 @@ Zacharias, zijn vader, werd vervuld met de Heilige Geest en begon te profeteren:
 
 ## Lucas 1:69
 
-> Hij heeft een machtige redder voor ons opgewekt
+> Hij heeft een hoorn van redding voor ons opgericht
 > in het huis van zijn dienaar David,
 
 ## Lucas 1:70
@@ -303,7 +303,7 @@ Zacharias, zijn vader, werd vervuld met de Heilige Geest en begon te profeteren:
 ## Lucas 1:71
 
 > om ons te redden van onze vijanden
-> uit de hand van allen die ons haten—
+> en uit de hand van allen die ons haten—
 
 ## Lucas 1:72
 

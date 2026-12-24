@@ -106,7 +106,7 @@ en hield een feest voor al zijn dienaren.
 
 ## 1 Koningen 3:16
 
-Daarna kwamen twee vrouwen die bekend stonden om hun beroep naar de koning en stonden voor hem.
+Daarna kwamen twee vrouwen die prostituees waren naar de koning en stonden voor hem.
 
 ## 1 Koningen 3:17
 

@@ -7,7 +7,7 @@ Paulus, een dienaar van God en een apostel van Jezus Christus, voor het geloof v
 in de hoop op eeuwig leven, dat God, die niet liegt, lang geleden heeft beloofd,
 
 ## Titus 1:3
-en nu, op de bestemde tijd, heeft geopenbaard door de verkondiging die aan mij is toevertrouwd op bevel van God, onze Heiland,
+en nu, op de bestemde tijd, zijn woord heeft geopenbaard door de verkondiging die aan mij is toevertrouwd op bevel van God, onze Heiland,
 
 ## Titus 1:4
 Aan Titus, mijn ware zoon in ons gedeeld geloof: Genade en vrede van God de Vader en Christus Jezus, onze Heiland.

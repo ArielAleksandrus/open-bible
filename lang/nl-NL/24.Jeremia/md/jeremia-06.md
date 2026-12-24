@@ -76,7 +76,7 @@ Wij hebben berichten over hen gehoord, en onze handen zijn zwak. Angst heeft ons
 Vermijd het veld op te gaan of op de wegen te lopen, want de vijand heeft een zwaard, en er is terreur aan alle kanten.
 
 ## Jeremia 6:26
-Kleed je in rouwkleding en bedek jezelf met as; weeklaag met diepe rouw zoals voor een enig kind, want plotseling zal de vernietiger over ons komen.
+O dochter van mijn volk, kleed je in rouwkleding en bedek jezelf met as; weeklaag met diepe rouw zoals voor een enig kind, want plotseling zal de vernietiger over ons komen.
 
 ## Jeremia 6:27
 'Ik heb je gemaakt tot een tester van metalen en mijn volk tot het erts, zodat je hun wegen kunt observeren en onderzoeken.

@@ -10,7 +10,7 @@ en verkondigend: “Bekeer u, want het koninkrijk der hemelen is nabij.”
 
 ## Mattheüs 3:3
 
-Dit is degene van wie de profeet Jesaja sprak: “Een stem van iemand die roept in de woestijn: ‘Bereid de weg voor de Heer, maak recht in de wildernis een weg voor onze God.’”
+Dit is degene van wie de profeet Jesaja sprak: “Een stem van iemand die roept in de woestijn: ‘Bereid de weg voor de Heer, maak rechte paden voor Hem.’”
 
 ## Mattheüs 3:4
 

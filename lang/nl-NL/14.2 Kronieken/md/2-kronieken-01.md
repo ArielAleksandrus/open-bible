@@ -70,7 +70,7 @@ Salomo zei tot God,
 
 ## 2 Kronieken 1:9
 
-> En nu, Heer God, is Uw belofte aan mijn vader David vervuld,  
+> En nu, Heer God, laat Uw belofte aan mijn vader David vervuld worden,  
 > want U hebt mij koning gemaakt over een volk zo talrijk als het stof van de aarde.
 
 ---

@@ -34,7 +34,7 @@ En nu, zie, de Heer heeft mij in leven gehouden, zoals Hij beloofd heeft, deze v
 Ik ben nog steeds net zo sterk vandaag als ik was op de dag dat Mozes mij uitzond; mijn kracht nu is zoals het toen was, voor de strijd en voor het uitgaan en binnenkomen.
 
 ## Jozua 14:12
-Geef mij nu dit bergland dat de Heer mij die dag beloofde. U hoorde toen dat de Enakieten daar waren, met grote versterkte steden, maar met de hulp van de Heer zal ik hen verdrijven zoals Hij zei.”
+Geef mij nu dit bergland dat de Heer mij die dag beloofde. U hoorde toen dat de Enakieten daar waren, met grote versterkte steden, maar misschien zal ik hen met de hulp van de Heer verdrijven zoals Hij zei.”
 
 ## Jozua 14:13
 Jozua zegende toen Kaleb, de zoon van Jefunne, en gaf hem Hebron als zijn erfdeel.

@@ -26,7 +26,7 @@ zodat van de opgang van de zon tot haar ondergang mensen zullen weten dat er nie
 
 ## Jesaja 45:7
 
-Ik vorm het licht en schep de duisternis, Ik breng voorspoed en veroorzaak uitdagingen; Ik, de Heer, doe al deze dingen.
+Ik vorm het licht en schep de duisternis, Ik breng voorspoed en schep onheil; Ik, de Heer, doe al deze dingen.
 
 ## Jesaja 45:8
 

@@ -26,7 +26,7 @@ en haar nederzettingen op het vasteland zullen door het zwaard worden gedood. Da
 
 ## Ezechiël 26:7
 
-Want dit zegt de Soevereine Heer: Zie, Ik ga Nebukadnezar, koning van Babylon, koning der koningen, tegen Tyrus brengen, met paarden, wagens, ruiterij en een groot leger.
+Want dit zegt de Soevereine Heer: Zie, Ik ga Nebukadnezar, koning van Babylon, koning der koningen, vanuit het noorden tegen Tyrus brengen, met paarden, wagens, ruiterij en een groot leger.
 
 ## Ezechiël 26:8
 

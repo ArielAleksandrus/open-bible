@@ -106,7 +106,7 @@ Want jullie zijn allen kinderen van God door het geloof in Jezus Christus.
 
 ## Galaten 3:27
 
-Want jullie allen die in Christus gedoopt zijn, hebben Christus omarmd.
+Want jullie allen die in Christus gedoopt zijn, hebben je met Christus bekleed.
 
 ## Galaten 3:28
 

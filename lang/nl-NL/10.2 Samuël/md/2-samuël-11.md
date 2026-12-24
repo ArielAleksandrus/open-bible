@@ -78,7 +78,7 @@ maar hij ging niet naar zijn huis.
 
 ## 2 Samuël 11:14
 
-'s Ochtends gaf David een brief aan Joab die hij met Uria zond.
+'s Ochtends schreef David een brief aan Joab en stuurde die met Uria mee.
 
 ## 2 Samuël 11:15
 

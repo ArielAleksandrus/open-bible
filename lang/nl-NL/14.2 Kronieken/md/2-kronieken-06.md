@@ -25,7 +25,7 @@ terwijl de gehele vergadering van Israël stond.
 
 Hij verkondigde,  
 "Gezegend zij de Heer, de God van Israël,  
-die tot mijn vader David sprak,  
+die met Zijn mond tot mijn vader David sprak,  
 en het met Zijn handen heeft volbracht, zeggende,
 
 ---
@@ -124,7 +124,7 @@ U hebt gesproken met Uw mond en het vervuld met Uw hand, zoals het heden is.
 
 Nu dan, Heer, God van Israël, houd voor Uw dienaar, mijn vader David,  
 wat U hem hebt beloofd, zeggende,  
-'U zult niet ontbreken aan een man die op de troon van Israël zit,  
+'Het zal u niet ontbreken aan een man die voor Mij op de troon van Israël zit,  
 als alleen uw zonen zorg dragen voor hun weg,  
 om in Mijn wet te wandelen zoals u voor Mij hebt gewandeld.'
 

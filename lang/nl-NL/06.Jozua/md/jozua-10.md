@@ -156,7 +156,7 @@ Daarna trok Jozua met heel Israël met hem op van Eglon naar Hebron en viel het 
 
 ## Jozua 10:37
 
-Zij namen het in en sloegen het met het zwaard, samen met zijn koning, zijn dorpen, en iedereen erin. Hij liet geen overlevenden achter, net zoals zij hadden gedaan met Eglon.
+Zij namen het in en sloegen het met het zwaard, samen met zijn koning, zijn dorpen, en iedereen erin. Hij liet geen overlevenden achter, net zoals zij hadden gedaan met Eglon; hij vernietigde het volledig, met iedereen erin.
 
 ## Jozua 10:38
 

@@ -34,7 +34,7 @@ Echter, ik ben van plan in Efeze te blijven tot Pinksteren;
 
 ## 1 Korintiërs 16:9
 
-Want er heeft zich een grote kans voor effectief werk geopend voor mij, en er zijn veel tegenstanders.
+Want er is een grote deur voor effectief werk voor mij geopend, en er zijn veel tegenstanders.
 
 ## 1 Korintiërs 16:10
 

@@ -80,7 +80,7 @@ Luister naar de roep van mijn volk uit een ver land: "Is de Heer niet in Sion? I
 
 ## Jeremia 8:20
 
-"De oogsttijd is voorbij, de zomer is niet voorbij, en toch zijn we niet gered."
+"De oogsttijd is voorbij, de zomer is ten einde, en toch zijn we niet gered."
 
 ## Jeremia 8:21
 

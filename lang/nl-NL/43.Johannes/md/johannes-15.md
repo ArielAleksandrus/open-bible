@@ -92,7 +92,7 @@ Zij zullen al deze dingen aan jullie doen vanwege mijn naam, omdat zij degene di
 
 ## Johannes 15:22
 
-Als ik niet was gekomen en tot hen had gesproken, zouden zij niet van hun zonde weten; maar nu hebben zij geen excuus voor hun zonde.
+Als ik niet was gekomen en tot hen had gesproken, zouden zij geen zonde hebben; maar nu hebben zij geen excuus voor hun zonde.
 
 ## Johannes 15:23
 
@@ -100,7 +100,7 @@ Wie mij haat, verafschuwt ook mijn Vader.
 
 ## Johannes 15:24
 
-Als ik niet de werken had gedaan die niemand anders onder hen heeft gedaan, zouden zij niet van hun zonde weten; maar nu zij gezien hebben, haten zij zowel mij als mijn Vader.
+Als ik niet de werken had gedaan die niemand anders onder hen heeft gedaan, zouden zij geen zonde hebben; maar nu zij gezien hebben, haten zij zowel mij als mijn Vader.
 
 ## Johannes 15:25
 

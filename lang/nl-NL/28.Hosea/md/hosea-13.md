@@ -75,14 +75,14 @@
 
 ## Hosea 13:13
 
-> Hij is als een zoon die wijsheid mist,  
+> Weeën overvallen hem, maar hij is een zoon die wijsheid mist,  
 > Want hij aarzelt wanneer het tijd is om geboren te worden.
 
 ## Hosea 13:14
 
 > Zal Ik hen redden van de macht van het dodenrijk?  
 > Zal Ik hen verlossen van de dood?  
-> Dood, waar zijn uw doornen?  
+> Dood, waar zijn uw plagen?  
 > Dodenrijk, waar is uw angel?  
 > Medelijden zal verborgen zijn voor Mijn ogen.
 

@@ -118,7 +118,7 @@ Toen zei hij tegen Thomas: "Leg je vinger hier; zie mijn handen. Steek je hand u
 
 ## Johannes 20:28
 
-Thomas riep tot hem uit: "U bent mijn Heer en mijn God!"
+Thomas riep tot hem uit: "Mijn Heer en mijn God!"
 
 ## Johannes 20:29
 

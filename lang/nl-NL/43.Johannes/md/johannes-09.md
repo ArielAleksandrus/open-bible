@@ -160,7 +160,7 @@ Jezus zei: “Je hebt Hem nu gezien; inderdaad, Hij is degene die met je spreekt
 
 ## Johannes 9:38
 
-De man antwoordde: “Heer, ik geloof,” en hij eerde Hem.
+De man antwoordde: “Heer, ik geloof,” en hij aanbad Hem.
 
 ---
 

@@ -84,7 +84,7 @@ Maar sommigen van hen, mannen uit Cyprus en Cyrene, gingen naar Antiochië en be
 
 ## Handelingen 11:21
 
-De leiding van de Heer was met hen, en een groot aantal mensen geloofde en keerde zich tot de Heer.
+De hand van de Heer was met hen, en een groot aantal mensen geloofde en keerde zich tot de Heer.
 
 ## Handelingen 11:22
 

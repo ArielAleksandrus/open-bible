@@ -9,9 +9,9 @@
 
 ## Micha 5:2
 
-> “En jij, Bethlehem, in het land van Juda,  
-> bent zeker niet de minste onder de leiders van Juda;  
-> want uit jou zal een heerser voortkomen die Mijn volk Israël zal weiden.  
+> “Maar jij, Bethlehem Efratha,  
+> klein onder de geslachten van Juda,  
+> uit jou zal voor Mij degene voortkomen die over Israël zal heersen.  
 > Zijn tijden van opkomst zijn van oudsher,  
 > Uit de dagen van de eeuwigheid.”
 

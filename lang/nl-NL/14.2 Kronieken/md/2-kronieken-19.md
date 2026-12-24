@@ -9,7 +9,7 @@ Josafat, de koning van Juda, kwam veilig terug in zijn huis in Jeruzalem.
 ## 2 Kronieken 19:2
 
 En Jehu, de zoon van Hanani, de ziener, ging uit om hem te ontmoeten en zei tegen koning Josafat:  
-“Moet u de goddelozen helpen en hen liefhebben die de Heer haten, en zo toorn over uzelf brengen van de Heer?
+“Moet u de goddelozen helpen en hen liefhebben die de Heer haten? Hierom is er toorn over u gekomen van de Heer.
 
 ---
 

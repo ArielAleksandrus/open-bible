@@ -92,7 +92,7 @@ Maak de armen niet te schande omdat ze arm zijn, noch verpletter de behoeftigen 
 
 ## Spreuken 22:23
 
-want de Heer zal hun zaak opnemen en zal gerechtigheid brengen.
+want de Heer zal hun zaak opnemen en zal plunderen wie hen beroven.
 
 ---
 

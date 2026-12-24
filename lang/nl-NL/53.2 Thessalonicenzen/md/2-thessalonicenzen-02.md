@@ -42,7 +42,7 @@ en met alle misleiding van slechtheid voor degenen die verloren gaan, omdat zij 
 
 ## 2 Thessalonicenzen 2:11
 
-Hierdoor zal God hen toestaan beïnvloed te worden door een sterke misleiding, zodat zij zullen geloven wat vals is,
+Hierdoor zal God hun een sterke misleiding zenden, zodat zij zullen geloven wat vals is,
 
 ## 2 Thessalonicenzen 2:12
 

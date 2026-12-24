@@ -72,7 +72,7 @@ koopwaar van goud, zilver, edelstenen, en parels; fijn linnen, purper, zijde, en
 
 ## Openbaring 18:13
 
-aromatische specerijen, parfums, en wierook; wijn, olijfolie, fijn meel, en tarwe; vee en wagens, en mensen verhandeld als slaven.
+kaneel, specerijen, reukwerk, mirre, en wierook; wijn, olijfolie, fijn meel, en tarwe; runderen, schapen, paarden, en wagens; en de lichamen en zielen van slaven.
 
 ## Openbaring 18:14
 

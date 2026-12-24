@@ -57,5 +57,5 @@ De kerk in Babylon, samen met u uitverkoren, groet u, en ook mijn zoon, Marcus.
 
 ## 1 Petrus 5:14
 
-Breng elkaar hartelijke groeten over met een gebaar van liefde.  
+Breng elkaar hartelijke groeten over met een kus van liefde.  
 Moge de vrede met u allen zijn die in Christus zijn.

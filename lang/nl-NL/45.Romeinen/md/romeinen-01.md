@@ -2,7 +2,7 @@
 
 ## Romeinen 1:1
 
-Paulus, een toegewijde volgeling van Christus Jezus, aangesteld als een apostel, bestemd voor het evangelie van God—
+Paulus, een dienaar van Christus Jezus, aangesteld als een apostel, bestemd voor het evangelie van God—
 
 ## Romeinen 1:2
 

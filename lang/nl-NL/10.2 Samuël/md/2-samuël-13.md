@@ -223,4 +223,4 @@ Dus was Absalom gevlucht en naar Gesur gegaan, en hij was daar drie jaar.
 ## 2 Samuël 13:39
 
 En het hart van koning David verlangde ernaar om naar Absalom te gaan;  
-en hij was in verdriet over de dood van zijn zoon Amnon.
+want hij was getroost over de dood van zijn zoon Amnon.

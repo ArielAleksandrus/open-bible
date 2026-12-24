@@ -90,7 +90,7 @@ Dit alles gebeurde om te vervullen wat de Heer door de profeet had gesproken:
 
 ## Mattheüs 1:23
 
-“Zie, de jonge maagd zal zwanger worden en een zoon baren, en zij zullen Hem de naam Immanuel geven,” wat betekent “God met ons.”
+“Zie, de maagd zal zwanger worden en een zoon baren, en zij zullen Hem de naam Immanuel geven,” wat betekent “God met ons.”
 
 ## Mattheüs 1:24
 

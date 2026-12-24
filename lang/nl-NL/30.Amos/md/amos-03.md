@@ -2,7 +2,7 @@
 
 ## Amos 3:1
 
-Hoor dit woord dat de Heer tegen u heeft gesproken, o volk van Israël, tegen de hele familie die Hij uit het land Egypte heeft geleid:
+Hoor dit woord dat de Heer tegen u heeft gesproken, o volk van Israël, tegen de hele familie die Ik uit het land Egypte heb geleid:
 
 ## Amos 3:2
 

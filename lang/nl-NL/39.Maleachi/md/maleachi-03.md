@@ -2,7 +2,7 @@
 
 ## Maleachi 3:1
 
-"Zie, ik zal mijn bode voor u uitzenden, die de weg voor mij zal bereiden. Plotseling zal de Heer die u zoekt in zijn tempel komen; de bode van het verbond, in wie u vreugde vindt, zie, hij komt," zegt de Heer van de legermachten.
+"Zie, ik zal mijn bode zenden, die de weg voor mij zal bereiden. Plotseling zal de Heer die u zoekt in zijn tempel komen; de bode van het verbond, in wie u vreugde vindt, zie, hij komt," zegt de Heer van de legermachten.
 
 ## Maleachi 3:2
 
@@ -18,7 +18,7 @@ Dan zal het offer van Juda en Jeruzalem aangenaam zijn voor de Heer, zoals in ou
 
 ## Maleachi 3:5
 
-"En ik zal tot u naderen voor oordeel; en ik zal een snelle getuige zijn tegen de tovenaars, tegen de overspeligen, tegen leugenaars, en tegen hen die de loon van zijn dienaar, de weduwe en de wees onderdrukken, en die de vreemdeling het recht ontzeggen en weigeren mij te vrezen," zegt de Heer van de legermachten.
+"En ik zal tot u naderen voor oordeel; en ik zal een snelle getuige zijn tegen de tovenaars, tegen de overspeligen, tegen leugenaars, en tegen hen die de dagloner in zijn loon, de weduwe en de wees onderdrukken, en die de vreemdeling het recht ontzeggen en weigeren mij te vrezen," zegt de Heer van de legermachten.
 
 ## Maleachi 3:6
 

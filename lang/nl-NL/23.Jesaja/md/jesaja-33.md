@@ -31,7 +31,7 @@ Het land treurt en kwijnt weg, Libanon schaamt zich en verwelkt; Saron is als ee
 “Nu zal Ik handelen,” zegt de Heer. “Nu zal Ik verheven worden; nu zal Ik omhoog geheven worden.
 
 ## Jesaja 33:11
-U verwekt kaf, u baart stoppels; mijn adem zal u verteren als vuur.
+U verwekt kaf, u baart stoppels; uw adem zal u verteren als vuur.
 
 ## Jesaja 33:12
 De volken zullen tot kalk verbrand worden, als afgesneden doornstruiken die in brand staan.

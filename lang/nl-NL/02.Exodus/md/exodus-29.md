@@ -67,7 +67,7 @@ Neem wat van het bloed van het altaar en wat van de zalfolie en sprenkel het op 
 “Neem van deze ram het vet, de vetstaart, het vet dat de ingewanden bedekt, de lange kwab van de lever, de twee nieren met het vet erop, en de rechterdij. (Dit is de ram van wijding.)
 
 ## Exodus 29:23
-Neem uit de mand met ongezuurd brood een brood, een koek van brood gemengd met olie, en een wafel.
+Neem uit de mand met ongezuurd brood, die voor de Heer staat, een brood, een koek van brood gemengd met olie, en een wafel.
 
 ## Exodus 29:24
 Leg al deze in de handen van Aäron en zijn zonen en beweeg ze als een beweegoffer voor de Heer.

@@ -129,6 +129,7 @@ Dit is de boodschap die de Heer tegen hem heeft gesproken:
 
 ## 2 Koningen 19:22
 
+> Wie hebt u gehoond en gelasterd?  
 > Tegen wie hebt u uw stem verheven en uw ogen in trots opgeheven?  
 > Tegen de Heilige van Israël!
 

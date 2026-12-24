@@ -41,7 +41,7 @@ Zij die voorop liepen en zij die volgden, riepen:
 
 ## Markus 11:10
 
-> “Gezegend is het komende koninkrijk van David!
+> “Gezegend is het komende koninkrijk van onze vader David!
 > Hosanna in de hoogste hemelen!”
 
 ## Markus 11:11

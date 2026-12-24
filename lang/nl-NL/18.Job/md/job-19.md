@@ -26,8 +26,8 @@ Toen antwoordde Job en zei,
 
 ## Job 19:6
 
-> begrijp dan dat ik mij door God benadeeld voel
-> en omgeven ben door Zijn net.
+> begrijp dan dat God mij onrecht heeft aangedaan
+> en mij met Zijn net heeft omgeven.
 
 ---
 

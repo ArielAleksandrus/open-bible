@@ -162,4 +162,4 @@ Dan zullen jullie je herinneren al Mijn geboden te gehoorzamen en toegewijd zijn
 
 ## Numeri 15:41
 
-Ik ben de Heer jullie God, die jullie uit Egypte heeft bevrijd om jullie God te zijn.”
+Ik ben de Heer jullie God, die jullie uit Egypte heeft bevrijd om jullie God te zijn. Ik ben de Heer jullie God.”

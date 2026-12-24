@@ -26,7 +26,7 @@ tot lof van de heerlijkheid van Zijn genade, die Hij ons vrijelijk heeft geschon
 
 ## Efeziërs 1:7
 
-In Hem hebben wij de verlossing door Zijn offer, de vergeving van zonden, in overeenstemming met de rijkdom van Zijn genade
+In Hem hebben wij de verlossing door Zijn bloed, de vergeving van zonden, in overeenstemming met de rijkdom van Zijn genade
 
 ## Efeziërs 1:8
 

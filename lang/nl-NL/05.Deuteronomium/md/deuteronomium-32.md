@@ -10,7 +10,7 @@ Moge mijn onderricht neerdalen als de regen, mijn woorden druipen als de dauw, a
 
 ## Deuteronomium 32:3
 
-Want ik zal de naam van de Heer verkondigen; grootheid toeschrijven aan onze God!
+Want ik zal de naam van de Heer verkondigen; schrijf grootheid toe aan onze God!
 
 ## Deuteronomium 32:4
 
@@ -66,7 +66,7 @@ Zij wekten zijn jaloezie op met vreemde goden; met verfoeilijke daden maakten zi
 
 ## Deuteronomium 32:17
 
-Zij brachten offers aan geesten die geen goden waren, aan goden die zij niet kenden, aan nieuwe goden die recentelijk verschenen, die je voorouders niet vreesden.
+Zij brachten offers aan demonen die geen goden waren, aan goden die zij niet kenden, aan nieuwe goden die recentelijk verschenen, die je voorouders niet vreesden.
 
 ## Deuteronomium 32:18
 
@@ -78,7 +78,7 @@ De Heer zag het en verwierp hen, vanwege de provocatie van zijn zonen en dochter
 
 ## Deuteronomium 32:20
 
-En hij zei: ‘en zo zal ik mijn gezicht voor hen verbergen, ik zie wat hun einde zal zijn; want zij zijn een verdorven generatie, kinderen in wie geen trouw is.
+En hij zei: ‘Ik zal mijn gezicht voor hen verbergen, ik zie wat hun einde zal zijn; want zij zijn een verdorven generatie, kinderen in wie geen trouw is.
 
 ## Deuteronomium 32:21
 
@@ -150,7 +150,7 @@ Dan zal hij van hen zeggen: ‘Waar zijn hun goden, hun rots waarin zij toevluch
 
 ## Deuteronomium 32:38
 
-die dan, het vet van de offers verteerden en de wijn van het drankoffer dronken? Laat hen opstaan en jullie helpen, laat hen jullie bescherming zijn!
+die het vet van de offers verteerden en de wijn van het drankoffer dronken? Laat hen opstaan en jullie helpen, laat hen jullie bescherming zijn!
 
 ## Deuteronomium 32:39
 

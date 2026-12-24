@@ -46,7 +46,7 @@ Wie oren heeft, laat die horen wat de Geest tegen de gemeenten zegt.
 Ik ken uw daden, dat u noch koud noch heet bent. Ik wou dat u of koud of heet was!
 
 ## Openbaring 3:16
-Daarom, omdat u lauw bent—noch heet noch koud—sta ik op het punt u uit te spuwen.
+Daarom, omdat u lauw bent—noch heet noch koud—sta ik op het punt u uit mijn mond te spuwen.
 
 ## Openbaring 3:17
 U zegt: 'Ik ben rijk; ik heb rijkdom vergaard en heb niets nodig.' Maar u beseft niet dat u ellendig, beklagenswaardig, arm, blind en naakt bent.

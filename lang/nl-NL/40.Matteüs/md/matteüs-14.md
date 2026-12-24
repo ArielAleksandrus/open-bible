@@ -140,7 +140,7 @@ Toen ze in de boot stapten, ging de wind liggen.
 
 ## Matteüs 14:33
 
-Toen eerden degenen die in de boot waren Hem, zeggende: “Waarlijk, U bent de Zoon van God.”
+Toen aanbaden degenen die in de boot waren Hem, zeggende: “Waarlijk, U bent de Zoon van God.”
 
 ---
 

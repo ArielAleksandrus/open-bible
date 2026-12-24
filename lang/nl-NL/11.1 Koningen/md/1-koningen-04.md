@@ -66,7 +66,7 @@ ook de regio van Argob, die in Basan is—zestig grote steden met muren en bronz
 
 ## 1 Koningen 4:14
 
-Ahinadab, was de zoon van Iddo, in Mahanaïm;
+Ahinadab, de zoon van Iddo, in Mahanaïm;
 
 ## 1 Koningen 4:15
 
@@ -78,11 +78,11 @@ Baäna, de zoon van Husai - verantwoordelijk voor Aser en Bealoth;
 
 ## 1 Koningen 4:17
 
-Josafat, was de zoon van Paruah, in Issaschar;
+Josafat, de zoon van Paruah, in Issaschar;
 
 ## 1 Koningen 4:18
 
-Simi, was de zoon van Ela, in Benjamin;
+Simi, de zoon van Ela, in Benjamin;
 
 ## 1 Koningen 4:19
 

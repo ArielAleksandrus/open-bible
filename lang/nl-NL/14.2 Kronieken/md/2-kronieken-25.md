@@ -112,7 +112,7 @@ Toen ontbrandde de woede van de Heer tegen Amazia, en Hij zond hem een profeet d
 ## 2 Kronieken 25:16
 
 Terwijl hij tot hem sprak, zei de koning,  
-“Wie heeft u als koninklijke raadgever aangesteld? Stop met spreken! Of u zult neergeslagen worden!”  
+“Wie heeft u als koninklijke raadgever aangesteld? Stop met spreken! Waarom zou u neergeslagen worden?”  
 Toen stopte de profeet en zei,  
 “Ik weet dat God van plan is u te vernietigen, omdat u dit hebt gedaan en niet naar mijn raad hebt geluisterd.”
 

@@ -31,7 +31,7 @@ In die tijd namen we het land van de twee koningen van de Amorieten die voorbij 
 We namen alle steden van het plateau, heel Gilead, en heel Basan tot aan Salka en Edrei, steden van het koninkrijk van Og in Basan.
 
 ## Deuteronomium 3:11
-(Og, de koning van Basan, was de laatste van de Refaïeten. Zijn bed was van ijzer en was meer dan negen el lang en vier el breed. Het is nog steeds in Rabba van de Ammonieten.)
+(Og, de koning van Basan, was de laatste van de Refaïeten. Zijn bed was van ijzer en was negen el lang en vier el breed. Het is nog steeds in Rabba van de Ammonieten.)
 
 ## Deuteronomium 3:12
 Van het land dat we toen overnamen, gaf ik de Rubenieten en de Gadieten het gebied ten noorden van Aroër bij de Vallei van de Arnon, inclusief de helft van het heuvelland van Gilead, samen met zijn steden.

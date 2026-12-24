@@ -38,7 +38,7 @@ Om zo te zeggen, door Abraham heeft zelfs Levi, die tienden ontvangt, tienden be
 
 ## Hebreeën 7:10
 
-want hij was nog niet geboren, nog niet voortgebracht uit zijn voorouders toen Melchizedek hem ontmoette.
+want hij was nog in het lichaam van zijn voorvader toen Melchizedek hem ontmoette.
 
 ## Hebreeën 7:11
 

@@ -93,7 +93,7 @@ en de Arvadiet, de Zemariet en de Hamatiet.
 
 De zonen van Sem waren:
 
-> Elam, Assur, Arpachsad, Lud, Aram,  
+> Elam, Assur, Arpachsad, Lud en Aram.  
 > De zonen van Aram waren  
 > Uz, Hul, Gether en Meshech.
 
@@ -151,7 +151,7 @@ Dit waren allemaal de zonen van Joktan.
 ## 1 Kronieken 1:28
 
 > Abrahams zonen waren:  
-> genaamd Isaak en Ismaël.
+> Isaak en Ismaël.
 
 ## 1 Kronieken 1:29
 

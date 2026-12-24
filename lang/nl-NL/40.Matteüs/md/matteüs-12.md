@@ -30,7 +30,7 @@ Als u begrepen had wat dit betekent: ‘Ik wil barmhartigheid en geen offer,’ 
 
 ## Mattheüs 12:8
 
-Want de Mensenzoon heeft gezag over de sabbat.”
+Want de Mensenzoon is Heer van de sabbat.”
 
 ---
 
@@ -75,9 +75,9 @@ Dit gebeurde om te vervullen wat gesproken was door de profeet Jesaja:
 ## Mattheüs 12:18
 
 > “Zie, Mijn Dienaar die Ik heb gekozen,
-> Mijn geliefde uitverkorene in wie Mijn ziel behagen schept;
-> Ik heb Mijn Geest op Hem gelegd,
-> Hij zal gerechtigheid brengen aan de naties.
+> Mijn geliefde, in wie Mijn ziel behagen schept;
+> Ik zal Mijn Geest op Hem leggen,
+> en Hij zal gerechtigheid verkondigen aan de naties.
 
 ## Mattheüs 12:19
 

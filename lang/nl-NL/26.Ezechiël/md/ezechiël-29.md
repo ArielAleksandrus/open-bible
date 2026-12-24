@@ -94,4 +94,4 @@ Ik heb hem Egypte gegeven als beloning voor zijn inspanningen omdat hij en zijn 
 
 ## Ezechiël 29:21
 
-“Op die dag zal ik kracht laten opkomen voor het huis van Israël, en ik zal je in staat stellen om onder hen te spreken. Dan zullen zij weten dat ik de Heer ben.”
+“Op die dag zal ik een hoorn laten uitspruiten voor het huis van Israël, en ik zal je mond openen onder hen. Dan zullen zij weten dat ik de Heer ben.”

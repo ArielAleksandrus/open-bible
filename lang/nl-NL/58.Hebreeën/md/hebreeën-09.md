@@ -58,7 +58,7 @@ Daarom werd zelfs het eerste verbond niet zonder bloed ingewijd.
 Toen Mozes elk gebod van de wet aan het hele volk had bekendgemaakt, nam hij het bloed van kalveren en bokken, met water, scharlaken wol en hysop, en besprenkelde het boek en al het volk.
 
 ## Hebreeën 9:20
-Hij verklaarde: “Dit vertegenwoordigt het bloed van het verbond, dat God u heeft geboden te onderhouden.”
+Hij verklaarde: “Dit is het bloed van het verbond, dat God u heeft geboden te onderhouden.”
 
 ## Hebreeën 9:21
 Op dezelfde manier besprenkelde hij met het bloed zowel de tabernakel als alle voorwerpen die bij de ceremonies werden gebruikt.

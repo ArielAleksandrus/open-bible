@@ -109,7 +109,7 @@ Toch is hun Verlosser sterk; de Heer van de legermachten is Zijn naam. Hij zal h
 Een zwaard tegen haar orakelpriesters! Zij zullen dwazen worden. Een zwaard tegen haar krijgers! Zij zullen vervuld worden met angst.
 
 ## Jeremia 50:37
-Een zwaard tegen haar paarden en wagens en alle vreemdelingen in haar gelederen! Zij zullen zwak worden. Een zwaard tegen haar schatten! Zij zullen geplunderd worden.
+Een zwaard tegen haar paarden en wagens en alle vreemdelingen in haar gelederen! Zij zullen als vrouwen worden. Een zwaard tegen haar schatten! Zij zullen geplunderd worden.
 
 ## Jeremia 50:38
 Een droogte over haar wateren! Zij zullen opdrogen. Want het is een land van afgoden, en zij worden gek van angst.

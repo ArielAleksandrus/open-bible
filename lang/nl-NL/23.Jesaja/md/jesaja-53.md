@@ -2,7 +2,7 @@
 
 ## Jesaja 53:1
 
-Wie heeft dan ons verslag ontvangen? Wie heeft dan de sterke arm van de Heer aanschouwd?
+Wie heeft dan ons verslag geloofd? Wie heeft dan de sterke arm van de Heer aanschouwd?
 
 ## Jesaja 53:2
 
@@ -26,7 +26,7 @@ Wij allen dwaalden als schapen, ieder van ons keerde zich naar zijn eigen weg; e
 
 ## Jesaja 53:7
 
-Hij werd verdrukt en gekweld, toch bleef Hij zwijgen; Hij werd als een lam naar de slacht geleid, en als een schaap dat stil is voor zijn scheerders, zo bleef Hij zwijgen.
+Hij werd verdrukt en gekweld, toch deed Hij Zijn mond niet open; Hij werd als een lam naar de slacht geleid, en als een schaap dat stil is voor zijn scheerders, zo deed Hij Zijn mond niet open.
 
 ## Jesaja 53:8
 

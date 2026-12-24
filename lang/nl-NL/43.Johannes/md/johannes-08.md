@@ -116,7 +116,7 @@ Ze begrepen niet dat Hij tot hen sprak over Zijn Vader.
 
 ## Johannes 8:28
 
-Dus zei Jezus: “Wanneer de Vader de Mensenzoon heeft verhoogd, zult u weten en begrijpen dat Ik het ben - en dat Ik niets uit Mijzelf doe, maar alleen spreek wat de Vader Mij heeft geleerd.
+Dus zei Jezus: “Wanneer u de Mensenzoon hebt verhoogd, zult u weten en begrijpen dat Ik het ben - en dat Ik niets uit Mijzelf doe, maar alleen spreek wat de Vader Mij heeft geleerd.
 
 ## Johannes 8:29
 

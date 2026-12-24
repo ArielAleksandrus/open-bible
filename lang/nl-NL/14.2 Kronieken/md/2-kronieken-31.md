@@ -94,7 +94,7 @@ die trouw de porties aan hun broeders verdeelden volgens hun afdelingen, of ze n
 
 ## 2 Kronieken 31:16
 
-zonder rekening te houden met hun genealogische inschrijving, aan de mannen vanaf dertig jaar en ouder—  
+zonder rekening te houden met hun genealogische inschrijving, aan de mannelijke personen vanaf drie jaar en ouder—  
 iedereen die het huis van de Heer binnenging voor zijn dagelijkse verplichtingen—  
 voor hun werk in hun taken volgens hun afdelingen;
 

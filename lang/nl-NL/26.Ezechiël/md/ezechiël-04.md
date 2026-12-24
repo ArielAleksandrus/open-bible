@@ -34,7 +34,7 @@ Het voedsel dat je eet zal worden gewogen, twintig sikkels per dag; je zult het 
 Het water dat je drinkt zal een zesde van een hin zijn; je zult het op vastgestelde tijden drinken.
 
 ## Ezechiël 4:12
-Je zult het eten als een gerstekoek, gebakken in hun bijzijn boven een ongebruikelijke brandstof.”
+Je zult het eten als een gerstekoek, gebakken in hun bijzijn boven gedroogde menselijke mest.”
 
 ## Ezechiël 4:13
 De Heer zei: “Op deze manier zullen de zonen van Israël hun brood ontheiligd eten onder de naties waar Ik hen zal verstrooien.”

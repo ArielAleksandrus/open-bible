@@ -8,7 +8,7 @@ Abia stierf en werd begraven in de stad van David; zijn zoon Asa volgde hem op a
 
 ## 2 Kronieken 14:2
 
-Asa handelde op een manier die zowel aangenaam als rechtvaardig was voor de Heer God,
+Asa deed wat goed en recht was in de ogen van de Heer, zijn God,
 
 ---
 
@@ -86,4 +86,4 @@ Zij vernietigden alle steden rondom Gerar, want de schrik van de Heer was op hen
 
 ## 2 Kronieken 14:15
 
-Zij sloegen ook degenen die vee bezaten dodelijk, en zij namen grote aantallen schapen en kamelen mee. Toen keerden zij terug naar Jeruzalem.
+Zij sloegen ook de tenten van degenen die vee bezaten, en zij namen grote aantallen schapen en kamelen mee. Toen keerden zij terug naar Jeruzalem.

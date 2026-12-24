@@ -96,7 +96,7 @@ De dienaar keerde terug en rapporteerde dit aan zijn meester. De eigenaar van he
 
 ## Lucas 14:23
 
-Toen instrueerde de meester zijn dienaar: ‘Ga naar de wegen en landweggetjes en dring er bij hen op aan om binnen te komen, zodat mijn huis vol wordt.
+Toen instrueerde de meester zijn dienaar: ‘Ga naar de wegen en landweggetjes en dwing hen om binnen te komen, zodat mijn huis vol wordt.
 
 ## Lucas 14:24
 

@@ -13,7 +13,7 @@ vanwege hun slechte daden die Mij tot toorn wekten door offers te verbranden en 
 Ik heb al Mijn dienaren, de profeten, herhaaldelijk naar jullie gezonden, zeggende: 'Doe deze gruwelijke daad die Ik verafschuw niet.'
 
 ## Jeremia 44:5
-Maar jullie hebben niet geluisterd of jullie oren geneigd om je af te keren van jullie slechtheid, om te stoppen met het verbranden van offers aan andere goden.
+Maar zij hebben niet geluisterd of hun oren geneigd om zich af te keren van hun slechtheid, om te stoppen met het verbranden van offers aan andere goden.
 
 ## Jeremia 44:6
 Daarom zijn Mijn toorn en woede uitgegoten en hebben gebrand in de steden van Juda en de straten van Jeruzalem, waardoor zij in puin en verwoesting zijn achtergelaten zoals zij vandaag zijn.

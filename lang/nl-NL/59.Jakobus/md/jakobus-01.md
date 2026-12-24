@@ -66,7 +66,7 @@ Laat je niet misleiden, mijn geliefde broeders en zusters.
 
 ## Jakobus 1:17
 
-Elke goede en volmaakte gave komt van boven, neerkomend van de Vader der hemelse lichten, die constant en onveranderlijk blijft.
+Elke goede en volmaakte gave komt van boven, neerkomend van de Vader der hemelse lichten, bij wie geen verandering of verschuivende schaduw is.
 
 ## Jakobus 1:18
 

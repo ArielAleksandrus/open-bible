@@ -62,7 +62,7 @@ Ik zal persoonlijk voor mijn schapen zorgen en hen laten neerliggen, zegt de Soe
 
 ## Ezechiël 34:16
 
-Ik zal de verlorenen zoeken en de verdwaalden terugbrengen. Ik zal de gewonden verbinden en de zwakken versterken, maar ik zal omgaan met de vette en de sterke. Ik zal de kudde met rechtvaardigheid hoeden.
+Ik zal de verlorenen zoeken en de verdwaalden terugbrengen. Ik zal de gewonden verbinden en de zwakken versterken, maar de vette en de sterke zal ik vernietigen. Ik zal de kudde met rechtvaardigheid hoeden.
 
 ## Ezechiël 34:17
 

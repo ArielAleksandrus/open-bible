@@ -54,7 +54,7 @@ Echter, de velden en dorpen rondom de stad waren gegeven aan Kaleb, de zoon van 
 
 ## Jozua 21:13
 
-Dus gaven zij de stad Hebron aan de afstammelingen van Aäron. (een toevluchtstad voor iemand die onopzettelijk iemand had gedood), zij gaven ook aan de afstammelingen van Aäron de steden Libna,
+Dus gaven zij de stad Hebron aan de afstammelingen van Aäron (een toevluchtstad voor iemand die onopzettelijk iemand had gedood); zij gaven ook aan de afstammelingen van Aäron de steden Libna,
 
 ## Jozua 21:14
 

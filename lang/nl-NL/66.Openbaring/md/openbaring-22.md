@@ -58,7 +58,7 @@ Zalig zijn zij die hun gewaden wassen, opdat zij recht mogen hebben op de boom d
 
 ## Openbaring 22:15
 
-Buiten zijn de tovenaars, de ontuchtigen, de moordenaars, de afgodendienaars en allen die de leugen liefhebben en doen.
+Buiten zijn de honden, de tovenaars, de ontuchtigen, de moordenaars, de afgodendienaars en allen die de leugen liefhebben en doen.
 
 ## Openbaring 22:16
 

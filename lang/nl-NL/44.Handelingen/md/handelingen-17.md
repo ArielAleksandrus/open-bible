@@ -116,7 +116,7 @@ zodat zij God zouden zoeken, als zij misschien hun weg naar hem zouden kunnen vo
 
 ## Handelingen 17:28
 
-Want door hem leven, bewegen en bestaan wij, zoals zelfs sommige van uw eigen dichters hebben gezegd, ‘Want wij zijn inderdaad zijn nageslacht.’
+Want in hem leven, bewegen en bestaan wij, zoals zelfs sommige van uw eigen dichters hebben gezegd, ‘Want wij zijn inderdaad zijn nageslacht.’
 
 ## Handelingen 17:29
 

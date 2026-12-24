@@ -228,7 +228,7 @@ de lijn van Ziha, Hasufa, Tabbaot,
 
 ## Nehemia 7:52
 
-> de lijn van Besai, Meünim en de tempeldienaar Nefusesim,
+> de lijn van Besai, Meünim en Nefusesim,
 
 ## Nehemia 7:53
 
@@ -258,7 +258,7 @@ de nakomelingen van Jaäla, Darkon en Giddel,
 
 ## Nehemia 7:59
 
-de nakomelingen van Sefatja, Hattil, Pochereth-Hazzebaim en de tempeldienaar Amon.
+de nakomelingen van Sefatja, Hattil, Pochereth-Hazzebaim en Amon.
 
 ## Nehemia 7:60
 

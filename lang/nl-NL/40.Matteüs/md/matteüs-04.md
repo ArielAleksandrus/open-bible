@@ -14,7 +14,7 @@ De verleider kwam naar hem toe en zei: “Als u de Zoon van God bent, beveel dan
 
 ## Matteüs 4:4
 
-Maar Jezus antwoordde: “Er staat geschreven: ‘De mens leeft niet van brood alleen, maar van ieder woord dat uit de mond van de Heer komt.’”
+Maar Jezus antwoordde: “Er staat geschreven: ‘De mens leeft niet van brood alleen, maar van ieder woord dat uit de mond van God komt.’”
 
 ## Matteüs 4:5
 

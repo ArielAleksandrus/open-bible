@@ -74,7 +74,7 @@ Ik zal je bevrijden van je eigen volk en van de heidenen. Ik zend je naar hen
 
 ## Handelingen 26:18
 
-om hun ogen te openen en hen van duisternis naar licht te keren, en van de macht van Satan tot God, zodat zij vergeving van zonden en een plaats onder de geheiligden door geloof in mij mogen ontvangen.’
+om hun ogen te openen en hen van duisternis naar licht te keren, en van de macht van Satan tot God, zodat zij vergeving van zonden en een erfdeel onder de geheiligden door geloof in mij mogen ontvangen.’
 
 ---
 

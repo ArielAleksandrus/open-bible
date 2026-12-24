@@ -2,7 +2,7 @@
 
 ## 1 Timoteüs 4:1
 
-Maar de Geest geeft duidelijk aan dat in latere tijden sommigen zullen afvallen van het geloof, luisterend naar misleidende geesten en leringen van het kwaad,
+Maar de Geest geeft duidelijk aan dat in latere tijden sommigen zullen afvallen van het geloof, luisterend naar misleidende geesten en leringen van demonen,
 
 ## 1 Timoteüs 4:2
 
@@ -34,7 +34,7 @@ want lichamelijke oefening heeft enige waarde, maar godsvrucht is in alle opzich
 
 ## 1 Timoteüs 4:9
 
-Dit is een uitspraak die volledige aanvaarding waard is.
+Dit is een betrouwbaar woord, dat volledige aanvaarding waard is.
 
 ## 1 Timoteüs 4:10
 

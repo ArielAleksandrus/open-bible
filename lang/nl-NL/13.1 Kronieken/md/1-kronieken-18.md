@@ -68,7 +68,7 @@ nam David zeer veel brons,
 
 ## 1 Kronieken 18:9
 
-Toen hij hoorde van Davids overwinning op het gehele leger van Hadadezer, de koning van Zoba,
+Toen Tou, de koning van Hamath, hoorde van Davids overwinning op het gehele leger van Hadadezer, de koning van Zoba,
 
 ---
 

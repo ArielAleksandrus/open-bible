@@ -13,7 +13,7 @@ En dit zullen we doen, als God het toestaat.
 Want het is onmogelijk voor hen die eenmaal verlicht zijn geweest, die de hemelse gave hebben geproefd en deelgenoten zijn geworden van de Heilige Geest,
 
 ## Hebreeën 6:5
-en de rijkdom van Gods woord en de krachten van de komende eeuw hebben ervaren,
+en de goedheid van Gods woord en de krachten van de komende eeuw hebben geproefd,
 
 ## Hebreeën 6:6
 en dan zijn afgevallen, om opnieuw tot berouw te worden gebracht, aangezien zij de Zoon van God opnieuw kruisigen en Hem aan openbare schande blootstellen.

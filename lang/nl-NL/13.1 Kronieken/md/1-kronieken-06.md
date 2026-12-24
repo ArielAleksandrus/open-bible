@@ -115,7 +115,7 @@ De zonen van Merari waren:
 
 Van Gerson:
 
-> Libni die verwekte, Jahath die verwekte, Zimma
+> Libni die verwekte, Jahath die verwekte, Zimma die verwekte,
 
 ## 1 Kronieken 6:21
 
@@ -127,11 +127,11 @@ Van Gerson:
 
 De afstamming van Kehath omvatte:
 
-> Amminadab die verwekte, Korach die verwekte, Assir,
+> Amminadab die verwekte, Korach die verwekte, Assir die verwekte,
 
 ## 1 Kronieken 6:23
 
-> Elkana die verwekte, Ebjasaf die verwekte, Assir,
+> Elkana die verwekte, Ebjasaf die verwekte, Assir die verwekte,
 
 ## 1 Kronieken 6:24
 
@@ -231,11 +231,11 @@ Hemans verwant Asaf stond aan zijn rechterhand,
 
 ## 1 Kronieken 6:40
 
-> wiens vader Michaël was, die de vader van Baäseja was, wiens vader Malkia was,
+> wiens vader Michaël was, wiens vader Baäseja was, wiens vader Malkia was,
 
 ## 1 Kronieken 6:41
 
-> wiens vader Ethni was, die de vader van Zerah was, wiens vader Adaja was,
+> wiens vader Ethni was, wiens vader Zerah was, wiens vader Adaja was,
 
 ## 1 Kronieken 6:42
 
@@ -243,7 +243,7 @@ Hemans verwant Asaf stond aan zijn rechterhand,
 
 ## 1 Kronieken 6:43
 
-> wiens vader Jahath was, die de vader van Gerson was, wiens vader Levi was.
+> wiens vader Jahath was, wiens vader Gerson was, wiens vader Levi was.
 
 ---
 
@@ -251,19 +251,19 @@ Hemans verwant Asaf stond aan zijn rechterhand,
 
 Aan de linkerhand waren hun verwanten,
 
-> de zonen van Merari: Ethan wiens vader Kishi was, die de vader van Abdi was, wiens vader Malluch was,
+> de zonen van Merari: Ethan wiens vader Kishi was, wiens vader Abdi was, wiens vader Malluch was,
 
 ## 1 Kronieken 6:45
 
-> wiens vader Hasabja was, die de vader van Amazia was, wiens vader Hilkia was,
+> wiens vader Hasabja was, wiens vader Amazia was, wiens vader Hilkia was,
 
 ## 1 Kronieken 6:46
 
-> wiens vader Amzi was, die de vader van Bani was, wiens vader Semer was,
+> wiens vader Amzi was, wiens vader Bani was, wiens vader Semer was,
 
 ## 1 Kronieken 6:47
 
-> wiens vader Machli was, die de vader van Musi was, wiens vader Merari was, wiens vader Levi was.
+> wiens vader Machli was, wiens vader Musi was, wiens vader Merari was, wiens vader Levi was.
 
 ---
 

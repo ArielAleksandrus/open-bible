@@ -66,7 +66,7 @@ Mozes sprak toen tot de Heer,
 
 ## Numeri 27:17
 
-iemand die hen zal leiden en binnenbrengen, zodat het volk van de Heer niet zal zijn als schapen zonder herder.”
+iemand die voor hen uit zal gaan en voor hen in zal gaan, en die hen zal uitleiden en binnenbrengen, zodat het volk van de Heer niet zal zijn als schapen zonder herder.”
 
 ## Numeri 27:18
 

@@ -66,7 +66,7 @@ De zaaier zaait het woord.
 
 ## Markus 4:15
 
-Sommigen zijn als zaad langs de weg waar het woord wordt gezaaid. Zodra zij het horen, komt de tegenstander en neemt het woord weg dat in hen gezaaid was.
+Sommigen zijn als zaad langs de weg waar het woord wordt gezaaid. Zodra zij het horen, komt Satan en neemt het woord weg dat in hen gezaaid was.
 
 ## Markus 4:16
 

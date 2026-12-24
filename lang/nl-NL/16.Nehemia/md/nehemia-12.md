@@ -68,7 +68,7 @@ Van Iddo's, Zacharia; van Ginnethon's, Mesullam;
 
 ## Nehemia 12:17
 
-Van Abia's, Zichri; van Moadja's, Piltai, van het land van Miniamin;
+Van Abia's, Zichri; van Miniamins en Moadja's, Piltai;
 
 ## Nehemia 12:18
 

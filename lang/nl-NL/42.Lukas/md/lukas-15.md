@@ -100,7 +100,7 @@ Breng het gemeste kalf en slacht het. Laten we eten en feestvieren.
 
 ## Lucas 15:24
 
-Want deze zoon van mij was als dood en is weer levend; hij was verloren en is gevonden.’ En zij begonnen te vieren.
+Want deze zoon van mij was dood en is weer levend; hij was verloren en is gevonden.’ En zij begonnen te vieren.
 
 ---
 
@@ -134,4 +134,4 @@ Maar wanneer deze zoon van u terugkomt, die uw eigendom met prostituees heeft ve
 
 ## Lucas 15:32
 
-Maar het was noodzakelijk om te vieren en blij te zijn, omdat deze broer van jou als dood was maar nu weer leeft; hij was verloren en is gevonden.’”
+Maar het was noodzakelijk om te vieren en blij te zijn, omdat deze broer van jou dood was en weer leeft; hij was verloren en is gevonden.’”

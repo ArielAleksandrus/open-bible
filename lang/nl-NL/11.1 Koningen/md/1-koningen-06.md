@@ -63,7 +63,7 @@ en ze waren aan het huis bevestigd met balken van ceder.
 
 ## 1 Koningen 6:11
 
-Toen kwam de Heer tot Salomo en zei,
+Toen kwam het woord van de Heer tot Salomo, zeggende,
 
 ## 1 Koningen 6:12
 

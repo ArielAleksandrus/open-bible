@@ -264,7 +264,7 @@ In de woestijnregio: Beth-Araba, Middin, en Secaca,
 
 ## Jozua 15:62
 
-Nibsan, de Stad van Zout, en Engedi — zes steden, steden met hun dorpen.
+Nibsan, de Stad van Zout, en Engedi — zes steden met hun dorpen.
 
 ## Jozua 15:63
 

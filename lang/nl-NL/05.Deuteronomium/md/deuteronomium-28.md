@@ -142,7 +142,7 @@ Ze zullen een teken en een wonder voor u en uw nakomelingen zijn voor altijd.
 Omdat u de Heer, uw God, niet met vreugde en blijdschap diende in de tijd van voorspoed,
 
 ## Deuteronomium 28:48
-daarom zult u in honger en dorst, in naaktheid en bittere armoede de vijanden dienen die de Heer tegen u zendt. Hij zal een zwaar juk op uw nek leggen totdat Hij u heeft vernietigd.
+daarom zult u in honger en dorst, in naaktheid en bittere armoede de vijanden dienen die de Heer tegen u zendt. Hij zal een ijzeren juk op uw nek leggen totdat Hij u heeft vernietigd.
 
 ## Deuteronomium 28:49
 De Heer zal een natie tegen u brengen van een verre plaats, van de uiteinden van de aarde, als een adelaar die neerdaalt, een natie waarvan u de taal niet zult begrijpen,

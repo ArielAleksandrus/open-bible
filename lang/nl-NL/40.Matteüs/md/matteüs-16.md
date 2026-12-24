@@ -24,7 +24,7 @@ Toen de discipelen naar de overkant van de zee gingen, realiseerden ze zich dat 
 
 ## Mattheüs 16:6
 
-Jezus waarschuwde hen: “Wees voorzichtig en blijf alert voor de invloed van de Farizeeën en Sadduceeën.”
+Jezus waarschuwde hen: “Wees voorzichtig en blijf alert voor het zuurdeeg van de Farizeeën en Sadduceeën.”
 
 ## Mattheüs 16:7
 

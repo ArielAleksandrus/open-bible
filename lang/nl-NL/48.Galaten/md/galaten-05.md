@@ -94,7 +94,7 @@ zachtheid en zelfbeheersing. Tegen deze dingen is geen wet.
 
 ## Galaten 5:24
 
-Degenen die Christus Jezus toebehoren, hebben het vlees met zijn hartstochten en begeerten gedood.
+Degenen die Christus Jezus toebehoren, hebben het vlees met zijn hartstochten en begeerten gekruisigd.
 
 ## Galaten 5:25
 

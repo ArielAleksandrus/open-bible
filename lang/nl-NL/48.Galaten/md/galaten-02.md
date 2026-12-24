@@ -42,7 +42,7 @@ Zij vroegen ons alleen om de armen te gedenken, wat ik juist graag wilde doen.
 
 ## Galaten 2:11
 
-Toen Kefas echter naar Antiochië kwam, sprak ik hem openlijk aan, want hij zat duidelijk fout.
+Toen Kefas echter naar Antiochië kwam, verzette ik mij recht in zijn gezicht tegen hem, want hij zat duidelijk fout.
 
 ## Galaten 2:12
 

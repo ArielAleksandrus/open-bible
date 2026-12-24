@@ -31,7 +31,7 @@ In de negende maand van het vijfde jaar van Jojakim, zoon van Josia, koning van 
 Toen las Baruch uit de boekrol de woorden van Jeremia voor aan al het volk in het huis van de Heer, in de kamer van Gemarja, zoon van Safan, de schrijver, in de bovenste voorhof, bij de ingang van de Nieuwe Poort van het huis van de Heer.
 
 ## Jeremia 36:11
-Toen Micha, zoon van Gemarja, de zoon van Safan, al de woorden uit de boekrol hoorde,
+Toen Micha, zoon van Gemarja, de zoon van Safan, al de woorden van de Heer uit de boekrol hoorde,
 
 ## Jeremia 36:12
 ging hij naar de kamer van de schrijver in het koninklijk paleis, waar alle ambtenaren zaten: Elisama, de schrijver, Delaja, zoon van Semaja, Elnathan, zoon van Achbor, Gemarja, zoon van Safan, Zedekia, zoon van Chananja, en alle andere ambtenaren.

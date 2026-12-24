@@ -225,4 +225,4 @@ De meester van die dienaar zal komen op een dag dat hij het niet verwacht en op 
 
 ## Mattheüs 24:51
 
-Hij zal hem streng straffen en hem een plaats toewijzen bij de huichelaars, waar gejammer zal zijn en tandengeknars.
+Hij zal hem in stukken hakken en hem een plaats toewijzen bij de huichelaars, waar gejammer zal zijn en tandengeknars.
