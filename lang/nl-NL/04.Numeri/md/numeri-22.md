@@ -25,7 +25,7 @@ De oudsten van Moab en Midian vertrokken, met het loon voor waarzeggerij bij zic
 Bileam zei tegen hen: “Blijf hier de nacht, en ik zal u het antwoord brengen dat de Heer mij geeft.” Dus bleven de Moabitische leiders bij hem.
 
 ## Numeri 22:9
-De Heer naderde Bileam en vroeg: “Wie zijn deze mannen bij u?”
+God naderde Bileam en vroeg: “Wie zijn deze mannen bij u?”
 
 ## Numeri 22:10
 Bileam antwoordde God: “Balak, de zoon van Zippor, koning van Moab, stuurde mij deze boodschap:

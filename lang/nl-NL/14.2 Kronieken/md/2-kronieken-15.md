@@ -74,7 +74,7 @@ Zij sloten een verbond om de Heer, de God van hun vaderen, te zoeken met heel hu
 
 ## 2 Kronieken 15:13
 
-en degenen die de Heer, de God van Israël, niet zochten, ondergingen zware gevolgen, ongeacht hun status of geslacht.
+en degenen die de Heer, de God van Israël, niet zochten, zouden ter dood gebracht worden, klein of groot, man of vrouw.
 
 ---
 

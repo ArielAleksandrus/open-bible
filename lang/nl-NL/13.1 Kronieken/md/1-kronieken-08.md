@@ -139,7 +139,7 @@ Hananja, en Elam, en Antothia,
 
 ## 1 Kronieken 8:25
 
-Jifdeja, en Penuël -zonen van Sasak.
+Jifdeja, en Penuël waren de zonen van Sasak.
 
 ---
 

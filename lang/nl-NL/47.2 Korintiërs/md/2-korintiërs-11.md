@@ -30,7 +30,7 @@ Of heb ik een fout begaan door mezelf te vernederen zodat u verhoogd zou worden,
 
 ## 2 Korintiërs 11:8
 
-Ik heb steun van andere kerken aangenomen, hun hulp aanvaard om u te dienen;
+Ik heb andere kerken beroofd, door hun hulp te aanvaarden om u te dienen;
 
 ## 2 Korintiërs 11:9
 

@@ -13,7 +13,7 @@ Hij antwoordde: "Wanneer jullie bidden, zeg dan:
 
 ## Lucas 11:3
 
-> Geef ons heden ons dagelijks brood.
+> Geef ons elke dag ons dagelijks brood.
 
 ## Lucas 11:4
 
@@ -58,7 +58,7 @@ Of als hij om een ei vraagt, zal hem een schorpioen aanbieden?
 
 ## Lucas 11:13
 
-Als jullie dan, hoewel jullie gebrekkig zijn, weten hoe je goede gaven aan je kinderen moet geven, hoeveel te meer zal je hemelse Vader de Heilige Geest geven aan hen die Hem daarom vragen!"
+Als jullie dan, hoewel jullie slecht zijn, weten hoe je goede gaven aan je kinderen moet geven, hoeveel te meer zal je hemelse Vader de Heilige Geest geven aan hen die Hem daarom vragen!"
 
 ---
 
@@ -88,7 +88,7 @@ Als ik demonen uitdrijf door Beëlzebul, door wie drijven jullie volgelingen ze 
 
 ## Lucas 11:20
 
-Maar als ik demonen uitdrijf door de kracht van God, dan is het koninkrijk van God tot jullie gekomen.
+Maar als ik demonen uitdrijf door de vinger van God, dan is het koninkrijk van God tot jullie gekomen.
 
 ## Lucas 11:21
 

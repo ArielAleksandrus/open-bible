@@ -10,7 +10,7 @@ Maar wie door de poort binnengaat, is de herder van de schapen.
 
 ## Johannes 10:3
 
-De poortwachter laat hem binnen, en de schapen komen dan omdat ze zijn stem horen. Hij roept zijn eigen schapen bij naam en zij volgen hem.
+De poortwachter laat hem binnen, en de schapen luisteren naar zijn stem. Hij roept zijn eigen schapen bij naam en leidt ze naar buiten.
 
 ## Johannes 10:4
 
@@ -32,7 +32,7 @@ Dus Jezus zei opnieuw: “Voorwaar, voorwaar, ik zeg u, ik ben de poort voor de 
 
 ## Johannes 10:8
 
-Allen die vóór mij kwamen, waren als dieven en rovers, maar de schapen luisterden niet naar hen.
+Allen die vóór mij kwamen, waren dieven en rovers, maar de schapen luisterden niet naar hen.
 
 ## Johannes 10:9
 
@@ -46,7 +46,7 @@ De dief komt alleen om te stelen, te doden en te vernietigen; ik ben gekomen zod
 
 ## Johannes 10:11
 
-“Ik ben de goede herder. De goede herder is bereid zijn leven te geven voor de schapen.
+“Ik ben de goede herder. De goede herder geeft zijn leven voor de schapen.
 
 ## Johannes 10:12
 
@@ -62,7 +62,7 @@ Hij vlucht omdat hij een huurling is en zich niet om de schapen bekommert.
 
 ## Johannes 10:15
 
-zoals de Vader mij kent en ik de Vader ken; en ik ben bereid mijn leven te geven voor de schapen.
+zoals de Vader mij kent en ik de Vader ken; en ik geef mijn leven voor de schapen.
 
 ## Johannes 10:16
 
@@ -156,7 +156,7 @@ hoe zit het dan met degene die de Vader heeft geheiligd en in de wereld heeft ge
 
 ## Johannes 10:37
 
-Als ik de werken van mijn Vader niet kan doen, geloof mij dan niet.
+Als ik de werken van mijn Vader niet doe, geloof mij dan niet.
 
 ## Johannes 10:38
 

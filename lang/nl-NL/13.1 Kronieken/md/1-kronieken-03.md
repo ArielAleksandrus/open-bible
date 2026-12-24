@@ -34,11 +34,11 @@ Dit waren zijn zonen geboren in Jeruzalem:
 
 ## 1 Kronieken 3:6
 
-> en Jibhar, Elisama en Elifelet, werden geboren
+> en Jibhar, Elisama en Elifelet,
 
 ## 1 Kronieken 3:7
 
-> Noga, Nefeg en Jafia, werden geboren
+> Noga, Nefeg en Jafia,
 
 ## 1 Kronieken 3:8
 

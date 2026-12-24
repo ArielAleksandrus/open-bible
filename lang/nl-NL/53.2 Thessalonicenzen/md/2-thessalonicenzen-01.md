@@ -3,7 +3,7 @@
 ## 2 Thessalonicenzen 1:1
 
 Van Paulus, Silvanus en Timotheüs,  
-aan de gemeente van de Thessalonicenzen, van God onze Vader en de Heer Jezus Christus:
+aan de gemeente van de Thessalonicenzen, in God onze Vader en de Heer Jezus Christus:
 
 ## 2 Thessalonicenzen 1:2
 

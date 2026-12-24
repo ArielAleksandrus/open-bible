@@ -148,7 +148,7 @@ De Heer antwoordde zijn volk:
 
 ## Joël 2:21
 
-> Vrees niet, land van Juda;
+> Vrees niet, o land;
 > wees blij en verheug je,
 > want de Heer heeft grote dingen gedaan!
 

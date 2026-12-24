@@ -78,7 +78,7 @@ Hierna zal hij terugkeren naar de vestingen van zijn eigen land, maar hij zal st
 
 ## Daniël 11:20
 
-Zijn opvolger zal een ambtenaar sturen om belastingen te innen om de koninklijke pracht te behouden. Na enkele jaren zal hij echter worden vernietigd, maar niet in woede of in de strijd.
+Zijn opvolger zal een ambtenaar sturen om belastingen te innen om de koninklijke pracht te behouden. Binnen enkele dagen zal hij echter worden vernietigd, maar niet in woede of in de strijd.
 
 ## Daniël 11:21
 
@@ -118,7 +118,7 @@ Op de vastgestelde tijd zal hij opnieuw het Zuiden binnenvallen, maar deze keer 
 
 ## Daniël 11:30
 
-Schepen uit de westelijke regio's zullen hem tegenwerken, en hij zal de moed verliezen. Dan zal hij terugkeren en zijn woede koelen op het heilige verbond. Hij zal terugkeren en gunst tonen aan degenen die het heilige verbond verzaken.
+Schepen van Kittim zullen hem tegenwerken, en hij zal de moed verliezen. Dan zal hij terugkeren en zijn woede koelen op het heilige verbond. Hij zal terugkeren en gunst tonen aan degenen die het heilige verbond verzaken.
 
 ## Daniël 11:31
 
@@ -174,7 +174,7 @@ Hij zal de controle krijgen over de schatten van goud en zilver en alle rijkdomm
 
 ## Daniël 11:44
 
-Maar de berichten uit het oosten en het noorden zullen hem verontrusten, in plaats daarvan zal hij in woede uittrekken: om velen te vernietigen en te vernietigen.
+Maar de berichten uit het oosten en het noorden zullen hem verontrusten, en hij zal in woede uittrekken om velen te vernietigen en uit te roeien.
 
 ## Daniël 11:45
 

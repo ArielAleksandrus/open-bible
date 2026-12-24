@@ -49,7 +49,7 @@ In die tijd zal Tyrus zeventig jaar worden vergeten, als de dagen van één koni
 “Neem een harp, ga de stad rond, jij vergeten hoer; speel goed op de harp, zing veel liederen, zodat je herinnerd wordt.”
 
 ## Jesaja 23:17
-Aan het einde van zeventig jaar zal de Heer zich met Tyrus bemoeien. Zij zal terugkeren naar haar handel en zal handel drijven met alle koninkrijken op het oppervlak van de aarde.
+Aan het einde van zeventig jaar zal de Heer zich met Tyrus bemoeien. Zij zal terugkeren naar haar hoerenloon en zal hoererij bedrijven met alle koninkrijken op het oppervlak van de aarde.
 
 ## Jesaja 23:18
 Toch zullen haar verdiensten en haar lonen worden afgezonderd voor de Heer; ze zullen niet worden opgeslagen of opgepot, maar haar winst zal overvloedig voedsel en prachtige kleding verschaffen voor hen die in de tegenwoordigheid van de Heer wonen.

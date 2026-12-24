@@ -50,7 +50,7 @@ niet uit werken, maar door Hem die roept, werd haar gezegd: “De oudere zal de 
 
 ## Romeinen 9:13
 
-Zoals in de Schrift is uitgedrukt: “Jakob heb Ik liefgehad, maar Ezau heb Ik niet begunstigd.”
+Zoals in de Schrift is uitgedrukt: “Jakob heb Ik liefgehad, maar Ezau heb Ik gehaat.”
 
 ## Romeinen 9:14
 

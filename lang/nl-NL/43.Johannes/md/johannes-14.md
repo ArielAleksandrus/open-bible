@@ -74,7 +74,7 @@ de Geest van de waarheid. De wereld kan hem niet aanvaarden, omdat zij hem niet 
 
 ## Johannes 14:18
 
-Ik zal jullie niet alleen achterlaten zonder voorziening; ik zal naar jullie toekomen.
+Ik zal jullie niet als wezen achterlaten; ik zal naar jullie toekomen.
 
 ## Johannes 14:19
 

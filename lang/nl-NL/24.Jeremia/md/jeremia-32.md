@@ -86,7 +86,7 @@ U bevrijdde Uw volk Israël uit Egypte met wonderbaarlijke tekenen en wonderen, 
 
 ## Jeremia 32:22
 
-U gaf hun dit land dat U aan hun voorouders had beloofd, een rijk en overvloedig land.
+U gaf hun dit land dat U aan hun voorouders had beloofd, een land vloeiend van melk en honing.
 
 ## Jeremia 32:23
 

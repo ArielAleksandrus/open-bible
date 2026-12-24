@@ -67,7 +67,7 @@ Ik heb haar tijd gegeven om zich van haar immoraliteit af te keren, maar zij wil
 Zie, ik zal haar op een bed van lijden werpen, en degenen die overspel met haar plegen zullen hevig lijden, tenzij zij zich van haar wegen bekeren.
 
 ## Openbaring 2:23
-Ik zal oordeel brengen over haar kinderen. Dan zullen alle gemeenten weten dat ik het ben die harten en gedachten doorzoekt, en ik zal ieder van u vergelden naar uw daden.
+Ik zal haar kinderen doden. Dan zullen alle gemeenten weten dat ik het ben die harten en gedachten doorzoekt, en ik zal ieder van u vergelden naar uw daden.
 
 ## Openbaring 2:24
 Nu zeg ik tegen de rest van u in Thyatira, tegen u die haar leer niet vasthoudt en niet hebt geleerd wat sommigen de diepe geheimen van Satan noemen, ik zal u geen andere last opleggen,

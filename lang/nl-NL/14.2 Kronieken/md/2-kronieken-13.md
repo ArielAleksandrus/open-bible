@@ -29,7 +29,7 @@ Abia nam zijn standpunt in op de berg Zemaraïm, gelegen in het bergland van Efr
 
 ## 2 Kronieken 13:5
 
-Zijn jullie je er niet van bewust dat de Heer, de God van Israël, het koningschap over Israël aan David en zijn nakomelingen voor altijd heeft verleend door een bindend verbond?
+Zijn jullie je er niet van bewust dat de Heer, de God van Israël, het koningschap over Israël aan David en zijn nakomelingen voor altijd heeft verleend door een zoutverbond?
 
 ---
 

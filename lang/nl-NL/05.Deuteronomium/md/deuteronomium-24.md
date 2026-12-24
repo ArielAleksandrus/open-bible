@@ -25,7 +25,7 @@ Als iemand betrapt wordt op het ontvoeren van een medeburger Israëliet en hen a
 Wees zeer zorgvuldig in gevallen van besmette huidziekten om precies te doen zoals de Levitische priesters je instrueren. Volg zorgvuldig wat ik hun heb geboden.
 
 ## Deuteronomium 24:9
-Herinner je wat er met Mirjam gebeurde door de Heer, je God, tijdens je reis uit Egypte.
+Herinner je wat de Heer, je God, met Mirjam deed tijdens je reis uit Egypte.
 
 ## Deuteronomium 24:10
 Wanneer je een lening van welke aard dan ook aan je naaste verstrekt, ga dan niet hun huis binnen om het onderpand op te halen.

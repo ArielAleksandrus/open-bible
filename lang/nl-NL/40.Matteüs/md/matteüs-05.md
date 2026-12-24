@@ -21,12 +21,12 @@ en Hij begon hen te onderwijzen en zei:
 ## Mattheüs 5:5
 
 > Gezegend zijn de zachtmoedigen,
-> zij zullen de aarde beërven.
+> want zij zullen de aarde beërven.
 
 ## Mattheüs 5:6
 
 > Gezegend zijn zij die hongeren en dorsten naar gerechtigheid,
-> want zij zullen vervuld worden.
+> want zij zullen verzadigd worden.
 
 ## Mattheüs 5:7
 
@@ -214,4 +214,4 @@ En als je alleen je eigen mensen begroet, wat doe je dan meer dan anderen? Doen 
 
 ## Mattheüs 5:48
 
-Streef er daarom naar om zo volmaakt te zijn als jullie hemelse Vader volmaakt is.
+Wees daarom volmaakt, zoals jullie hemelse Vader volmaakt is.

@@ -34,7 +34,7 @@ Jullie mogen hun vlees niet eten of hun karkassen aanraken; ze worden als onrein
 
 ## Leviticus 11:9
 
-"'Van alle wezens die in het water leven, mogen jullie die eten die vinnen en schubben hebben.
+"'Van alle wezens die in het water leven, in de zeeën of in de rivieren, mogen jullie die eten die vinnen en schubben hebben.
 
 ## Leviticus 11:10
 

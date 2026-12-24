@@ -108,7 +108,7 @@ Jezus zei tegen haar: “Ik ben de opstanding en het leven. Wie in Mij gelooft z
 
 ## Johannes 11:26
 
-en wie leeft door geloof in Mij zal nooit echt sterven. Geloof je dit?”
+en wie leeft en in Mij gelooft, zal nooit sterven. Geloof je dit?”
 
 ## Johannes 11:27
 
@@ -218,7 +218,7 @@ Jullie begrijpen niet dat het beter voor jullie is dat één man sterft voor het
 
 ## Johannes 11:51
 
-Hij zei dit niet uit zichzelf, in feite had hij als hogepriester dat jaar al geprofeteerd dat Jezus zou sterven voor de Joodse natie,
+Hij zei dit niet uit zichzelf; in feite profeteerde hij, als hogepriester van dat jaar, dat Jezus zou sterven voor de Joodse natie,
 
 ## Johannes 11:52
 

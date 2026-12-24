@@ -102,7 +102,7 @@ Beste vrienden, bid voor ons.
 
 ## 1 Thessalonicenzen 5:26
 
-Breng een warme groet over aan alle broeders en zusters.
+Groet alle broeders en zusters met een heilige kus.
 
 ## 1 Thessalonicenzen 5:27
 

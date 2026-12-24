@@ -211,7 +211,7 @@ waar
 
 ## Markus 9:49
 
-Want iedereen zal met vuur worden verfijnd.
+Want iedereen zal met vuur worden gezouten.
 
 ## Markus 9:50
 

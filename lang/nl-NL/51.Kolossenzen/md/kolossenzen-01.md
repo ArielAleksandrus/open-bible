@@ -1,7 +1,7 @@
 # Kolossenzen Hoofdstuk 1
 
 ## Kolossenzen 1:1
-Paulus, een boodschapper van Christus Jezus door Gods wil, samen met Timotheüs, onze broer,
+Paulus, een apostel van Christus Jezus door Gods wil, samen met Timotheüs, onze broer,
 
 ## Kolossenzen 1:2
 Aan de heilige en trouwe broeders en zusters in Christus te Kolosse: Genade en vrede zij u van God, onze Vader.
@@ -40,16 +40,16 @@ dankzeggend aan de Vader, die u gekwalificeerd heeft om deel te hebben aan de er
 Want hij heeft ons gered uit de heerschappij van de duisternis en overgebracht naar het koninkrijk van de Zoon die hij liefheeft,
 
 ## Kolossenzen 1:14
-in wie wij verlossing en vergeving hebben.
+in wie wij verlossing hebben, de vergeving van zonden.
 
 ## Kolossenzen 1:15
-De Zoon weerspiegelt de onzichtbare God, de eerstgeborene van heel de schepping.
+De Zoon is het beeld van de onzichtbare God, de eerstgeborene van heel de schepping.
 
 ## Kolossenzen 1:16
 Want in hem zijn alle dingen geschapen: dingen in de hemel en op aarde, zichtbaar en onzichtbaar, of het nu tronen of heerschappijen of machthebbers of autoriteiten zijn; alle dingen zijn door hem en voor hem geschapen.
 
 ## Kolossenzen 1:17
-Hij bestond voor alle dingen, en door hem worden alle dingen bijeengehouden.
+Hij is vóór alle dingen, en door hem worden alle dingen bijeengehouden.
 
 ## Kolossenzen 1:18
 En hij is het hoofd van het lichaam, de kerk; hij is het begin en de eerstgeborene uit de doden, zodat hij in alles de eerste plaats zou hebben.

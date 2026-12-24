@@ -2,7 +2,7 @@
 
 ## Handelingen 25:1
 
-Enkele dagen na zijn aankomst in de provincie reisde Festus van Caesarea naar Jeruzalem.
+Drie dagen na zijn aankomst in de provincie reisde Festus van Caesarea naar Jeruzalem.
 
 ## Handelingen 25:2
 

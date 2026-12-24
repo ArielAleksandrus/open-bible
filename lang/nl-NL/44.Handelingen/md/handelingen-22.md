@@ -14,7 +14,7 @@ Toen zij hem in de Hebreeuwse taal hoorden spreken, werden zij nog stiller; en h
 
 ## Handelingen 22:4
 
-Ik vervolgde deze Weg meedogenloos, mannen en vrouwen boeiend en in gevangenissen werpend,
+Ik vervolgde deze Weg tot de dood toe, mannen en vrouwen boeiend en in gevangenissen werpend,
 
 ## Handelingen 22:5
 

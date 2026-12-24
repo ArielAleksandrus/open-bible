@@ -110,7 +110,7 @@ Voorwaar, voorwaar, ik zeg u, tenzij een graankorrel in de aarde valt en sterft,
 
 ## Johannes 12:25
 
-Wie zijn leven koestert, zal het verliezen, terwijl wie zijn leven in deze wereld veracht, het zal behouden voor het eeuwige leven.
+Wie zijn leven liefheeft, zal het verliezen, terwijl wie zijn leven in deze wereld haat, het zal behouden voor het eeuwige leven.
 
 ## Johannes 12:26
 

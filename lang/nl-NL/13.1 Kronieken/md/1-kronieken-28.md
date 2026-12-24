@@ -160,7 +160,7 @@ en het ontwerp van alles wat hij had bedacht,
 ## 1 Kronieken 28:19
 
 > "Al deze details," zei David,  
-> "heeft de Heer mij doen begrijpen door Zijn leiding,  
+> "heeft de Heer mij doen begrijpen in een geschrift van Zijn hand,  
 > alle ingewikkeldheden van dit ontwerp."
 
 ---

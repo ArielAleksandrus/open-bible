@@ -70,7 +70,7 @@ Hij nam de oudsten van de stad en strafte de mannen van Sukkot met woestijndoorn
 
 ## Richteren 8:17
 
-Hij haalde ook de toren van Pniël neer en behandelde de mannen van de stad.
+Hij haalde ook de toren van Pniël neer en doodde de mannen van de stad.
 
 ## Richteren 8:18
 

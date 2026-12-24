@@ -2,7 +2,7 @@
 
 ## 2 Kronieken 17:1
 
-Zijn zoon Josafat werd koning in zijn plaats, en hij bewees zich sterk over Israël.
+Zijn zoon Josafat werd koning in zijn plaats, en hij versterkte zich tegen Israël.
 
 ---
 

@@ -40,7 +40,7 @@ Echter, ik zal nu het overblijfsel van dit volk anders behandelen dan in het ver
 Zoals jullie een vloek zijn geweest onder de naties, huis van Juda en huis van Israël, zo zal ik jullie redden, en jullie zullen een zegen zijn. Vrees niet, maar laat uw handen sterk zijn.”
 
 ## Zacharia 8:14
-Dit zegt de Heer van de hemelse legers: “Zoals ik vastbesloten was om rampen over jullie te brengen toen jullie voorouders mij tot woede hadden gebracht,” zegt de Heer van de hemelse legers,
+Dit zegt de Heer van de hemelse legers: “Zoals ik vastbesloten was om rampen over jullie te brengen toen jullie voorouders mij tot woede hadden gebracht, en ik er niet op terugkwam,” zegt de Heer van de hemelse legers,
 
 ## Zacharia 8:15
 “zo ben ik vastbesloten om opnieuw goed te doen aan Jeruzalem en aan het huis van Juda. Vrees niet.

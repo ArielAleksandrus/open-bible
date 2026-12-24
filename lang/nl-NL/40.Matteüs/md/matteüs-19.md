@@ -82,7 +82,7 @@ Hij antwoordde: “Waarom vraag je mij naar wat goed is? Er is maar Eén die goe
 
 ## Matteüs 19:19
 
-respecteer je vader en moeder, en zorg voor je naaste als voor jezelf.”
+eer je vader en moeder, en heb je naaste lief als jezelf.”
 
 ## Matteüs 19:20
 

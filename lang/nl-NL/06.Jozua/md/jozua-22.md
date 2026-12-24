@@ -90,7 +90,7 @@ Toen antwoordden de Rubenieten, Gadieten en de halve stam Manasse de hoofden van
 
 ## Jozua 22:22
 
-“De Machtige, God, de Heer! Hij weet het, en laat Israël het weten. Als dit in opstand of ongehoorzaamheid aan de Heer is geweest, spaar ons dan vandaag niet.
+“De Machtige, God, de Heer! De Machtige, God, de Heer! Hij weet het, en laat Israël het weten. Als dit in opstand of ongehoorzaamheid aan de Heer is geweest, spaar ons dan vandaag niet.
 
 ## Jozua 22:23
 

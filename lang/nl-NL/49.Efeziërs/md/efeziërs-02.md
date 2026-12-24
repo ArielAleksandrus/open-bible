@@ -2,7 +2,7 @@
 
 ## Efeziërs 2:1
 
-En u was geestelijk dood in uw overtredingen en zonden,
+En u was dood in uw overtredingen en zonden,
 
 ## Efeziërs 2:2
 
@@ -18,7 +18,7 @@ Maar God, die rijk is in barmhartigheid, vanwege Zijn grote liefde voor ons,
 
 ## Efeziërs 2:5
 
-heeft ons, zelfs toen wij geestelijk dood waren in onze overtredingen, met Christus levend gemaakt—uit genade bent u gered—
+heeft ons, zelfs toen wij dood waren in onze overtredingen, met Christus levend gemaakt—uit genade bent u gered—
 
 ## Efeziërs 2:6
 

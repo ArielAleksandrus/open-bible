@@ -132,11 +132,11 @@ zoals Mozes, de dienaar van de Heer, de Israëlieten had geboden, zoals het is g
 
 ## Jozua 8:32
 
-In het bijzijn van de Israëlieten schreef Jozua op stenen een kopie van de wet van Mozes.
+In het bijzijn van de Israëlieten schreef Jozua op stenen een kopie van de wet van Mozes, die hij had geschreven.
 
 ## Jozua 8:33
 
-Heel Israël, met hun oudsten, ambtenaren en rechters, stond aan beide zijden van de ark van het verbond van de Heer, tegenover de Levitische priesters die het droegen. Zowel de vreemdelingen die onder hen woonden als de inheemsen waren aanwezig. De helft van het volk stond voor de berg Gerizim en de helft voor de berg Ebal, zoals Mozes, de dienaar van de Heer, had geboden toen hij het volk van Israël zegende.
+Heel Israël, met hun oudsten, ambtenaren en rechters, stond aan beide zijden van de ark van het verbond van de Heer, tegenover de Levitische priesters die het droegen. Zowel de vreemdelingen die onder hen woonden als de inheemsen waren aanwezig. De helft van het volk stond voor de berg Gerizim en de helft voor de berg Ebal, zoals Mozes, de dienaar van de Heer, had geboden, om het volk van Israël te zegenen.
 
 ## Jozua 8:34
 

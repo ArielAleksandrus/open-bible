@@ -10,7 +10,7 @@ De hogepriesters en de schriftgeleerden zochten een manier om Jezus ter dood te 
 
 ## Lukas 22:3
 
-Toen beïnvloedde Satan Judas, genaamd Iskariot, die een van de Twaalf was.
+Toen ging Satan binnen in Judas, genaamd Iskariot, die een van de Twaalf was.
 
 ## Lukas 22:4
 

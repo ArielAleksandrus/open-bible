@@ -214,7 +214,7 @@ En de koning zong een klaaglied voor Abner en zei,
 
 ## 2 Samuël 3:35
 
-Toen kwam al het volk om David voedsel te geven in zijn verdriet,  
+Toen kwam al het volk om David voedsel te geven in zijn verdriet, terwijl het nog dag was,  
 maar David zwoer, zeggende,  
 “Moge God zo met mij doen, en meer ook,  
 als ik brood of iets anders proef voordat de zon ondergaat.”

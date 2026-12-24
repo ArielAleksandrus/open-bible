@@ -134,7 +134,7 @@ De Heer richtte zich ook tot Mozes en Aäron en zei:
 
 ## Leviticus 14:34
 
-"Wanneer jullie het land Kanaän binnengaan, dat ik jullie als bezit geef, en ik een zich uitbreidende schimmel in een huis in dat land toesta,
+"Wanneer jullie het land Kanaän binnengaan, dat ik jullie als bezit geef, en ik een zich uitbreidende schimmel in een huis in dat land breng,
 
 ## Leviticus 14:35
 

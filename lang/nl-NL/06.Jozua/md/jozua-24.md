@@ -82,7 +82,7 @@ De Heer verdreef voor ons alle volken, inclusief de Amorieten, die in het land w
 
 ## Jozua 24:19
 
-Jozua zei tegen het volk: “U zou het moeilijk kunnen vinden om de Heer te dienen. Hij is een heilige God; Hij is een jaloerse God. Hij zal uw rebellie en uw zonden niet over het hoofd zien.
+Jozua zei tegen het volk: “U bent niet in staat om de Heer te dienen. Hij is een heilige God; Hij is een jaloerse God. Hij zal uw rebellie en uw zonden niet over het hoofd zien.
 
 ## Jozua 24:20
 

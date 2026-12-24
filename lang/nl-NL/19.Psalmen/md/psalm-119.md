@@ -899,7 +899,7 @@
 
 ## Psalm 119:164
 
-> Ik prijs U de hele dag  
+> Ik prijs U zeven keer per dag  
 > Vanwege Uw rechtvaardige oordelen.
 
 ## Psalm 119:165

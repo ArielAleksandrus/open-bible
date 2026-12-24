@@ -93,10 +93,10 @@ Hij wendde Zich tot Zijn discipelen en zei:
 
 ## Lucas 6:21
 
-> Gelukkig zijn jullie die nu honger hebben,
+> Gezegend zijn jullie die nu honger hebben,
 > want jullie zullen verzadigd worden.
-> Gelukkig zijn jullie die nu wenen,
-> want jullie zullen vreugde vinden.
+> Gezegend zijn jullie die nu wenen,
+> want jullie zullen lachen.
 
 ## Lucas 6:22
 

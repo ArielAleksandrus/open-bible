@@ -89,7 +89,7 @@ Toen sprak de Heer tot Job vanuit de wervelwind en zei:
 
 ## Job 38:17
 
-> Zijn de geheimen van de dood aan u getoond?
+> Zijn de poorten van de dood aan u getoond?
 > Hebt u de poorten van het schaduwrijke rijk gezien?
 
 ## Job 38:18

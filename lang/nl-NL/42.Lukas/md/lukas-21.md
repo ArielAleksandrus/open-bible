@@ -142,7 +142,7 @@ Voorwaar, ik zeg jullie, deze generatie zal zeker niet voorbijgaan totdat al dez
 
 ## Lucas 21:33
 
-Hoewel hemel en aarde voorbij kunnen gaan, zullen mijn woorden nooit voorbijgaan.
+Hemel en aarde zullen voorbijgaan, maar mijn woorden zullen nooit voorbijgaan.
 
 ---
 

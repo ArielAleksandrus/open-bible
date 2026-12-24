@@ -18,7 +18,7 @@ en dat Hij begraven is, en op de derde dag is opgewekt, zoals voorspeld door de 
 
 ## 1 Korintiërs 15:5
 
-Want Hij verscheen aan Kefas, en daarna aan de Twaalf.
+en dat Hij verscheen aan Kefas, en daarna aan de Twaalf.
 
 ## 1 Korintiërs 15:6
 
@@ -181,7 +181,7 @@ Hoewel het wordt gezaaid als een natuurlijk lichaam, wordt het opgewekt als een 
 
 ## 1 Korintiërs 15:45
 
-Zoals er geschreven staat: "De eerste mens, Adam, werd een levend wezen." en de laatste Adam werd een levendmakende geest.
+Zoals er geschreven staat: "De eerste mens, Adam, werd een levend wezen"; de laatste Adam werd een levendmakende geest.
 
 ## 1 Korintiërs 15:46
 

@@ -170,7 +170,7 @@ Toen gaf hij hen de opdracht alle mensen in groepen op het groene gras te laten 
 
 ## Markus 6:40
 
-Dus gingen ze zitten in georganiseerde groepen.
+Dus gingen ze zitten in groepen van honderd en van vijftig.
 
 ## Markus 6:41
 

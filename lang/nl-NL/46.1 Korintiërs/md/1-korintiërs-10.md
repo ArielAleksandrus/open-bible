@@ -86,7 +86,7 @@ U kunt niet de beker van de Heer delen en de beker van demonen; u kunt niet deel
 
 ## 1 Korintiërs 10:22
 
-Of zullen wij de Heer uitdagen? Zeker, wij zijn niet sterker dan Hij.
+Of zullen wij de Heer jaloers maken? Zijn wij sterker dan Hij?
 
 ## 1 Korintiërs 10:23
 

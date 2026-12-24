@@ -96,7 +96,7 @@ De Mensenzoon zal gaan zoals over hem geschreven staat. Maar wee die man die de 
 
 ## Markus 14:22
 
-Terwijl ze aten, nam Jezus brood, en nadat hij gedankt had, brak hij het en gaf het aan zijn discipelen, zeggende: “Neem het; dit symboliseert mijn lichaam.”
+Terwijl ze aten, nam Jezus brood, en nadat hij gedankt had, brak hij het en gaf het aan zijn discipelen, zeggende: “Neem het; dit is mijn lichaam.”
 
 ## Markus 14:23
 
@@ -104,7 +104,7 @@ Daarna nam hij een beker, en na gedankt te hebben, bood hij die aan hen aan, en 
 
 ## Markus 14:24
 
-“Dit vertegenwoordigt mijn bloed van het verbond, dat voor velen wordt vergoten,” zei hij tegen hen.
+“Dit is mijn bloed van het verbond, dat voor velen wordt vergoten,” zei hij tegen hen.
 
 ## Markus 14:25
 
@@ -205,7 +205,7 @@ De mannen grepen Jezus en namen hem in hechtenis.
 
 ## Markus 14:47
 
-Toen trok een van degenen die erbij stonden zijn zwaard en sloeg de dienaar van de hogepriester, waarbij hij zijn oor verwondde.
+Toen trok een van degenen die erbij stonden zijn zwaard en sloeg de dienaar van de hogepriester, waarbij hij zijn oor afsloeg.
 
 ## Markus 14:48
 
@@ -227,7 +227,7 @@ Een jonge man, slechts gekleed in een linnen kleed, volgde Jezus. Toen ze hem gr
 
 ## Markus 14:52
 
-vluchtte hij zonder zijn kleed, dat hij achterliet.
+vluchtte hij naakt en liet zijn kleed achter.
 
 ---
 

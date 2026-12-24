@@ -61,7 +61,7 @@ Waarheidsgetrouwe spraak is blijvend, maar bedrieglijke woorden zijn kortstondig
 Zij die bedrog in hun hart koesteren beramen kwaad, maar zij die vrede bevorderen ervaren vreugde.
 
 ## Spreuken 12:21
-De rechtvaardigen ondervinden geen blijvende schade, maar de goddelozen zijn vol problemen.
+De rechtvaardigen ondervinden geen schade, maar de goddelozen zijn vol problemen.
 
 ## Spreuken 12:22
 De Heer verafschuwt leugenachtige lippen, maar Hij verheugt zich in hen die betrouwbaar zijn.

@@ -72,7 +72,7 @@ Verheug je niet als je vijand valt, en laat je hart niet blij zijn als zij strui
 
 ## Spreuken 24:18
 
-opdat de Heer het niet merkt en zijn aandacht van hen afwendt.
+opdat de Heer het niet merkt en afkeurt, en zijn toorn van hen afwendt.
 
 ## Spreuken 24:19
 

@@ -50,7 +50,7 @@ Daarom, broeders en zusters, hebben wij een verplichting, maar niet aan het vlee
 
 ## Romeinen 8:13
 
-want als u naar het vlees leeft, zult u de dood onder ogen zien; maar als u door de Geest de daden van het vlees doodt, zult u leven.
+want als u naar het vlees leeft, zult u de dood onder ogen zien; maar als u door de Geest de daden van het lichaam doodt, zult u leven.
 
 ## Romeinen 8:14
 
@@ -134,7 +134,7 @@ Wie zal een beschuldiging inbrengen tegen hen die God heeft uitgekozen? Het is G
 
 ## Romeinen 8:34
 
-Wie is het dan die veroordeelt? Niemand. Christus Jezus die gestorven is—en meer dan dat, die opgewekt is—zit aan de rechterhand van God en pleit ook voor ons.
+Wie is het dan die veroordeelt? Christus Jezus die gestorven is—en meer dan dat, die opgewekt is—zit aan de rechterhand van God en pleit ook voor ons.
 
 ## Romeinen 8:35
 

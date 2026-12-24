@@ -112,7 +112,7 @@ Echter, ik beschouw mijn leven niet als van enige waarde voor mijzelf; mijn enig
 
 ## Handelingen 20:26
 
-Daarom verklaar ik u vandaag dat ik vrij ben van de verantwoordelijkheid voor ieder van u.
+Daarom verklaar ik u vandaag dat ik onschuldig ben aan het bloed van alle mensen.
 
 ## Handelingen 20:27
 

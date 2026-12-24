@@ -58,7 +58,7 @@ Waarom ga je nu naar Egypte om het water van de Nijl te drinken? En waarom ga je
 Jullie slechtheid zal jullie corrigeren, en jullie afvalligheid zal jullie berispen. Bedenk dan en realiseer je hoe kwaad en bitter het voor jullie is om de Heer, jullie God, te verlaten en geen ontzag voor mij te hebben," verklaart de Heer, de God van de legers.
 
 ## Jeremia 2:20
-"Lang geleden hebben jullie je juk afgebroken en je banden verscheurd; jullie zeiden: 'Ik zal je niet dienen!' Inderdaad, op elke hoge heuvel en onder elke uitgestrekte boom gingen jullie liggen als een ontrouwe.
+"Lang geleden hebben jullie je juk afgebroken en je banden verscheurd; jullie zeiden: 'Ik zal je niet dienen!' Inderdaad, op elke hoge heuvel en onder elke uitgestrekte boom gingen jullie liggen als een hoer.
 
 ## Jeremia 2:21
 Ik had jullie geplant als een uitgelezen wijnstok, een volledig trouwe zaad. Hoe zijn jullie dan tegen mij gekeerd in een corrupte, wilde wijnstok?

@@ -36,8 +36,8 @@
 
 ## Psalm 149:7
 
-> Om recht te brengen aan de naties,  
-> En correctie aan de volken,
+> Om wraak te brengen over de naties,  
+> En straf over de volken,
 
 ## Psalm 149:8
 

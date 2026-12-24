@@ -122,7 +122,7 @@ En hij nam een beker, en na gedankt te hebben, gaf hij die aan hen, zeggende: �
 
 ## Mattheüs 26:28
 
-want dit vertegenwoordigt mijn bloed van het verbond, dat voor velen vergoten wordt tot vergeving van zonden.
+want dit is mijn bloed van het verbond, dat voor velen vergoten wordt tot vergeving van zonden.
 
 ## Mattheüs 26:29
 

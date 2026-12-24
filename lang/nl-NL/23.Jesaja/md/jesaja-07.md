@@ -54,7 +54,7 @@ Toen zei Jesaja, “Luister nu, huis van David! Is het niet genoeg om de mensen 
 
 ## Jesaja 7:14
 
-Daarom zal de Heer zelf u een teken geven: Zie, de jonge maagd zal zwanger worden en een zoon baren, en zijn naam Immanuel noemen.
+Daarom zal de Heer zelf u een teken geven: Zie, de maagd zal zwanger worden en een zoon baren, en zijn naam Immanuel noemen.
 
 ## Jesaja 7:15
 

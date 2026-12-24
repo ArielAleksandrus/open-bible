@@ -78,7 +78,7 @@ Een vervuld verlangen is zoet voor de ziel, maar dwazen verafschuwen het afkeren
 
 ## Spreuken 13:20
 
-Houd gezelschap met de wijzen en word wijs, want een metgezel van dwazen lijdt schade.
+Houd gezelschap met de wijzen en word wijs, maar een metgezel van dwazen lijdt schade.
 
 ## Spreuken 13:21
 

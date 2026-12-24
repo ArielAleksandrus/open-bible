@@ -30,8 +30,8 @@ Zeg tegen Tyrus, die aan de poort naar de zee zit, koopman van volken naar vele 
 
 > Van eiken uit Basan
 > maakten zij je roeiriemen;
-> je dek was ingelegd met ivoor uit buxushout
-> van de kusten van Cyprus.
+> je dek, van buxushout
+> van de kusten van Cyprus, was ingelegd met ivoor.
 
 ## Ezechiël 27:7
 

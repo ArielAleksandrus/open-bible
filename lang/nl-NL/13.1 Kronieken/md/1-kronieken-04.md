@@ -277,7 +277,7 @@ en al hun nederzettingen die rondom deze steden lagen tot aan Baäl.
 
 ## 1 Kronieken 4:34
 
-Mesobab, Jamlech en Josah, de vader van Amazia,
+Mesobab, Jamlech en Josah, de zoon van Amazia,
 
 ## 1 Kronieken 4:35
 
@@ -289,7 +289,7 @@ en Eljoënai, Jaäkobah, Jesohaja, Asaja, Adiël, Jesimiel en Benaja,
 
 ## 1 Kronieken 4:37
 
-en Ziza, was de zoon van Sifi, die van Allon was, die van Jedaja was, die van Simri was, die van Semaja was—
+en Ziza, de zoon van Sifi, de zoon van Allon, de zoon van Jedaja, de zoon van Simri, de zoon van Semaja—
 
 ---
 

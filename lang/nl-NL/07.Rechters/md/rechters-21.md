@@ -64,7 +64,7 @@ De Benjaminieten keerden op dat moment terug, en zij gaven hun de vrouwen van Ja
 
 ## Richteren 21:15
 
-Het volk treurde om Benjamin, omdat de Heer een leegte had laten ontstaan onder de stammen van Israël.
+Het volk treurde om Benjamin, omdat de Heer een leegte had gemaakt onder de stammen van Israël.
 
 ## Richteren 21:16
 

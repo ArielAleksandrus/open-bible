@@ -53,7 +53,7 @@ Dus de Heer communiceerde met Manasse en zijn volk, maar zij negeerden Hem.
 
 ## 2 Kronieken 33:11
 
-Als gevolg daarvan stond de Heer de bevelhebbers van het leger van de koning van Assyrië toe om tegen hen op te trekken,  
+Als gevolg daarvan bracht de Heer de bevelhebbers van het leger van de koning van Assyrië tegen hen,  
 en zij namen Manasse gevangen met haken, boeiden hem met bronzen ketenen, en brachten hem naar Babylon.
 
 ## 2 Kronieken 33:12

@@ -130,7 +130,7 @@ Van de lijn van Harim: Eliezer, Issia, Malkia, Semaja, Simeon,
 
 ## Ezra 10:32
 
-Inclusief Benjamin, Malluch en Semarja.
+Benjamin, Malluch en Semarja.
 
 ## Ezra 10:33
 

@@ -28,7 +28,7 @@ In de burcht van Susa doodden en vernietigden de Joden vijfhonderd mannen.
 
 ## Esther 9:7
 
-Parsandatha, Dalfon, Aspatha,
+Zij doodden Parsandatha, Dalfon, Aspatha,
 
 ## Esther 9:8
 

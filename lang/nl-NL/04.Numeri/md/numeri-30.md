@@ -13,7 +13,7 @@ Als een jonge vrouw, die nog in het huis van haar vader woont, een gelofte aan d
 en haar vader hoort haar gelofte maar zegt niets tegen haar, dan blijven al haar geloften en beloften van kracht.
 
 ## Numeri 30:5
-Maar als haar vader haar verbiedt op de dag dat hij ervan hoort, zullen geen van haar geloften of beloften van kracht zijn. De Heer zal haar vrijstellen omdat haar vader haar heeft overruled.
+Maar als haar vader haar verbiedt op de dag dat hij ervan hoort, zullen geen van haar geloften of beloften van kracht zijn. De Heer zal haar vrijstellen omdat haar vader het haar heeft verboden.
 
 ## Numeri 30:6
 Als zij trouwt nadat zij een gelofte of onbezonnen belofte heeft gedaan,
@@ -37,10 +37,10 @@ en haar man hoort het en blijft stil, dan zullen al haar geloften geldig zijn.
 Maar als haar man ze ongeldig maakt wanneer hij ze hoort, dan zijn ze niet bindend. De Heer zal haar vrijstellen.
 
 ## Numeri 30:13
-Haar man kan elke gelofte of eed die zij doet bevestigen of annuleren.
+Haar man kan elke gelofte of eed die zij doet om zichzelf iets te ontzeggen, bevestigen of annuleren.
 
 ## Numeri 30:14
-Als hij dag na dag stil blijft, bevestigt hij al haar geloften en beloften.
+Als hij dag na dag stil blijft, bevestigt hij al haar geloften en beloften. Hij heeft ze bevestigd, omdat hij niets tegen haar zei op de dag dat hij ervan hoorde.
 
 ## Numeri 30:15
 Maar als hij ze later annuleert, draagt hij de verantwoordelijkheid voor haar schuld.

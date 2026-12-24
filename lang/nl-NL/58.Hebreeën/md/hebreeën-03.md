@@ -79,7 +79,7 @@ En op wie was God veertig jaar lang vertoornd? Was het niet op hen die zondigden
 
 ## Hebreeën 3:18
 
-En aan wie verklaarde Hij dat zij zijn rust niet zouden binnengaan, als niet aan hen die ongehoorzaam waren?
+En aan wie zwoer Hij dat zij zijn rust niet zouden binnengaan, als niet aan hen die ongehoorzaam waren?
 
 ## Hebreeën 3:19
 

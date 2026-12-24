@@ -82,7 +82,7 @@ maar als u weigert en rebelleert, zult u door het zwaard vallen." Want de Heer h
 
 ## Jesaja 1:21
 
-Hoe is de trouwe stad ontrouw geworden! Zij die vol was van gerechtigheid! Rechtvaardigheid woonde eens in haar, maar nu moordenaars.
+Hoe is de trouwe stad een hoer geworden! Zij die vol was van gerechtigheid! Rechtvaardigheid woonde eens in haar, maar nu moordenaars.
 
 ## Jesaja 1:22
 

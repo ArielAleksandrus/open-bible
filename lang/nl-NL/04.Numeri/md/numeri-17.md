@@ -30,7 +30,7 @@ Mozes plaatste de staven voor de Heer in de tent van de getuigenis.
 
 ## Numeri 17:8
 
-De volgende dag ging Mozes de tent binnen en zag dat de staf van Aäron, die de stam van Levi vertegenwoordigde, had uitgelopen, gebloeid en amandelen had voortgebracht.
+De volgende dag ging Mozes de tent binnen en zag dat de staf van Aäron, die de stam van Levi vertegenwoordigde, had uitgelopen, knoppen gekregen, gebloeid en amandelen had voortgebracht.
 
 ## Numeri 17:9
 

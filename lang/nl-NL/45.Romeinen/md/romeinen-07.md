@@ -73,4 +73,4 @@ maar ik zie een andere wet aan het werk in mij, die strijd voert tegen de wet va
 Wat een ellendig mens ben ik! Wie zal mij redden uit dit lichaam dat aan de dood onderworpen is?
 
 ## Romeinen 7:25
-Dank zij God, die mij verlost door Jezus Christus, onze Heer! Dus dan ben ik zelf in mijn verstand een slaaf van Gods wet, maar in mijn vlees een slaaf van de wet van de zonde.
+Dank zij God, door Jezus Christus, onze Heer! Dus dan ben ik zelf in mijn verstand een slaaf van Gods wet, maar in mijn vlees een slaaf van de wet van de zonde.

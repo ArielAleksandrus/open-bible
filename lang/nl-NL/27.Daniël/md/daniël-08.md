@@ -28,7 +28,7 @@ De geit werd buitengewoon groot, maar toen hij op het hoogtepunt van zijn macht 
 Uit een van hen kwam een kleine hoorn voort, die buitengewoon groot werd naar het zuiden, het oosten en het Prachtige Land.
 
 ## Daniël 8:10
-Hij groeide tot aan het leger van de hemel, en hij wierp sommige van de sterren op de aarde en vertrapte ze.
+Hij groeide tot aan het leger van de hemel, en hij wierp een deel van het leger en sommige van de sterren op de aarde en vertrapte ze.
 
 ## Daniël 8:11
 Hij verhief zich om zo groot te zijn als de bevelhebber van het leger van de Heer; hij verwijderde het dagelijkse offer van de Heer, en zijn heiligdom werd omvergeworpen.

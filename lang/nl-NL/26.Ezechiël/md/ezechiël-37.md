@@ -50,7 +50,7 @@ Daarom profeteer en zeg tegen hen: ‘Dit zegt de Soevereine Heer: Mijn volk, Ik
 
 ## Ezechiël 37:13
 
-Dan zullen jullie erkennen dat Ik de Heer ben, wanneer Ik jullie graven open en jullie daaruit omhoog breng.
+Dan zullen jullie, Mijn volk, erkennen dat Ik de Heer ben, wanneer Ik jullie graven open en jullie daaruit omhoog breng.
 
 ## Ezechiël 37:14
 

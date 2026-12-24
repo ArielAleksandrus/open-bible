@@ -43,7 +43,7 @@ Laat u niet misleiden door allerlei vreemde leringen; het is nuttig voor het har
 
 ## Hebreeën 13:10
 
-Wij hebben een heilige plaats waarvan degenen die de tabernakel dienen niet mogen eten.
+Wij hebben een altaar waarvan degenen die de tabernakel dienen niet mogen eten.
 
 ## Hebreeën 13:11
 
@@ -71,7 +71,7 @@ Vergeet niet goed te doen en met anderen te delen, want zulke offers zijn God we
 
 ## Hebreeën 13:17
 
-Heb vertrouwen in uw leiders en wees hen onderdanig, want zij waken over uw zielen als degenen die rekenschap moeten afleggen. Laat hen dit met vreugde doen en niet met zuchten, want dat zou u geen voordeel opleveren.
+Gehoorzaam uw leiders en wees hen onderdanig, want zij waken over uw zielen als degenen die rekenschap moeten afleggen. Laat hen dit met vreugde doen en niet met zuchten, want dat zou u geen voordeel opleveren.
 
 ## Hebreeën 13:18
 

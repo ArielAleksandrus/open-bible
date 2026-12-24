@@ -91,4 +91,4 @@ Wie zijn familie problemen bezorgt zal slechts wind erven, en de dwaas zal de wi
 De vrucht van de rechtvaardigen is een levensboom, en de wijzen redden levens.
 
 ## Spreuken 11:31
-Als de rechtvaardigen op aarde worden beloond, hoeveel te meer de goddelozen en de zondaar!
+Als de rechtvaardigen op aarde vergelding ontvangen, hoeveel te meer de goddelozen en de zondaar!

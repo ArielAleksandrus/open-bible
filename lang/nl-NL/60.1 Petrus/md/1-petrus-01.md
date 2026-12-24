@@ -7,7 +7,7 @@ Aan hen die als vreemdelingen leven, verspreid over Pontus, GalatiÃ«, CappadociÃ
 
 ## 1 Petrus 1:2
 
-overeenkomstig de voorkennis van God de Vader, door het heiligende werk van de Geest, om Jezus Christus te gehoorzamen en gereinigd te worden door Zijn bloed:  
+overeenkomstig de voorkennis van God de Vader, door het heiligende werk van de Geest, om Jezus Christus te gehoorzamen en besprenkeld te worden met Zijn bloed:  
 Moge genade en vrede overvloedig van u zijn.
 
 ## 1 Petrus 1:3

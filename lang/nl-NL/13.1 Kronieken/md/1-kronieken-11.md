@@ -173,7 +173,7 @@ En hij zei,
 
 ## 1 Kronieken 11:20
 
-Wat betreft Abshai, de broer van Joab, hij was hoofd van de dertig.
+Wat betreft Abisai, de broer van Joab, hij was hoofd van de dertig.
 
 > Hij zwaaide zijn speer tegen driehonderd en doodde hen,  
 > en hij had een naam evenals de drie.

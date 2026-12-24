@@ -70,7 +70,7 @@ Toen stelde de Heer richters aan die hen redden van degenen die hen plunderden.
 
 ## Richteren 2:17
 
-Toch luisterden zij niet naar hun richters, maar prostitueerden zich met andere goden en aanbaden hen. Zij weken snel af van de weg die hun voorouders hadden bewandeld, die de geboden van de Heer hadden gehoorzaamd.
+Toch luisterden zij niet naar hun richters, maar prostitueerden zich met andere goden en aanbaden hen. Zij weken snel af van de weg die hun voorouders hadden bewandeld, die de geboden van de Heer hadden gehoorzaamd; zij deden niet zoals hun voorouders hadden gedaan.
 
 ## Richteren 2:18
 

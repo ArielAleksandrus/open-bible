@@ -15,7 +15,7 @@ zoals geschreven staat in de profeet Jesaja:
 
 > Een stem van iemand die roept in de woestijn:
 > ‘Bereid de weg voor de Heer;
-> maak recht in de woestijn een weg voor onze God’”
+> maak rechte paden voor Hem’”
 
 ## Markus 1:4
 

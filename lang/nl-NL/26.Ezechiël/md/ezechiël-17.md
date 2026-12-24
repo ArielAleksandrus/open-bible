@@ -43,7 +43,7 @@ Hij nam een lid van de koninklijke familie en sloot een verbond met hem, hem ond
 zodat het koninkrijk vernederd zou worden, zichzelf niet verheffend, maar het verbond handhavend om te overleven.
 
 ## Ezechiël 17:15
-Maar hij kwam in opstand tegen hem door zijn gezanten naar Egypte te sturen voor paarden en een groot leger. Zal hij slagen? Kan hij het verbond breken en ontsnappen?
+Maar hij kwam in opstand tegen hem door zijn gezanten naar Egypte te sturen voor paarden en een groot leger. Zal hij slagen? Zal iemand die zulke dingen doet ontsnappen? Kan hij het verbond breken en ontsnappen?
 
 ## Ezechiël 17:16
 Zo waar ik leef, verklaart de Soevereine Heer, hij zal sterven in Babylon, in het land van de koning die hem op de troon zette, wiens eed hij verachtte en wiens verbond hij brak.

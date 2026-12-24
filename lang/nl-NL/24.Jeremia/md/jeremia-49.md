@@ -28,7 +28,7 @@ Vlucht, keer terug, woon in de diepten, inwoners van Dedan, want ik zal een ramp
 Als druivenplukkers naar je toe kwamen, zouden ze dan geen nalezingen overlaten? Als dieven 's nachts kwamen, zouden ze dan niet alleen stelen wat ze wilden?
 
 ## Jeremia 49:10
-Maar ik zal Esau blootleggen; ik zal zijn schuilplaatsen onthullen, zodat hij zich niet kan verbergen. Zijn nakomelingen en zijn broers zijn vernietigd, en hij is er niet meer.
+Maar ik zal Esau blootleggen; ik zal zijn schuilplaatsen onthullen, zodat hij zich niet kan verbergen. Zijn nakomelingen, zijn broers en zijn buren zijn vernietigd, en hij is er niet meer.
 
 ## Jeremia 49:11
 Laat je wezen achter; ik zal ze in leven houden. Ook je weduwen kunnen op mij vertrouwen.”

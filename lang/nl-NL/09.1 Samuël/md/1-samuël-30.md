@@ -145,7 +145,7 @@ zij zullen gelijkelijk delen.”
 
 ## 1 Samuël 30:25
 
-Vanaf die dag werd het vastgesteld als een wet en een verordening voor Israël.
+Vanaf die dag werd het vastgesteld als een wet en een verordening voor Israël, tot op deze dag.
 
 ---
 

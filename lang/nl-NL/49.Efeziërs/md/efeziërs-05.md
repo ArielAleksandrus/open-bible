@@ -66,7 +66,7 @@ Wees dan zeer voorzichtig hoe u leeft—handel wijs,
 
 ## Efeziërs 5:16
 
-maak het beste van elke gelegenheid, omdat de tijden uitdagend zijn.
+maak het beste van elke gelegenheid, omdat de tijden slecht zijn.
 
 ## Efeziërs 5:17
 

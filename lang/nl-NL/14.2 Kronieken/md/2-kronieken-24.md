@@ -35,7 +35,7 @@ Maar de Levieten handelden niet snel.
 ## 2 Kronieken 24:6
 
 Dus riep de koning Jojada, de hogepriester, en zei tegen hem:  
-“Waarom hebt u de Levieten niet opgedragen om uit Juda en uit Jeruzalem de collecte te brengen die door Mozes, de dienaar van de Heer, was voorgeschreven voor de tent van de getuigenis?”
+“Waarom hebt u de Levieten niet opgedragen om uit Juda en uit Jeruzalem de collecte te brengen die door Mozes, de dienaar van de Heer, en door de vergadering van Israël was voorgeschreven voor de tent van de getuigenis?”
 
 ---
 

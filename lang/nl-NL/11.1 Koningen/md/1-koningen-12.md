@@ -137,7 +137,7 @@ om te strijden tegen het huis van Israël om het koninkrijk te herstellen aan Re
 
 ## 1 Koningen 12:22
 
-Echter, de boodschap van de Heer kwam tot Semaja, de man van God, zeggende,
+Echter, de boodschap van God kwam tot Semaja, de man van God, zeggende,
 
 ## 1 Koningen 12:23
 

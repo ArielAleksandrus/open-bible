@@ -38,9 +38,9 @@
 
 ## Micha 7:6
 
-> Om een zoon tegen zijn vader op te zetten,  
-> een dochter tegen haar moeder,  
-> en schoondochter tegen haar schoonmoeder;  
+> Want een zoon minacht zijn vader,  
+> een dochter staat op tegen haar moeder,  
+> en een schoondochter tegen haar schoonmoeder;  
 > De vijanden van een persoon zijn de mensen van zijn eigen huis.
 
 ## Micha 7:7

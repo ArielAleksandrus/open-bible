@@ -6,7 +6,7 @@ Een boodschap van de Heer kwam tot mij:
 
 ## Ezechiël 16:2
 
-"Mens, informeer Jeruzalem over haar verfoeilijke daden.
+"Mensenkind, informeer Jeruzalem over haar verfoeilijke daden.
 
 ## Ezechiël 16:3
 

@@ -10,7 +10,7 @@ Saul nam hem die dag mee en stond hem niet toe terug te keren naar het huis van 
 
 ## 1 Samuël 18:3
 
-Toen sloot Jonathan een verbond met David en hij was aan hem toegewijd; alsof aan zijn eigen ziel.
+Toen sloot Jonathan een verbond met David omdat hij aan hem was toegewijd, als aan zijn eigen ziel.
 
 ## 1 Samuël 18:4
 
@@ -133,4 +133,4 @@ nam Sauls angst voor David toe. Zo bleef Saul voortdurend Davids tegenstander.
 
 ## 1 Samuël 18:30
 
-Toen trokken de bevelhebbers van de Filistijnen ten strijde, en het gebeurde, zo vaak als zij uittrokken, dat David succesvoller was dan al de dienaren van Saul.
+Toen trokken de bevelhebbers van de Filistijnen ten strijde, en het gebeurde, zo vaak als zij uittrokken, dat David succesvoller was dan al de dienaren van Saul, zodat zijn naam hoog in aanzien stond.

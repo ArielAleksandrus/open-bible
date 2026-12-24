@@ -2,7 +2,7 @@
 
 ## Leviticus 13:1
 
-De Heer sprak tot Mozes en zei,
+De Heer sprak tot Mozes en Aäron en zei,
 
 ## Leviticus 13:2
 

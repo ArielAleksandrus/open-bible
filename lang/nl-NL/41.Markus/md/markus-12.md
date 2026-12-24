@@ -159,7 +159,7 @@ David, sprekend door de Heilige Geest, zei:
 
 ## Markus 12:37
 
-Als David zelf hem ‘Heer’ noemt. Hoe kan hij dan zijn zoon zijn?” De grote menigte luisterde met genoegen naar hem.
+David zelf noemt hem ‘Heer’. Hoe kan hij dan zijn zoon zijn?” De grote menigte luisterde met genoegen naar hem.
 
 ## Markus 12:38
 

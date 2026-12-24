@@ -60,7 +60,7 @@ Het was de voorbereidingsdag voor het Pascha, ongeveer het zesde uur. Hij zei te
 
 ## Johannes 19:15
 
-Zij schreeuwden: “Weg met Hem! Kruisig Hem!” Pilatus vroeg: “Zal ik uw Koning kruisigen?” De overpriesters antwoordden: “Wij hebben geen koning dan de keizer.”
+Zij schreeuwden: “Weg met Hem! Weg met Hem! Kruisig Hem!” Pilatus vroeg: “Zal ik uw Koning kruisigen?” De overpriesters antwoordden: “Wij hebben geen koning dan de keizer.”
 
 ---
 

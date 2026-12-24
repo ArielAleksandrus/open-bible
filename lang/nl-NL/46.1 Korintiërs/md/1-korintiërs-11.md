@@ -10,7 +10,7 @@ Ik prijs u omdat u mij in alles herinnert en de tradities stevig vasthoudt zoals
 
 ## 1 Korintiërs 11:3
 
-Ik wil dat u begrijpt dat Christus de leider is van elke man, de man is de leider van een vrouw, en God is de leider van Christus.
+Ik wil dat u begrijpt dat Christus het hoofd is van elke man, de man het hoofd is van een vrouw, en God het hoofd is van Christus.
 
 ## 1 Korintiërs 11:4
 
@@ -98,7 +98,7 @@ En na het dankzeggen brak Hij het en zei: “Dit is Mijn lichaam, dat voor u is;
 
 ## 1 Korintiërs 11:25
 
-Evenzo nam Hij na de maaltijd de beker en zei: “Deze beker vertegenwoordigt het nieuwe verbond in Mijn bloed; doe dit, zo vaak als u het drinkt, tot Mijn gedachtenis.”
+Evenzo nam Hij na de maaltijd de beker en zei: “Deze beker is het nieuwe verbond in Mijn bloed; doe dit, zo vaak als u het drinkt, tot Mijn gedachtenis.”
 
 ## 1 Korintiërs 11:26
 

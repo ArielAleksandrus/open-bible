@@ -167,7 +167,7 @@ Want David is niet naar de hemel opgevaren, en toch zei hij,
 ## Handelingen 2:35
 
 > totdat ik uw vijanden
-> onder uw voeten plaats.”’
+> tot een voetbank voor uw voeten maak.”’
 
 ## Handelingen 2:36
 

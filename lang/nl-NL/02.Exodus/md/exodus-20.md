@@ -30,7 +30,7 @@ maar goedertierenheid betoon aan duizenden die Mij liefhebben en mijn geboden vo
 
 ## Exodus 20:8
 
-“Onderhoud de sabbatdag, om die heilig te houden.
+“Gedenk de sabbatdag, om die heilig te houden.
 
 ## Exodus 20:9
 

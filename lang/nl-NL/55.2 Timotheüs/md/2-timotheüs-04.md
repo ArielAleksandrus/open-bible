@@ -26,7 +26,7 @@ Want ik word al geofferd, en de tijd van mijn vertrek is nabij.
 
 ## 2 Timoteüs 4:7
 
-Ik heb gestreden om de goede strijd, ik heb de wedloop volbracht, ik heb het geloof behouden;
+Ik heb de goede strijd gestreden, ik heb de wedloop volbracht, ik heb het geloof behouden;
 
 ## 2 Timoteüs 4:8
 

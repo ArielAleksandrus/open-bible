@@ -82,7 +82,7 @@ Dit is het oordeel: het licht is in de wereld gekomen, maar de mensen hielden me
 
 ## Johannes 3:20
 
-Degenen die kwaad doen, vermijden het licht, uit angst dat hun daden aan het licht komen.
+Degenen die kwaad doen, haten het licht en vermijden het, uit angst dat hun daden aan het licht komen.
 
 ## Johannes 3:21
 

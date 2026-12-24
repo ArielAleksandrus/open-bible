@@ -57,7 +57,7 @@ Kom nu, jullie die zeggen: “Vandaag of morgen zullen we naar deze of die stad 
 
 ## Jakobus 4:14
 
-Toch weten jullie niet hoe jullie leven er morgen uit zal zien. Jullie zijn een mist die even verschijnt en dan verdwijnt.
+Toch weten jullie niet hoe jullie leven er morgen uit zal zien. Wat is jullie leven? Jullie zijn een mist die even verschijnt en dan verdwijnt.
 
 ## Jakobus 4:15
 

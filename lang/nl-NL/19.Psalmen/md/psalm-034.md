@@ -80,7 +80,7 @@
 
 ## Psalm 34:15
 
-> De Heer waakt over de rechtvaardigen,  
+> De ogen van de Heer zijn op de rechtvaardigen,  
 > En Zijn oren zijn gericht op hun roep.
 
 ## Psalm 34:16

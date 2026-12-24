@@ -76,7 +76,7 @@ Dus ging Mozes naar buiten en vertelde het volk wat de Heer had gezegd. Hij verz
 Toen daalde de Heer neer in de wolk en sprak tot hem, en nam een deel van de Geest die op hem was en legde het op de zeventig oudsten. Toen de Geest op hen rustte, profeteerden zij, maar deden het niet opnieuw.
 
 ## Numeri 11:26
-Echter, twee mannen waren in het kamp gebleven; de een heette Eldad en de ander Medad. De Geest rustte ook op hen, en zij profeteerden in het kamp.
+Echter, twee mannen waren in het kamp gebleven; de een heette Eldad en de ander Medad. De Geest rustte ook op hen. Zij behoorden tot degenen die waren opgeschreven, maar zij waren niet naar de tent gegaan, en zij profeteerden in het kamp.
 
 ## Numeri 11:27
 Een jonge man haastte zich naar Mozes en informeerde hem: “Eldad en Medad profeteren in het kamp.”

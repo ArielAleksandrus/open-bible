@@ -37,7 +37,7 @@ Al zouden de bergen wijken en de heuvels wankelen, toch zal mijn standvastige li
 Ik zal je kantelen van robijnen maken, je poorten van kristal, en al je muren van edelstenen.
 
 ## Jesaja 54:13
-Al je kinderen zullen door de Heer geleid worden, en hun vrede zal overvloedig zijn.
+Al je kinderen zullen door de Heer onderwezen worden, en hun vrede zal overvloedig zijn.
 
 ## Jesaja 54:14
 In gerechtigheid zul je gevestigd worden; je zult ver van onderdrukking zijn, en je zult niet vrezen; terreur zal ver van je verwijderd zijn; het zal niet bij je komen.

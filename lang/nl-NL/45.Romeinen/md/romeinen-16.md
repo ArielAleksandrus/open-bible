@@ -78,7 +78,7 @@ Jullie gehoorzaamheid is aan allen bekend, en ik verheug mij over jullie; maar i
 
 ## Romeinen 16:20
 
-De God van de vrede zal spoedig Satan onder jullie voeten brengen. De genade van onze Heer Jezus zij met jullie.
+De God van de vrede zal spoedig Satan onder jullie voeten verpletteren. De genade van onze Heer Jezus zij met jullie.
 
 ## Romeinen 16:21
 
@@ -106,4 +106,4 @@ maar nu is geopenbaard en bekendgemaakt door de profetische geschriften op bevel
 
 ## Romeinen 16:27
 
-Aan de ene ware God, wijs en waardig om voor altijd door Jezus Christus verheerlijkt te worden. Amen.
+aan de enige wijze God zij de heerlijkheid, voor altijd, door Jezus Christus. Amen.

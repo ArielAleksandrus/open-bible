@@ -30,7 +30,7 @@ U zult de naaktheid van uw vader niet ontbloten, wat de naaktheid van uw moeder 
 
 ## Leviticus 18:8
 
-U zult de vrouw van uw vader niet helpen uitkleden, het is alsof u uw vader naakt maakt.
+U zult de naaktheid van de vrouw van uw vader niet ontbloten; het is alsof u uw vader naakt maakt.
 
 ## Leviticus 18:9
 
@@ -58,11 +58,11 @@ U zult de naaktheid van de vrouw van de broer van uw vader niet ontbloten; zij i
 
 ## Leviticus 18:15
 
-U zult uw schoondochter niet helpen uitkleden, want zij is de vrouw van uw zoon.
+U zult de naaktheid van uw schoondochter niet ontbloten, want zij is de vrouw van uw zoon; u zult haar naaktheid niet ontbloten.
 
 ## Leviticus 18:16
 
-U zult de vrouw van uw broer niet helpen uitkleden, want dat zou uw broer oneer aandoen.
+U zult de naaktheid van de vrouw van uw broer niet ontbloten, want dat zou uw broer oneer aandoen.
 
 ## Leviticus 18:17
 

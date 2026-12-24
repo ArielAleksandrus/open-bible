@@ -54,8 +54,6 @@ Maar degene die zijn broer of zus haat, is in de duisternis en wandelt in de dui
 > Ik schrijf aan jullie, vaders,  
 > omdat jullie Hem kennen die er vanaf het begin is.  
 > Ik schrijf aan jullie, jonge mannen,  
-> omdat jullie de boze hebben overwonnen.  
-> Ik heb aan jullie geschreven, jonge mannen,  
 > omdat jullie de boze hebben overwonnen.
 
 ## 1 Johannes 2:14

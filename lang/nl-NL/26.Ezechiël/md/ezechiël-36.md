@@ -76,7 +76,7 @@ Want Ik zal u uit de volken halen, u uit alle landen verzamelen en u terugbrenge
 Ik zal rein water over u sprenkelen, en u zult rein zijn; Ik zal u reinigen van al uw onreinheden en van al uw afgoden.
 
 ## Ezechiël 36:26
-Ik zal u een vernieuwd hart geven en een nieuwe geest in u leggen; Ik zal uw onverzettelijke hart wegnemen en u een ontvankelijk hart geven.
+Ik zal u een nieuw hart geven en een nieuwe geest in u leggen; Ik zal uw hart van steen wegnemen en u een hart van vlees geven.
 
 ## Ezechiël 36:27
 En Ik zal Mijn Geest in u leggen en u doen wandelen in Mijn verordeningen en ervoor zorgen dat u Mijn wetten zorgvuldig naleeft.

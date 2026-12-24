@@ -70,7 +70,7 @@ Als u echter besluit niet over te geven, heeft de Heer mij dit getoond:
 "Al uw vrouwen en kinderen zullen worden overgebracht naar de Chaldeeën. U zult niet aan hun handen ontsnappen, maar zult worden gevangengenomen door de koning van Babylon; en deze stad zal worden verbrand."
 
 ## Jeremia 38:24
-Toen zei Zedekia tegen Jeremia: "Laat niemand weten van dit gesprek, anders loopt u gevaar.
+Toen zei Zedekia tegen Jeremia: "Laat niemand weten van dit gesprek, anders zult u sterven.
 
 ## Jeremia 38:25
 Als de ambtenaren horen dat ik met u heb gesproken en naar u toe komen en zeggen: 'Vertel ons wat u tegen de koning hebt gezegd en wat de koning tegen u heeft gezegd; verberg het niet voor ons of wij zullen u doden,'

@@ -61,7 +61,7 @@ De bloedwreker moet de moordenaar executeren; wanneer de wreker de moordenaar on
 Als iemand een ander uit haat duwt, of iets naar hen gooit met kwade opzet, met de dood tot gevolg,
 
 ## Numeri 35:21
-of als iemand een ander met vijandigheid slaat, met de dood tot gevolg, is de dader een moordenaar en moet ter dood gebracht worden. De bloedwreker moet de moordenaar executeren wanneer zij elkaar ontmoeten.
+of als iemand een ander uit vijandigheid met zijn hand slaat, met de dood tot gevolg, is de dader een moordenaar en moet ter dood gebracht worden. De bloedwreker moet de moordenaar executeren wanneer zij elkaar ontmoeten.
 
 ## Numeri 35:22
 “‘Echter, als iemand een ander plotseling zonder vijandigheid duwt, of een voorwerp naar hen gooit zonder kwade opzet,

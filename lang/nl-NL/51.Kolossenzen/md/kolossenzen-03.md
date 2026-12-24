@@ -18,7 +18,7 @@ Wanneer Christus, die uw leven is, verschijnt, zult ook u met Hem verschijnen in
 
 ## Kolossenzen 3:5
 
-Overweeg daarom de delen van uw aardse natuur als dood voor seksuele immoraliteit, onreinheid, hartstocht, kwade begeerten en hebzucht, die afgoderij is.
+Dood daarom de delen van uw aardse natuur: seksuele immoraliteit, onreinheid, hartstocht, kwade begeerten en hebzucht, die afgoderij is.
 
 ## Kolossenzen 3:6
 
@@ -70,7 +70,7 @@ Wat u ook doet, in woord of daad, doe het alles in de naam van de Heer Jezus, da
 
 ## Kolossenzen 3:18
 
-Vrouwen, stem overeen met uw mannen, zoals het passend is in de Heer.
+Vrouwen, onderwerp u aan uw mannen, zoals het passend is in de Heer.
 
 ## Kolossenzen 3:19
 
@@ -78,7 +78,7 @@ Mannen, heb uw vrouwen lief en wees niet gemeen tegen hen.
 
 ## Kolossenzen 3:20
 
-Kinderen, luister naar uw ouders in alles, want dit is aangenaam voor de Heer.
+Kinderen, gehoorzaam uw ouders in alles, want dit is aangenaam voor de Heer.
 
 ## Kolossenzen 3:21
 
