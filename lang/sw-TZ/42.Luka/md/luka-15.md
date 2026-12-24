@@ -100,7 +100,7 @@ Mleteni ndama aliyenona na kumchinja. Tule na tufurahi.
 
 ## Luka 15:24
 
-Kwa kuwa huyu mwanangu alikuwa kama amekufa na sasa yu hai tena; alikuwa amepotea na sasa amepatikana.’ Nao wakaanza kusherehekea.
+Kwa kuwa huyu mwanangu alikuwa amekufa na sasa yu hai tena; alikuwa amepotea na sasa amepatikana.’ Nao wakaanza kusherehekea.
 
 ---
 
@@ -134,4 +134,4 @@ Lakini huyu mwanao aliporudi, ambaye ametapanya mali yako na makahaba, umemchinj
 
 ## Luka 15:32
 
-Lakini ilibidi tusherehekee na kufurahi, kwa sababu huyu ndugu yako alikuwa kama amekufa lakini sasa yu hai tena; alikuwa amepotea na sasa amepatikana.’”
+Lakini ilibidi tusherehekee na kufurahi, kwa sababu huyu ndugu yako alikuwa amekufa lakini sasa yu hai tena; alikuwa amepotea na sasa amepatikana.’”

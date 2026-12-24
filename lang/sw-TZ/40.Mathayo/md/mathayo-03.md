@@ -10,7 +10,7 @@ na kusema, “Tubuni, kwa maana ufalme wa mbinguni umekaribia.”
 
 ## Mathayo 3:3
 
-Huyu ndiye aliyetajwa na nabii Isaya: “Sauti ya mtu aliaye nyikani, ‘Itayarisheni njia ya Bwana, nyoosheni katika jangwa njia kuu kwa Mungu wetu.’”
+Huyu ndiye aliyetajwa na nabii Isaya: “Sauti ya mtu aliaye nyikani, ‘Itayarisheni njia ya Bwana, yanyoosheni mapito yake.’”
 
 ## Mathayo 3:4
 

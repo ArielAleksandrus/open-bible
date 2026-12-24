@@ -94,7 +94,7 @@ wakisambaza kwa uaminifu sehemu kwa ndugu zao kwa vikundi, iwe kubwa au ndogo,
 
 ## 2 Mambo ya Nyakati 31:16
 
-bila kujali usajili wao wa kizazi, kwa wanaume kutoka miaka thelathini na kuendelea—  
+bila kujali usajili wao wa kizazi, kwa wanaume kutoka miaka mitatu na kuendelea—  
 kila mmoja aliyeingia katika nyumba ya Bwana kwa ajili ya wajibu wake wa kila siku—  
 kwa kazi yao katika majukumu yao kulingana na vikundi vyao;
 

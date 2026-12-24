@@ -58,7 +58,7 @@ Ikiwa mtu yeyote atakula sadaka takatifu bila kukusudia, lazima amrudishie kuhan
 
 ## Mambo ya Walawi 22:15
 
-Makuhani lazima wahakikishe kuwa sadaka takatifu zinazotolewa na Waisraeli kwa Bwana zinaheshimiwa
+Makuhani hawapaswi kuzinajisi sadaka takatifu zinazotolewa na Waisraeli kwa Bwana
 
 ## Mambo ya Walawi 22:16
 

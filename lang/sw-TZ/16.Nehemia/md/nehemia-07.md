@@ -228,7 +228,7 @@ ukoo wa Ziha, Hasufa, Tabaothi,
 
 ## Nehemia 7:52
 
-> ukoo wa Besai, Meunimu, na mtumishi wa hekalu Nefushesimu,
+> ukoo wa Besai, Meunimu, na Nefushesimu,
 
 ## Nehemia 7:53
 
@@ -258,7 +258,7 @@ wazao wa Yaala, Darkoni, na Gideli,
 
 ## Nehemia 7:59
 
-wazao wa Shefatia, Hatili, Pochereth-Hazebaimu, na mtumishi wa hekalu Amoni.
+wazao wa Shefatia, Hatili, Pochereth-Hazebaimu, na Amoni.
 
 ## Nehemia 7:60
 

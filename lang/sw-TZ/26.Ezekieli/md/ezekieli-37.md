@@ -50,7 +50,7 @@ Kwa hiyo tabiri na uwaambie: ‘Hili ndilo asemalo Bwana Mwenyezi: Watu wangu, n
 
 ## Ezekieli 37:13
 
-Ndipo mtatambua kwamba Mimi ndimi Bwana, nitakapofungua makaburi yenu na kuwatoa kutoka humo.
+Ndipo ninyi, watu wangu, mtatambua kwamba Mimi ndimi Bwana, nitakapofungua makaburi yenu na kuwatoa kutoka humo.
 
 ## Ezekieli 37:14
 

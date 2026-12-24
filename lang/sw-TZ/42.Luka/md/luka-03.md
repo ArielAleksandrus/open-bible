@@ -18,11 +18,11 @@ Kama ilivyoandikwa katika kitabu cha maneno ya nabii Isaya:
 
 > “Sauti ya mtu aliaye nyikani:
 > ‘Itayarisheni njia ya Bwana;
-> nyoosheni katika jangwa njia kuu kwa ajili ya Mungu wetu.
+> yanyoosheni mapito yake.
 
 ## Luka 3:5
 
-> Kila bonde litainuliwa,
+> Kila bonde litajazwa,
 > na kila mlima na kilima kitashushwa.
 > mahali palipopindika patanyooka,
 > na mahali palipokuwa na miamba patakuwa tambarare.

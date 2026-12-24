@@ -54,7 +54,7 @@ Maskini na mnyanyasaji wanashiriki hili: Bwana huangaza macho ya wote wawili.
 
 ## Mithali 29:14
 
-Mfalme anapowahukumu maskini kwa haki, utawala wake utaimarishwa.
+Mfalme anapowahukumu maskini kwa haki, utawala wake utaimarishwa milele.
 
 ---
 

@@ -156,7 +156,7 @@ Baadaye, Yoshua na Israeli wote pamoja naye walipanda kutoka Egloni kwenda Hebro
 
 ## Yoshua 10:37
 
-Waliuteka na kuupiga kwa upanga, pamoja na mfalme wake, vijiji vyake, na kila mtu ndani yake. Hakuacha manusura, kama walivyofanya kwa Egloni.
+Waliuteka na kuupiga kwa upanga, pamoja na mfalme wake, vijiji vyake, na kila mtu ndani yake. Hakuacha manusura, kama walivyofanya kwa Egloni; akauangamiza kabisa pamoja na kila mtu ndani yake.
 
 ## Yoshua 10:38
 

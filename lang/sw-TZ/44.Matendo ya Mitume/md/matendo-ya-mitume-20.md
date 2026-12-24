@@ -112,7 +112,7 @@ Hata hivyo, sihesabu maisha yangu kuwa na thamani kwangu; lengo langu pekee ni k
 
 ## Matendo ya Mitume 20:26
 
-Kwa hiyo, ninatangaza kwenu leo kwamba niko huru kutokana na jukumu la yeyote kati yenu.
+Kwa hiyo, ninatangaza kwenu leo kwamba sina hatia ya damu ya mtu yeyote.
 
 ## Matendo ya Mitume 20:27
 

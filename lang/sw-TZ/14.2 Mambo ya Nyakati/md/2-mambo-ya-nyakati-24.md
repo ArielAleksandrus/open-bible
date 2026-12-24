@@ -35,7 +35,7 @@ Lakini Walawi hawakufanya haraka.
 ## 2 Mambo ya Nyakati 24:6
 
 Basi mfalme akamwita Yehoyada kuhani mkuu na kumwambia,  
-“Kwa nini hujawataka Walawi walete kutoka Yuda na Yerusalemu ile kodi iliyowekwa na Mose mtumishi wa Bwana kwa ajili ya hema la ushuhuda?”
+“Kwa nini hujawataka Walawi walete kutoka Yuda na Yerusalemu ile kodi iliyowekwa na Mose mtumishi wa Bwana na kusanyiko la Israeli kwa ajili ya hema la ushuhuda?”
 
 ---
 

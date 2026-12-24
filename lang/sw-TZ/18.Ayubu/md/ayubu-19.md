@@ -26,8 +26,8 @@ Kisha Ayubu akajibu, akisema,
 
 ## Ayubu 19:6
 
-> basi fahamuni kwamba ninahisi kudhulumiwa na Mungu
-> na nimezungukwa na wavu wake.
+> basi fahamuni kwamba Mungu amenidhulumu
+> na amenizungushia wavu wake.
 
 ---
 

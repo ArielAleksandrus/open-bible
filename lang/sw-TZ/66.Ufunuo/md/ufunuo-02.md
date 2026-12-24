@@ -67,7 +67,7 @@ Nimempa muda wa kuacha uasherati wake, lakini hataki.
 Tazama, nitamtupa kitandani mwa mateso, na wale wanaozini naye watateseka sana, isipokuwa watubu njia zake.
 
 ## Ufunuo 2:23
-Nitawaleta watoto wake kwenye hukumu. Ndipo makanisa yote yatatambua kuwa Mimi ndiye ninayechunguza mioyo na nia, nami nitamlipa kila mmoja wenu kulingana na matendo yake.
+Nitawaua watoto wake. Ndipo makanisa yote yatatambua kuwa Mimi ndiye ninayechunguza mioyo na nia, nami nitamlipa kila mmoja wenu kulingana na matendo yake.
 
 ## Ufunuo 2:24
 Sasa nawaambia ninyi wengine mlio Thiatira, kwa wale ambao hawashikilii mafundisho yake na hawajajifunza kile ambacho wengine wanaita siri za kina za Shetani, sitawawekea mzigo mwingine,

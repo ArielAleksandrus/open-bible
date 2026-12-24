@@ -67,7 +67,7 @@ Ujumbe wa manabii unakubaliana na hili, kama ilivyoandikwa:
 ## Matendo ya Mitume 15:16
 
 > ‘Baada ya haya, nitarudi
-> na kurejesha nyumba ya Daudi iliyoporomoka.
+> na kurejesha kibanda cha Daudi kilichoanguka.
 > Nitayajenga magofu yake,
 > na nitaiweka tena,
 

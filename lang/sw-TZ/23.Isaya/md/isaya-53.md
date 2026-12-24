@@ -2,7 +2,7 @@
 
 ## Isaya 53:1
 
-Ni nani basi aliyepokea habari yetu? Ni nani basi aliyeuona mkono wa nguvu wa Bwana?
+Ni nani basi aliyeamini habari yetu? Ni nani basi aliyeuona mkono wa nguvu wa Bwana?
 
 ## Isaya 53:2
 

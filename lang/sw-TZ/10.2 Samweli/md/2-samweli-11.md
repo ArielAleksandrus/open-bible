@@ -78,7 +78,7 @@ lakini hakuenda nyumbani kwake.
 
 ## 2 Samweli 11:14
 
-Asubuhi, Daudi akampa Yoabu barua aliyoiandika na kumtuma nayo Uria.
+Asubuhi, Daudi akamwandikia Yoabu barua na kuituma kwa mkono wa Uria.
 
 ## 2 Samweli 11:15
 

@@ -43,7 +43,7 @@ Msipelekwe mbali na mafundisho ya aina mbalimbali na ya ajabu; ni faida kwa moyo
 
 ## Waebrania 13:10
 
-Tunayo mahali patakatifu ambapo wale wanaohudumu katika hema hawaruhusiwi kushiriki.
+Tunayo madhabahu ambayo wale wanaohudumu katika hema hawaruhusiwi kushiriki.
 
 ## Waebrania 13:11
 
@@ -71,7 +71,7 @@ Kumbukeni kutenda mema na kushiriki na wengine, kwa maana dhabihu kama hizo zina
 
 ## Waebrania 13:17
 
-Muwe na ujasiri kwa viongozi wenu na mtiini mamlaka yao, kwa maana wanakesha juu ya roho zenu kama wale watakaotoa hesabu. Waacheni wafanye hivyo kwa furaha na si kwa kulalamika, kwa maana hiyo haitakuwa na faida kwenu.
+Watiini viongozi wenu na mnyenyekee kwa mamlaka yao, kwa maana wanakesha juu ya roho zenu kama wale watakaotoa hesabu. Waacheni wafanye hivyo kwa furaha na si kwa kulalamika, kwa maana hiyo haitakuwa na faida kwenu.
 
 ## Waebrania 13:18
 

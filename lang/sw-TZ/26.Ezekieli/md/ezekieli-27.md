@@ -30,8 +30,8 @@ Mwambie Tiro, anayekaa kwenye lango la bahari, mfanyabiashara wa watu kwa pwani 
 
 > Kwa mialoni kutoka Bashani
 > walitengeneza makasia yako;
-> sitaha yako ilipambwa kwa pembe za ndovu kutoka kwa mti wa mboxi
-> kutoka pwani za Kipro.
+> sitaha yako ya mti wa mboxi
+> kutoka pwani za Kipro ilipambwa kwa pembe za ndovu.
 
 ## Ezekieli 27:7
 

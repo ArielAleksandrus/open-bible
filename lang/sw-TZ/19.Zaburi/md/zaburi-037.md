@@ -84,7 +84,7 @@
 
 ## Zaburi 37:14
 
-> Waovu wanatayarisha silaha zao  
+> Waovu wanachomoa upanga na kupinda upinde  
 > Kuwaangusha maskini na wahitaji,  
 > Kuwadhuru wale wanaotembea kwa unyofu.
 

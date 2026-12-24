@@ -277,7 +277,7 @@ na makazi yao yote yaliyokuwa karibu na miji hii hadi Baali.
 
 ## 1 Mambo ya Nyakati 4:34
 
-Meshobabu, Yamleki, na Yosha, baba wa Amazia,
+Meshobabu, Yamleki, na Yosha mwana wa Amazia,
 
 ## 1 Mambo ya Nyakati 4:35
 
@@ -289,7 +289,7 @@ na Elioenai, Yaakoba, Yeshoyaia, Asaia, Adieli, Yesimieli, na Benaia,
 
 ## 1 Mambo ya Nyakati 4:37
 
-na Ziza, alikuwa mwana wa Shifi, ambaye alikuwa wa Aloni, ambaye alikuwa wa Yedaya, ambaye alikuwa wa Shimri, ambaye alikuwa wa Shemaia—
+na Ziza mwana wa Shifi, mwana wa Aloni, mwana wa Yedaya, mwana wa Shimri, mwana wa Shemaia—
 
 ---
 

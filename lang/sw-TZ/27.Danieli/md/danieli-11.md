@@ -78,7 +78,7 @@ Baada ya hayo, atarudi kuelekea ngome za nchi yake mwenyewe lakini atajikwaa na 
 
 ## Danieli 11:20
 
-Mrithi wake atatuma afisa kukusanya kodi ili kudumisha fahari ya kifalme. Hata hivyo, baada ya miaka michache, ataangamizwa, lakini si kwa hasira au katika vita.
+Mrithi wake atatuma afisa kukusanya kodi ili kudumisha fahari ya kifalme. Hata hivyo, ndani ya siku chache, ataangamizwa, lakini si kwa hasira au katika vita.
 
 ## Danieli 11:21
 
@@ -118,7 +118,7 @@ Kwa wakati uliowekwa atavamia Kusini tena, lakini wakati huu matokeo yatakuwa to
 
 ## Danieli 11:30
 
-Meli kutoka maeneo ya magharibi zitampinga, na atapoteza moyo. Kisha atarudi na kuachilia hasira yake dhidi ya agano takatifu. Atarudi na kuonyesha upendeleo kwa wale wanaoacha agano takatifu.
+Meli za Kitimu zitampinga, na atapoteza moyo. Kisha atarudi na kuachilia hasira yake dhidi ya agano takatifu. Atarudi na kuonyesha upendeleo kwa wale wanaoacha agano takatifu.
 
 ## Danieli 11:31
 
@@ -174,7 +174,7 @@ Atapata udhibiti wa hazina za dhahabu na fedha na utajiri wote wa Misri, na Wali
 
 ## Danieli 11:44
 
-Lakini habari kutoka mashariki na kaskazini zitamtia hofu, badala yake atatoka kwa hasira: kuharibu na kuangamiza wengi.
+Lakini habari kutoka mashariki na kaskazini zitamtia hofu, naye atatoka kwa hasira kali ili kuharibu na kuangamiza wengi.
 
 ## Danieli 11:45
 

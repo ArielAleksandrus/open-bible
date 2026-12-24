@@ -30,7 +30,7 @@ Au je, nilifanya kosa kwa kujishusha ili ninyi muinuliwe, kwa sababu nilihubiri 
 
 ## 2 Wakorintho 11:8
 
-Nilichukua msaada kutoka kwa makanisa mengine, nikikubali msaada wao ili niwahudumie ninyi;
+Niliyapora makanisa mengine, nikikubali msaada wao ili niwahudumie ninyi;
 
 ## 2 Wakorintho 11:9
 

@@ -49,7 +49,7 @@ Wakati huo Tiro itasahaulika kwa miaka sabini, kama siku za mfalme mmoja. Mwisho
 “Chukua kinubi, zunguka mji, ewe kahaba uliyepuuzwa; piga kinubi vizuri, imba nyimbo nyingi, ili upate kukumbukwa.”
 
 ## Isaya 23:17
-Mwisho wa miaka sabini, Bwana ataitunza Tiro. Atarudi kwenye biashara yake na atafanya biashara na falme zote juu ya uso wa dunia.
+Mwisho wa miaka sabini, Bwana ataitunza Tiro. Atarudi kwenye ujira wake na atafanya ukahaba na falme zote juu ya uso wa dunia.
 
 ## Isaya 23:18
 Lakini mapato yake na mishahara yake vitatengwa kwa Bwana; havitahifadhiwa au kuwekwa akiba, bali faida zake zitatoa chakula kingi na mavazi mazuri kwa wale wanaokaa mbele za Bwana.

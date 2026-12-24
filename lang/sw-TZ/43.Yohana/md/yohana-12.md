@@ -110,7 +110,7 @@ Amin, amin nawaambia, isipokuwa punje ya ngano ikianguka ardhini na kufa, hubaki
 
 ## Yohana 12:25
 
-Yeyote anayependa maisha yake atayapoteza, lakini yeyote asiyethamini maisha yake katika ulimwengu huu atayahifadhi kwa ajili ya uzima wa milele.
+Yeyote anayependa maisha yake atayapoteza, lakini yeyote anayechukia maisha yake katika ulimwengu huu atayahifadhi kwa ajili ya uzima wa milele.
 
 ## Yohana 12:26
 

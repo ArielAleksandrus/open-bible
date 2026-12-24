@@ -108,7 +108,7 @@ Yesu akamwambia, “Mimi ndimi ufufuo na uzima. Yeyote anayeamini ndani yangu at
 
 ## Yohana 11:26
 
-na yeyote anayeishi kwa kuwa na imani ndani yangu hatakufa kamwe. Je, unaamini hili?”
+na yeyote anayeishi na kuniamini hatakufa kamwe. Je, unaamini hili?”
 
 ## Yohana 11:27
 
@@ -218,7 +218,7 @@ Hamwelewi kwamba ni bora kwenu mtu mmoja afe kwa ajili ya watu kuliko taifa lote
 
 ## Yohana 11:51
 
-Hakusema haya kwa hiari yake mwenyewe, bali kama kuhani mkuu mwaka huo, alikuwa tayari ametabiri kwamba Yesu angekufa kwa ajili ya taifa la Kiyahudi,
+Hakusema haya kwa hiari yake mwenyewe, bali kama kuhani mkuu mwaka huo, alitabiri kwamba Yesu angekufa kwa ajili ya taifa la Kiyahudi,
 
 ## Yohana 11:52
 

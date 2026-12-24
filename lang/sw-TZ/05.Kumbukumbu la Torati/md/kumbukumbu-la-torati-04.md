@@ -86,7 +86,7 @@ Bwana alinikasirikia kwa sababu yenu, na akaapa kwamba sitavuka Yordani na kuing
 
 ## Kumbukumbu la Torati 4:22
 
-Nitakaa katika nchi hii; sitavuka Yordani; lakini ninyi mko karibu kuvuka na kumiliki nchi hiyo nzuri.
+Lazima nife katika nchi hii; sitavuka Yordani; lakini ninyi mko karibu kuvuka na kumiliki nchi hiyo nzuri.
 
 ## Kumbukumbu la Torati 4:23
 

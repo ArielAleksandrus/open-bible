@@ -61,7 +61,7 @@ Maneno ya kweli hudumu, lakini maneno ya udanganyifu ni ya muda mfupi.
 Wale wanaobeba udanganyifu mioyoni mwao hupanga maovu, lakini wale wanaokuza amani hupata furaha.
 
 ## Mithali 12:21
-Wenye haki hawakumbwi na madhara ya kudumu, lakini waovu hujazwa na matatizo.
+Wenye haki hawakumbwi na madhara, lakini waovu hujazwa na matatizo.
 
 ## Mithali 12:22
 Bwana huchukia midomo ya uongo, lakini hupendezwa na wale walio waaminifu.

@@ -151,7 +151,7 @@ Hawa wote walikuwa wana wa Yoktani.
 ## 1 Mambo ya Nyakati 1:28
 
 > Wana wa Abrahamu walikuwa:  
-> walioitwa Isaka na Ishmaeli.
+> Isaka na Ishmaeli.
 
 ## 1 Mambo ya Nyakati 1:29
 

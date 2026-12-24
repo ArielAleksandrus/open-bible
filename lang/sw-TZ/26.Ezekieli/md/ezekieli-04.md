@@ -34,7 +34,7 @@ Chakula utakachokula kitapimwa, shekeli ishirini kwa siku; utakula kwa nyakati z
 Maji utakayokunywa yatakuwa sehemu ya sita ya hini kwa kipimo; utakunywa kwa nyakati zilizowekwa.
 
 ## Ezekieli 4:12
-Utakula kama keki ya shayiri, ukioka mbele yao juu ya mafuta yasiyo ya kawaida.”
+Utakula kama keki ya shayiri, ukioka mbele yao juu ya kinyesi cha binadamu kilichokauka.”
 
 ## Ezekieli 4:13
 Bwana alisema, “Kwa namna hii wana wa Israeli watakula mkate wao uliochafuliwa miongoni mwa mataifa nitakayowatawanya.”

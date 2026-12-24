@@ -223,4 +223,4 @@ Basi Absalomu alikuwa amekimbilia na kwenda Geshuri, na alikuwa huko kwa miaka m
 ## 2 Samweli 13:39
 
 Na moyo wa Mfalme Daudi ulitamani kwenda kwa Absalomu;  
-na alikuwa katika huzuni juu ya kifo cha mwanawe Amnoni.
+kwa kuwa alikuwa amefarijika kuhusu kifo cha mwanawe Amnoni.

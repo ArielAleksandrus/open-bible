@@ -66,7 +66,7 @@ Kisha Musa akasema na Bwana,
 
 ## Hesabu 27:17
 
-ambaye atawaongoza na kuwaleta ndani, ili watu wa Bwana wasiwe kama kondoo wasio na mchungaji.”
+ambaye atatoka na kuingia mbele yao, na ambaye atawaongoza kutoka na kuwaleta ndani, ili watu wa Bwana wasiwe kama kondoo wasio na mchungaji.”
 
 ## Hesabu 27:18
 

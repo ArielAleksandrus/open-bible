@@ -92,7 +92,7 @@ Usiwadhulumu maskini kwa sababu ni maskini, wala usiwapondee wahitaji langoni,
 
 ## Mithali 22:23
 
-kwa maana Bwana atachukua kesi yao na ataleta haki.
+kwa maana Bwana atachukua kesi yao na atawapora wale wanaowapora.
 
 ---
 

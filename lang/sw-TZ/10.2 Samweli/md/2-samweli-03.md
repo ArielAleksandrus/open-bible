@@ -214,7 +214,7 @@ Na mfalme akaimba wimbo wa maombolezo kwa ajili ya Abneri na kusema,
 
 ## 2 Samweli 3:35
 
-Kisha watu wote wakaja kumletea Daudi chakula katika dhiki yake,  
+Kisha watu wote wakaja kumletea Daudi chakula katika dhiki yake kungali bado mchana,  
 lakini Daudi akaapa, akisema,  
 “Mungu na anifanyie hivyo, na zaidi pia,  
 ikiwa nitakula mkate au kitu kingine chochote kabla ya jua kutua.”

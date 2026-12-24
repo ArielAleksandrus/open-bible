@@ -10,7 +10,7 @@ Sauli alimchukua siku hiyo na hakumruhusu kurudi nyumbani kwa baba yake.
 
 ## 1 Samweli 18:3
 
-Kisha Yonathani akafanya agano na Daudi na alijitoa kwake; kama kwa nafsi yake mwenyewe.
+Kisha Yonathani akafanya agano na Daudi kwa sababu alijitoa kwake, kama kwa nafsi yake mwenyewe.
 
 ## 1 Samweli 18:4
 
@@ -133,4 +133,4 @@ Hofu ya Sauli kwa Daudi iliongezeka. Hivyo, Sauli akabaki kuwa adui wa Daudi dai
 
 ## 1 Samweli 18:30
 
-Kisha wakuu wa Wafilisti walitoka kwenda vitani, na ikawa, kila mara walipotoka, Daudi alikuwa akifanikiwa zaidi kuliko watumishi wote wa Sauli.
+Kisha wakuu wa Wafilisti walitoka kwenda vitani, na ikawa, kila mara walipotoka, Daudi alikuwa akifanikiwa zaidi kuliko watumishi wote wa Sauli, hivyo jina lake likaheshimiwa sana.

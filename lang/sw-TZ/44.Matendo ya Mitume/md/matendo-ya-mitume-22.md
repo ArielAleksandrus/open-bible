@@ -14,7 +14,7 @@ Waliposikia akizungumza nao kwa lugha ya Kiebrania, walinyamaza zaidi; naye akas
 
 ## Matendo ya Mitume 22:4
 
-Nililifuatilia Njia hii bila huruma, nikiwafunga na kuwaweka wanaume na wanawake gerezani,
+Niliitesa Njia hii hata kufa, nikiwafunga na kuwaweka wanaume na wanawake gerezani,
 
 ## Matendo ya Mitume 22:5
 

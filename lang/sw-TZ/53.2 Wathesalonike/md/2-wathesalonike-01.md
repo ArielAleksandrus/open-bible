@@ -3,7 +3,7 @@
 ## 2 Wathesalonike 1:1
 
 Kutoka kwa Paulo, Silvano, na Timotheo,  
-kwa kanisa la Wathesalonike, la Mungu Baba yetu na Bwana Yesu Kristo:
+kwa kanisa la Wathesalonike, katika Mungu Baba yetu na Bwana Yesu Kristo:
 
 ## 2 Wathesalonike 1:2
 

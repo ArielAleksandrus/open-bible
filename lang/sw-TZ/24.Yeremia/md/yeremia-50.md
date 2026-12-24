@@ -109,7 +109,7 @@ Lakini Mkombozi wao ni mwenye nguvu; Bwana wa Majeshi ni jina lake. Atatetea kwa
 Upanga juu ya makuhani wake wa orakuli! Watakuwa wapumbavu. Upanga juu ya mashujaa wake! Watajawa na hofu.
 
 ## Yeremia 50:37
-Upanga juu ya farasi zake na magari yake na wageni wote katika safu zake! Watakuwa dhaifu. Upanga juu ya hazina zake! Zitaporwa.
+Upanga juu ya farasi zake na magari yake na wageni wote katika safu zake! Watakuwa kama wanawake. Upanga juu ya hazina zake! Zitaporwa.
 
 ## Yeremia 50:38
 Ukame juu ya maji yake! Yatakauka. Kwa maana ni nchi ya sanamu, na wanakuwa wazimu kwa hofu.

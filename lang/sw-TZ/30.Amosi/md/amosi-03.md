@@ -2,7 +2,7 @@
 
 ## Amosi 3:1
 
-Sikieni neno hili ambalo Bwana amesema juu yenu, enyi watu wa Israeli, juu ya jamaa yote ambayo aliipandisha kutoka nchi ya Misri:
+Sikieni neno hili ambalo Bwana amesema juu yenu, enyi watu wa Israeli, juu ya jamaa yote ambayo niliipandisha kutoka nchi ya Misri:
 
 ## Amosi 3:2
 

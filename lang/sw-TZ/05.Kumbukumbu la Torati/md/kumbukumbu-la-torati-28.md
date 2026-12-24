@@ -142,7 +142,7 @@ Zitakuwa ishara na ajabu kwako na kwa wazao wako kwa wakati wote.
 Kwa sababu hukumtumikia Bwana Mungu wako kwa furaha na shangwe wakati wa ustawi,
 
 ## Kumbukumbu la Torati 28:48
-kwa hiyo katika njaa na kiu, katika uchi na umaskini mkubwa, utawatumikia adui ambao Bwana atawatuma dhidi yako. Ataweka nira nzito shingoni mwako mpaka atakapokuangamiza.
+kwa hiyo katika njaa na kiu, katika uchi na umaskini mkubwa, utawatumikia adui ambao Bwana atawatuma dhidi yako. Ataweka nira ya chuma shingoni mwako mpaka atakapokuangamiza.
 
 ## Kumbukumbu la Torati 28:49
 Bwana ataleta taifa dhidi yako kutoka mahali pa mbali, kutoka miisho ya dunia, kama tai anavyoshuka, taifa ambalo lugha yake hutaelewa,

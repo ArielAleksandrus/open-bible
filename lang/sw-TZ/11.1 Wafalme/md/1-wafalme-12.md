@@ -137,7 +137,7 @@ ili kupigana na nyumba ya Israeli ili kurudisha ufalme kwa Rehoboamu mwana wa Su
 
 ## 1 Wafalme 12:22
 
-Hata hivyo, ujumbe wa Bwana ukamjia Shemaya, mtu wa Mungu, ukisema,
+Hata hivyo, ujumbe wa Mungu ukamjia Shemaya, mtu wa Mungu, ukisema,
 
 ## 1 Wafalme 12:23
 

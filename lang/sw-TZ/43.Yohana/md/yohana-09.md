@@ -160,7 +160,7 @@ Yesu akamwambia, “Umemwona; kwa hakika, ndiye anayezungumza nawe.”
 
 ## Yohana 9:38
 
-Yule mtu akajibu, “Bwana, naamini,” akamheshimu.
+Yule mtu akajibu, “Bwana, naamini,” akamwabudu.
 
 ---
 

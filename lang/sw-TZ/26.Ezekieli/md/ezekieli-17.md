@@ -43,7 +43,7 @@ Alimchukua mmoja wa ukoo wa kifalme na kufanya agano naye, akimweka chini ya kia
 ili ufalme ushushwe, usijitukuze, bali udumishe agano ili uendelee.
 
 ## Ezekieli 17:15
-Lakini aliasi dhidi yake kwa kutuma wajumbe wake Misri kwa ajili ya farasi na jeshi kubwa. Je, atafanikiwa? Je, anaweza kuvunja agano na kuponyoka?
+Lakini aliasi dhidi yake kwa kutuma wajumbe wake Misri kwa ajili ya farasi na jeshi kubwa. Je, atafanikiwa? Je, afanyaye mambo kama hayo ataponyoka? Je, anaweza kuvunja agano na kuponyoka?
 
 ## Ezekieli 17:16
 Hakika kama niishivyo, asema Bwana Mwenyezi, atakufa Babeli, katika nchi ya mfalme aliyemweka kwenye kiti cha enzi, ambaye kiapo chake alikidharau na agano lake alivunja.

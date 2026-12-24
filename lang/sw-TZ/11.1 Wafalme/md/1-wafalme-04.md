@@ -66,7 +66,7 @@ pia eneo la Argobu, ambalo liko Bashani—miji sitini mikubwa yenye kuta na mako
 
 ## 1 Wafalme 4:14
 
-Ahinadabu, alikuwa mwana wa Ido, katika Mahanaimu;
+Ahinadabu, mwana wa Ido, katika Mahanaimu;
 
 ## 1 Wafalme 4:15
 
@@ -78,11 +78,11 @@ Baana, mwana wa Hushai - aliyekuwa na jukumu la Asheri na Bealothi;
 
 ## 1 Wafalme 4:17
 
-Yehoshafati, alikuwa mwana wa Parua, katika Isakari;
+Yehoshafati, mwana wa Parua, katika Isakari;
 
 ## 1 Wafalme 4:18
 
-Shimei, alikuwa mwana wa Ela, katika Benyamini;
+Shimei, mwana wa Ela, katika Benyamini;
 
 ## 1 Wafalme 4:19
 

@@ -76,7 +76,7 @@ Basi Musa akatoka na kuwaambia watu yale Bwana aliyosema. Akakusanya wazee sabin
 Kisha Bwana akashuka katika wingu na kuzungumza naye, na akachukua sehemu ya Roho iliyokuwa juu yake na kuiweka juu ya wale wazee sabini. Roho ilipowashukia, walitabiri, lakini hawakufanya hivyo tena.
 
 ## Hesabu 11:26
-Hata hivyo, watu wawili walikuwa wamebaki kambini; mmoja aliitwa Eldadi na mwingine Medadi. Roho pia iliwashukia, nao wakatabiri kambini.
+Hata hivyo, watu wawili walikuwa wamebaki kambini; mmoja aliitwa Eldadi na mwingine Medadi. Roho pia iliwashukia. Walikuwa miongoni mwa walioorodheshwa, lakini hawakuwa wametoka kwenda hemani, nao wakatabiri kambini.
 
 ## Hesabu 11:27
 Kijana mmoja akakimbilia kwa Musa na kumjulisha, “Eldadi na Medadi wanatabiri kambini.”

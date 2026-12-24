@@ -26,7 +26,7 @@ na makazi yake yaliyo bara yatakufa kwa upanga. Ndipo watajua ya kuwa mimi ndimi
 
 ## Ezekieli 26:7
 
-Kwa maana ndivyo asemavyo Bwana Mwenyezi: Tazama, ninaleta dhidi ya Tiro Nebukadneza mfalme wa Babeli, mfalme wa wafalme, pamoja na farasi, magari ya vita, wapanda farasi, na jeshi kubwa.
+Kwa maana ndivyo asemavyo Bwana Mwenyezi: Tazama, ninaleta dhidi ya Tiro kutoka kaskazini Nebukadneza mfalme wa Babeli, mfalme wa wafalme, pamoja na farasi, magari ya vita, wapanda farasi, na jeshi kubwa.
 
 ## Ezekieli 26:8
 

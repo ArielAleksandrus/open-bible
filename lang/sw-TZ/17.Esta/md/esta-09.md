@@ -28,7 +28,7 @@ Ndani ya ngome ya Shushani, Wayahudi waliua na kuwaangamiza watu mia tano.
 
 ## Esta 9:7
 
-Parshandatha, Dalphoni, Aspatha,
+Waliwaua Parshandatha, Dalphoni, Aspatha,
 
 ## Esta 9:8
 

@@ -89,7 +89,7 @@ Kisha Bwana akasema na Ayubu kutoka katika kisulisuli, akasema:
 
 ## Ayubu 38:17
 
-> Je, siri za mauti zimeonyeshwa kwako?
+> Je, malango ya mauti yameonyeshwa kwako?
 > Je, umeona malango ya ulimwengu wa kivuli?
 
 ## Ayubu 38:18

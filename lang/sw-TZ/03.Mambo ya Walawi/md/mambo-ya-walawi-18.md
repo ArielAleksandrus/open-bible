@@ -30,7 +30,7 @@ Usifunue utupu wa baba yako, ambao ni utupu wa mama yako. Yeye ni mama yako; usi
 
 ## Mambo ya Walawi 18:8
 
-Usimsaidie kuvua nguo mke wa baba yako, ni kama kumfanya baba yako kuwa uchi.
+Usifunue utupu wa mke wa baba yako, ni kama kumfanya baba yako kuwa uchi.
 
 ## Mambo ya Walawi 18:9
 
@@ -58,11 +58,11 @@ Usifunue utupu wa mke wa ndugu wa baba yako; yeye ni shangazi yako.
 
 ## Mambo ya Walawi 18:15
 
-Usimsaidie kuvua nguo mkwe wako, kwa kuwa yeye ni mke wa mwanao.
+Usifunue utupu wa mkwe wako, kwa kuwa yeye ni mke wa mwanao; usifunue utupu wake.
 
 ## Mambo ya Walawi 18:16
 
-Usimsaidie kuvua nguo mke wa ndugu yako, kwa kuwa itamdhalilisha ndugu yako.
+Usifunue utupu wa mke wa ndugu yako, kwa kuwa itamdhalilisha ndugu yako.
 
 ## Mambo ya Walawi 18:17
 

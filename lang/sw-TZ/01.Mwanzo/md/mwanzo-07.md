@@ -78,7 +78,7 @@ Maji yalizidi sana juu ya dunia, na milima yote mirefu chini ya mbingu yote ikaf
 
 ## Mwanzo 7:20
 
-Maji yalipanda na kufunika milima kwa kina cha zaidi ya dhiraa kumi na tano.
+Maji yalipanda na kufunika milima kwa kina cha dhiraa kumi na tano.
 
 ## Mwanzo 7:21
 

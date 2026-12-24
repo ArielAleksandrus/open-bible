@@ -57,5 +57,5 @@ Kanisa lililo Babeli, lililochaguliwa pamoja nanyi, linawasalimu, na pia mwanang
 
 ## 1 Petro 5:14
 
-Salimianeni kwa ishara ya upendo.  
+Salimianeni kwa busu la upendo.  
 Amani iwe kwenu nyote mlio katika Kristo.

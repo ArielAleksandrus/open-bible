@@ -34,7 +34,7 @@ Hatimaye, kuweni hodari katika Bwana na katika nguvu za uweza wake mkuu.
 Vaeni silaha zote za Mungu, ili muweze kusimama imara dhidi ya hila za ibilisi.
 
 ## Waefeso 6:12
-Kwa maana mapambano yetu si dhidi ya wapinzani wa kibinadamu, bali dhidi ya watawala, dhidi ya mamlaka, dhidi ya nguvu za ulimwengu huu wa giza, na dhidi ya majeshi ya pepo wabaya katika ulimwengu wa roho.
+Kwa maana mapambano yetu si dhidi ya damu na nyama, bali dhidi ya watawala, dhidi ya mamlaka, dhidi ya nguvu za ulimwengu huu wa giza, na dhidi ya majeshi ya pepo wabaya katika ulimwengu wa roho.
 
 ## Waefeso 6:13
 Kwa hiyo, chukueni silaha zote za Mungu, ili muweze kupinga siku ya uovu, na mkiisha kufanya yote, kusimama imara.

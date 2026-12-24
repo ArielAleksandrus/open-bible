@@ -82,7 +82,7 @@ Na hii ndiyo hukumu: Nuru imekuja ulimwenguni, lakini watu walipenda giza kuliko
 
 ## Yohana 3:20
 
-Wale watendao maovu huiepuka nuru, wakihofia matendo yao yatafichuliwa.
+Wale watendao maovu huichukia nuru na kuiepuka, wakihofia matendo yao yatafichuliwa.
 
 ## Yohana 3:21
 

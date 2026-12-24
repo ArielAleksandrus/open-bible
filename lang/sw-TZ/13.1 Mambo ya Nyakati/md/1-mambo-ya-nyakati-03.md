@@ -34,11 +34,11 @@ Hawa walikuwa wanawe waliozaliwa huko Yerusalemu:
 
 ## 1 Mambo ya Nyakati 3:6
 
-> na Ibhari, Elishama, na Elifeleti, walizaliwa
+> na Ibhari, Elishama, na Elifeleti,
 
 ## 1 Mambo ya Nyakati 3:7
 
-> Noga, Nefegi, na Yafia, walizaliwa
+> Noga, Nefegi, na Yafia,
 
 ## 1 Mambo ya Nyakati 3:8
 

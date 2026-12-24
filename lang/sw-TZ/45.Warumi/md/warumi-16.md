@@ -106,4 +106,4 @@ lakini sasa imefunuliwa na kujulikana kupitia maandiko ya kinabii kwa amri ya Mu
 
 ## Warumi 16:27
 
-Kwa Mungu mmoja wa kweli, mwenye hekima na anayestahili utukufu milele kupitia Yesu Kristo. Amina.
+Kwa Mungu aliye pekee mwenye hekima, uwe utukufu milele kupitia Yesu Kristo. Amina.

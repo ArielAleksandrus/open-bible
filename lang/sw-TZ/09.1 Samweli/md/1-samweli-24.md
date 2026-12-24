@@ -81,7 +81,7 @@ Kama mithali ya kale inavyosema,
 ## 1 Samweli 24:14
 
 Mfalme wa Israeli ametoka kumfuata nani?  
-Unamfuatilia nani? Mbwa tu, kiroboto mmoja?
+Unamfuatilia nani? Mbwa aliyekufa, kiroboto mmoja?
 
 ## 1 Samweli 24:15
 

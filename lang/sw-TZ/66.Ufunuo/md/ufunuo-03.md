@@ -46,7 +46,7 @@ Yeye aliye na sikio, na asikie yale ambayo Roho ayaambia makanisa.
 Najua matendo yako, kwamba wewe si baridi wala moto. Ingekuwa heri kama ungekuwa baridi au moto!
 
 ## Ufunuo 3:16
-Kwa hiyo, kwa kuwa wewe ni vuguvugu—si moto wala baridi—niko karibu kukutapika.
+Kwa hiyo, kwa kuwa wewe ni vuguvugu—si moto wala baridi—niko karibu kukutapika kutoka kinywani mwangu.
 
 ## Ufunuo 3:17
 Unasema, ‘Mimi ni tajiri; nimepata utajiri na sihitaji kitu chochote.’ Lakini huelewi kwamba wewe ni mnyonge, wa kusikitikiwa, maskini, kipofu, na uchi.

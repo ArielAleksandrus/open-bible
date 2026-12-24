@@ -115,7 +115,7 @@ Wana wa Merari walikuwa:
 
 Wa Gershoni:
 
-> Libni aliyemzaa, Yahathi aliyemzaa, Zima
+> Libni aliyemzaa, Yahathi aliyemzaa, Zima aliyemzaa,
 
 ## 1 Mambo ya Nyakati 6:21
 
@@ -127,11 +127,11 @@ Wa Gershoni:
 
 Ukoo wa Kohathi ulikuwa na:
 
-> Aminadabu aliyemzaa, Kora aliyemzaa, Asiri,
+> Aminadabu aliyemzaa, Kora aliyemzaa, Asiri aliyemzaa,
 
 ## 1 Mambo ya Nyakati 6:23
 
-> Elkana aliyemzaa, Ebiasafu aliyemzaa, Asiri,
+> Elkana aliyemzaa, Ebiasafu aliyemzaa, Asiri aliyemzaa,
 
 ## 1 Mambo ya Nyakati 6:24
 
@@ -235,7 +235,7 @@ Ndugu wa Hemani, Asafu, alisimama upande wake wa kulia,
 
 ## 1 Mambo ya Nyakati 6:41
 
-> ambaye baba yake alikuwa Ethni, ambaye baba yake alikuwa Zera, ambaye baba yake alikuwa Adai,
+> ambaye baba yake alikuwa Ethni, ambaye baba yake alikuwa Zera, ambaye baba yake alikuwa Adaya,
 
 ## 1 Mambo ya Nyakati 6:42
 

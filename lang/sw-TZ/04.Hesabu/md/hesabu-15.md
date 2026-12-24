@@ -162,4 +162,4 @@ Ndipo mtakumbuka kuzitii amri Zangu zote na mtakuwa wakfu kwa Mungu wenu.
 
 ## Hesabu 15:41
 
-Mimi ndimi Bwana Mungu wenu, niliyewatoa kutoka Misri ili niwe Mungu wenu.”
+Mimi ndimi Bwana Mungu wenu, niliyewatoa kutoka Misri ili niwe Mungu wenu. Mimi ndimi Bwana Mungu wenu.”

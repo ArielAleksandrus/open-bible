@@ -86,7 +86,7 @@ Hamwezi kushiriki katika kikombe cha Bwana na kikombe cha mashetani; hamwezi kus
 
 ## 1 Wakorintho 10:22
 
-Au tutamchokoza Bwana? Hakika, sisi si wenye nguvu kuliko Yeye.
+Au tutamtia Bwana wivu? Je, sisi tuna nguvu kuliko Yeye?
 
 ## 1 Wakorintho 10:23
 

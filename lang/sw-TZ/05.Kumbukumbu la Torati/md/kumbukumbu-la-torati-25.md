@@ -10,7 +10,7 @@ Ikiwa mtu mwenye hatia anastahili kupigwa, hakimu atamfanya alale chini na atamc
 Hakimu hapaswi kutoa zaidi ya viboko arobaini, ili ndugu yako Mwisraeli asiwe wa kudharauliwa machoni pako kwa kupigwa kupita kiasi.
 
 ## Kumbukumbu la Torati 25:4
-Usimzuie ng'ombe kula wakati anapofanya kazi ya kupura nafaka.
+Usimfunge ng'ombe kinywa wakati anapofanya kazi ya kupura nafaka.
 
 ## Kumbukumbu la Torati 25:5
 Ikiwa ndugu wanaishi pamoja na mmoja wao akifa bila kuwa na mwana, mjane hatapaswa kuolewa nje ya familia. Ndugu wa marehemu atamwoa na kutimiza wajibu wa shemeji kwake.
@@ -34,7 +34,7 @@ Familia yake itajulikana katika Israeli kama Nyumba ya Asiye na Kiatu.
 Ikiwa wanaume wawili wanapigana na mke wa mmoja wao anaingilia kati kumwokoa mume wake kutoka kwa mshambulizi wake, na ananyoosha mkono na kumshika sehemu zake za siri,
 
 ## Kumbukumbu la Torati 25:12
-utachukua hatua inayofaa. Usiwe na huruma.
+utaukata mkono wake. Usiwe na huruma.
 
 ## Kumbukumbu la Torati 25:13
 Usiwe na vipimo vya uzito tofauti katika mfuko wako—kimoja kizito, kimoja chepesi.

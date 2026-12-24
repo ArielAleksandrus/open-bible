@@ -58,7 +58,7 @@ Hii ndiyo sababu hata agano la kwanza halikuanzishwa bila damu.
 Musa alipokuwa amewaambia watu wote kila amri ya sheria, alichukua damu ya ndama na mbuzi, pamoja na maji, sufu nyekundu, na hisopo, na kunyunyiza juu ya kitabu na watu wote.
 
 ## Waebrania 9:20
-Akasema, “Hii inawakilisha damu ya agano, ambalo Mungu amewaamuru kulishika.”
+Akasema, “Hii ndiyo damu ya agano, ambalo Mungu amewaamuru kulishika.”
 
 ## Waebrania 9:21
 Vivyo hivyo, alinynyiza kwa damu hema na vyombo vyote vilivyotumika katika sherehe zake.

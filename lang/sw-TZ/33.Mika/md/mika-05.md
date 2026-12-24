@@ -9,9 +9,9 @@
 
 ## Mika 5:2
 
-> “Na wewe, Bethlehemu, katika nchi ya Yuda,  
-> si mdogo kabisa miongoni mwa watawala wa Yuda;  
-> kwa maana kutoka kwako atatoka mtawala atakayechunga watu wangu Israeli.  
+> “Lakini wewe, Bethlehemu Efratha,  
+> uliye mdogo miongoni mwa koo za Yuda,  
+> kutoka kwako atanitokea yeye atakayetawala juu ya Israeli.  
 > Nyakati zake za kutoka ni za zamani sana,  
 > Tangu siku za milele.”
 

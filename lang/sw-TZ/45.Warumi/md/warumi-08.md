@@ -134,7 +134,7 @@ Ni nani atakayewashtaki wale ambao Mungu amewachagua? Ni Mungu anayewahesabia ha
 
 ## Warumi 8:34
 
-Basi ni nani atakayewahukumu? Hakuna. Kristo Yesu aliyekufa—na zaidi ya hayo, aliyefufuliwa—yuko mkono wa kuume wa Mungu na pia anatufanyia maombezi.
+Basi ni nani atakayewahukumu? Kristo Yesu aliyekufa—na zaidi ya hayo, aliyefufuliwa—yuko mkono wa kuume wa Mungu na pia anatufanyia maombezi.
 
 ## Warumi 8:35
 

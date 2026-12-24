@@ -106,7 +106,7 @@ Amnyang'anyae baba yake na kumfukuza mama yake ni mwana wa aibu na fedheha.
 
 ## Mithali 19:27
 
-Ukiacha kusikiliza maelekezo, utapotea kutoka kwenye maneno ya maarifa.
+Ukiacha kusikiliza maelekezo, mwanangu, utapotea kutoka kwenye maneno ya maarifa.
 
 ## Mithali 19:28
 

@@ -7,7 +7,7 @@ Paulo, mtumishi wa Mungu na mtume wa Yesu Kristo, kwa ajili ya imani ya wateule 
 katika tumaini la uzima wa milele, ambao Mungu, asiyeweza kusema uongo, aliuahidi zamani za kale,
 
 ## Tito 1:3
-na sasa, kwa wakati wake uliowekwa, ameufunua kwa njia ya mahubiri niliyoaminiwa kwa amri ya Mungu Mwokozi wetu,
+na sasa, kwa wakati wake uliowekwa, amelifunua neno lake kwa njia ya mahubiri niliyoaminiwa kwa amri ya Mungu Mwokozi wetu,
 
 ## Tito 1:4
 Kwa Tito, mwanangu wa kweli katika imani yetu ya pamoja: Neema na amani kutoka kwa Mungu Baba na Kristo Yesu Mwokozi wetu.

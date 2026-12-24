@@ -96,7 +96,7 @@ Akigeuka kwa wanafunzi wake, akasema:
 > Heri ninyi mlio na njaa sasa,
 > kwa kuwa mtashibishwa.
 > Heri ninyi mliao sasa,
-> kwa kuwa mtapata furaha.
+> kwa kuwa mtacheka.
 
 ## Luka 6:22
 

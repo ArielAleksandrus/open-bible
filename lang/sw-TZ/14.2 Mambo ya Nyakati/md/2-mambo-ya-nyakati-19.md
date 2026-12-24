@@ -9,7 +9,7 @@ Yehoshafati, mfalme wa Yuda, alifika salama nyumbani kwake huko Yerusalemu.
 ## 2 Mambo ya Nyakati 19:2
 
 Na Yehu mwana wa Hanani mwonaji akatoka kwenda kumlaki na kumwambia Mfalme Yehoshafati,  
-“Je, unapaswa kuwasaidia waovu na kuwapenda wanaomchukia Bwana, na hivyo kuleta ghadhabu juu yako kutoka kwa Bwana?
+“Je, unapaswa kuwasaidia waovu na kuwapenda wanaomchukia Bwana? Kwa sababu ya hili, ghadhabu imekuja juu yako kutoka kwa Bwana.
 
 ---
 

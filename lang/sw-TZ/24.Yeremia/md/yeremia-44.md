@@ -13,7 +13,7 @@ kwa sababu ya matendo yao maovu ambayo yalinikasirisha kwa kutoa sadaka na kumtu
 Niliwatuma watumishi wangu wote manabii kwenu mara kwa mara, nikisema, ‘Msifanye tendo hili la machukizo ninalolichukia.’
 
 ## Yeremia 44:5
-Lakini hamkusikiliza wala kutilia maanani ili kuacha uovu wenu, kuacha kutoa sadaka kwa miungu mingine.
+Lakini hawakusikiliza wala kutilia maanani ili kuacha uovu wao, kuacha kutoa sadaka kwa miungu mingine.
 
 ## Yeremia 44:6
 Kwa hiyo, hasira yangu na ghadhabu yangu zilimwagika na kuteketeza miji ya Yuda na mitaa ya Yerusalemu, na kuiacha katika magofu na ukiwa kama ilivyo leo.

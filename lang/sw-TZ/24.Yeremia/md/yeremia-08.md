@@ -80,7 +80,7 @@ Sikilizeni kilio cha watu wangu kutoka nchi ya mbali: “Je, Bwana hayuko Sayuni
 
 ## Yeremia 8:20
 
-“Msimu wa mavuno umepita, kiangazi hakijaisha, na bado hatujaokolewa.”
+“Msimu wa mavuno umepita, kiangazi kimekwisha, na bado hatujaokolewa.”
 
 ## Yeremia 8:21
 

@@ -91,4 +91,4 @@ Yeyote anayeleta shida kwa familia yake atarithi upepo tu, na mpumbavu atamtumik
 Tunda la wenye haki ni mti wa uzima, na wenye hekima huokoa maisha.
 
 ## Mithali 11:31
-Ikiwa wenye haki wanapewa thawabu duniani, je, si zaidi waovu na wenye dhambi!
+Ikiwa wenye haki wanalipwa duniani, je, si zaidi waovu na wenye dhambi!

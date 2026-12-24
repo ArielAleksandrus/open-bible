@@ -66,7 +66,7 @@ Mpanzi hupanda neno.
 
 ## Marko 4:15
 
-Wengine ni kama mbegu kando ya njia ambapo neno hupandwa. Mara tu wanaposikia, adui huja na kuliondoa neno lililopandwa ndani yao.
+Wengine ni kama mbegu kando ya njia ambapo neno hupandwa. Mara tu wanaposikia, Shetani huja na kuliondoa neno lililopandwa ndani yao.
 
 ## Marko 4:16
 

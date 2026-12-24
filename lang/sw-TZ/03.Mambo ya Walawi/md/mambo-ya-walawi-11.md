@@ -34,7 +34,7 @@ Hampaswi kula nyama yao au kugusa mizoga yao; wanachukuliwa kuwa najisi kwenu.
 
 ## Mambo ya Walawi 11:9
 
-“‘Miongoni mwa viumbe vyote vinavyoishi majini, mnaweza kula vyote vyenye mapezi na magamba.
+“‘Miongoni mwa viumbe vyote vinavyoishi majini, iwe baharini au mitoni, mnaweza kula vyote vyenye mapezi na magamba.
 
 ## Mambo ya Walawi 11:10
 

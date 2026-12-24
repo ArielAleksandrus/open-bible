@@ -10,7 +10,7 @@ Nawapongeza kwa kunikumbuka katika mambo yote na kwa kushikilia sana mapokeo kam
 
 ## 1 Wakorintho 11:3
 
-Nataka muelewe kwamba Kristo ndiye kiongozi wa kila mwanamume, mwanamume ndiye kiongozi wa mwanamke, na Mungu ndiye kiongozi wa Kristo.
+Nataka muelewe kwamba Kristo ndiye kichwa cha kila mwanamume, mwanamume ndiye kichwa cha mwanamke, na Mungu ndiye kichwa cha Kristo.
 
 ## 1 Wakorintho 11:4
 
@@ -98,7 +98,7 @@ Na baada ya kushukuru, aliuvunja na kusema, “Huu ni mwili wangu, ambao ni kwa 
 
 ## 1 Wakorintho 11:25
 
-Vivyo hivyo, baada ya chakula, alichukua kikombe, akisema, “Kikombe hiki kinawakilisha agano jipya katika damu yangu; fanyeni hivi, kila mnapokunywa, kwa kunikumbuka mimi.”
+Vivyo hivyo, baada ya chakula, alichukua kikombe, akisema, “Kikombe hiki ni agano jipya katika damu yangu; fanyeni hivi, kila mnapokunywa, kwa kunikumbuka mimi.”
 
 ## 1 Wakorintho 11:26
 

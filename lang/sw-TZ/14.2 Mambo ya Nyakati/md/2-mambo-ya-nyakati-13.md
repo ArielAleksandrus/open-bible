@@ -29,7 +29,7 @@ Abiya alisimama juu ya Mlima Zemaraimu, ulioko katika nchi ya vilima ya Efraimu,
 
 ## 2 Mambo ya Nyakati 13:5
 
-Je, hamjui kwamba Bwana Mungu wa Israeli alimpa Daudi na wazao wake ufalme juu ya Israeli milele kwa agano la kudumu?
+Je, hamjui kwamba Bwana Mungu wa Israeli alimpa Daudi na wazao wake ufalme juu ya Israeli milele kwa agano la chumvi?
 
 ---
 

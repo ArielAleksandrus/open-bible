@@ -70,7 +70,7 @@ Kisha Bwana akawainulia waamuzi waliowaokoa kutoka mikononi mwa wanyang'anyi wao
 
 ## Waamuzi 2:17
 
-Lakini hawakuwasikiliza waamuzi wao, bali walifanya ukahaba na miungu mingine na kuiabudu. Waligeuka haraka kutoka njia ambayo baba zao walitembea, ambao walitii amri za Bwana.
+Lakini hawakuwasikiliza waamuzi wao, bali walifanya ukahaba na miungu mingine na kuiabudu. Waligeuka haraka kutoka njia ambayo baba zao walitembea, ambao walitii amri za Bwana; wao hawakufanya kama baba zao walivyofanya.
 
 ## Waamuzi 2:18
 

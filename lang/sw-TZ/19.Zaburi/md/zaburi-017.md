@@ -46,7 +46,7 @@
 
 ## Zaburi 17:8
 
-> Nilinde kama mpendwa wako;  
+> Nilinde kama mboni ya jicho lako;  
 > Nifiche chini ya kivuli cha mbawa zako
 
 ## Zaburi 17:9
