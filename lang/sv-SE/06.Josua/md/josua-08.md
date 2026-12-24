@@ -132,11 +132,11 @@ som Herrens tjänare Mose hade befallt israeliterna, som det är skrivet i Moses
 
 ## Josua 8:32
 
-I israeliternas åsyn skrev Josua på stenar en kopia av Moses lag.
+I israeliternas åsyn skrev Josua på stenar en kopia av Moses lag, som denne hade skrivit.
 
 ## Josua 8:33
 
-Hela Israel, med sina äldste, tjänstemän och domare, stod på båda sidor om Herrens förbundsark, vända mot de levitiska prästerna som bar den. Både de främlingar som bodde bland dem och de infödda var närvarande. Hälften av folket stod framför berget Gerissim och hälften framför berget Ebal, som Herrens tjänare Mose hade befallt när han välsignade Israels folk.
+Hela Israel, med sina äldste, tjänstemän och domare, stod på båda sidor om Herrens förbundsark, vända mot de levitiska prästerna som bar den. Både de främlingar som bodde bland dem och de infödda var närvarande. Hälften av folket stod framför berget Gerissim och hälften framför berget Ebal, som Herrens tjänare Mose hade befallt, för att välsigna Israels folk.
 
 ## Josua 8:34
 

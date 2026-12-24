@@ -211,7 +211,7 @@ där
 
 ## Markus 9:49
 
-För alla kommer att renas med eld.
+För alla kommer att saltas med eld.
 
 ## Markus 9:50
 

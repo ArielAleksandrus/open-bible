@@ -166,8 +166,8 @@ För David steg inte upp till himlen, och ändå sade han,
 
 ## Apostlagärningarna 2:35
 
-> tills jag lägger dina fiender
-> under dina fötter."'
+> tills jag gör dina fiender
+> till en fotpall för dina fötter."'
 
 ## Apostlagärningarna 2:36
 

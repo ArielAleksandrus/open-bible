@@ -70,7 +70,7 @@ För djupt inom mig gläds jag åt Guds lag;
 men jag ser en annan lag i arbete i mig, som för krig mot mitt sinnes lag och gör mig till en fånge under syndens lag som verkar i min kropp.
 
 ## Romarbrevet 7:24
-Vilken plågad människa jag är! Vem ska rädda mig från denna kropp som är dömd till döden?
+Vilken eländig människa jag är! Vem ska rädda mig från denna kropp som är dömd till döden?
 
 ## Romarbrevet 7:25
-Tack vare Gud, som befriar mig genom Jesus Kristus vår Herre! Så är jag själv i mitt sinne en slav under Guds lag, men i mitt kött en slav under syndens lag.
+Gud vare tack genom Jesus Kristus vår Herre! Så är jag själv i mitt sinne en slav under Guds lag, men i mitt kött en slav under syndens lag.

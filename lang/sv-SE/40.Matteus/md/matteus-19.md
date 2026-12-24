@@ -82,7 +82,7 @@ Han svarade: "Varför frågar du mig om vad som är gott? Det finns bara En som 
 
 ## Matteus 19:19
 
-respektera din far och mor, och vårda din nästa som dig själv."
+hedra din far och mor, och älska din nästa som dig själv."
 
 ## Matteus 19:20
 

@@ -22,7 +22,7 @@ Den som hånar den fattige förolämpar hans Skapare; den som gläds åt olycka 
 
 ## Ordspråksboken 17:6
 
-Barnbarn är de gamlas stolthet, och föräldrarnas ära är deras barn.
+Barnbarn är de gamlas stolthet, och barnens ära är deras föräldrar.
 
 ## Ordspråksboken 17:7
 

@@ -44,7 +44,7 @@ Jag hör många viska, "Skräck från alla håll! Fördöm honom! Låt oss förd
 
 ## Jeremia 20:11
 
-Men Herren är med mig som en mäktig krigare; därför ska mina förföljare snubbla och inte segra. De ska bli mycket skamsna, deras vanära ska aldrig glömmas.
+Men Herren är med mig som en mäktig krigare; därför ska mina förföljare snubbla och inte segra. De ska bli mycket skamsna, för de har inte lyckats; deras vanära ska aldrig glömmas.
 
 ## Jeremia 20:12
 
@@ -56,7 +56,7 @@ Sjung till Herren, prisa Herren! För han räddar den behövandes liv ur de onda
 
 ## Jeremia 20:14
 
-Må dagen för min födelse bli bortglömd! Må dagen då min mor födde mig inte firas!
+Förbannad vare dagen för min födelse! Må dagen då min mor födde mig inte firas!
 
 ## Jeremia 20:15
 

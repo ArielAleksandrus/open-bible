@@ -94,7 +94,7 @@ mildhet och självbehärskning. Mot dessa ting finns ingen lag.
 
 ## Galaterbrevet 5:24
 
-De som tillhör Kristus Jesus har dödat köttet med dess passioner och begär.
+De som tillhör Kristus Jesus har korsfäst köttet med dess passioner och begär.
 
 ## Galaterbrevet 5:25
 

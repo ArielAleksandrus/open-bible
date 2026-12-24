@@ -62,7 +62,7 @@ Om ni ber mig om något i mitt namn, ska jag uppfylla det.
 
 ## Johannes 14:15
 
-"Ty om ni älskar mig, kommer ni att lyda mina bud.
+"Om ni älskar mig, kommer ni att lyda mina bud.
 
 ## Johannes 14:16
 
@@ -74,7 +74,7 @@ sanningens Ande. Världen kan inte ta emot honom, eftersom den varken ser honom 
 
 ## Johannes 14:18
 
-Jag ska inte lämna er ensamma utan försörjning; jag ska komma till er.
+Jag ska inte lämna er föräldralösa; jag ska komma till er.
 
 ## Johannes 14:19
 

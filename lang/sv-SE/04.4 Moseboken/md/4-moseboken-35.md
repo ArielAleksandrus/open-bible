@@ -61,7 +61,7 @@ Blodshämnaren ska avrätta mördaren; när hämnaren möter mördaren, ska häm
 Om någon knuffar en annan av hat, eller kastar något på dem med illvillig avsikt, vilket resulterar i död,
 
 ## Fjärde Moseboken 35:21
-eller om någon slår en annan med fientlighet och orsakar död, är förövaren en mördare och måste dödas. Blodshämnaren ska avrätta mördaren när de möts.
+eller om någon slår en annan med handen i fientlighet och orsakar död, är förövaren en mördare och måste dödas. Blodshämnaren ska avrätta mördaren när de möts.
 
 ## Fjärde Moseboken 35:22
 "Men om någon plötsligt knuffar en annan utan fientlighet, eller kastar något på dem utan illvillig avsikt,

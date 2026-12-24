@@ -225,4 +225,4 @@ Den tjänarens herre ska komma en dag när han inte väntar det och i en stund h
 
 ## Matteus 24:51
 
-Han ska straffa honom hårt och ge honom hans plats bland hycklarna, där ska det bli gråt och tandagnisslan.
+Han ska hugga honom i stycken och ge honom hans plats bland hycklarna, där ska det bli gråt och tandagnisslan.

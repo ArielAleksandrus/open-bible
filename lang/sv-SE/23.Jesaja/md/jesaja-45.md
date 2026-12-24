@@ -26,7 +26,7 @@ så att från solens uppgång till dess nedgång människor ska veta att det int
 
 ## Jesaja 45:7
 
-Jag skapar ljus och formar mörker, jag ger välstånd och tillåter utmaningar; jag, Herren, gör alla dessa saker.
+Jag skapar ljus och formar mörker, jag ger välstånd och skapar olycka; jag, Herren, gör alla dessa saker.
 
 ## Jesaja 45:8
 

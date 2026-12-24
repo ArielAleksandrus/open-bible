@@ -9,7 +9,7 @@ Joshafat, Juda kung, kom säkert tillbaka till sitt hus i Jerusalem.
 ## 2 Krönikeboken 19:2
 
 Och Jehu, son till Hanani, siaren, gick ut för att möta honom och sade till kung Joshafat,  
-"Ska du hjälpa de ogudaktiga och älska dem som hatar Herren, och därmed dra Herrens vrede över dig?
+"Ska du hjälpa de ogudaktiga och älska dem som hatar Herren? Därför har vrede från Herren kommit över dig.
 
 ---
 

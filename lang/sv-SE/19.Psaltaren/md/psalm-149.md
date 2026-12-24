@@ -36,8 +36,8 @@
 
 ## Psalm 149:7
 
-> För att skipa rättvisa bland folken,  
-> Och tillrättavisa folken,
+> För att utkräva hämnd på nationerna,  
+> Och straffa folken,
 
 ## Psalm 149:8
 

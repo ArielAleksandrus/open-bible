@@ -42,7 +42,7 @@ och med all ondskans bedrägeri för dem som går förlorade, eftersom de inte v
 
 ## 2 Thessalonikerbrevet 2:11
 
-På grund av detta kommer Gud att låta dem påverkas av en stark villfarelse, så att de tror på vad som är falskt,
+På grund av detta kommer Gud att sända dem en stark villfarelse, så att de tror på vad som är falskt,
 
 ## 2 Thessalonikerbrevet 2:12
 

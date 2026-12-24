@@ -66,7 +66,7 @@ Mose talade då till Herren,
 
 ## Fjärde Moseboken 27:17
 
-en som ska leda dem ut och föra dem in, så att Herrens folk inte blir som får utan herde.”
+en som ska gå ut och gå in framför dem, och som ska leda dem ut och föra dem in, så att Herrens folk inte blir som får utan herde.”
 
 ## Fjärde Moseboken 27:18
 

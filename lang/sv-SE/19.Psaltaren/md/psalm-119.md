@@ -899,7 +899,7 @@
 
 ## Psalm 119:164
 
-> Jag prisar dig hela dagen  
+> Jag prisar dig sju gånger om dagen  
 > På grund av dina rättfärdiga domar.
 
 ## Psalm 119:165

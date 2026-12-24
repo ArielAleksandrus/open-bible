@@ -82,7 +82,7 @@ men om ni vägrar och gör uppror, ska ni falla för svärdet." Ty Herren har f�
 
 ## Jesaja 1:21
 
-Hur har den trogna staden blivit otrogen! Hon som var full av rättvisa! Rättfärdighet bodde en gång i henne, men nu mördare.
+Hur har den trogna staden blivit en sköka! Hon som var full av rättvisa! Rättfärdighet bodde en gång i henne, men nu mördare.
 
 ## Jesaja 1:22
 

@@ -58,7 +58,7 @@ Det är därför även det första förbundet inte invigdes utan blod.
 När Mose hade förkunnat varje bud av lagen för hela folket, tog han blodet av kalvar och bockar, med vatten, scharlakansröd ull och isop, och stänkte bokrullen och hela folket.
 
 ## Hebreerbrevet 9:20
-Han förklarade, "Detta representerar förbundets blod, som Gud har befallt er att hålla."
+Han förklarade, "Detta är förbundets blod, som Gud har befallt er att hålla."
 
 ## Hebreerbrevet 9:21
 På samma sätt stänkte han med blod både tabernaklet och alla kärl som användes i dess ceremonier.

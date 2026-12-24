@@ -67,7 +67,7 @@ Ta lite av blodet från altaret och lite av smörjelseoljan och stänk det på A
 "Ta från denna bagge fettet, fettsvansen, fettet som täcker inälvorna, leverns stora flik, de två njurarna med fettet på dem och det högra låret. (Detta är vigselbaggen.)
 
 ## Andra Moseboken 29:23
-Från korgen med osyrat bröd, ta ett bröd, en kaka av bröd blandat med olja och ett tunnbröd.
+Från korgen med osyrat bröd som står inför Herren, ta ett bröd, en kaka av bröd blandat med olja och ett tunnbröd.
 
 ## Andra Moseboken 29:24
 Lägg allt detta i Arons och hans söners händer och vifta det som ett viftoffer inför Herren.

@@ -62,7 +62,7 @@ Jag ska personligen ta hand om mina får och låta dem ligga ner, säger Herren 
 
 ## Hesekiel 34:16
 
-Jag ska söka upp de förlorade och föra tillbaka de vilsegångna. Jag ska binda om de skadade och stärka de svaga, men jag ska hantera de feta och de starka. Jag ska vara herde för hjorden med rättvisa.
+Jag ska söka upp de förlorade och föra tillbaka de vilsegångna. Jag ska binda om de skadade och stärka de svaga, men jag ska förgöra de feta och de starka. Jag ska vara herde för hjorden med rättvisa.
 
 ## Hesekiel 34:17
 

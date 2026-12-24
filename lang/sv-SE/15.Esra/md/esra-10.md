@@ -130,7 +130,7 @@ Från Harims ätt: Elieser, Jissia, Malkia, Shemaja, Simeon,
 
 ## Esra 10:32
 
-Inklusive Benjamin, Malluk och Shemarja.
+Benjamin, Malluk och Shemarja.
 
 ## Esra 10:33
 

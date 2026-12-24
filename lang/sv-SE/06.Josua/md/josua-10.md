@@ -156,7 +156,7 @@ Efteråt gick Josua och hela Israel med honom upp från Eglon till Hebron och at
 
 ## Josua 10:37
 
-De intog det och slog det med svärdet, tillsammans med dess kung, dess byar och alla i det. Han lämnade inga överlevande, precis som de hade gjort med Eglon.
+De intog det och slog det med svärdet, tillsammans med dess kung, dess byar och alla i det. Han lämnade inga överlevande, precis som de hade gjort med Eglon; han förstörde det och alla i det fullständigt.
 
 ## Josua 10:38
 

@@ -2,7 +2,7 @@
 
 ## Apostlagärningarna 25:1
 
-Några dagar efter att ha anlänt till provinsen reste Festus till Jerusalem från Caesarea.
+Tre dagar efter att ha anlänt till provinsen reste Festus till Jerusalem från Caesarea.
 
 ## Apostlagärningarna 25:2
 

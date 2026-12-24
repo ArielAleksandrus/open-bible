@@ -10,7 +10,7 @@ Nu närmade sig det osyrade brödets högtid, som kallas påsk.
 
 ## Lukas 22:3
 
-Då påverkade Satan Judas, kallad Iskariot, som var en av de tolv.
+Då for Satan in i Judas, kallad Iskariot, som var en av de tolv.
 
 ## Lukas 22:4
 

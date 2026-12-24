@@ -76,7 +76,7 @@ Så Mose gick ut och berättade för folket vad Herren hade sagt. Han samlade sj
 Sedan kom Herren ner i molnet och talade till honom, och tog av den Ande som var över honom och lade den på de sjuttio äldste. När Anden vilade över dem, profeterade de, men gjorde det inte igen.
 
 ## Fjärde Mosebok 11:26
-Men två män hade stannat kvar i lägret; den ene hette Eldad och den andre Medad. Anden vilade också över dem, och de profeterade i lägret.
+Men två män hade stannat kvar i lägret; den ene hette Eldad och den andre Medad. Anden vilade också över dem. De var bland de uppskrivna, men de hade inte gått ut till tältet, och de profeterade i lägret.
 
 ## Fjärde Mosebok 11:27
 En ung man skyndade sig till Mose och berättade för honom: "Eldad och Medad profeterar i lägret.”

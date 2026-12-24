@@ -148,7 +148,7 @@ Herren svarade sitt folk:
 
 ## Joel 2:21
 
-> Frukta inte, Juda land;
+> Frukta inte, du land;
 > var glad och jubla,
 > ty Herren har gjort stora ting!
 

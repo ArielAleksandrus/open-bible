@@ -10,7 +10,7 @@ och sade: "Omvänd er, för himmelriket är nära."
 
 ## Matteus 3:3
 
-Detta är den som profeten Jesaja talade om: "En röst ropar i öknen: 'Bered väg för Herren, gör stigarna raka för vår Gud.'"
+Detta är den som profeten Jesaja talade om: "En röst ropar i öknen: 'Bered väg för Herren, gör stigarna raka för honom.'"
 
 ## Matteus 3:4
 

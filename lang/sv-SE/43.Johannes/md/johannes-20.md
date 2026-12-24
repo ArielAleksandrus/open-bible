@@ -118,7 +118,7 @@ Sedan sade han till Tomas: "Sätt ditt finger här; se mina händer. Räck ut di
 
 ## Johannes 20:28
 
-Tomas ropade till honom: "Du är min Herre och min Gud!"
+Tomas ropade till honom: "Min Herre och min Gud!"
 
 ## Johannes 20:29
 

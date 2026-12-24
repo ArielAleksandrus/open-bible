@@ -148,7 +148,7 @@ Han svarade, "Gå och säg till den räven, 'Jag kommer att fortsätta driva ut 
 
 ## Lukas 13:34
 
-O Jerusalem, Jerusalem, du som skadar profeterna och stenar dem som sänds till dig, hur ofta har jag önskat samla dina barn, som en höna samlar sina kycklingar under sina vingar, men ni ville inte.
+O Jerusalem, Jerusalem, du som dödar profeterna och stenar dem som sänds till dig, hur ofta har jag önskat samla dina barn, som en höna samlar sina kycklingar under sina vingar, men ni ville inte.
 
 ## Lukas 13:35
 

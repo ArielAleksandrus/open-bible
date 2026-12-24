@@ -58,7 +58,7 @@ Mitt på dagen, o kung, såg jag ett ljus från himlen, starkare än solen, lysa
 
 ## Apostlagärningarna 26:14
 
-Vi föll alla till marken, och jag hörde en röst tala till mig på hebreiska: 'Saul, Saul, varför förföljer du mig? Det är svårt för dig att stå emot uddarna.'
+Vi föll alla till marken, och jag hörde en röst tala till mig på hebreiska: 'Saul, Saul, varför förföljer du mig? Det är svårt för dig att sparka mot uddarna.'
 
 ## Apostlagärningarna 26:15
 
@@ -74,7 +74,7 @@ Jag ska rädda dig från ditt eget folk och från hedningarna. Jag sänder dig t
 
 ## Apostlagärningarna 26:18
 
-för att öppna deras ögon och vända dem från mörker till ljus, och från Satans makt till Gud, så att de kan få syndernas förlåtelse och en plats bland dem som är helgade genom tro på mig.'
+för att öppna deras ögon och vända dem från mörker till ljus, och från Satans makt till Gud, så att de kan få syndernas förlåtelse och en arvedel bland dem som är helgade genom tro på mig.'
 
 ---
 

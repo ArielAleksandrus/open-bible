@@ -134,11 +134,11 @@ Herren talade också till Mose och Aron och sade:
 
 ## 3 Mosebok 14:34
 
-"När ni kommer in i Kanaans land, som jag ger er som er besittning, och jag tillåter en spridande mögel i ett hus i det landet,
+"När ni kommer in i Kanaans land, som jag ger er som er besittning, och jag låter ett spridande mögel komma i ett hus i det landet,
 
 ## 3 Mosebok 14:35
 
-måste husets ägare gå och säga till prästen: 'Jag har märkt något som liknar en oren mögel i mitt hus.'
+måste husets ägare gå och säga till prästen: 'Jag har märkt något som liknar ett orent mögel i mitt hus.'
 
 ## 3 Mosebok 14:36
 

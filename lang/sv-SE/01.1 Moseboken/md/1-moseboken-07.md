@@ -78,7 +78,7 @@ Vattnet rådde kraftigt över jorden, och alla de höga bergen under hela himlen
 
 ## Första Moseboken 7:20
 
-Vattnet steg och sänkte bergen till ett djup av mer än femton alnar.
+Vattnet steg och täckte bergen till ett djup av femton alnar.
 
 ## Första Moseboken 7:21
 

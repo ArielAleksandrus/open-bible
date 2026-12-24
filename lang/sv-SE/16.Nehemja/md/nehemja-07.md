@@ -227,7 +227,7 @@ Zihas, Hasufas, Tabbaots släkt,
 
 ## Nehemja 7:52
 
-> Besais, Meunims och tempeltjänaren Nefusheims släkt,
+> Besais, Meunims och Nefusheims släkt,
 
 ## Nehemja 7:53
 
@@ -257,7 +257,7 @@ efterkommande av Jaala, Darkon och Giddel,
 
 ## Nehemja 7:59
 
-efterkommande av Sefatja, Hattil, Pokeret-Hassebajim och tempeltjänaren Amon.
+efterkommande av Sefatja, Hattil, Pokeret-Hassebajim och Amon.
 
 ## Nehemja 7:60
 

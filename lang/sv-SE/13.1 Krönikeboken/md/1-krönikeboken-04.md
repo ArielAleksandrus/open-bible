@@ -277,7 +277,7 @@ och alla deras bosättningar som var runt dessa städer ända till Baal.
 
 ## 1 Krönikeboken 4:34
 
-Meshobab, Jamlek och Josha, far till Amasja,
+Meshobab, Jamlek och Josha, son till Amasja,
 
 ## 1 Krönikeboken 4:35
 
@@ -289,7 +289,7 @@ och Eljoenai, Jaakoba, Jeshohaia, Asaja, Adiel, Jesimiel och Benaja,
 
 ## 1 Krönikeboken 4:37
 
-och Siza, var son till Shifi, som var av Allon, som var av Jedaia, som var av Shimri, som var av Shemaja—
+och Siza, son till Shifi, son till Allon, son till Jedaia, son till Shimri, son till Shemaja—
 
 ---
 

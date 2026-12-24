@@ -68,7 +68,7 @@ tog David mycket koppar,
 
 ## 1 Krönikeboken 18:9
 
-När Tou, kungen av Hamat, hörde om Davids seger över hela Hadadezers armé,
+När Tou, kungen av Hamat, hörde om Davids seger över hela armén hos Hadadezer, kungen av Soba,
 
 ---
 

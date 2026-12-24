@@ -90,7 +90,7 @@ Då svarade rubeniterna, gaditerna och den halva Manasse stam till huvudena för
 
 ## Josua 22:22
 
-"Den Mäktige, Gud, Herren! Han vet, och låt Israel veta. Om detta har varit i uppror eller olydnad mot Herren, skona oss inte denna dag.
+"Den Mäktige, Gud, Herren! Den Mäktige, Gud, Herren! Han vet, och låt Israel veta. Om detta har varit i uppror eller olydnad mot Herren, skona oss inte denna dag.
 
 ## Josua 22:23
 

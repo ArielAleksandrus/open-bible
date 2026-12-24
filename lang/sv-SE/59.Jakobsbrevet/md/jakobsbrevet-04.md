@@ -57,7 +57,7 @@ Kom nu, ni som säger: "Idag eller imorgon ska vi gå till den eller den staden,
 
 ## Jakob 4:14
 
-Men ni vet inte hur ert liv kommer att vara imorgon. Ni är en dimma som syns en liten stund och sedan försvinner.
+Men ni vet inte hur ert liv kommer att vara imorgon. Vad är ert liv? Ni är en dimma som syns en liten stund och sedan försvinner.
 
 ## Jakob 4:15
 

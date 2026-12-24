@@ -160,7 +160,7 @@ Jesus sade: "Du har nu sett Honom; det är Han som talar med dig."
 
 ## Johannes 9:38
 
-Mannen svarade: "Herre, jag tror," och han ärade Honom.
+Mannen svarade: "Herre, jag tror," och han tillbad Honom.
 
 ---
 

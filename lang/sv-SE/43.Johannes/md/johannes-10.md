@@ -10,7 +10,7 @@ Men den som går in genom porten är fårens herde.
 
 ## Johannes 10:3
 
-Portvakten låter honom komma in, och fåren kommer när de hör hans röst. Han kallar sina egna får vid namn och de följer honom.
+Portvakten låter honom komma in, och fåren lyssnar till hans röst. Han kallar sina egna får vid namn och leder ut dem.
 
 ## Johannes 10:4
 
@@ -32,7 +32,7 @@ Så Jesus sa igen, "Sannerligen, sannerligen säger jag er, jag är porten för 
 
 ## Johannes 10:8
 
-Alla som kom före mig var som tjuvar och rövare, men fåren lyssnade inte på dem.
+Alla som kom före mig var tjuvar och rövare, men fåren lyssnade inte på dem.
 
 ## Johannes 10:9
 
@@ -46,7 +46,7 @@ Tjuven kommer bara för att stjäla, döda och förstöra; jag har kommit för a
 
 ## Johannes 10:11
 
-"Jag är den gode herden. Den gode herden är villig att ge sitt liv för fåren.
+"Jag är den gode herden. Den gode herden lägger ner sitt liv för fåren.
 
 ## Johannes 10:12
 
@@ -62,7 +62,7 @@ Han flyr eftersom han är en lejd arbetare och inte bryr sig om fåren.
 
 ## Johannes 10:15
 
-precis som Fadern känner mig och jag känner Fadern; och jag är villig att ge mitt liv för fåren.
+precis som Fadern känner mig och jag känner Fadern; och jag lägger ner mitt liv för fåren.
 
 ## Johannes 10:16
 
@@ -156,7 +156,7 @@ vad då med den som Fadern har helgat och sänt till världen? Varför anklagar 
 
 ## Johannes 10:37
 
-Om jag inte kan göra min Faders gärningar, tro mig inte.
+Om jag inte gör min Faders gärningar, tro mig inte.
 
 ## Johannes 10:38
 

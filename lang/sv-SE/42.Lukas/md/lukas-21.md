@@ -142,7 +142,7 @@ Sannerligen säger jag er, denna generation ska inte förgå förrän allt detta
 
 ## Lukas 21:33
 
-Även om himmel och jord förgår, ska mina ord aldrig förgå.
+Himmel och jord ska förgå, men mina ord ska aldrig förgå.
 
 ---
 

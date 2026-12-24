@@ -8,7 +8,7 @@ Abia gick bort och blev begravd i Davids stad; hans son Asa efterträdde honom s
 
 ## 2 Krönikeboken 14:2
 
-Asa handlade på ett sätt som var både behagligt och rättfärdigt inför Herren Gud,
+Asa gjorde det som var gott och rätt i Herrens, sin Guds, ögon,
 
 ---
 
@@ -86,4 +86,4 @@ De förstörde alla städer runt Gerar, för Herrens skräck hade fallit över d
 
 ## 2 Krönikeboken 14:15
 
-De slog också ihjäl dem som ägde boskap, och de tog med sig stora mängder får och kameler. Sedan återvände de till Jerusalem.
+De angrep också tälten för dem som ägde boskap, och de tog med sig stora mängder får och kameler. Sedan återvände de till Jerusalem.

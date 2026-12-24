@@ -54,7 +54,7 @@ De fattiga och tyrannen delar detta: Herren lyser upp bådas ögon.
 
 ## Ordspråksboken 29:14
 
-När en kung dömer de fattiga med rättvisa, kommer hans regeringstid att bli fast etablerad.
+När en kung dömer de fattiga med rättvisa, kommer hans regeringstid att bli fast etablerad för evigt.
 
 ---
 

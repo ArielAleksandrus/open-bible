@@ -31,7 +31,7 @@ I den nionde månaden av det femte året av Jojakim, Josias son, Juda kung, utly
 Då läste Baruk från bokrullen Jeremias ord för allt folket i Herrens hus, i Gemarjas, Shafans sons, kammare, i den övre gården, vid ingången till Herrens hus nya port.
 
 ## Jeremia 36:11
-När Mika, Gemarjas son, Shafans son, hörde alla orden från bokrullen,
+När Mika, Gemarjas son, Shafans son, hörde alla Herrens ord från bokrullen,
 
 ## Jeremia 36:12
 gick han ner till skrivarnas kammare i kungapalatset, där alla furstarna satt: Elishama skrivaren, Delaja, Shemajas son, Elnatan, Akbors son, Gemarja, Shafans son, Sidkia, Hananjas son, och alla de andra furstarna.

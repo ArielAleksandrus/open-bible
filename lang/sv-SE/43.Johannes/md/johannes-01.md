@@ -18,7 +18,7 @@ I honom var liv, och det livet var ljuset för alla människor.
 
 ## Johannes 1:5
 
-Ljuset lyser så klart i mörkret, att mörkret inte kan övervinna det.
+Ljuset lyser i mörkret, och mörkret kan inte övervinna det.
 
 ---
 
@@ -72,7 +72,7 @@ Av hans fullhet har vi alla fått nåd och åter nåd.
 
 ## Johannes 1:17
 
-För liksom lagen gavs genom Mose; nåden och sanningen kom genom Jesus Kristus.
+För lagen gavs genom Mose; nåden och sanningen kom genom Jesus Kristus.
 
 ## Johannes 1:18
 

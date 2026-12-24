@@ -58,7 +58,7 @@ Varför går ni nu till Egypten för att dricka Nilens vatten? Och varför går 
 Er ondska kommer att rätta er, och ert avfall kommer att tillrättavisa er. Tänk efter och inse hur ont och bittert det är för er att överge Herren er Gud och inte ha någon vördnad för mig," förklarar Herren, härskarornas Gud.
 
 ## Jeremia 2:20
-"Längesedan bröt ni av ert ok och slet av era band; ni sa, 'Jag kommer inte att tjäna dig!' Ja, på varje hög kulle och under varje utbredd träd lade ni er ner som en otrogen.
+"Längesedan bröt ni av ert ok och slet av era band; ni sa, 'Jag kommer inte att tjäna dig!' Ja, på varje hög kulle och under varje utbrett träd lade ni er ner som en prostituerad.
 
 ## Jeremia 2:21
 Jag hade planterat dig som en ädel vinstock, ett helt troget frö. Hur kunde du då vända dig mot mig till en fördärvad, vild vinstock?

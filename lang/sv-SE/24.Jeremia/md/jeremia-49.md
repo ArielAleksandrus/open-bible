@@ -28,7 +28,7 @@ Fly, vänd tillbaka, bo i djupen, ni invånare i Dedan, för jag ska föra olyck
 Om druvplockare kom till dig, skulle de inte lämna några efterplock? Om tjuvar kom om natten, skulle de inte stjäla bara så mycket de ville?
 
 ## Jeremia 49:10
-Men jag ska klä av Esau naken; jag ska avslöja hans gömställen, så att han inte kan dölja sig. Hans avkomma och hans bröder är förstörda, och han finns inte mer.
+Men jag ska klä av Esau naken; jag ska avslöja hans gömställen, så att han inte kan dölja sig. Hans avkomma, hans bröder och hans grannar är förstörda, och han finns inte mer.
 
 ## Jeremia 49:11
 Lämna dina föräldralösa; jag ska hålla dem vid liv. Dina änkor kan också lita på mig.”

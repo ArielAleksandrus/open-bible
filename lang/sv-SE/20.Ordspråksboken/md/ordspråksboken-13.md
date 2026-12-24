@@ -78,7 +78,7 @@ En uppfylld längtan är ljuv för själen, men dårar avskyr att vända sig bor
 
 ## Ordspråksboken 13:20
 
-Umgås med de visa och bli vis, för en dårars följeslagare lider skada.
+Umgås med de visa och bli vis, men en dårars följeslagare lider skada.
 
 ## Ordspråksboken 13:21
 

@@ -86,7 +86,7 @@ Ni kan inte dela Herrens bägare och demonernas bägare; ni kan inte delta i Her
 
 ## 1 Korinthierbrevet 10:22
 
-Eller ska vi utmana Herrens tålamod? Sannerligen, vi är inte starkare än Han.
+Eller ska vi väcka Herrens svartsjuka? Är vi starkare än Han?
 
 ## 1 Korinthierbrevet 10:23
 

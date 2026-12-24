@@ -74,7 +74,7 @@ De ingick ett förbund att söka Herren, sina fäders Gud, av hela sitt hjärta 
 
 ## 2 Krönikeboken 15:13
 
-och de som inte sökte Herren, Israels Gud, mötte stränga konsekvenser, oavsett deras status eller kön.
+och de som inte sökte Herren, Israels Gud, skulle dödas, vare sig liten eller stor, man eller kvinna.
 
 ---
 

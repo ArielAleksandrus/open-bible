@@ -50,7 +50,7 @@ Den dagen kallade Herren, härskarornas Gud, er till gråt, klagan, rakning av h
 
 ## Jesaja 22:13
 
-Men istället finns det glädje och festande, slakt av boskap och dödande av får, ätande av kött och drickande av vin: "Låt oss äta och dricka, för imorgon kan vi dö."
+Men istället finns det glädje och festande, slakt av boskap och dödande av får, ätande av kött och drickande av vin: "Låt oss äta och dricka, för imorgon dör vi."
 
 ## Jesaja 22:14
 

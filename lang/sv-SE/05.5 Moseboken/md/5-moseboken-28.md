@@ -142,7 +142,7 @@ De kommer att vara ett tecken och ett under för dig och dina ättlingar för al
 Eftersom du inte tjänade Herren din Gud med glädje och tacksamhet i välståndets tid,
 
 ## Femte Moseboken 28:48
-därför kommer du i hunger och törst, i nakenhet och svår fattigdom, att tjäna de fiender Herren sänder mot dig. Han kommer att lägga ett tungt ok på din nacke tills han har förintat dig.
+därför kommer du i hunger och törst, i nakenhet och svår fattigdom, att tjäna de fiender Herren sänder mot dig. Han kommer att lägga ett järnok på din nacke tills han har förintat dig.
 
 ## Femte Moseboken 28:49
 Herren kommer att föra en nation mot dig från en avlägsen plats, från jordens ändar, som en örn som sveper ner, en nation vars språk du inte förstår,

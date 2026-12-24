@@ -26,7 +26,7 @@ till priset av hans nåds härlighet, som han fritt har skänkt oss i den Älska
 
 ## Efesierbrevet 1:7
 
-Genom honom har vi återlösning genom hans offer, syndernas förlåtelse, i enlighet med hans nåds rikedomar
+Genom honom har vi återlösning genom hans blod, syndernas förlåtelse, i enlighet med hans nåds rikedomar
 
 ## Efesierbrevet 1:8
 

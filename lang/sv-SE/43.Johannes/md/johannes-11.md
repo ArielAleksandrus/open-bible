@@ -108,7 +108,7 @@ Jesus sa till henne: "Jag är uppståndelsen och livet. Den som tror på mig ska
 
 ## Johannes 11:26
 
-och den som lever genom att ha tro på mig ska aldrig verkligen dö. Tror du detta?"
+och den som lever och tror på mig ska aldrig dö. Tror du detta?"
 
 ## Johannes 11:27
 
@@ -218,7 +218,7 @@ Ni förstår inte att det är bättre för er att en man dör för folket än at
 
 ## Johannes 11:51
 
-Han sa inte detta av sig själv, i själva verket hade han som överstepräst redan profeterat det året att Jesus skulle dö för den judiska nationen,
+Han sa inte detta av sig själv, utan som överstepräst det året profeterade han att Jesus skulle dö för den judiska nationen,
 
 ## Johannes 11:52
 

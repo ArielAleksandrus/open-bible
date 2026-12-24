@@ -145,7 +145,7 @@ de ska dela lika.”
 
 ## 1 Samuelsboken 30:25
 
-Från den dagen och framåt, blev det fastställt som en stadga och en förordning för Israel.
+Från den dagen och framåt, blev det fastställt som en stadga och en förordning för Israel ända till denna dag.
 
 ---
 

@@ -26,8 +26,8 @@ Då svarade Job och sade,
 
 ## Job 19:6
 
-> förstå då att jag känner mig orättvist behandlad av Gud
-> och omgiven av Hans nät.
+> förstå då att Gud har gjort mig orätt
+> och omgett mig med Sitt nät.
 
 ---
 

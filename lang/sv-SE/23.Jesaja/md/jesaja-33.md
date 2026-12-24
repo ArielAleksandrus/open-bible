@@ -31,7 +31,7 @@ Landet sörjer och förtvinar, Libanon skäms och vissnar; Sharon är som en ök
 ”Nu ska jag agera,” säger Herren. ”Nu ska jag bli upphöjd; nu ska jag bli lyft upp.
 
 ## Jesaja 33:11
-Ni föder agnar, ni föder stubb; min andedräkt ska förtära er som eld.
+Ni föder agnar, ni föder stubb; er andedräkt ska förtära er som eld.
 
 ## Jesaja 33:12
 Folken ska brännas till kalk, som avhuggna törnbuskar som sätts i brand.

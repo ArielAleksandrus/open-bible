@@ -30,7 +30,7 @@ Mose lade stavarna inför Herren i vittnesbördets tält.
 
 ## Fjärde Mosebok 17:8
 
-Följande dag gick Mose in i tältet och såg att Arons stav, som representerade Levis stam, hade skjutit skott, blommat och burit mandlar.
+Följande dag gick Mose in i tältet och såg att Arons stav, som representerade Levis stam, hade skjutit skott, fått knoppar, blommat och burit mandlar.
 
 ## Fjärde Mosebok 17:9
 

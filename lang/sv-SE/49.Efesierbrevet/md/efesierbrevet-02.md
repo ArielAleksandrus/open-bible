@@ -2,7 +2,7 @@
 
 ## Efesierbrevet 2:1
 
-Och ni var andligt livlösa i era överträdelser och synder,
+Och ni var döda i era överträdelser och synder,
 
 ## Efesierbrevet 2:2
 
@@ -18,7 +18,7 @@ Men Gud, som är rik på barmhärtighet, på grund av sin stora kärlek till oss
 
 ## Efesierbrevet 2:5
 
-även när vi var andligt livlösa i våra överträdelser, gjorde oss levande med Kristus—av nåd är ni frälsta—
+även när vi var döda i våra överträdelser, gjorde oss levande med Kristus—av nåd är ni frälsta—
 
 ## Efesierbrevet 2:6
 

@@ -13,7 +13,7 @@ på grund av deras onda gärningar som väckte min vrede genom att bränna offer
 Jag sände alla mina tjänare profeterna till er upprepade gånger och sade: 'Begå inte denna avskyvärda handling som jag avskyr.'
 
 ## Jeremia 44:5
-Men ni lyssnade inte eller böjde era öron för att vända er från er ondska, för att upphöra med att bränna offer till andra gudar.
+Men de lyssnade inte eller böjde sina öron för att vända sig från sin ondska, för att upphöra med att bränna offer till andra gudar.
 
 ## Jeremia 44:6
 Därför utgöts min vrede och ilska och brann i Judas städer och Jerusalems gator, och lämnade dem i ruiner och ödeläggelse som de är idag.

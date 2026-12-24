@@ -25,7 +25,7 @@ medan hela Israels församling stod.
 
 Han förkunnade,  
 "Välsignad vare Herren, Israels Gud,  
-som talade till min far David,  
+som talade med Sin mun till min far David,  
 och har fullbordat det med Sina händer, sägande,
 
 ---
@@ -124,7 +124,7 @@ Du har talat med Din mun och har fullbordat det med Din hand, som det är idag.
 
 Så håll nu, Herre, Israels Gud, för Din tjänare, min far David,  
 det som Du har lovat honom, sägande,  
-'Du skall inte sakna en man som sitter på Israels tron,  
+'Du skall inte sakna en man som sitter inför Mig på Israels tron,  
 om bara dina söner tar hand om sin väg,  
 att vandra i Min lag som du har vandrat inför Mig.'
 

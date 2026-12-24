@@ -46,7 +46,7 @@
 
 ## Psalm 17:8
 
-> Bevara mig som den älskade;  
+> Bevara mig som Din ögonsten;  
 > Skydda mig under Dina vingars skugga
 
 ## Psalm 17:9

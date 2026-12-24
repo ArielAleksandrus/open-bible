@@ -84,7 +84,7 @@
 
 ## Psalm 37:14
 
-> De onda förbereder sina vapen  
+> De onda drar svärdet och spänner bågen  
 > För att fälla de fattiga och behövande,  
 > För att skada dem som vandrar uppriktigt.
 

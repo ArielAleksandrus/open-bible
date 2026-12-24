@@ -40,7 +40,7 @@ Men nu ska jag behandla kvarlevan av detta folk annorlunda än tidigare," förkl
 Precis som ni har varit en förbannelse bland nationerna, Juda hus och Israels hus, så ska jag rädda er, och ni ska bli en välsignelse. Frukta inte, utan låt era händer vara starka."
 
 ## Sakarja 8:14
-Så säger Herren Sebaot: "Precis som jag hade bestämt att bringa olycka över er när era förfäder väckte min vrede," säger Herren Sebaot,
+Så säger Herren Sebaot: "Precis som jag hade bestämt att bringa olycka över er när era förfäder väckte min vrede, och jag ångrade mig inte," säger Herren Sebaot,
 
 ## Sakarja 8:15
 "så har jag bestämt att göra gott igen mot Jerusalem och mot Juda hus. Frukta inte.

@@ -30,7 +30,7 @@ Eller gjorde jag fel genom att förnedra mig själv så att ni kunde upphöjas, 
 
 ## 2 Korinthierbrevet 11:8
 
-Jag tog stöd från andra församlingar, accepterade deras hjälp för att tjäna er;
+Jag plundrade andra församlingar, accepterade deras hjälp för att tjäna er;
 
 ## 2 Korinthierbrevet 11:9
 

@@ -63,7 +63,7 @@ och de var fästa vid huset med bjälkar av cederträ.
 
 ## 1 Kungaboken 6:11
 
-Sedan kom Herren till Salomo och sade,
+Sedan kom Herrens ord till Salomo och sade,
 
 ## 1 Kungaboken 6:12
 

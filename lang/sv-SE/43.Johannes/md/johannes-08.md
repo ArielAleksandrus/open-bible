@@ -116,7 +116,7 @@ De förstod inte att Han talade till dem om Sin Fader.
 
 ## Johannes 8:28
 
-Så Jesus sa, "När Fadern har upphöjt Människosonen, då kommer ni att veta och förstå att Jag är Han - och att Jag inte gör något av Mig själv, utan talar endast det som Fadern har lärt Mig.
+Så Jesus sa, "När ni har upphöjt Människosonen, då kommer ni att veta och förstå att Jag är Han - och att Jag inte gör något av Mig själv, utan talar endast det som Fadern har lärt Mig.
 
 ## Johannes 8:29
 

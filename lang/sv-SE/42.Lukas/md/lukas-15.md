@@ -100,7 +100,7 @@ Hämta den gödda kalven och slakta den. Låt oss äta och fira.
 
 ## Lukas 15:24
 
-För den här min son var som död och är levande igen; han var förlorad och är återfunnen.' Och de började fira.
+För den här min son var död och är levande igen; han var förlorad och är återfunnen.' Och de började fira.
 
 ---
 
@@ -134,4 +134,4 @@ Men när den här din son kommer tillbaka, som har slösat bort din egendom med 
 
 ## Lukas 15:32
 
-Men det var nödvändigt att fira och vara glad, för den här din bror var som död men nu är han levande igen; han var förlorad och är återfunnen.'"
+Men det var nödvändigt att fira och vara glad, för den här din bror var död och är levande igen; han var förlorad och är återfunnen.'"

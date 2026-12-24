@@ -82,7 +82,7 @@ Herren drev ut alla folken inför oss, inklusive amoréerna, som bodde i landet.
 
 ## Josua 24:19
 
-Josua sade till folket: "Ni kan finna det svårt att tjäna Herren. Han är en helig Gud; han är en nitälskande Gud. Han kommer inte att förbise er uppror och era synder.
+Josua sade till folket: "Ni kan inte tjäna Herren. Han är en helig Gud; han är en nitälskande Gud. Han kommer inte att förbise er uppror och era synder.
 
 ## Josua 24:20
 

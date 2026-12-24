@@ -10,7 +10,7 @@ Saul tog honom den dagen och tillät honom inte att återvända till sin fars hu
 
 ## 1 Samuel 18:3
 
-Då slöt Jonathan ett förbund med David och han var hängiven honom; som om det vore hans egen själ.
+Då slöt Jonathan ett förbund med David eftersom han var hängiven honom, som om det vore hans egen själ.
 
 ## 1 Samuel 18:4
 
@@ -133,4 +133,4 @@ När Saul observerade och förstod att Herren var med David, och att Michal, Sau
 
 ## 1 Samuel 18:30
 
-Då gick filistéernas befälhavare ut i strid, och det hände, så ofta de gick ut, att David var mer framgångsrik än alla Sauls tjänare.
+Då gick filistéernas befälhavare ut i strid, och det hände, så ofta de gick ut, att David var mer framgångsrik än alla Sauls tjänare, så att hans namn blev högt aktat.

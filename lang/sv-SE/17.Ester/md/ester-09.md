@@ -28,7 +28,7 @@ Inne i Susas fästning dödade och förgjorde judarna femhundra män.
 
 ## Ester 9:7
 
-Parshandata, Dalfon, Aspata,
+De dödade Parshandata, Dalfon, Aspata,
 
 ## Ester 9:8
 

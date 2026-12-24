@@ -25,7 +25,7 @@ De äldste i Moab och Midjan gav sig av och tog med sig betalningen för spådom
 Bileam sade till dem: "Stanna här över natten, så ska jag ge er det svar som Herren ger mig." Så de moabitiska ledarna stannade hos honom.
 
 ## Fjärde Moseboken 22:9
-Herren närmade sig Bileam och frågade: "Vilka är dessa män som är hos dig?"
+Gud närmade sig Bileam och frågade: "Vilka är dessa män som är hos dig?"
 
 ## Fjärde Moseboken 22:10
 Bileam svarade Gud: "Balak, Sippors son, kungen i Moab, har sänt mig detta budskap:

@@ -92,7 +92,7 @@ De kommer att göra alla dessa saker mot er på grund av mitt namn, eftersom de 
 
 ## Johannes 15:22
 
-Om jag inte hade kommit och talat till dem, skulle de inte känna till sin synd; men nu har de ingen ursäkt för sin synd.
+Om jag inte hade kommit och talat till dem, skulle de inte ha haft någon synd; men nu har de ingen ursäkt för sin synd.
 
 ## Johannes 15:23
 
@@ -100,7 +100,7 @@ Den som hatar mig, avskyr också min Fader.
 
 ## Johannes 15:24
 
-Om jag inte hade gjort de gärningar som ingen annan människa har gjort bland dem, skulle de inte känna till sin synd; men nu har de sett och hatar både mig och min Fader.
+Om jag inte hade gjort de gärningar som ingen annan människa har gjort bland dem, skulle de inte ha haft någon synd; men nu har de sett och hatar både mig och min Fader.
 
 ## Johannes 15:25
 

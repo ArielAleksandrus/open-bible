@@ -92,7 +92,7 @@ Utnyttja inte de fattiga för att de är fattiga, och krossa inte de behövande 
 
 ## Ordspråksboken 22:23
 
-för Herren kommer att ta upp deras sak och kommer att skipa rättvisa.
+för Herren kommer att ta upp deras sak och kommer att plundra dem som rånar dem.
 
 ---
 

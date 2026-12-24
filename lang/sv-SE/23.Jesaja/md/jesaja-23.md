@@ -49,7 +49,7 @@ På den tiden kommer Tyrus att glömmas i sjuttio år, som dagarna för en kung.
 "Ta upp en harpa, gå runt staden, du bortglömda sköka; spela harpa väl, sjung många sånger, så att du kan bli ihågkommen."
 
 ## Jesaja 23:17
-I slutet av sjuttio år kommer Herren att ta sig an Tyrus. Hon kommer att återvända till sin handel och kommer att bedriva handel med alla kungariken på jordens yta.
+I slutet av sjuttio år kommer Herren att ta sig an Tyrus. Hon kommer att återvända till sin skökolön och kommer att prostituera sig med alla kungariken på jordens yta.
 
 ## Jesaja 23:18
 Men hennes inkomster och hennes löner kommer att avsättas för Herren; de kommer inte att lagras eller samlas, utan hennes vinster kommer att ge riklig mat och praktfulla kläder för dem som bor i Herrens närvaro.

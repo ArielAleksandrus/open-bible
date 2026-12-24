@@ -60,7 +60,7 @@ Det var förberedelsedagen inför påsken, omkring sjätte timmen. Han sade till
 
 ## Johannes 19:15
 
-De ropade: "Bort med honom! Korsfäst honom!" Pilatus frågade: "Ska jag korsfästa er konung?" Översteprästerna svarade: "Vi har ingen annan konung än kejsaren."
+De ropade: "Bort med honom! Bort med honom! Korsfäst honom!" Pilatus frågade: "Ska jag korsfästa er konung?" Översteprästerna svarade: "Vi har ingen annan konung än kejsaren."
 
 ---
 

@@ -50,7 +50,7 @@ inte genom gärningar utan genom honom som kallar, blev hon tillsagd, "Den äldr
 
 ## Romarbrevet 9:13
 
-Som det uttrycks i Skriften: "Jakob älskade jag, men Esau fann jag inte behag i."
+Som det uttrycks i Skriften: "Jakob älskade jag, men Esau hatade jag."
 
 ## Romarbrevet 9:14
 

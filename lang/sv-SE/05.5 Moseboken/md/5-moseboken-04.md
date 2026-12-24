@@ -86,7 +86,7 @@ Herren blev vred på mig för er skull, och han svor att jag inte skulle gå öv
 
 ## Femte Moseboken 4:22
 
-Jag kommer att stanna i detta land; jag kommer inte att gå över Jordan; men ni är på väg att gå över och ta i besittning det goda landet.
+Jag måste dö i detta land; jag kommer inte att gå över Jordan; men ni är på väg att gå över och ta i besittning det goda landet.
 
 ## Femte Moseboken 4:23
 

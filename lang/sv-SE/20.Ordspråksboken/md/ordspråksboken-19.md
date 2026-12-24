@@ -106,7 +106,7 @@ Den som rånar sin far och driver ut sin mor är en skamlig och vanärande son.
 
 ## Ordspråksboken 19:27
 
-Om du slutar att lyssna på instruktioner, kommer du att avvika från kunskapens ord.
+Om du slutar att lyssna på instruktioner, min son, kommer du att avvika från kunskapens ord.
 
 ## Ordspråksboken 19:28
 

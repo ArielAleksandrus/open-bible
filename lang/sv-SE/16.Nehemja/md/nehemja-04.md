@@ -14,7 +14,7 @@ Tobia ammoniten, som var nära honom, sade: "Det de bygger—även om en räv sk
 
 ## Nehemja 4:4
 
-Hör oss, o vår Gud, för vi är föraktade. Vänd deras förolämpningar tillbaka på deras egna huvuden och gör dem till plundring i ett land av fångenskap.
+Hör oss, o vår Gud, för vi är föraktade. Vänd deras förolämpningar tillbaka på deras egna huvuden och låt dem bli tagna som byte i ett fångenskapens land.
 
 ## Nehemja 4:5
 

@@ -30,7 +30,7 @@ Om ni hade förstått vad detta betyder: 'Jag vill ha barmhärtighet, inte offer
 
 ## Matteus 12:8
 
-Ty Människosonen har makt över sabbaten."
+Ty Människosonen är Herre över sabbaten."
 
 ---
 
@@ -76,7 +76,7 @@ Detta gjordes för att uppfylla det som var sagt genom profeten Jesaja:
 
 > "Se, min tjänare som jag har utvalt,
 > min älskade som min själ har behag till;
-> jag har lagt min Ande på honom,
+> jag ska lägga min Ande på honom,
 > han ska förkunna rättvisa för folken.
 
 ## Matteus 12:19

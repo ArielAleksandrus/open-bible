@@ -43,7 +43,7 @@ Låt er inte ledas vilse av olika och främmande läror; det är fördelaktigt f
 
 ## Hebreerbrevet 13:10
 
-Vi har en helig plats från vilken de som tjänar tabernaklet inte får delta.
+Vi har ett altare från vilket de som tjänar tabernaklet inte får äta.
 
 ## Hebreerbrevet 13:11
 
@@ -71,7 +71,7 @@ Kom ihåg att göra gott och att dela med andra, för sådana offer behagar Gud.
 
 ## Hebreerbrevet 13:17
 
-Ha förtroende för era ledare och underordna er deras auktoritet, för de vakar över era själar som de som måste avlägga räkenskap. Låt dem göra detta med glädje och inte med suckan, för det skulle inte vara till någon nytta för er.
+Lyd era ledare och underordna er deras auktoritet, för de vakar över era själar som de som måste avlägga räkenskap. Låt dem göra detta med glädje och inte med suckan, för det skulle inte vara till någon nytta för er.
 
 ## Hebreerbrevet 13:18
 

@@ -28,7 +28,7 @@ Bocken blev övermåttan stor, men när den var på höjden av sin makt, bröts 
 Ur ett av dem kom ett litet horn, som växte övermåttan stort mot söder, öster och det vackra landet.
 
 ## Daniel 8:10
-Det växte upp till himlens här och kastade några av stjärnorna ner till jorden och trampade på dem.
+Det växte upp till himlens här och kastade några av hären och några av stjärnorna ner till jorden och trampade på dem.
 
 ## Daniel 8:11
 Det upphöjde sig till att bli lika stor som befälhavaren för Herrens här; det avlägsnade det dagliga offret från Herren, och hans helgedom blev omstörtad.

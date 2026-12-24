@@ -10,7 +10,7 @@ Må min undervisning falla som regn, mina ord drypa som dagg, som milt regn på 
 
 ## Femte Moseboken 32:3
 
-Ty jag ska förkunna Herrens namn; tillskriva vår Gud storhet!
+Ty jag ska förkunna Herrens namn; tillskriv vår Gud storhet!
 
 ## Femte Moseboken 32:4
 
@@ -66,7 +66,7 @@ De väckte hans svartsjuka med främmande gudar; med avskyvärda handlingar reta
 
 ## Femte Moseboken 32:17
 
-De offrade till andar som inte var gudar, till gudar de inte kände, till nya gudar som nyligen hade uppträtt, som era förfäder inte fruktade.
+De offrade till demoner som inte var gudar, till gudar de inte kände, till nya gudar som nyligen hade uppträtt, som era förfäder inte fruktade.
 
 ## Femte Moseboken 32:18
 
@@ -150,7 +150,7 @@ Då ska han säga om dem, 'Var är deras gudar, deras klippa i vilken de sökte 
 
 ## Femte Moseboken 32:38
 
-som då, förtärde fett från offren och drack vinet från dryckesoffret? Låt dem stiga upp och hjälpa er, låt dem vara ert skydd!
+som förtärde fettet från offren och drack vinet från dryckesoffret? Låt dem stiga upp och hjälpa er, låt dem vara ert skydd!
 
 ## Femte Moseboken 32:39
 

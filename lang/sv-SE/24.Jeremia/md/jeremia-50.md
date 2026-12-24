@@ -109,7 +109,7 @@ Men deras Återlösare är stark; Herren Sebaot är hans namn. Han ska kraftfull
 Ett svärd mot hennes orakelpräster! De ska bli dårar. Ett svärd mot hennes krigare! De ska fyllas med skräck.
 
 ## Jeremia 50:37
-Ett svärd mot hennes hästar och vagnar och alla utlänningar i hennes led! De ska bli svaga. Ett svärd mot hennes skatter! De ska bli plundrade.
+Ett svärd mot hennes hästar och vagnar och alla utlänningar i hennes led! De ska bli som kvinnor. Ett svärd mot hennes skatter! De ska bli plundrade.
 
 ## Jeremia 50:38
 En torka över hennes vatten! De ska torka ut. För det är ett land av avgudar, och de blir galna av skräck.

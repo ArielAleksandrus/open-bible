@@ -21,7 +21,7 @@ och han började undervisa dem och sade:
 ## Matteus 5:5
 
 > Saliga är de ödmjuka,
-> de ska ärva jorden.
+> för de ska ärva jorden.
 
 ## Matteus 5:6
 
@@ -214,4 +214,4 @@ Och om ni bara hälsar på era egna, vad gör ni då mer än andra? Gör inte he
 
 ## Matteus 5:48
 
-Därför, sträva efter att vara fullkomliga, så som er himmelske Fader är fullkomlig.
+Var därför fullkomliga, så som er himmelske Fader är fullkomlig.

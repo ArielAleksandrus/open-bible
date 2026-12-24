@@ -67,9 +67,9 @@ Profeternas budskap stämmer överens med detta, som det är skrivet:
 ## Apostlagärningarna 15:16
 
 > 'Efter detta ska jag återvända
-> och återställa Davids fallna hus.
+> och återställa Davids fallna hydda.
 > Jag ska bygga upp dess ruiner,
-> och jag ska resa det igen,
+> och jag ska resa den igen,
 
 ## Apostlagärningarna 15:17
 

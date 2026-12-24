@@ -72,7 +72,7 @@ varor av guld, silver, ädelstenar och pärlor; fint linne, purpur, siden och sc
 
 ## Uppenbarelseboken 18:13
 
-aromatiska kryddor, parfymer och rökelse; vin, olivolja, fint mjöl och vete; boskap och vagnar, och människor handlade som slavar.
+kanel, kryddor, rökverk, myrra och rökelse; vin, olivolja, fint mjöl och vete; boskap, får, hästar och vagnar; och slavars kroppar och själar.
 
 ## Uppenbarelseboken 18:14
 

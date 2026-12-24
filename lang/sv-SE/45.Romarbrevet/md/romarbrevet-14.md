@@ -66,7 +66,7 @@ Om din broder eller syster blir bedrövad på grund av vad du äter, handlar du 
 
 ## Romarbrevet 14:16
 
-Se till att dina goda handlingar inte blir kallade fel av andra.
+Se till att dina goda handlingar inte blir kallade onda av andra.
 
 ## Romarbrevet 14:17
 

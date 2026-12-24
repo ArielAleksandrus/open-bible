@@ -106,7 +106,7 @@ och höll en fest för alla sina tjänare.
 
 ## 1 Kungaboken 3:16
 
-Efteråt kom två kvinnor som var kända för sitt yrke till kungen och stod inför honom.
+Efteråt kom två prostituerade kvinnor till kungen och stod inför honom.
 
 ## 1 Kungaboken 3:17
 

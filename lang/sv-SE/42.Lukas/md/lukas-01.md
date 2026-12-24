@@ -114,7 +114,7 @@ I den sjätte månaden sände Gud ängeln Gabriel till en stad i Galileen som he
 
 ## Lukas 1:27
 
-till en ung kvinna som var trolovad med en man vid namn Josef, av Davids hus. Den unga kvinnans namn var Maria.
+till en jungfru som var trolovad med en man vid namn Josef, av Davids hus. Jungfruns namn var Maria.
 
 ## Lukas 1:28
 
@@ -172,11 +172,11 @@ där hon gick in i Sakarias hus och hälsade på Elisabet.
 
 ## Lukas 1:41
 
-När Elisabet hörde Marias hälsning, rörde sig barnet i hennes liv, och Elisabet blev fylld av den Helige Ande.
+När Elisabet hörde Marias hälsning, hoppade barnet till i hennes liv, och Elisabet blev fylld av den Helige Ande.
 
 ## Lukas 1:42
 
-Med hög röst utropade hon: "Välsignad är du bland kvinnor, och välsignat är barnet du bär!
+Med hög röst utropade hon: "Välsignad är du bland kvinnor, och välsignad är frukten av ditt moderliv!
 
 ## Lukas 1:43
 
@@ -293,7 +293,7 @@ Sakarias, hans far, blev fylld av den Helige Ande och började profetera:
 
 ## Lukas 1:69
 
-> Han har rest upp en mäktig frälsare åt oss
+> Han har rest upp ett frälsningens horn åt oss
 > i sin tjänare Davids hus,
 
 ## Lukas 1:70

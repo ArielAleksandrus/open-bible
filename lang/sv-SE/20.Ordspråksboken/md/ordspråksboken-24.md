@@ -72,7 +72,7 @@ Gläd dig inte när din fiende faller, och låt inte ditt hjärta vara glatt nä
 
 ## Ordspråksboken 24:18
 
-så att Herren inte märker det och vänder sin uppmärksamhet från dem.
+så att Herren inte märker det och ogillar det och vänder sin vrede från dem.
 
 ## Ordspråksboken 24:19
 

@@ -54,8 +54,6 @@ Men den som hatar sin broder eller syster är i mörkret och vandrar i mörkret,
 > Jag skriver till er, fäder,  
 > för ni känner honom som har varit från början.  
 > Jag skriver till er, unga män,  
-> för ni har övervunnit den onde.  
-> Jag har skrivit till er, unga män,  
 > för ni har övervunnit den onde.
 
 ## 1 Johannes 2:14

@@ -14,7 +14,7 @@ Frestaren närmade sig honom och sade: "Om du är Guds Son, befall dessa stenar 
 
 ## Matteus 4:4
 
-Men Jesus svarade: "Det står skrivet: 'Människan lever inte bara av bröd, utan av varje ord som utgår från Herrens mun.'"
+Men Jesus svarade: "Det står skrivet: 'Människan lever inte bara av bröd, utan av varje ord som utgår från Guds mun.'"
 
 ## Matteus 4:5
 

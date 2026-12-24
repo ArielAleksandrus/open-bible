@@ -70,7 +70,7 @@ Salomo sade till Gud,
 
 ## 2 Krönikeboken 1:9
 
-> Och nu, Herre Gud, är Ditt löfte till min far David uppfyllt,  
+> Och nu, Herre Gud, låt Ditt löfte till min far David bli uppfyllt,  
 > för Du har gjort mig till kung över ett folk så talrikt som jordens stoft.
 
 ---

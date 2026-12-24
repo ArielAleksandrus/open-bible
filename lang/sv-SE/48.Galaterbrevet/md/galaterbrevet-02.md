@@ -42,7 +42,7 @@ De bad oss bara att komma ihåg de fattiga, vilket jag också ivrigt ville göra
 
 ## Galaterbrevet 2:11
 
-Men när Kefas kom till Antiochia, talade jag öppet till honom, för han hade klart fel.
+Men när Kefas kom till Antiochia, motstod jag honom ansikte mot ansikte, för han hade klart fel.
 
 ## Galaterbrevet 2:12
 

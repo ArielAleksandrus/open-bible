@@ -2,7 +2,7 @@
 
 ## 2 Krönikeboken 17:1
 
-Hans son Josafat blev kung i hans ställe, och han visade sig stark över Israel.
+Hans son Josafat blev kung i hans ställe, och han stärkte sig mot Israel.
 
 ---
 

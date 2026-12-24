@@ -86,7 +86,7 @@ Du befriade Ditt folk Israel från Egypten med mirakulösa tecken och under, med
 
 ## Jeremia 32:22
 
-Du gav dem detta land som Du hade lovat deras förfäder, ett land rikt och överflödande.
+Du gav dem detta land som Du hade lovat deras förfäder, ett land som flödar av mjölk och honung.
 
 ## Jeremia 32:23
 

@@ -112,9 +112,8 @@ Isai blev far till Eliab, hans förstfödde,
 Deras systrar var:
 
 > Seruja och Abigail.  
-> Seruja hade tre söner:
-
-> Abshaj, Joab och Asael.
+> Seruja hade tre söner:  
+> Abisai, Joab och Asael.
 
 ---
 

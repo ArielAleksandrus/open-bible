@@ -7,7 +7,7 @@ till dem som lever som främlingar, utspridda i Pontus, Galatien, Kappadokien, A
 
 ## 1 Petrus 1:2
 
-i enlighet med Gud Faderns förutvetande, genom Andens helgande verk, för att lyda Jesus Kristus och bli renade av hans blod:  
+i enlighet med Gud Faderns förutvetande, genom Andens helgande verk, för att lyda Jesus Kristus och bli bestänkta med hans blod:  
 Må nåd och frid vara er rikligt till del.
 
 ## 1 Petrus 1:3

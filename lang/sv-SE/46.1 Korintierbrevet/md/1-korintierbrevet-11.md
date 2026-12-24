@@ -98,7 +98,7 @@ Och efter att ha tackat, bröt Han det och sade: "Detta är Min kropp, som är f
 
 ## 1 Korinthierbrevet 11:25
 
-På samma sätt, efter måltiden, tog Han bägaren och sade: "Denna bägare representerar det nya förbundet i Mitt blod; gör detta, så ofta ni dricker det, till Minne av Mig."
+På samma sätt, efter måltiden, tog Han bägaren och sade: "Denna bägare är det nya förbundet i Mitt blod; gör detta, så ofta ni dricker det, till Minne av Mig."
 
 ## 1 Korinthierbrevet 11:26
 
