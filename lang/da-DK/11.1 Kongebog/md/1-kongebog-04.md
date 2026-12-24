@@ -66,7 +66,7 @@ også regionen Argob, som er i Basan—tres store byer med mure og bronzebjælke
 
 ## 1 Kongebog 4:14
 
-Ahinadab, var søn af Iddo, i Mahanaim;
+Ahinadab, søn af Iddo, i Mahanaim;
 
 ## 1 Kongebog 4:15
 
@@ -78,11 +78,11 @@ Baana, søn af Hushai - ansvarlig for Asher og Bealoth;
 
 ## 1 Kongebog 4:17
 
-Joshafat, var søn af Parua, i Issakar;
+Joshafat, søn af Parua, i Issakar;
 
 ## 1 Kongebog 4:18
 
-Shimei, var søn af Ela, i Benjamin;
+Shimei, søn af Ela, i Benjamin;
 
 ## 1 Kongebog 4:19
 

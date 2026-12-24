@@ -43,7 +43,7 @@ Han tog et medlem af kongefamilien og indgik en pagt med ham, idet han satte ham
 så riget ville blive ydmyget, ikke ophøje sig selv, men opretholde pagten for at overleve.
 
 ## Ezekiel 17:15
-Men han gjorde oprør mod ham ved at sende sine udsendinge til Egypten for heste og en stor hær. Vil han få succes? Kan han bryde pagten og undslippe?
+Men han gjorde oprør mod ham ved at sende sine udsendinge til Egypten for heste og en stor hær. Vil han få succes? Vil den, der gør sådanne ting, undslippe? Kan han bryde pagten og undslippe?
 
 ## Ezekiel 17:16
 Så sandt jeg lever, erklærer den suveræne Herre, han skal dø i Babylon, i landet hos den konge, der satte ham på tronen, hvis ed han foragtede og hvis pagt han brød.

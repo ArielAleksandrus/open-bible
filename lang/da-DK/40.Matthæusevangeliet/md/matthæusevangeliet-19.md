@@ -82,7 +82,7 @@ Han svarede, “Hvorfor spørger du mig om, hvad der er godt? Der er kun én, de
 
 ## Matthæus 19:19
 
-respekter din far og mor, og sørg for din næste som dig selv.”
+ær din far og mor, og elsk din næste som dig selv.”
 
 ## Matthæus 19:20
 

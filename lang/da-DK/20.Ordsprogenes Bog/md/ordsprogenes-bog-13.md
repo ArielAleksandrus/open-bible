@@ -78,7 +78,7 @@ En længsel opfyldt er sød for sjælen, men tåber afskyr at vende sig bort fra
 
 ## Ordsprogene 13:20
 
-Hold selskab med de vise og bliv vis, for en tåbers ledsager lider skade.
+Hold selskab med de vise og bliv vis, men tåbers ledsager lider skade.
 
 ## Ordsprogene 13:21
 

@@ -70,7 +70,7 @@ Han tog byens ældste og straffede mændene i Sukkot med ørkenens torne og tids
 
 ## Dommerbogen 8:17
 
-Han rev også tårnet i Penuel ned og behandlede mændene i byen.
+Han rev også tårnet i Penuel ned og dræbte mændene i byen.
 
 ## Dommerbogen 8:18
 

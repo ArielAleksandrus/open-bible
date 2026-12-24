@@ -66,7 +66,7 @@ Vær derfor meget omhyggelige med, hvordan I lever—handle klogt,
 
 ## Efeserne 5:16
 
-og udnyt enhver mulighed, fordi tiderne er udfordrende.
+og udnyt enhver mulighed, fordi tiderne er onde.
 
 ## Efeserne 5:17
 
@@ -94,7 +94,7 @@ Hustruer, underordne jer jeres egne mænd, som til Herren.
 
 ## Efeserne 5:23
 
-For manden er hustruens leder, ligesom Kristus er kirkens leder, hans legeme, som han er frelseren for.
+For manden er hustruens hoved, ligesom Kristus er hoved for kirken, hans legeme, som han er frelseren for.
 
 ## Efeserne 5:24
 

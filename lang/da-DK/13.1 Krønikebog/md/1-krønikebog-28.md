@@ -160,7 +160,7 @@ og designet af alt, hvad han havde forestillet sig,
 ## 1 Krønikebog 28:19
 
 > “Alle disse detaljer,” sagde David,  
-> “fik Herren mig til at forstå gennem Sin vejledning,  
+> “fik Herren mig til at forstå skriftligt ved Sin hånd,  
 > alle detaljerne i dette design.”
 
 ---

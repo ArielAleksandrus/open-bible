@@ -116,7 +116,7 @@ De forstod ikke, at Han talte til dem om sin Fader.
 
 ## Johannes 8:28
 
-Så sagde Jesus, “Når Faderen har ophøjet Menneskesønnen, vil I vide og forstå, at jeg er Han - og at jeg intet gør af mig selv, men kun taler det, Faderen har lært Mig.
+Så sagde Jesus, “Når I har ophøjet Menneskesønnen, vil I vide og forstå, at jeg er Han - og at jeg intet gør af mig selv, men kun taler det, Faderen har lært Mig.
 
 ## Johannes 8:29
 

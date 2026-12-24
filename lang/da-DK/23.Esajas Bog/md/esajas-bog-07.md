@@ -54,7 +54,7 @@ Da sagde Esajas: "Hør nu, Davids hus! Er det ikke nok at prøve menneskers tål
 
 ## Esajas 7:14
 
-Derfor vil Herren selv give jer et tegn: Se, den unge jomfru skal blive gravid og føde en søn, og hun skal kalde ham Immanuel.
+Derfor vil Herren selv give jer et tegn: Se, jomfruen skal blive gravid og føde en søn, og hun skal kalde ham Immanuel.
 
 ## Esajas 7:15
 

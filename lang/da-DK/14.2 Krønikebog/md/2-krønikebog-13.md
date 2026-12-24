@@ -29,7 +29,7 @@ Abija tog sin stand på bjerget Zemaraim, beliggende i Efraims bjergland, og pro
 
 ## 2 Krønikebog 13:5
 
-Er I ikke klar over, at Israels Gud, Herren, gav kongedømmet over Israel til David og hans efterkommere for evigt gennem en bindende pagt?
+Er I ikke klar over, at Israels Gud, Herren, gav kongedømmet over Israel til David og hans efterkommere for evigt gennem en saltpagt?
 
 ---
 

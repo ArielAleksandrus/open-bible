@@ -26,7 +26,7 @@ så folk fra solens opgang til dens nedgang kan vide, at der ikke er nogen forud
 
 ## Esajas 45:7
 
-Jeg skaber lys og former mørke, jeg bringer velstand og tillader udfordringer; jeg, Herren, gør alle disse ting.
+Jeg skaber lys og former mørke, jeg bringer velstand og skaber ulykke; jeg, Herren, gør alle disse ting.
 
 ## Esajas 45:8
 

@@ -60,7 +60,7 @@ Det var forberedelsesdagen til påsken, omkring den sjette time. Han sagde til j
 
 ## Johannes 19:15
 
-De råbte: “Bort med Ham! Korsfæst Ham!” Pilatus spurgte: “Skal jeg korsfæste jeres konge?” Ypperstepræsterne svarede: “Vi har ingen konge undtagen kejseren.”
+De råbte: “Bort med Ham! Bort med Ham! Korsfæst Ham!” Pilatus spurgte: “Skal jeg korsfæste jeres konge?” Ypperstepræsterne svarede: “Vi har ingen konge undtagen kejseren.”
 
 ---
 

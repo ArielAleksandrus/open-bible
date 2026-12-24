@@ -74,7 +74,7 @@ sandhedens Ånd. Verden kan ikke acceptere ham, fordi den hverken ser ham eller 
 
 ## Johannes 14:18
 
-Jeg vil ikke efterlade jer alene uden forsørgelse; jeg vil komme til jer.
+Jeg vil ikke efterlade jer som forældreløse; jeg vil komme til jer.
 
 ## Johannes 14:19
 

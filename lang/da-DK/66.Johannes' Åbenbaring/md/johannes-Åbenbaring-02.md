@@ -67,7 +67,7 @@ Jeg har givet hende tid til at vende sig bort fra sin utugt, men hun vil ikke.
 Se, jeg vil kaste hende på en lidelsesseng, og de, der begår ægteskabsbrud med hende, vil lide voldsomt, medmindre de omvender sig fra hendes veje.
 
 ## Åbenbaringen 2:23
-Jeg vil bringe dom over hendes børn. Så vil alle menighederne vide, at jeg er den, der ransager hjerter og sind, og jeg vil gengælde hver af jer efter jeres gerninger.
+Jeg vil slå hendes børn ihjel. Så vil alle menighederne vide, at jeg er den, der ransager hjerter og sind, og jeg vil gengælde hver af jer efter jeres gerninger.
 
 ## Åbenbaringen 2:24
 Nu siger jeg til resten af jer i Thyatira, til jer, der ikke holder fast ved hendes lære og ikke har lært, hvad nogle kalder Satans dybe hemmeligheder, jeg vil ikke pålægge jer nogen anden byrde,

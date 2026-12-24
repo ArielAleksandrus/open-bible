@@ -68,7 +68,7 @@ Fra Iddos, Zakarias; fra Ginnetons, Mesjullam;
 
 ## Nehemias 12:17
 
-Fra Abijas, Zikri; fra Moadjas, Piltaj, fra Miniamins land;
+Fra Abijas, Zikri; fra Miniamins og Moadjas, Piltaj;
 
 ## Nehemias 12:18
 

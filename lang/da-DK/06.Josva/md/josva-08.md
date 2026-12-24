@@ -132,11 +132,11 @@ som Moses, Herrens tjener, havde befalet israelitterne, som det er skrevet i Mos
 
 ## Josva 8:32
 
-Foran israelitterne indskrev Josva på stenene en kopi af Mose lov.
+Foran israelitterne indskrev Josva på stenene en kopi af Mose lov, som han havde skrevet.
 
 ## Josva 8:33
 
-Hele Israel, med deres ældste, embedsmænd og dommere, stod på begge sider af Herrens pagts ark, vendt mod de levitiske præster, som bar den. Både de fremmede, der boede blandt dem, og de indfødte var til stede. Halvdelen af folket stod foran Garizim-bjerget og halvdelen foran Ebal-bjerget, som Moses, Herrens tjener, havde befalet, da han velsignede Israels folk.
+Hele Israel, med deres ældste, embedsmænd og dommere, stod på begge sider af Herrens pagts ark, vendt mod de levitiske præster, som bar den. Både de fremmede, der boede blandt dem, og de indfødte var til stede. Halvdelen af folket stod foran Garizim-bjerget og halvdelen foran Ebal-bjerget, som Moses, Herrens tjener, havde befalet, for at velsigne Israels folk.
 
 ## Josva 8:34
 

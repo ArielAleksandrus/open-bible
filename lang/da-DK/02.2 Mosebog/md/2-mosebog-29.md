@@ -67,7 +67,7 @@ Tag noget af blodet fra alteret og noget af salveolien og stænk det på Aron og
 "Tag fra denne vædder fedtet, fedthalen, fedtet, der dækker indvoldene, den lange leverlap, de to nyrer med fedtet på dem, og det højre lår. (Dette er indvielsesvædderen.)
 
 ## Anden Mosebog 29:23
-Fra kurven med usyret brød, tag et brød, en kage af brød blandet med olie og en fladbrød.
+Fra kurven med usyret brød, der står for Herren, tag et brød, en kage af brød blandet med olie og et fladbrød.
 
 ## Anden Mosebog 29:24
 Læg alt dette i hænderne på Aron og hans sønner og sving det som et svingoffer for Herren.

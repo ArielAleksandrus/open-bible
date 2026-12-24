@@ -6,7 +6,7 @@ Et budskab fra Herren kom til mig:
 
 ## Ezekiel 16:2
 
-"Menneske, informer Jerusalem om hendes afskyelige handlinger.
+"Menneskesøn, informer Jerusalem om hendes afskyelige handlinger.
 
 ## Ezekiel 16:3
 

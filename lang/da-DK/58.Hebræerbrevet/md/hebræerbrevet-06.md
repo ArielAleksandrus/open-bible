@@ -13,7 +13,7 @@ Og dette vil vi gøre, hvis Gud tillader det.
 For det er umuligt for dem, der engang er blevet oplyst, som har smagt den himmelske gave og er blevet delagtige i Helligånden,
 
 ## Hebræerne 6:5
-og har oplevet rigdommen af Guds ord og kræfterne i den kommende tidsalder,
+og har smagt godheden i Guds ord og kræfterne i den kommende tidsalder,
 
 ## Hebræerne 6:6
 og så er faldet fra, at blive genoprettet til omvendelse, da de igen korsfæster Guds Søn og udsætter Ham for offentlig skam.

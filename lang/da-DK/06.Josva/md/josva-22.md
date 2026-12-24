@@ -90,7 +90,7 @@ Så svarede Rubenitterne, Gaditterne og halvdelen af Manasses stamme til lederne
 
 ## Josva 22:22
 
-“Den Mægtige, Gud, Herren! Han ved det, og lad Israel vide det. Hvis dette har været i oprør eller ulydighed mod Herren, så skån os ikke denne dag.
+“Den Mægtige, Gud, Herren! Den Mægtige, Gud, Herren! Han ved det, og lad Israel vide det. Hvis dette har været i oprør eller ulydighed mod Herren, så skån os ikke denne dag.
 
 ## Josva 22:23
 

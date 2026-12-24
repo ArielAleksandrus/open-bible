@@ -106,7 +106,7 @@ Den, der røver sin far og driver sin mor ud, er en skammelig og vanærende søn
 
 ## Ordsprogene 19:27
 
-Hvis du ophører med at følge instruktion, vil du afvige fra videns ord.
+Hvis du ophører med at følge instruktion, min søn, vil du afvige fra videns ord.
 
 ## Ordsprogene 19:28
 

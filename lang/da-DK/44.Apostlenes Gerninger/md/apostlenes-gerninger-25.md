@@ -2,7 +2,7 @@
 
 ## Apostlenes Gerninger 25:1
 
-Få dage efter at være ankommet til provinsen rejste Festus til Jerusalem fra Cæsarea.
+Tre dage efter at være ankommet til provinsen rejste Festus til Jerusalem fra Cæsarea.
 
 ## Apostlenes Gerninger 25:2
 

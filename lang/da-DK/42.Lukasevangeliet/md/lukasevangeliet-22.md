@@ -10,7 +10,7 @@ Ypperstepræsterne og de skriftkloge søgte en måde at få Jesus dræbt, for de
 
 ## Lukas 22:3
 
-Da påvirkede Satan Judas, kaldet Iskariot, som var en af de Tolv.
+Da fór Satan ind i Judas, kaldet Iskariot, som var en af de Tolv.
 
 ## Lukas 22:4
 

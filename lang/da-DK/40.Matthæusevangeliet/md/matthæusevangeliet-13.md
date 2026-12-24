@@ -193,7 +193,7 @@ Menneskesønnen vil sende sine engle ud, og de vil samle alt, hvad der forårsag
 
 ## Matthæus 13:42
 
-De vil kaste dem i den brændende ovn, hvor der vil være sorg og tænderskæren.
+De vil kaste dem i den brændende ovn, hvor der vil være gråd og tænderskæren.
 
 ## Matthæus 13:43
 
@@ -225,7 +225,7 @@ Sådan skal det ske ved verdens ende. Englene skal komme og skille de onde fra d
 
 ## Matthæus 13:50
 
-og kaste dem i ildovnen, hvor der vil være sorg og tænderskæren.
+og kaste dem i ildovnen, hvor der vil være gråd og tænderskæren.
 
 ---
 

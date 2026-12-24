@@ -25,7 +25,7 @@ Moabs og Midjans ældste drog af sted og tog betaling for spådomskunst med sig.
 Bileam sagde til dem: “Bliv her i nat, og jeg vil bringe jer det svar, Herren giver mig.” Så blev Moabs ledere hos ham.
 
 ## Fjerde Mosebog 22:9
-Herren nærmede sig Bileam og spurgte: “Hvem er disse mænd, der er hos dig?”
+Gud nærmede sig Bileam og spurgte: “Hvem er disse mænd, der er hos dig?”
 
 ## Fjerde Mosebog 22:10
 Bileam svarede Gud: “Balak, Zippors søn, Moabs konge, har sendt mig dette budskab:

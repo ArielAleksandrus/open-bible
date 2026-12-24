@@ -14,7 +14,7 @@ Fristeren nærmede sig ham og sagde: “Hvis du er Guds Søn, så sig, at disse 
 
 ## Matthæus 4:4
 
-Men Jesus svarede: “Der står skrevet: ‘Mennesket lever ikke af brød alene, men af hvert ord, der udgår fra Herrens mund.’”
+Men Jesus svarede: “Der står skrevet: ‘Mennesket lever ikke af brød alene, men af hvert ord, der udgår fra Guds mund.’”
 
 ## Matthæus 4:5
 

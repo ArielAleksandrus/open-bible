@@ -57,5 +57,5 @@ Kirken i Babylon, udvalgt sammen med jer, sender jer hilsener, og det gør også
 
 ## 1 Peter 5:14
 
-Send varme hilsener til hinanden med en kærlig gestus.  
+Send varme hilsener til hinanden med et kærligt kys.  
 Må fred være med jer alle, som er i Kristus.

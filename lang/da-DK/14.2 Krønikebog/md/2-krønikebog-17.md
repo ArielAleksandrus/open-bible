@@ -2,7 +2,7 @@
 
 ## 2 Krønikebog 17:1
 
-Hans søn Josafat blev konge i hans sted, og han viste sig stærk over Israel.
+Hans søn Josafat blev konge i hans sted, og han styrkede sig mod Israel.
 
 ---
 

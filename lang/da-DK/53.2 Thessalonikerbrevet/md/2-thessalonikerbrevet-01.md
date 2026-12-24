@@ -3,7 +3,7 @@
 ## 2 Thessalonikerne 1:1
 
 Fra Paulus, Silvanus og Timotheus,  
-til menigheden i Thessalonika, af Gud vor Fader og Herren Jesus Kristus:
+til menigheden i Thessalonika, i Gud vor Fader og Herren Jesus Kristus:
 
 ## 2 Thessalonikerne 1:2
 

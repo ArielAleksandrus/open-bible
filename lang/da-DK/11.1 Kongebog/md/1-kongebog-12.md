@@ -137,7 +137,7 @@ for at kæmpe mod Israels hus for at genoprette kongeriget til Rehabeam, Salomos
 
 ## 1 Kongebog 12:22
 
-Men Herrens budskab kom til Shemaja, Guds mand, og sagde,
+Men Guds budskab kom til Shemaja, Guds mand, og sagde,
 
 ## 1 Kongebog 12:23
 

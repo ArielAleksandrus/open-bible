@@ -134,7 +134,7 @@ Herren talte også til Moses og Aron og sagde:
 
 ## 3 Mosebog 14:34
 
-"Når I kommer ind i Kanaans land, som jeg giver jer som jeres ejendom, og jeg tillader en spredende skimmel i et hus i det land,
+"Når I kommer ind i Kanaans land, som jeg giver jer som jeres ejendom, og jeg sender en spredende skimmel i et hus i det land,
 
 ## 3 Mosebog 14:35
 

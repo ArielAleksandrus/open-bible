@@ -30,8 +30,8 @@ Sig til Tyrus, som sidder ved havets port, købmand for folkene til mange kyster
 
 > Af egetræer fra Bashan
 > lavede de dine årer;
-> dit dæk var indlagt med elfenben fra buksbomtræ
-> fra Cyperns kyster.
+> dit dæk, af buksbomtræ
+> fra Cyperns kyster, var indlagt med elfenben.
 
 ## Ezekiel 27:7
 

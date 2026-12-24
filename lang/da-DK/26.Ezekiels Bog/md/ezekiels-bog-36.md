@@ -76,7 +76,7 @@ For jeg vil tage jer fra blandt nationerne, samle jer fra alle landene og bringe
 Jeg vil stænke rent vand på jer, og I vil blive rene; jeg vil rense jer fra alle jeres urenheder og fra alle jeres afguder.
 
 ## Ezekiel 36:26
-Jeg vil give jer et fornyet hjerte og indgyde en frisk ånd i jer; jeg vil fjerne jeres ubøjelige hjerte og give jer et lydhørt hjerte.
+Jeg vil give jer et nyt hjerte og lægge en ny ånd i jer; jeg vil fjerne jeres stenhjerte og give jer et kødhjerte.
 
 ## Ezekiel 36:27
 Og jeg vil lægge min Ånd i jer og få jer til at følge mine dekreter og være omhyggelige med at overholde mine love.

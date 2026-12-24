@@ -80,7 +80,7 @@ Lyt til mit folks råb fra et fjernt land: "Er Herren ikke i Zion? Er hendes Kon
 
 ## Jeremias 8:20
 
-"Høstsæsonen er forbi, sommeren er ikke forbi, og dog er vi ikke blevet frelst."
+"Høstsæsonen er forbi, sommeren er slut, og dog er vi ikke blevet frelst."
 
 ## Jeremias 8:21
 

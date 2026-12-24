@@ -25,7 +25,7 @@ mens hele Israels forsamling stod.
 
 Han proklamerede:  
 "Velsignet være Herren, Israels Gud,  
-som talte til min far David,  
+som talte med sin mund til min far David,  
 og har fuldført det med sine hænder, idet Han sagde,
 
 ---
@@ -124,7 +124,7 @@ Du har talt med Din mund og har opfyldt det med Din hånd, som det er i dag.
 
 Nu da, Herre, Israels Gud, hold for Din tjener, min far David,  
 det som Du har lovet ham, idet Du sagde,  
-'Du skal ikke mangle en mand til at sidde på Israels trone,  
+'Du skal ikke mangle en mand til at sidde foran mig på Israels trone,  
 hvis blot dine sønner tager sig af deres vej,  
 at vandre i min lov, som du har vandret for mig.'
 

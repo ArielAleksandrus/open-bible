@@ -148,7 +148,7 @@ Ikke desto mindre må jeg fortsætte min rejse i dag, i morgen og den næste dag
 
 ## Lukas 13:34
 
-Åh Jerusalem, Jerusalem, du som skader profeterne og stener dem, der er sendt til dig, hvor ofte har jeg ønsket at samle dine børn, som en høne samler sine kyllinger under sine vinger, men I ville ikke.
+Åh Jerusalem, Jerusalem, du som dræber profeterne og stener dem, der er sendt til dig, hvor ofte har jeg ønsket at samle dine børn, som en høne samler sine kyllinger under sine vinger, men I ville ikke.
 
 ## Lukas 13:35
 

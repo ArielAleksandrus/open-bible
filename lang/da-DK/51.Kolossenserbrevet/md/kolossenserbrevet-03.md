@@ -18,7 +18,7 @@ Når Kristus, som er jeres liv, åbenbares, da skal I også åbenbares med ham i
 
 ## Kolossenserne 3:5
 
-Derfor, betragt de dele af jeres jordiske natur som døde over for seksuel umoral, urenhed, lidenskab, onde lyster og grådighed, som er afgudsdyrkelse.
+Derfor, dræb de dele, der hører til jeres jordiske natur: seksuel umoral, urenhed, lidenskab, onde lyster og grådighed, som er afgudsdyrkelse.
 
 ## Kolossenserne 3:6
 
@@ -70,7 +70,7 @@ Hvad I end gør, i ord eller handling, gør det alt i Herren Jesu navn, idet I t
 
 ## Kolossenserne 3:18
 
-Hustruer, tilpas jer jeres mænd, som det sømmer sig i Herren.
+Hustruer, underordn jer jeres mænd, som det sømmer sig i Herren.
 
 ## Kolossenserne 3:19
 

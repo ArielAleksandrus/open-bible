@@ -14,7 +14,7 @@ Da de hørte ham tale til dem på det hebraiske sprog, blev de endnu mere stille
 
 ## Apostlenes Gerninger 22:4
 
-Jeg forfulgte denne Vej ubarmhjertigt, bandt og satte både mænd og kvinder i fængsler,
+Jeg forfulgte denne Vej til døden, bandt og satte både mænd og kvinder i fængsler,
 
 ## Apostlenes Gerninger 22:5
 

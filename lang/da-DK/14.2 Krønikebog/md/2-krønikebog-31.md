@@ -94,7 +94,7 @@ som trofast fordelte portioner til deres brødre efter divisioner, uanset om de 
 
 ## 2 Krønikebog 31:16
 
-uden hensyn til deres slægtsregistrering, til mændene fra tredive år og opefter—  
+uden hensyn til deres slægtsregistrering, til dem af mandkøn fra tre år og opefter—  
 alle, der trådte ind i Herrens hus for deres daglige forpligtelser—  
 for deres arbejde i deres pligter efter deres divisioner;
 

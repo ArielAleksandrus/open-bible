@@ -36,8 +36,8 @@
 
 ## Salme 149:7
 
-> For at bringe retfærdighed til nationerne,  
-> Og irettesættelse til folkene,
+> For at bringe hævn over nationerne,  
+> Og straf over folkene,
 
 ## Salme 149:8
 

@@ -9,9 +9,9 @@
 
 ## Mika 5:2
 
-> "Og du, Betlehem, i Judas land,  
-> er på ingen måde den mindste blandt Judas herskere;  
-> for ud af dig skal der komme en hersker, som skal vogte mit folk Israel.  
+> "Men du, Betlehem Efrata,  
+> lille blandt Judas slægter,  
+> fra dig skal der for mig komme en, som skal herske over Israel.  
 > Hans tider for at komme frem er fra længe siden,  
 > Fra evighedens dage."
 

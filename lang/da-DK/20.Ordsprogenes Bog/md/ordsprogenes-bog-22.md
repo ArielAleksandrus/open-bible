@@ -92,7 +92,7 @@ Udnyt ikke de fattige, fordi de er fattige, og knus ikke de nødlidende i porten
 
 ## Ordsprogene 22:23
 
-for Herren vil tage deres sag op og vil bringe retfærdighed.
+for Herren vil tage deres sag op og vil plyndre dem, der plyndrer dem.
 
 ---
 

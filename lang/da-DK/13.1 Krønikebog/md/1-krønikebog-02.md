@@ -112,9 +112,8 @@ Isaj blev far til Eliab, hans førstefødte,
 Deres søstre var:
 
 > Zeruja og Abiga'il.  
-> Zeruja havde tre sønner:
-
-> Abshaj, Joab og Asa'el.
+> Zeruja havde tre sønner:  
+> Abishaj, Joab og Asa'el.
 
 ---
 

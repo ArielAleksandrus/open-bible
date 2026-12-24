@@ -116,7 +116,7 @@ og den, der ønsker at være den første, skal være jeres tjener—
 
 ## Matthæus 20:28
 
-for Menneskesønnen kom ikke for at blive tjent, men for at tjene, og for at give sit liv som en løsesum for mange."
+ligesom Menneskesønnen ikke kom for at blive tjent, men for at tjene, og for at give sit liv som en løsesum for mange."
 
 ---
 

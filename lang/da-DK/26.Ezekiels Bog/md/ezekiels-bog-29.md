@@ -94,4 +94,4 @@ Jeg har givet ham Egypten som en belønning for hans indsats, fordi han og hans 
 
 ## Ezekiel 29:21
 
-“På den dag vil jeg få styrke til at opstå for Israels hus, og jeg vil gøre dig i stand til at tale blandt dem. Da vil de vide, at jeg er Herren.”
+“På den dag vil jeg lade et horn vokse frem for Israels hus, og jeg vil åbne din mund blandt dem. Da vil de vide, at jeg er Herren.”

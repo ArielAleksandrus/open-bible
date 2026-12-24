@@ -26,7 +26,7 @@ For jeg bliver allerede ofret, og tiden for min bortgang er nær.
 
 ## 2 Timotheus 4:7
 
-Jeg har stræbt efter at kæmpe den gode kamp, jeg har fuldført løbet, jeg har bevaret troen;
+Jeg har kæmpet den gode kamp, jeg har fuldført løbet, jeg har bevaret troen;
 
 ## 2 Timotheus 4:8
 
@@ -46,7 +46,7 @@ Kun Lukas er hos mig. Tag Markus og bring ham med dig, for han er nyttig for mig
 
 ## 2 Timotheus 4:12
 
-Som jeg har sendt Tykikus til Efesus.
+Men jeg har sendt Tykikus til Efesus.
 
 ## 2 Timotheus 4:13
 

@@ -210,7 +210,7 @@ hvor deres orm ikke dør,
 
 ## Markus 9:49
 
-For alle vil blive renset med ild.
+For alle vil blive saltet med ild.
 
 ## Markus 9:50
 

@@ -93,10 +93,10 @@ Han vendte sig mod sine disciple og sagde:
 
 ## Lukas 6:21
 
-> Lykkelige er I, som nu er sultne,
+> Salige er I, som nu er sultne,
 > for I skal mættes.
-> Lykkelige er I, som nu græder,
-> for I skal finde glæde.
+> Salige er I, som nu græder,
+> for I skal le.
 
 ## Lukas 6:22
 

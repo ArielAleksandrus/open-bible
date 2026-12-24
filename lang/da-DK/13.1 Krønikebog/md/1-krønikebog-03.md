@@ -34,11 +34,11 @@ Disse var hans sønner født i Jerusalem:
 
 ## 1 Krønikebog 3:6
 
-> og Jibhar, Elishama og Elifelet, blev født
+> og Jibhar, Elishama og Elifelet,
 
 ## 1 Krønikebog 3:7
 
-> Noga, Nefeg og Jafia, blev født
+> Noga, Nefeg og Jafia,
 
 ## 1 Krønikebog 3:8
 

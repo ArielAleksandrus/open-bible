@@ -277,7 +277,7 @@ og alle deres bosættelser, som var omkring disse byer, så langt som til Baal.
 
 ## 1 Krønikebog 4:34
 
-Mesjobab, Jamlek og Josja, far til Amasja,
+Mesjobab, Jamlek, Josja, søn af Amasja,
 
 ## 1 Krønikebog 4:35
 
@@ -289,7 +289,7 @@ og Eljoenaj, Jaakoba, Jeshohaja, Asaja, Adiel, Jesimiel og Benaja,
 
 ## 1 Krønikebog 4:37
 
-og Ziza, var søn af Sjifi, som var af Allon, som var af Jedaia, som var af Sjimri, som var af Sjemaja—
+og Ziza søn af Sjifi, søn af Allon, søn af Jedaia, søn af Sjimri, søn af Sjemaja—
 
 ---
 

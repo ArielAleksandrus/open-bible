@@ -42,7 +42,7 @@ og med al ondskabens bedrag for dem, der går fortabt, fordi de ikke tog imod k�
 
 ## 2 Thessalonikerne 2:11
 
-På grund af dette vil Gud tillade dem at blive påvirket af en stærk vildfarelse, så de vil tro, hvad der er falsk,
+På grund af dette vil Gud sende dem en stærk vildfarelse, så de vil tro, hvad der er falsk,
 
 ## 2 Thessalonikerne 2:12
 

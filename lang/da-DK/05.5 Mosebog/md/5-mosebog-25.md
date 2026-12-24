@@ -10,7 +10,7 @@ Hvis den skyldige fortjener en afstraffelse, skal dommeren få ham til at lægge
 Dommeren må ikke pålægge mere end fyrre slag, så din medisraelit ikke bliver foragtelig i dine øjne ved at blive slået for meget.
 
 ## Femte Mosebog 25:4
-Forhindr ikke en okse i at spise, mens den arbejder med at tærsk kornet.
+Bind ikke munden på en okse, mens den arbejder med at tærske kornet.
 
 ## Femte Mosebog 25:5
 Hvis brødre bor sammen, og en af dem dør uden en søn, må enken ikke gifte sig uden for familien. Hendes afdøde mands bror skal gifte sig med hende og udføre svogerens pligt over for hende.
@@ -34,7 +34,7 @@ Hans familie skal være kendt i Israel som Det Usandale Hus.
 Hvis to mænd slås, og hustruen til den ene griber ind for at redde sin mand fra hans overfaldsmand, og hun rækker ud og griber ham i hans private dele,
 
 ## Femte Mosebog 25:12
-skal du tage passende handling. Vis ingen overbærenhed.
+skal du hugge hendes hånd af. Vis ingen overbærenhed.
 
 ## Femte Mosebog 25:13
 Hav ikke forskellige vægte i din taske—en tung, en let.

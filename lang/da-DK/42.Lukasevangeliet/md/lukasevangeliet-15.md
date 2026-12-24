@@ -100,7 +100,7 @@ Bring fedekalven og slagt den. Lad os spise og fejre.
 
 ## Lukas 15:24
 
-For denne min søn var som død og er blevet levende igen; han var fortabt og er blevet fundet.’ Og de begyndte at fejre.
+For denne min søn var død og er blevet levende igen; han var fortabt og er blevet fundet.’ Og de begyndte at fejre.
 
 ---
 
@@ -134,4 +134,4 @@ Men når denne din søn kommer hjem, som har ødslet din ejendom bort med skøge
 
 ## Lukas 15:32
 
-Men det var nødvendigt at fejre og være glade, for denne din bror var som død, men nu er han levende igen; han var fortabt og er blevet fundet.’”
+Men det var nødvendigt at fejre og være glade, for denne din bror var død og er blevet levende igen; han var fortabt og er blevet fundet.’”

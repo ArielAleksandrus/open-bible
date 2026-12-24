@@ -46,7 +46,7 @@ Den, der har øre, lad ham høre, hvad Ånden siger til menighederne.
 Jeg kender dine gerninger, at du hverken er kold eller varm. Jeg ville ønske, du var enten kold eller varm!
 
 ## Åbenbaringen 3:16
-Derfor, da du er lunken—hverken varm eller kold—vil jeg til at afvise dig.
+Derfor, da du er lunken—hverken varm eller kold—vil jeg til at udspy dig af min mund.
 
 ## Åbenbaringen 3:17
 Du siger, ‘Jeg er rig; jeg har skaffet mig rigdom og har ikke brug for noget.’ Men du indser ikke, at du er elendig, ynkelig, fattig, blind og nøgen.

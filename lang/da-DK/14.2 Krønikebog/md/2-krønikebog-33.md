@@ -53,7 +53,7 @@ Så talte Herren til Manasse og hans folk, men de ignorerede Ham.
 
 ## 2 Krønikebog 33:11
 
-Som følge heraf tillod Herren, at hærførerne for Assyriens konge kom imod dem,  
+Som følge heraf førte Herren hærførerne for Assyriens konge imod dem,  
 og de fangede Manasse med kroge, bandt ham med bronzelænker og førte ham til Babylon.
 
 ## 2 Krønikebog 33:12

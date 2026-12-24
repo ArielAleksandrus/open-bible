@@ -70,7 +70,7 @@ Da udpegede Herren dommere, som reddede dem fra dem, der plyndrede dem.
 
 ## Dommerbogen 2:17
 
-Alligevel lyttede de ikke til deres dommere, men hengav sig til andre guder og tilbad dem. De vendte hurtigt bort fra den vej, deres forfædre havde vandret, som havde adlydt Herrens befalinger.
+Alligevel lyttede de ikke til deres dommere, men hengav sig til andre guder og tilbad dem. De vendte hurtigt bort fra den vej, deres forfædre havde vandret, som havde adlydt Herrens befalinger; de gjorde ikke, som deres forfædre havde gjort.
 
 ## Dommerbogen 2:18
 

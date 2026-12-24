@@ -34,7 +34,7 @@ Dog planlægger jeg at blive i Efesos indtil pinse;
 
 ## 1 Korintherbrev 16:9
 
-For en stor mulighed for effektivt arbejde har åbnet sig for mig, og der er mange modstandere.
+For en stor dør for effektivt arbejde har åbnet sig for mig, og der er mange modstandere.
 
 ## 1 Korintherbrev 16:10
 

@@ -13,7 +13,7 @@ Han svarede: "Når I beder, skal I sige:
 
 ## Lukas 11:3
 
-> Giv os i dag vort daglige brød.
+> Giv os hver dag vort daglige brød.
 
 ## Lukas 11:4
 
@@ -88,7 +88,7 @@ Hvis jeg uddriver dæmoner ved Beelzebul, ved hvem uddriver jeres tilhængere de
 
 ## Lukas 11:20
 
-Men hvis jeg uddriver dæmoner ved Guds kraft, så er Guds rige kommet over jer.
+Men hvis jeg uddriver dæmoner ved Guds finger, så er Guds rige kommet over jer.
 
 ## Lukas 11:21
 

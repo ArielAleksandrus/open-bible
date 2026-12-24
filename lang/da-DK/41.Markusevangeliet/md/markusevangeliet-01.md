@@ -15,7 +15,7 @@ som der står skrevet hos profeten Esajas:
 
 > En røst af en, der råber i ørkenen:
 > ‘Bereder Herrens vej;
-> gør i ørkenen en jævn vej for vor Gud’”
+> gør hans stier lige.’”
 
 ## Markus 1:4
 

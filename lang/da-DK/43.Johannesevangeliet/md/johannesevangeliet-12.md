@@ -110,7 +110,7 @@ Sandelig, sandelig siger jeg jer, medmindre et hvedekorn falder i jorden og dør
 
 ## Johannes 12:25
 
-Enhver, der værdsætter sit liv, vil miste det, mens enhver, der ser bort fra sit liv i denne verden, vil bevare det til evigt liv.
+Enhver, der elsker sit liv, vil miste det, mens enhver, der hader sit liv i denne verden, vil bevare det til evigt liv.
 
 ## Johannes 12:26
 

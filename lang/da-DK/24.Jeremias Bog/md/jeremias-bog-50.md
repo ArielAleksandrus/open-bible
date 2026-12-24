@@ -109,7 +109,7 @@ Alligevel er deres Forløser stærk; Hærskarernes Herre er Hans navn. Han vil k
 Et sværd mod hendes orakelpræster! De vil blive tåber. Et sværd mod hendes krigere! De vil blive fyldt med rædsel.
 
 ## Jeremias 50:37
-Et sværd mod hendes heste og vogne og alle de fremmede i hendes rækker! De vil blive svage. Et sværd mod hendes skatte! De vil blive plyndret.
+Et sværd mod hendes heste og vogne og alle de fremmede i hendes rækker! De vil blive som kvinder. Et sværd mod hendes skatte! De vil blive plyndret.
 
 ## Jeremias 50:38
 En tørke over hendes vande! De vil tørre op. For det er et land af afguder, og de bliver vanvittige af rædsel.

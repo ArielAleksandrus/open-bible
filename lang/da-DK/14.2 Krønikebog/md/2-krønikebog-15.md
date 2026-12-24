@@ -74,7 +74,7 @@ De indgik en pagt om at søge Herren, deres fædres Gud, af hele deres hjerte og
 
 ## 2 Krønikebog 15:13
 
-og de, der ikke søgte Herren, Israels Gud, stod overfor alvorlige konsekvenser, uanset deres status eller køn.
+og de, der ikke søgte Herren, Israels Gud, skulle lide døden, hvad enten de var små eller store, mand eller kvinde.
 
 ---
 

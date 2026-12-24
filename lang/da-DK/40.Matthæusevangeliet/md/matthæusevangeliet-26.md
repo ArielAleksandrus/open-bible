@@ -122,7 +122,7 @@ Og han tog et bæger, og efter at have takket, gav han det til dem og sagde: "Dr
 
 ## Matthæus 26:28
 
-for dette repræsenterer mit blod, pagtens blod, som udgydes for mange til syndernes forladelse.
+for dette er mit blod, pagtens blod, som udgydes for mange til syndernes forladelse.
 
 ## Matthæus 26:29
 

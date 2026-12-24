@@ -49,7 +49,7 @@ På den tid vil Tyrus blive glemt i halvfjerds år, som dagene for én konge. Ve
 "Tag en harpe, gå rundt i byen, du glemte skøge; spil harpen godt, syng mange sange, så du kan blive husket."
 
 ## Esajas 23:17
-Ved slutningen af halvfjerds år vil Herren tage sig af Tyrus. Hun vil vende tilbage til sin handel og vil engagere sig i handel med alle kongerigerne på jordens overflade.
+Ved slutningen af halvfjerds år vil Herren tage sig af Tyrus. Hun vil vende tilbage til sin skøgeløn og vil prostituere sig med alle kongerigerne på jordens overflade.
 
 ## Esajas 23:18
 Dog vil hendes indtjening og hendes løn blive helliget til Herren; de vil ikke blive opbevaret eller hamstret, men hendes fortjeneste vil give rigelig mad og pragtfuldt tøj til dem, der bor i Herrens nærhed.

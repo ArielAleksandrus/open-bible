@@ -84,7 +84,7 @@
 
 ## Salme 37:14
 
-> De onde forbereder deres våben  
+> De onde trækker sværdet og spænder buen  
 > For at bringe de fattige og nødlidende ned,  
 > For at skade dem, der vandrer retfærdigt.
 

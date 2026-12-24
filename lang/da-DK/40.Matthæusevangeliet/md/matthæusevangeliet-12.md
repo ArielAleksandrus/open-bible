@@ -30,7 +30,7 @@ Hvis I havde forstået, hvad dette betyder: ‘Jeg ønsker barmhjertighed, ikke 
 
 ## Matthæus 12:8
 
-For Menneskesønnen har myndighed over sabbatten.”
+For Menneskesønnen er Herre over sabbatten.”
 
 ---
 
@@ -76,8 +76,8 @@ Dette skete for at opfylde det, der var talt gennem profeten Esajas:
 
 > “Se, min tjener, som jeg har udvalgt,
 > min elskede, i hvem min sjæl har velbehag;
-> jeg har lagt min Ånd på ham,
-> han skal bringe retfærdighed til folkene.
+> jeg vil lægge min Ånd på ham,
+> og han skal forkynde retfærdighed for folkene.
 
 ## Matthæus 12:19
 

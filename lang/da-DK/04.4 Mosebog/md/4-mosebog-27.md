@@ -66,7 +66,7 @@ Moses talte derefter til Herren,
 
 ## 4 Mosebog 27:17
 
-en der vil føre dem ud og bringe dem ind, så Herrens folk ikke vil være som får uden hyrde."
+en der vil gå ud og gå ind foran dem, og som vil føre dem ud og bringe dem ind, så Herrens folk ikke vil være som får uden hyrde."
 
 ## 4 Mosebog 27:18
 

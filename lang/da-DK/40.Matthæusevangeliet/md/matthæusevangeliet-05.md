@@ -214,4 +214,4 @@ Og hvis I kun hilser på jeres egne, hvad gør I da mere end andre? Gør ikke og
 
 ## Matthæus 5:48
 
-Derfor, stræb efter at være fuldkomne, ligesom jeres himmelske Fader er fuldkommen.
+Derfor skal I være fuldkomne, ligesom jeres himmelske Fader er fuldkommen.

@@ -145,7 +145,7 @@ Da de nåede stedet kendt som Hovedskallen, korsfæstede de ham der med forbryde
 
 ## Lukas 23:34
 
-Jesus sagde: “Fader, tilgiv dem, for de er uvidende om deres handlinger.” Og de delte hans klæder ved lodtrækning.
+Jesus sagde: “Fader, tilgiv dem, for de ved ikke, hvad de gør.” Og de delte hans klæder ved lodtrækning.
 
 ## Lukas 23:35
 

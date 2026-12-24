@@ -66,7 +66,7 @@ Sædemanden spreder ordet.
 
 ## Markus 4:15
 
-Nogle er som sæd langs vejen, hvor ordet bliver sået. Så snart de hører det, kommer modstanderen og tager ordet bort, der blev sået i dem.
+Nogle er som sæd langs vejen, hvor ordet bliver sået. Så snart de hører det, kommer Satan og tager ordet bort, der blev sået i dem.
 
 ## Markus 4:16
 
